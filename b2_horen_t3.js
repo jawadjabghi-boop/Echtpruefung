@@ -268,18 +268,18 @@ window.SAHLA_DATA.b2.horen.teil3 = [
         "voice": "narrator"
       },
       {
-        "text": "Nummer 56. Sie möchten nach Frankfurt fahren zum Musikfestival Sound of Frankfurt und hören im Radio Folgendes.",
+        "text": "Nummer 56. Sie rufen bei einer Autovermietung an und hören folgende Bandansage.",
         "pitch": 1,
         "rate": 0.95,
         "voice": "narrator"
       },
       {
-        "text": "Heute ist es endlich soweit! Zum 9. Mal also Sound of Frankfurt: sieben Bühnen, über 70 Bands und DJs in der Frankfurter Innenstadt. Die große HR3-Bühne ist wie immer an der Hauptwache. Ab 16 Uhr geht es los. Und jetzt noch ein Tipp für die Anreise: Fahren Sie mit Ihrem Wagen nur bis zu den kostenlosen Parkplätzen in den Außenbezirken Frankfurts. Die Parkplätze im Innenstadtbereich werden hoffnungslos überfüllt sein. Investieren Sie also lieber die fünf Euro für das Sound-of-Frankfurt-Sonderticket der U- und S-Bahnen. Oder kommen Sie ganz einfach gleich mit dem Zug. Also, ab 16 Uhr und bis 4 Uhr nachts — die Riesenparty, präsentiert von HR3.",
+        "text": "Herzlich willkommen bei der Autovermietung Mobil-Service. Für Privatkunden steht unser allgemeiner Buchungsservice unter der Durchwahl 1100 zur Verfügung. Geschäftsreisende werden gebeten, Mietwagen direkt unter der Nummer 3223 zu buchen, damit wir Ihre Firmenkonditionen berücksichtigen können. Vielen Dank für Ihren Anruf.",
         "pitch": 0.88,
         "rate": 0.96,
         "voice": "male",
-        "sfxStart": "ad_jingle",
-        "sfxEnd": "ad_jingle"
+        "sfxStart": "phone_beep",
+        "sfxEnd": "phone_end"
       },
       {
         "text": "Nummer 57. Sie interessieren sich für klassische Konzerte und hören im Radio folgenden Hinweis.",
