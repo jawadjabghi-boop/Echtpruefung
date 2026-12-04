@@ -1,4 +1,4 @@
-const CACHE_NAME = 'deutshflix-shell-v10';
+const CACHE_NAME = 'deutshflix-shell-v12';
 const SHELL_ASSETS = [
   './index.html',
   './manifest.json',
@@ -19,6 +19,34 @@ self.addEventListener('activate', (event) => {
       Promise.all(keys.filter((k) => k !== CACHE_NAME).map((k) => caches.delete(k)))
     ).then(() => self.clients.claim())
   );
+});
+
+self.addEventListener('notificationclick', (event) => {
+  event.notification.close();
+  event.waitUntil(
+    self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then((clientsArr) => {
+      for (const client of clientsArr) {
+        if ('focus' in client) return client.focus();
+      }
+      if (self.clients.openWindow) return self.clients.openWindow('./index.html');
+    })
+  );
+});
+
+self.addEventListener('message', (event) => {
+  const data = event?.data;
+  if (data && data.type === 'SHOW_STUDY_REMINDER' && self.registration?.showNotification) {
+    event.waitUntil(
+      self.registration.showNotification(data.title || 'Deutshflix', {
+        body: data.body || '',
+        icon: './icon-192.png',
+        badge: './icon-192.png',
+        tag: data.tag || 'deutshflix-reminder',
+        renotify: true,
+        data: { url: './index.html' },
+      }).catch(() => {})
+    );
+  }
 });
 
 self.addEventListener('fetch', (event) => {
