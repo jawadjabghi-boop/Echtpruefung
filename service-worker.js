@@ -1,4 +1,4 @@
-const CACHE_NAME = 'deutshflix-shell-v12';
+const CACHE_NAME = 'deutshflix-shell-v13';
 const SHELL_ASSETS = [
   './index.html',
   './manifest.json',
@@ -35,6 +35,12 @@ self.addEventListener('notificationclick', (event) => {
 
 self.addEventListener('message', (event) => {
   const data = event?.data;
+  if (data && data.type === 'PURGE_ALL_CACHES') {
+    event.waitUntil(
+      caches.keys().then((keys) => Promise.all(keys.map((k) => caches.delete(k)))).catch(() => {})
+    );
+    return;
+  }
   if (data && data.type === 'SHOW_STUDY_REMINDER' && self.registration?.showNotification) {
     event.waitUntil(
       self.registration.showNotification(data.title || 'Deutshflix', {
@@ -54,6 +60,7 @@ self.addEventListener('fetch', (event) => {
   if (
     event.request.method !== 'GET' ||
     url.includes('supabase.co') ||
+    url.includes('/api/') ||
     url.includes('googleapis.com')
   ) {
     return;
