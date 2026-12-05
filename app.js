@@ -178,7 +178,7 @@ const UI_TEXTS = {
     sort_high: "\u0627\u0644\u0623\u0639\u0644\u0649 \u0646\u0642\u0637\u0627",
     sort_custom: "\u062A\u0631\u062A\u064A\u0628\u064A \u0627\u0644\u062E\u0627\u0635",
     notifications_title: "\u0627\u0644\u062A\u0646\u0628\u064A\u0647\u0627\u062A",
-    enable_reminders: "\u062A\u0641\u0639\u064A\u0644 \u062A\u0630\u0643\u064A\u0631 \u0627\u0644\u0647\u0627\u062A\u0641 (\u0645\u062B\u0644 Duolingo)",
+    enable_reminders: "\u062A\u0641\u0639\u064A\u0644 \u062A\u0646\u0628\u064A\u0647\u0627\u062A \u0627\u0644\u062F\u0631\u0627\u0633\u0629 \u0639\u0644\u0649 \u0627\u0644\u0647\u0627\u062A\u0641",
     reminders_enabled: "\u062A\u0630\u0643\u064A\u0631 \u0627\u0644\u0647\u0627\u062A\u0641 \u0645\u0641\u0639\u0644",
     test_reminder: "\u0625\u0631\u0633\u0627\u0644 \u062A\u0630\u0643\u064A\u0631 \u062A\u062C\u0631\u064A\u0628\u064A \u0627\u0644\u0622\u0646",
     no_notifications: "\u0644\u0627 \u062A\u0648\u062C\u062F \u062A\u0646\u0628\u064A\u0647\u0627\u062A \u062C\u062F\u064A\u062F\u0629 \u062D\u0627\u0644\u064A\u0627\u064B",
@@ -187,7 +187,28 @@ const UI_TEXTS = {
     check_short: "\u062A\u0635\u062D\u064A\u062D",
     shuffle_btn: "\u062A\u0628\u062F\u064A\u0644 \u0627\u0644\u062A\u0631\u062A\u064A\u0628",
     layout_btn: "\u062A\u063A\u064A\u064A\u0631 \u0627\u0644\u0639\u0631\u0636",
-    view_all_notifs: "\u0643\u0644 \u0627\u0644\u062A\u0646\u0628\u064A\u0647\u0627\u062A"
+    view_all_notifs: "\u0643\u0644 \u0627\u0644\u062A\u0646\u0628\u064A\u0647\u0627\u062A",
+    explain_audio_btn: "\u0634\u0631\u062D \u0627\u0644\u0623\u062E\u0637\u0627\u0621 \u0648\u0627\u0644\u0635\u062D\u064A\u062D \u0635\u0648\u062A\u064A\u0627\u064B",
+    explain_audio_stop: "\u0625\u064A\u0642\u0627\u0641 \u0627\u0644\u0634\u0631\u062D \u0627\u0644\u0635\u0648\u062A\u064A",
+    explain_audio_loading: "\u062C\u0627\u0631\u064A \u062A\u062D\u0636\u064A\u0631 \u0627\u0644\u0634\u0631\u062D \u0627\u0644\u0635\u0648\u062A\u064A...",
+    explain_audio_sub: "\u0627\u0633\u062A\u0645\u0639 \u0644\u0634\u0631\u062D \u0643\u0644 \u062E\u0637\u0623 \u0648\u0627\u0644\u0643\u0644\u0645\u0627\u062A \u0627\u0644\u0645\u0641\u062A\u0627\u062D\u064A\u0629 \u0627\u0644\u0645\u062B\u0628\u062A\u0629 \u0644\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0635\u062D\u064A\u062D\u0629",
+    audio_restart_btn: "\u0645\u0646 \u0627\u0644\u0628\u062F\u0627\u064A\u0629",
+    audio_saved_pos: "\u0645\u062D\u0641\u0648\u0638 \u0639\u0646\u062F",
+    friend_exam_title: "\u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646 \u0627\u0644\u062D\u0648\u0627\u0631\u064A \u0645\u0639 \u0635\u062F\u064A\u0642 (\u0645\u0628\u0627\u0634\u0631 + AI)",
+    your_friend_id: "\u0631\u0642\u0645\u0643 \u0627\u0644\u0641\u0631\u064A\u062F (ID)",
+    friend_id_ph: "\u0623\u062F\u062E\u0644 \u0631\u0642\u0645 ID \u0635\u062F\u064A\u0642\u0643...",
+    invite_friend_btn: "\u062F\u0639\u0648\u0629 \u0648\u0627\u062A\u0635\u0627\u0644",
+    ai_grade_peer_btn: "\u062A\u0642\u064A\u064A\u0645 \u0627\u0644\u062D\u0648\u0627\u0631 \u0627\u0644\u0635\u0648\u062A\u064A \u0628\u0627\u0644\u0630\u0643\u0627\u0621 \u0627\u0644\u0627\u0635\u0637\u0646\u0627\u0639\u064A (AI)",
+    mic_on: "\u0627\u0644\u0645\u064A\u0643\u0631\u0648\u0641\u0648\u0646 \u0645\u0641\u062A\u0648\u062D",
+    mic_off: "\u0627\u0644\u0645\u064A\u0643\u0631\u0648\u0641\u0648\u0646 \u0645\u0643\u062A\u0648\u0645",
+    end_session_btn: "\u0625\u0646\u0647\u0627\u0621 \u0627\u0644\u062D\u0648\u0627\u0631",
+    incoming_invite: "\u062F\u0639\u0648\u0629 \u0644\u0627\u0645\u062A\u062D\u0627\u0646 \u062D\u0648\u0627\u0631\u064A \u0645\u0628\u0627\u0634\u0631 \u0645\u0646 \u0635\u062F\u064A\u0642",
+    accept_invite: "\u0642\u0628\u0648\u0644 \u0648\u0627\u0644\u062F\u062E\u0648\u0644",
+    decline_invite: "\u0631\u0641\u0636",
+    add_turn_btn: "\u0625\u0631\u0633\u0627\u0644 \u062C\u0645\u0644\u0629 \u0644\u0644\u062D\u0648\u0627\u0631",
+    admin_unlock_free: "\u0641\u062A\u062D \u0645\u062C\u0627\u0646\u064A",
+    admin_gen_pw: "\u062A\u0648\u0644\u064A\u062F \u0643\u0644\u0645\u0629 \u0633\u0631 \u062C\u062F\u064A\u062F\u0629",
+    admin_lookup_id_ph: "\u0628\u062D\u062B \u0628\u0627\u0644\u0627\u0633\u0645 \u0623\u0648 \u0631\u0642\u0645 ID \u0627\u0644\u0641\u0631\u064A\u062F..."
   },
   ma: {
     app_name: "Deutshflix",
@@ -332,7 +353,7 @@ const UI_TEXTS = {
     sort_high: "\u0627\u0644\u0623\u0639\u0644\u0649 \u0646\u0642\u0637\u0627",
     sort_custom: "\u062A\u0631\u062A\u064A\u0628\u064A \u0627\u0644\u062E\u0627\u0635",
     notifications_title: "\u0627\u0644\u062A\u0646\u0628\u064A\u0647\u0627\u062A",
-    enable_reminders: "\u062A\u0641\u0639\u064A\u0644 \u062A\u0630\u0643\u064A\u0631 \u0627\u0644\u0647\u0627\u062A\u0641 (\u0628\u062D\u0627\u0644 Duolingo)",
+    enable_reminders: "\u062A\u0641\u0639\u064A\u0644 \u062A\u0646\u0628\u064A\u0647\u0627\u062A \u0627\u0644\u062F\u0631\u0627\u0633\u0629 \u0639\u0644\u0649 \u0627\u0644\u0647\u0627\u062A\u0641",
     reminders_enabled: "\u0625\u0634\u0639\u0627\u0631\u0627\u062A \u0627\u0644\u0647\u0627\u062A\u0641 \u0645\u0641\u0639\u0644\u0629",
     test_reminder: "\u062C\u0631\u0628 \u0627\u0644\u0625\u0634\u0639\u0627\u0631 \u062F\u0627\u0628\u0627",
     no_notifications: "\u0645\u0627 \u0643\u0627\u064A\u0646 \u062D\u062A\u0649 \u062A\u0646\u0628\u064A\u0647 \u062C\u062F\u064A\u062F \u062F\u0627\u0628\u0627",
@@ -341,7 +362,28 @@ const UI_TEXTS = {
     check_short: "\u062A\u0635\u062D\u064A\u062D",
     shuffle_btn: "\u062A\u0628\u062F\u064A\u0644 \u0627\u0644\u062A\u0631\u062A\u064A\u0628",
     layout_btn: "\u062A\u0628\u062F\u064A\u0644 \u0627\u0644\u0639\u0631\u0636",
-    view_all_notifs: "\u0643\u0644 \u0627\u0644\u062A\u0646\u0628\u064A\u0647\u0627\u062A"
+    view_all_notifs: "\u0643\u0644 \u0627\u0644\u062A\u0646\u0628\u064A\u0647\u0627\u062A",
+    explain_audio_btn: "\u0634\u0631\u062D \u0627\u0644\u0623\u062E\u0637\u0627\u0621 \u0648\u0627\u0644\u0635\u062D\u064A\u062D \u0635\u0648\u062A\u064A\u0627\u064B",
+    explain_audio_stop: "\u0648\u0642\u0641 \u0627\u0644\u0634\u0631\u062D \u0627\u0644\u0635\u0648\u062A\u064A",
+    explain_audio_loading: "\u0643\u0646\u0648\u062C\u062F \u0627\u0644\u0634\u0631\u062D \u0627\u0644\u0635\u0648\u062A\u064A...",
+    explain_audio_sub: "\u0633\u0645\u0639 \u0627\u0644\u0634\u0631\u062D \u0627\u0644\u0645\u0631\u0646 \u062F\u064A\u0627\u0644 \u0643\u0644 \u062E\u0637\u0623 \u0645\u0639 \u0627\u0644\u0643\u0644\u0645\u0627\u062A \u0627\u0644\u0645\u0641\u062A\u0627\u062D\u064A\u0629 \u062F\u064A\u0627\u0644 \u0627\u0644\u062C\u0648\u0627\u0628 \u0627\u0644\u0635\u062D\u064A\u062D",
+    audio_restart_btn: "\u0639\u0627\u0648\u062F \u0645\u0646 \u0627\u0644\u0623\u0648\u0644",
+    audio_saved_pos: "\u0648\u0627\u0642\u0641 \u0639\u0646\u062F",
+    friend_exam_title: "\u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646 \u0627\u0644\u062D\u0648\u0627\u0631\u064A \u0645\u0639 \u0635\u062F\u064A\u0642 (\u0645\u0628\u0627\u0634\u0631 + AI)",
+    your_friend_id: "\u0631\u0642\u0645 ID \u0627\u0644\u062E\u0627\u0635 \u0628\u0643",
+    friend_id_ph: "\u0643\u062A\u0628 ID \u062F\u064A\u0627\u0644 \u0635\u062F\u064A\u0642\u0643...",
+    invite_friend_btn: "\u0635\u064A\u0641\u0637 \u062F\u0639\u0648\u0629 \u0648\u0627\u062A\u0635\u0644",
+    ai_grade_peer_btn: "\u0635\u062D\u062D \u0627\u0644\u062D\u0648\u0627\u0631 \u0628\u0627\u0644\u0640 AI \u0627\u0644\u062F\u0627\u062E\u0644\u064A",
+    mic_on: "\u0627\u0644\u0645\u064A\u0643\u0631\u0648 \u062E\u062F\u0627\u0645",
+    mic_off: "\u0627\u0644\u0645\u064A\u0643\u0631\u0648 \u0645\u0633\u062F\u0648\u062F",
+    end_session_btn: "\u0633\u0627\u0644\u064A \u0627\u0644\u062D\u0648\u0627\u0631",
+    incoming_invite: "\u0635\u062F\u064A\u0642 \u0643\u064A\u0633\u062A\u062F\u0639\u0627\u0643 \u0644\u0627\u0645\u062A\u062D\u0627\u0646 \u0627\u0644\u0645\u062D\u0627\u062F\u062B\u0629 \u0627\u0644\u0645\u0628\u0627\u0634\u0631",
+    accept_invite: "\u0642\u0628\u0648\u0644 \u0648\u0641\u062A\u062D \u0627\u0644\u062D\u0648\u0627\u0631",
+    decline_invite: "\u0631\u0641\u0636",
+    add_turn_btn: "\u0632\u064A\u062F \u062C\u0645\u0644\u0629 \u0641\u0627\u0644\u062D\u0648\u0627\u0631",
+    admin_unlock_free: "\u0641\u062A\u062D \u0645\u062C\u0627\u0646\u064A",
+    admin_gen_pw: "\u062A\u0648\u0644\u064A\u062F \u0643\u0644\u0645\u0629 \u0633\u0631 \u062C\u062F\u064A\u062F\u0629",
+    admin_lookup_id_ph: "\u0642\u0644\u0628 \u0628\u0627\u0644\u0627\u0633\u0645 \u0623\u0648 \u0631\u0642\u0645 ID \u0627\u0644\u0641\u0631\u064A\u062F..."
   },
   en: {
     app_name: "Deutshflix",
@@ -495,7 +537,28 @@ const UI_TEXTS = {
     check_short: "Check",
     shuffle_btn: "Shuffle",
     layout_btn: "Toggle Layout",
-    view_all_notifs: "All Notifications"
+    view_all_notifs: "All Notifications",
+    explain_audio_btn: "Voice Explanation of Mistakes & Answers",
+    explain_audio_stop: "Stop Voice Explanation",
+    explain_audio_loading: "Preparing voice explanation...",
+    explain_audio_sub: "Hear why each answer is right or wrong with key exam evidence",
+    audio_restart_btn: "Restart",
+    audio_saved_pos: "Saved at",
+    friend_exam_title: "Partner Voice Exam (Live + AI)",
+    your_friend_id: "Your Unique ID",
+    friend_id_ph: "Enter friend numeric ID...",
+    invite_friend_btn: "Invite & Call",
+    ai_grade_peer_btn: "Grade Dialogue with Internal AI",
+    mic_on: "Mic On",
+    mic_off: "Mic Muted",
+    end_session_btn: "End Session",
+    incoming_invite: "Live Speaking Exam Invite from Friend",
+    accept_invite: "Accept & Join",
+    decline_invite: "Decline",
+    add_turn_btn: "Add Spoken Turn",
+    admin_unlock_free: "Free Unlock",
+    admin_gen_pw: "Generate New Password",
+    admin_lookup_id_ph: "Search by username or numeric ID..."
   },
   fr: {
     app_name: "Deutshflix",
@@ -649,7 +712,28 @@ const UI_TEXTS = {
     check_short: "Corriger",
     shuffle_btn: "M\xE9langer",
     layout_btn: "Changer la vue",
-    view_all_notifs: "Toutes les notifications"
+    view_all_notifs: "Toutes les notifications",
+    explain_audio_btn: "Explication vocale des erreurs et r\xE9ponses",
+    explain_audio_stop: "Arr\xEAter l'explication vocale",
+    explain_audio_loading: "Pr\xE9paration audio...",
+    explain_audio_sub: "\xC9coutez chaque correction avec les mots-cl\xE9s exacts",
+    audio_restart_btn: "Depuis le d\xE9but",
+    audio_saved_pos: "Enregistr\xE9 \xE0",
+    friend_exam_title: "Examen oral entre amis (Direct + IA)",
+    your_friend_id: "Votre ID unique",
+    friend_id_ph: "Entrez l'ID num\xE9rique de votre ami...",
+    invite_friend_btn: "Inviter et appeler",
+    ai_grade_peer_btn: "\xC9valuer le dialogue avec l'IA",
+    mic_on: "Micro actif",
+    mic_off: "Micro coup\xE9",
+    end_session_btn: "Terminer",
+    incoming_invite: "Invitation \xE0 l'examen oral d'un ami",
+    accept_invite: "Accepter",
+    decline_invite: "Refuser",
+    add_turn_btn: "Ajouter une r\xE9plique",
+    admin_unlock_free: "Ouvrir gratuit",
+    admin_gen_pw: "G\xE9n\xE9rer nouveau mot de passe",
+    admin_lookup_id_ph: "Chercher par nom ou ID..."
   },
   de: {
     app_name: "Deutshflix",
@@ -803,7 +887,28 @@ const UI_TEXTS = {
     check_short: "Pr\xFCfen",
     shuffle_btn: "Mischen",
     layout_btn: "Ansicht wechseln",
-    view_all_notifs: "Alle Mitteilungen"
+    view_all_notifs: "Alle Mitteilungen",
+    explain_audio_btn: "Audio-Erkl\xE4rung der Fehler & L\xF6sungen",
+    explain_audio_stop: "Audio-Erkl\xE4rung stoppen",
+    explain_audio_loading: "Audio-Erkl\xE4rung wird erstellt...",
+    explain_audio_sub: "H\xF6ren Sie zu jedem Fehler die Begr\xFCndung und die Schl\xFCsselw\xF6rter",
+    audio_restart_btn: "Von vorn",
+    audio_saved_pos: "Gespeichert bei",
+    friend_exam_title: "Partner-Sprechpr\xFCfung (Live + KI)",
+    your_friend_id: "Ihre eindeutige ID",
+    friend_id_ph: "Freundes-ID eingeben...",
+    invite_friend_btn: "Einladen & anrufen",
+    ai_grade_peer_btn: "Dialog mit interner KI bewerten",
+    mic_on: "Mikrofon an",
+    mic_off: "Mikrofon aus",
+    end_session_btn: "Pr\xFCfung beenden",
+    incoming_invite: "Einladung zur Live-Sprechpr\xFCfung",
+    accept_invite: "Annehmen",
+    decline_invite: "Ablehnen",
+    add_turn_btn: "Gespr\xE4chsbeitrag senden",
+    admin_unlock_free: "Kostenlos freischalten",
+    admin_gen_pw: "Neues Passwort erzeugen",
+    admin_lookup_id_ph: "Nach Name oder ID suchen..."
   },
   fa: {
     lesen: "\u062E\u0648\u0627\u0646\u062F\u0646",
@@ -1059,12 +1164,17 @@ const stripVariantTitle = (rawTitle) => {
   let s = String(rawTitle || "").trim();
   if (!s) return "";
   const low = s.toLowerCase().replace(/[.\s]+$/g, "").trim();
-  if (DISTINCT_NUMBERED_TOPICS.has(low)) return low;
+  if (DISTINCT_NUMBERED_TOPICS.has(low)) return s.replace(/[.\s]+$/g, "");
   if (/^mara\s*\(sonnenhalde\)/i.test(s)) return "Mara";
   if (/^beim umzug helfen\s*\(2\)/i.test(s)) return "Beim Umzug helfen";
   if (/^lisa eisenberg\s*2\b/i.test(s)) return "Lisa Eisenberg";
   if (/^miroslav\s*2\.?$/i.test(s)) return "Miroslav";
-  s = s.replace(/\([^)]*(?:معدل|المعدل|إضافي|الأساسي|الجديد|neu)[^)]*\)/gi, "").replace(/معدل\s*\d*|\d*\s*معدل|إضافي|المعدل\s*\d*/gi, "").replace(/\(([^)]*[\u0600-\u06FF\uFB50-\uFDFF\uFE70-\uFEFF][^)]*)\)/g, "").replace(/[\u0600-\u06FF\uFB50-\uFDFF\uFE70-\uFEFF]+/g, " ").replace(/\([^)]*(?:steiner|spielen|aufsteigen|höheren|bus gratis|ganzen stadt|fahrkarte|kids|linksparteien|cdu|vermittelt|wohndesign|sich vorstellen|hamburg|andreas|vera)[^)]*\)/gi, "").replace(/\s*[-/–]+\s*$/g, "").replace(/[.\s]+$/g, "").replace(/\s{2,}/g, " ").trim();
+  if (/^herr schütz\b/i.test(s)) return "Herr Sch\xFCtz";
+  if (/^herr thur[cn]herr\b/i.test(s)) return "Herr Thurnherr";
+  if (/^frau schäff?er\b/i.test(s)) return "Frau Sch\xE4ffer";
+  if (/^wohnmobilen?$/i.test(s)) return "Wohnmobil";
+  if (/^dreitägige reise ans meer/i.test(s)) return "Dreit\xE4gige Reise ans Meer";
+  s = s.replace(/\([^)]*(?:معدل|المعدل|إضافي|الأساسي|الجديد|neu)[^)]*\)/gi, "").replace(/(?:^|\s)[1-4]\s*(?:معدل|المعدل)|(?:معدل|المعدل|إضافي)(?:\s+[1-4])?/gi, " ").replace(/\(([^)]*[\u0600-\u06FF\uFB50-\uFDFF\uFE70-\uFEFF][^)]*)\)/g, "").replace(/[\u0600-\u06FF\uFB50-\uFDFF\uFE70-\uFEFF]+/g, " ").replace(/\([^)]*(?:steiner|spielen|aufsteigen|höheren|bus gratis|ganzen stadt|fahrkarte|kids|linksparteien|cdu|vermittelt|wohndesign|sich vorstellen|hamburg|andreas|vera|kinder\s*\/\s*stelle)[^)]*\)/gi, "").replace(/\s*[-–—/]+\s*$/g, "").replace(/[.\s]+$/g, "").replace(/\s{2,}/g, " ").trim();
   const afterLow = s.toLowerCase();
   if (!DISTINCT_NUMBERED_TOPICS.has(afterLow)) {
     s = s.replace(/\s+[1-4]$/, "").trim();
@@ -1073,30 +1183,94 @@ const stripVariantTitle = (rawTitle) => {
 };
 const normalizeTitle = (s) => {
   const clean = stripVariantTitle(s);
-  return clean.toLowerCase().replace(/[\s\-_/.:,!?;'"()]+/g, "").trim();
+  return clean.toLowerCase().replace(/[\s\-–—_/.:,!?;'"„“”‚‘’«»()]+/g, "").trim();
 };
 function groupLessonsList(rawList) {
   const arr = Array.isArray(rawList) ? rawList : [];
   const groups = /* @__PURE__ */ new Map();
   for (const ex of arr) {
     if (!ex) continue;
-    const rawBase = ex.baseTitle || ex.modGroup || stripVariantTitle(ex.title);
+    const candidateDisplay = stripVariantTitle(ex.title);
+    const rawBase = candidateDisplay && !hasArabicChars(candidateDisplay) ? candidateDisplay : ex.baseTitle || ex.modGroup || candidateDisplay || ex.title || "";
     const baseKey = normalizeTitle(rawBase) || String(ex.id || "");
     if (!groups.has(baseKey)) {
       groups.set(baseKey, {
         baseKey,
         displayTitle: rawBase || ex.title || "",
-        versions: []
+        versions: [],
+        lockedVersions: []
       });
     }
     const g = groups.get(baseKey);
-    const candidateDisplay = stripVariantTitle(ex.title);
-    if (candidateDisplay && candidateDisplay.length < g.displayTitle.length && !hasArabicChars(candidateDisplay)) {
-      g.displayTitle = candidateDisplay;
+    if (candidateDisplay && !hasArabicChars(candidateDisplay)) {
+      const curIsLower = g.displayTitle === g.displayTitle.toLowerCase();
+      const candHasCap = candidateDisplay !== candidateDisplay.toLowerCase();
+      if (curIsLower && candHasCap || candidateDisplay.length < g.displayTitle.length) {
+        g.displayTitle = candidateDisplay;
+      }
     }
     g.versions.push(ex);
   }
   return Array.from(groups.values());
+}
+function attachLockedCatalogMods(unlockedGroups, catalogItems, hasAccess, levelLabel = "B1") {
+  const enriched = (unlockedGroups || []).map((g) => ({
+    ...g,
+    lockedVersions: []
+  }));
+  if (hasAccess || !Array.isArray(catalogItems) || catalogItems.length === 0) {
+    return { enrichedUnlocked: enriched, lockedGroups: [] };
+  }
+  const unlockedIds = /* @__PURE__ */ new Set();
+  const groupByKey = /* @__PURE__ */ new Map();
+  for (const g of enriched) {
+    groupByKey.set(g.baseKey, g);
+    for (const v of g.versions || []) {
+      if (v?.id) unlockedIds.add(String(v.id));
+    }
+  }
+  const remaining = [];
+  for (const cat of catalogItems) {
+    if (!cat) continue;
+    const cid = String(cat.lesson_key || "");
+    if (cid && unlockedIds.has(cid)) continue;
+    const bk = normalizeTitle(cat.title);
+    if (bk && groupByKey.has(bk)) {
+      groupByKey.get(bk).lockedVersions.push({
+        id: cid || bk,
+        title: cat.title,
+        level: levelLabel,
+        _isLocked: true,
+        _cat: cat
+      });
+    } else {
+      remaining.push({
+        id: cid || cat.title,
+        title: cat.title,
+        level: levelLabel,
+        lesson_order: cat.lesson_order,
+        is_teaser: cat.is_teaser,
+        teaser_snippet: cat.teaser_snippet,
+        _isLocked: true,
+        _cat: cat
+      });
+    }
+  }
+  const lockedGroups = groupLessonsList(remaining);
+  return { enrichedUnlocked: enriched, lockedGroups };
+}
+function countTotalTopicGroups(unlockedGroups, catalogItems, hasAccess = false) {
+  const grpArr = Array.isArray(unlockedGroups) ? unlockedGroups : [];
+  if (hasAccess && grpArr.length > 0) return grpArr.length;
+  const keys = new Set(grpArr.map((g) => g.baseKey));
+  const catArr = Array.isArray(catalogItems) ? catalogItems : [];
+  if (catArr.length > 0) {
+    const catGrps = groupLessonsList(catArr.map((c) => ({ title: c.title, id: c.lesson_key })));
+    for (const g of catGrps) {
+      if (g.baseKey) keys.add(g.baseKey);
+    }
+  }
+  return keys.size;
 }
 const PROGRESS_STORE_KEY = "tz_lesson_progress_v1";
 function readProgressStore() {
@@ -1114,7 +1288,7 @@ function writeProgressStore(next) {
   } catch {
   }
 }
-function saveLessonProgress(lessonId, { score, max, passed, title, level, section }) {
+function saveLessonProgress(lessonId, { score, max, passed, title, level, section, completedCards }) {
   if (!lessonId) return;
   const store = readProgressStore();
   store.scores = store.scores || {};
@@ -1125,6 +1299,7 @@ function saveLessonProgress(lessonId, { score, max, passed, title, level, sectio
     lessonId: String(lessonId),
     score: cleanScore,
     max: cleanMax,
+    completedCards: typeof completedCards === "number" ? completedCards : void 0,
     passed: isPass,
     title: String(title || lessonId),
     level: String(level || "B1"),
@@ -1256,12 +1431,312 @@ async function triggerPhoneStudyNotification(userLang, isTest = false) {
   }
 }
 function ProgressCounterPill({ completed, total }) {
-  return /* @__PURE__ */ React.createElement("div", { className: "progress-counter-pill", dir: "ltr" }, /* @__PURE__ */ React.createElement("span", { style: { fontSize: "1.15rem", color: "var(--ink)" } }, completed || 0), /* @__PURE__ */ React.createElement("span", { style: { fontSize: "0.95rem", color: "var(--muted)", fontWeight: 700 } }, "/", total || 0));
+  return /* @__PURE__ */ React.createElement("div", { className: "progress-counter-pill", dir: "ltr", style: { direction: "ltr", unicodeBidi: "isolate" } }, /* @__PURE__ */ React.createElement("span", { style: { fontSize: "1.15rem", color: "var(--ink)" } }, completed || 0), /* @__PURE__ */ React.createElement("span", { style: { fontSize: "0.95rem", color: "var(--muted)", fontWeight: 700 } }, "/", total || 0));
 }
 function ScoreBadge({ rec }) {
   if (!rec || !rec.max) return null;
   const cls = rec.passed ? "badge-score ok" : "badge-score bad";
   return /* @__PURE__ */ React.createElement("span", { dir: "ltr", className: cls }, rec.passed ? /* @__PURE__ */ React.createElement(Icon.Check, { c: "var(--okc)", s: 13 }) : /* @__PURE__ */ React.createElement(Icon.XCircle, { c: "var(--badc)", s: 13 }), /* @__PURE__ */ React.createElement("span", null, formatScoreVal(rec.score), "/", formatScoreVal(rec.max)));
+}
+const HOREN_POS_KEY = "tz_horen_audio_pos_v1";
+function readAllHorenBookmarks() {
+  try {
+    const raw = localStorage.getItem(HOREN_POS_KEY);
+    return raw ? JSON.parse(raw) : {};
+  } catch {
+    return {};
+  }
+}
+function readHorenBookmark(examId) {
+  if (!examId) return null;
+  const map = readAllHorenBookmarks();
+  const b = map[String(examId)];
+  return b && typeof b === "object" ? b : null;
+}
+function writeHorenBookmark(examId, posObj) {
+  if (!examId) return;
+  try {
+    const map = readAllHorenBookmarks();
+    map[String(examId)] = {
+      segIdx: Number(posObj?.segIdx || 0),
+      chunkIdx: Number(posObj?.chunkIdx || 0),
+      elapsedSec: Math.max(0, Number(posObj?.elapsedSec || 0)),
+      totalSec: Math.max(0, Number(posObj?.totalSec || 0)),
+      updatedAt: Date.now()
+    };
+    localStorage.setItem(HOREN_POS_KEY, JSON.stringify(map));
+  } catch {
+  }
+}
+function clearHorenBookmark(examId) {
+  if (!examId) return;
+  try {
+    const map = readAllHorenBookmarks();
+    delete map[String(examId)];
+    localStorage.setItem(HOREN_POS_KEY, JSON.stringify(map));
+  } catch {
+  }
+}
+function buildFlexibleVoiceExplanation({ lessonTitle, score, max, items, report, userLang }) {
+  const rtl = isRtlLang(userLang);
+  const lang = userLang === "ma" ? "ma" : userLang;
+  const highlights = [];
+  if (report && Array.isArray(report.mistakes)) {
+    const total45 = report.total45 ?? score ?? 0;
+    const parts = [];
+    if (lang === "ma") {
+      parts.push(`\u0646\u062A\u064A\u062C\u0629 \u0627\u0644\u062A\u0635\u062D\u064A\u062D \u062F\u064A\u0627\u0644 ${lessonTitle || "\u0627\u0644\u062A\u0645\u0631\u064A\u0646"} \u0647\u064A ${total45} \u0639\u0644\u0649 45.`);
+    } else if (rtl) {
+      parts.push(`\u0646\u062A\u064A\u062C\u0629 \u0627\u0644\u062A\u0635\u062D\u064A\u062D \u0644\u0645\u0648\u0636\u0648\u0639 ${lessonTitle || "\u0627\u0644\u062F\u0631\u0633"} \u0647\u064A ${total45} \u0645\u0646 45.`);
+    } else if (lang === "de") {
+      parts.push(`Ihr Ergebnis f\xFCr ${lessonTitle || "diese Aufgabe"} betr\xE4gt ${total45} von 45 Punkten.`);
+    } else if (lang === "fr") {
+      parts.push(`Votre r\xE9sultat pour ${lessonTitle || "cet exercice"} est de ${total45} sur 45.`);
+    } else {
+      parts.push(`Your evaluation score for ${lessonTitle || "this task"} is ${total45} out of 45.`);
+    }
+    if (report.mistakes.length === 0 && (!report.sentenceFeedback || report.sentenceFeedback.length === 0)) {
+      parts.push(
+        lang === "ma" ? "\u062A\u0628\u0627\u0631\u0643 \u0627\u0644\u0644\u0647 \u0639\u0644\u064A\u0643! \u0645\u0627 \u0643\u0627\u064A\u0646 \u062D\u062A\u0649 \u062E\u0637\u0623 \u0643\u0628\u064A\u0631\u060C \u0643\u0644\u0634\u064A \u0645\u062A\u0648\u0627\u0632\u0646 \u0648\u0645\u0632\u064A\u0627\u0646 \u0628\u0632\u0627\u0641." : rtl ? "\u0623\u062D\u0633\u0646\u062A! \u0644\u0645 \u064A\u062A\u0645 \u0631\u0635\u062F \u0623\u062E\u0637\u0627\u0621 \u0643\u0628\u064A\u0631\u0629\u060C \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0645\u062A\u0643\u0627\u0645\u0644\u0629 \u0648\u0645\u0645\u062A\u0627\u0632\u0629." : lang === "de" ? "Sehr gut! Es wurden keine wesentlichen Fehler gefunden." : "Great job! No major mistakes were detected."
+      );
+    } else {
+      (report.mistakes || []).slice(0, 5).forEach((m, i) => {
+        const line = `${i + 1}. ${m.type || ""}: ${m.issue || ""}. ${m.suggestion || ""}`;
+        highlights.push(line);
+        parts.push(line);
+      });
+      (report.sentenceFeedback || []).slice(0, 4).forEach((sf) => {
+        const fix = rtl ? `\u0641\u0647\u0627\u062F \u0627\u0644\u062C\u0645\u0644\u0629: "${sf.original}", \u0627\u0644\u0635\u064A\u0627\u063A\u0629 \u0627\u0644\u0635\u062D\u064A\u062D\u0629 \u0647\u064A "${sf.better}", \u0627\u0644\u0633\u0628\u0628: ${sf.issue || ""}.` : `Correction: instead of "${sf.original}", use "${sf.better}". Reason: ${sf.issue || ""}.`;
+        highlights.push(fix);
+        parts.push(fix);
+      });
+    }
+    return { speechText: parts.join(" "), highlights };
+  }
+  const list = Array.isArray(items) ? items : [];
+  const wrongItems = list.filter((it) => !it.isCorrect);
+  const lines = [];
+  if (wrongItems.length === 0 && list.length > 0) {
+    if (lang === "ma") {
+      lines.push(`\u0645\u0645\u062A\u0627\u0632! \u0641\u062F\u0631\u0633 ${lessonTitle || ""} \u062C\u0628\u062A\u064A \u0643\u0644\u0634\u064A \u0635\u062D\u064A\u062D\u060C ${score} \u0639\u0644\u0649 ${max}. \u0627\u0633\u062A\u0645\u0631 \u0628\u0647\u0627\u062F \u0627\u0644\u0645\u0633\u062A\u0648\u0649.`);
+    } else if (rtl) {
+      lines.push(`\u0631\u0627\u0626\u0639 \u062C\u062F\u0627\u064B! \u0641\u064A \u0645\u0648\u0636\u0648\u0639 ${lessonTitle || ""} \u0623\u062C\u0628\u062A \u0639\u0646 \u062C\u0645\u064A\u0639 \u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u0628\u0634\u0643\u0644 \u0635\u062D\u064A\u062D \u0628\u0646\u062A\u064A\u062C\u0629 ${score} \u0645\u0646 ${max}.`);
+    } else if (lang === "de") {
+      lines.push(`Perfekt! Bei ${lessonTitle || "dieser Lektion"} haben Sie alle Fragen richtig beantwortet: ${score} von ${max} Punkten.`);
+    } else if (lang === "fr") {
+      lines.push(`Parfait ! Dans ${lessonTitle || "cette le\xE7on"}, toutes vos r\xE9ponses sont correctes : ${score} sur ${max}.`);
+    } else {
+      lines.push(`Excellent! In ${lessonTitle || "this lesson"} you answered every question correctly, scoring ${score} out of ${max}.`);
+    }
+    highlights.push(lines[0]);
+    return { speechText: lines.join(" "), highlights };
+  }
+  if (lang === "ma") {
+    lines.push(`\u0641\u062F\u0631\u0633 ${lessonTitle || ""} \u062C\u0628\u062A\u064A ${score} \u0639\u0644\u0649 ${max}. \u0639\u0646\u062F\u0643 ${wrongItems.length} \u0623\u062E\u0637\u0627\u0621\u060C \u0646\u0631\u0627\u062C\u0639\u0648\u0647\u0645 \u0645\u0639 \u0627\u0644\u062A\u0635\u062D\u064A\u062D \u0648\u0627\u0644\u0643\u0644\u0645\u0627\u062A \u0627\u0644\u0645\u0641\u062A\u0627\u062D\u064A\u0629:`);
+  } else if (rtl) {
+    lines.push(`\u0641\u064A \u062F\u0631\u0633 ${lessonTitle || ""} \u062D\u0635\u0644\u062A \u0639\u0644\u0649 ${score} \u0645\u0646 ${max}. \u0644\u062F\u064A\u0643 ${wrongItems.length} \u0623\u062E\u0637\u0627\u0621\u060C \u0625\u0644\u064A\u0643 \u0634\u0631\u062D \u0627\u0644\u0635\u062D\u064A\u062D \u0645\u0639 \u0627\u0644\u0643\u0644\u0645\u0627\u062A \u0627\u0644\u0645\u0641\u062A\u0627\u062D\u064A\u0629:`);
+  } else if (lang === "de") {
+    lines.push(`Bei ${lessonTitle || "dieser Aufgabe"} haben Sie ${score} von ${max} Punkten erreicht. Hier ist die Erkl\xE4rung der ${wrongItems.length} Fehler mit Schl\xFCsselw\xF6rtern:`);
+  } else if (lang === "fr") {
+    lines.push(`Dans ${lessonTitle || "cette le\xE7on"}, vous avez obtenu ${score} sur ${max}. Voici l'explication des ${wrongItems.length} erreurs avec les mots-cl\xE9s :`);
+  } else {
+    lines.push(`In ${lessonTitle || "this lesson"}, you scored ${score} out of ${max}. Here are the ${wrongItems.length} mistakes with exact answers and keywords:`);
+  }
+  for (const it of wrongItems) {
+    const kws = Array.isArray(it.keywords) && it.keywords.length > 0 ? it.keywords.slice(0, 3).join("\u060C ") : "";
+    const expTxt = it.explain ? String(it.explain).trim() : "";
+    let sent = "";
+    if (lang === "ma") {
+      sent = `\u0627\u0644\u0633\u0624\u0627\u0644 \u0631\u0642\u0645 ${it.n}: ${it.picked ? `\u062E\u062A\u0627\u0631\u064A\u062A\u064A ${it.picked} \u0648\u0647\u0648 \u062E\u0637\u0623` : "\u0645\u0627 \u062C\u0627\u0648\u0628\u062A\u064A\u0634 \u0639\u0644\u064A\u0647"}\u060C \u0648\u0627\u0644\u062C\u0648\u0627\u0628 \u0627\u0644\u0635\u062D\u064A\u062D \u0647\u0648 ${it.correct}.` + (expTxt ? ` \u0627\u0644\u062A\u0648\u0636\u064A\u062D: ${expTxt}.` : "") + (kws ? ` \u062E\u0627\u0635\u0643 \u062A\u0639\u0631\u0641 \u0647\u0627\u062F \u0627\u0644\u062C\u0648\u0627\u0628 \u0628\u0627\u0644\u0643\u0644\u0645\u0627\u062A \u0627\u0644\u0645\u0641\u062A\u0627\u062D\u064A\u0629: ${kws}.` : "");
+    } else if (rtl) {
+      sent = `\u0627\u0644\u0633\u0624\u0627\u0644 \u0631\u0642\u0645 ${it.n}: ${it.picked ? `\u0627\u062E\u062A\u0631\u062A ${it.picked} \u0648\u0647\u0630\u0627 \u062E\u0637\u0623` : "\u0644\u0645 \u062A\u062E\u062A\u0631 \u0625\u062C\u0627\u0628\u0629"}\u060C \u0648\u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0635\u062D\u064A\u062D\u0629 \u0647\u064A ${it.correct}.` + (expTxt ? ` \u0644\u0623\u0646: ${expTxt}.` : "") + (kws ? ` \u0627\u0644\u0643\u0644\u0645\u0627\u062A \u0627\u0644\u0645\u0641\u062A\u0627\u062D\u064A\u0629 \u0627\u0644\u062F\u0627\u0644\u0629 \u0639\u0644\u0649 \u0627\u0644\u0635\u062D\u064A\u062D \u0647\u064A: ${kws}.` : "");
+    } else if (lang === "de") {
+      sent = `Aufgabe ${it.n}: ${it.picked ? `Ihre Wahl ${it.picked} ist falsch` : "Keine Antwort gew\xE4hlt"}, richtig ist ${it.correct}.` + (expTxt ? ` Begr\xFCndung: ${expTxt}.` : "") + (kws ? ` Schl\xFCsselw\xF6rter: ${kws}.` : "");
+    } else if (lang === "fr") {
+      sent = `Question ${it.n} : ${it.picked ? `vous avez choisi ${it.picked}, c'est faux` : "aucune r\xE9ponse"}, la bonne r\xE9ponse est ${it.correct}.` + (expTxt ? ` Explication : ${expTxt}.` : "") + (kws ? ` Mots-cl\xE9s : ${kws}.` : "");
+    } else {
+      sent = `Question ${it.n}: ${it.picked ? `you chose ${it.picked} which is incorrect` : "left unanswered"}, the right answer is ${it.correct}.` + (expTxt ? ` Reason: ${expTxt}.` : "") + (kws ? ` Key evidence words: ${kws}.` : "");
+    }
+    highlights.push(sent);
+    lines.push(sent);
+  }
+  return { speechText: lines.join(" "), highlights };
+}
+function getSpeechLangTag(userLang) {
+  const map = {
+    ma: "ar-MA",
+    ar: "ar-SA",
+    de: "de-DE",
+    fr: "fr-FR",
+    en: "en-US",
+    fa: "fa-IR",
+    hi: "hi-IN",
+    id: "id-ID",
+    tl: "fil-PH",
+    sw: "sw-KE",
+    uz: "uz-UZ",
+    ne: "ne-NP"
+  };
+  return map[userLang] || "ar-SA";
+}
+function VoiceExplanationPlayer({ lessonTitle, level, sectionType, userLang, score, max, items, report, compact }) {
+  const [playing, setPlaying] = useState(false);
+  const [loading, setLoading] = useState(false);
+  const [showText, setShowText] = useState(false);
+  const [scriptData, setScriptData] = useState(null);
+  const tokenRef = useRef(0);
+  const stopVoice = useCallback(() => {
+    tokenRef.current += 1;
+    try {
+      if (window.speechSynthesis) window.speechSynthesis.cancel();
+    } catch {
+    }
+    setPlaying(false);
+    setLoading(false);
+  }, []);
+  useEffect(() => {
+    setScriptData(null);
+    stopVoice();
+    return () => stopVoice();
+  }, [lessonTitle, score, max, stopVoice]);
+  useEffect(() => {
+    const onPauseOthers = (e) => {
+      if (e?.detail?.exceptId !== "__voice_explainer__") stopVoice();
+    };
+    window.addEventListener("tz-horen-pause-others", onPauseOthers);
+    return () => window.removeEventListener("tz-horen-pause-others", onPauseOthers);
+  }, [stopVoice]);
+  const speakChunks = async (fullText, token) => {
+    if (!window.speechSynthesis || !fullText) {
+      setPlaying(false);
+      return;
+    }
+    try {
+      window.speechSynthesis.cancel();
+    } catch {
+    }
+    await new Promise((r) => setTimeout(r, 60));
+    if (tokenRef.current !== token) return;
+    const targetBcp = getSpeechLangTag(userLang);
+    const voices = window.speechSynthesis.getVoices() || [];
+    const basePrefix = targetBcp.split("-")[0].toLowerCase();
+    const matchedVoice = voices.find((v) => v.lang?.toLowerCase() === targetBcp.toLowerCase()) || voices.find((v) => v.lang?.toLowerCase().startsWith(basePrefix)) || (userLang === "ma" ? voices.find((v) => v.lang?.toLowerCase().startsWith("ar")) : null);
+    const sentences = String(fullText).split(/(?<=[.!?؟،:;])\s+/).map((s) => s.trim()).filter(Boolean);
+    const chunks = [];
+    let buf = "";
+    for (const s of sentences) {
+      if ((buf + " " + s).trim().length <= 190) {
+        buf = (buf ? buf + " " : "") + s;
+      } else {
+        if (buf) chunks.push(buf);
+        buf = s.length <= 190 ? s : s.slice(0, 190);
+      }
+    }
+    if (buf) chunks.push(buf);
+    for (const ch of chunks) {
+      if (tokenRef.current !== token) return;
+      await new Promise((resolve) => {
+        if (tokenRef.current !== token) return resolve();
+        const u = new SpeechSynthesisUtterance(ch);
+        u.lang = matchedVoice?.lang || targetBcp;
+        if (matchedVoice) u.voice = matchedVoice;
+        u.rate = 0.98;
+        let doneFlag = false;
+        const finish = () => {
+          if (doneFlag) return;
+          doneFlag = true;
+          clearTimeout(wd);
+          resolve();
+        };
+        const wd = setTimeout(finish, Math.max(6e3, ch.length * 140));
+        u.onend = finish;
+        u.onerror = finish;
+        try {
+          window.speechSynthesis.speak(u);
+        } catch {
+          finish();
+        }
+      });
+    }
+    if (tokenRef.current === token) {
+      setPlaying(false);
+    }
+  };
+  const handleToggle = async () => {
+    if (playing || loading) {
+      stopVoice();
+      return;
+    }
+    window.dispatchEvent(new CustomEvent("tz-horen-pause-others", { detail: { exceptId: "__voice_explainer__" } }));
+    const token = ++tokenRef.current;
+    if (scriptData?.speechText) {
+      setPlaying(true);
+      await speakChunks(scriptData.speechText, token);
+      return;
+    }
+    const fallback = buildFlexibleVoiceExplanation({ lessonTitle, score, max, items, report, userLang });
+    if (Array.isArray(items) && items.length > 0 && window.location.protocol.startsWith("http")) {
+      setLoading(true);
+      try {
+        const res = await fetch("/api/explain-mistakes", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ lessonTitle, level, sectionType, userLang, score, max, items })
+        });
+        if (res.ok) {
+          const json = await res.json();
+          if (json?.ok && json.speechText && tokenRef.current === token) {
+            const nextData = { speechText: json.speechText, highlights: json.highlights || fallback.highlights };
+            setScriptData(nextData);
+            setLoading(false);
+            setPlaying(true);
+            await speakChunks(nextData.speechText, token);
+            return;
+          }
+        }
+      } catch {
+      }
+    }
+    if (tokenRef.current !== token) return;
+    setLoading(false);
+    setScriptData(fallback);
+    setPlaying(true);
+    await speakChunks(fallback.speechText, token);
+  };
+  return /* @__PURE__ */ React.createElement("div", { style: { marginTop: compact ? 10 : 14, padding: compact ? "10px 12px" : "12px 14px", borderRadius: 14, background: "var(--surface)", border: `1.5px solid ${playing ? "var(--gold)" : "var(--line)"}` } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", justifyContent: "space-between", gap: 10, flexWrap: "wrap" } }, /* @__PURE__ */ React.createElement(
+    "button",
+    {
+      type: "button",
+      onClick: handleToggle,
+      className: "btn-check-telc",
+      style: {
+        padding: compact ? "8px 14px" : "10px 16px",
+        borderRadius: 12,
+        display: "inline-flex",
+        alignItems: "center",
+        gap: 8,
+        fontSize: compact ? "0.84rem" : "0.9rem",
+        background: playing ? "var(--badc)" : "var(--ink)",
+        color: playing ? "#FFFFFF" : "var(--card)"
+      }
+    },
+    playing ? /* @__PURE__ */ React.createElement(Icon.Pause, { c: "#FFFFFF", s: 16 }) : /* @__PURE__ */ React.createElement(Icon.Volume, { c: "var(--card)", s: 17 }),
+    /* @__PURE__ */ React.createElement("span", null, loading ? t("explain_audio_loading", userLang) : playing ? t("explain_audio_stop", userLang) : t("explain_audio_btn", userLang))
+  ), /* @__PURE__ */ React.createElement(
+    "button",
+    {
+      type: "button",
+      onClick: () => {
+        if (!scriptData) {
+          setScriptData(buildFlexibleVoiceExplanation({ lessonTitle, score, max, items, report, userLang }));
+        }
+        setShowText((v) => !v);
+      },
+      style: { background: "var(--card)", border: "1px solid var(--line)", borderRadius: 10, padding: "6px 10px", fontSize: "0.78rem", fontWeight: 800, color: "var(--text)", cursor: "pointer", display: "inline-flex", alignItems: "center", gap: 5 }
+    },
+    /* @__PURE__ */ React.createElement(Icon.Eye, { c: "var(--text)", s: 14 }),
+    /* @__PURE__ */ React.createElement("span", null, t("explanation", userLang))
+  )), !showText && !compact && /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.76rem", color: "var(--muted)", marginTop: 6, fontWeight: 600 } }, t("explain_audio_sub", userLang)), showText && /* @__PURE__ */ React.createElement("div", { style: { marginTop: 10, paddingTop: 10, borderTop: "1px solid var(--line)", fontSize: "0.86rem", lineHeight: 1.7, color: "var(--text)" } }, (scriptData?.highlights?.length ? scriptData.highlights : [scriptData?.speechText]).filter(Boolean).map((line, i) => /* @__PURE__ */ React.createElement("div", { key: i, style: { padding: "4px 0", borderBottom: i < (scriptData?.highlights?.length || 1) - 1 ? "1px dashed var(--line)" : "none" } }, line))));
 }
 function SortDropdown({ sortMode, onChange, userLang }) {
   const [open, setOpen] = useState(false);
@@ -1291,17 +1766,28 @@ function SortDropdown({ sortMode, onChange, userLang }) {
     );
   }))));
 }
-function VersionsModal({ group, userLang, progressMap, onSelect, onClose }) {
+function VersionsModal({ group, userLang, progressMap, onSelect, onUpgrade, onClose }) {
   if (!group) return null;
-  const count = group.versions?.length || 0;
-  return /* @__PURE__ */ React.createElement("div", { className: "overlay", onClick: onClose }, /* @__PURE__ */ React.createElement("div", { className: "sheet", style: { maxWidth: 460 }, onClick: (e) => e.stopPropagation() }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", justifyContent: "space-between", gap: 12, marginBottom: 16 } }, /* @__PURE__ */ React.createElement("button", { type: "button", onClick: onClose, className: "btnI", "aria-label": t("close_btn", userLang) }, /* @__PURE__ */ React.createElement(Icon.X, { s: 16 })), /* @__PURE__ */ React.createElement("div", { style: { flex: 1, textAlign: isRtlLang(userLang) ? "right" : "left" } }, /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, fontSize: "1.08rem", color: "var(--ink)" } }, t("mods_available", userLang)), /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.8rem", color: "var(--muted)", marginTop: 2 } }, count, " ", t("mods_count_sub", userLang))), /* @__PURE__ */ React.createElement("div", { style: { width: 42, height: 42, borderRadius: 12, background: "var(--okc)", color: "#FFFFFF", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 } }, /* @__PURE__ */ React.createElement(Icon.Layers, { c: "#FFFFFF", s: 20 }))), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", flexDirection: "column", gap: 8, marginBottom: 16 } }, (group.versions || []).map((v, i) => {
-    const rec = progressMap?.[String(v.id)];
+  const allVersions = [...group.versions || [], ...group.lockedVersions || []];
+  const count = allVersions.length;
+  return /* @__PURE__ */ React.createElement("div", { className: "overlay", onClick: onClose }, /* @__PURE__ */ React.createElement("div", { className: "sheet", style: { maxWidth: 460 }, onClick: (e) => e.stopPropagation() }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", justifyContent: "space-between", gap: 12, marginBottom: 16 } }, /* @__PURE__ */ React.createElement("button", { type: "button", onClick: onClose, className: "btnI", "aria-label": t("close_btn", userLang) }, /* @__PURE__ */ React.createElement(Icon.X, { s: 16 })), /* @__PURE__ */ React.createElement("div", { style: { flex: 1, textAlign: isRtlLang(userLang) ? "right" : "left" } }, /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, fontSize: "1.08rem", color: "var(--ink)" } }, t("mods_available", userLang)), /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.8rem", color: "var(--muted)", marginTop: 2 } }, count, " ", t("mods_count_sub", userLang))), /* @__PURE__ */ React.createElement("div", { style: { width: 42, height: 42, borderRadius: 12, background: "var(--okc)", color: "#FFFFFF", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 } }, /* @__PURE__ */ React.createElement(Icon.Layers, { c: "#FFFFFF", s: 20 }))), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", flexDirection: "column", gap: 8, marginBottom: 16 } }, allVersions.map((v, i) => {
+    const isLocked = Boolean(v._isLocked);
+    const rec = !isLocked ? progressMap?.[String(v.id)] : null;
     return /* @__PURE__ */ React.createElement(
       "button",
       {
         key: v.id || i,
         type: "button",
-        onClick: () => onSelect(v),
+        onClick: () => {
+          if (isLocked) {
+            if (onUpgrade) {
+              onClose();
+              onUpgrade();
+            }
+          } else {
+            onSelect(v);
+          }
+        },
         style: {
           width: "100%",
           display: "flex",
@@ -1313,11 +1799,12 @@ function VersionsModal({ group, userLang, progressMap, onSelect, onClose }) {
           border: "1px solid var(--line)",
           background: "var(--surface)",
           color: "var(--text)",
-          cursor: "pointer"
+          cursor: "pointer",
+          opacity: isLocked ? 0.85 : 1
         }
       },
-      /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 12, minWidth: 0 } }, /* @__PURE__ */ React.createElement("div", { style: { width: 32, height: 32, borderRadius: "50%", background: "var(--okbg)", color: "var(--okc)", border: "1px solid rgba(5,150,105,0.35)", fontWeight: 900, fontSize: "0.88rem", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 } }, i + 1), /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontWeight: 800, fontSize: "0.96rem", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" } }, /* @__PURE__ */ React.createElement(LessonTitle, { title: v.title, lang: userLang }))),
-      /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 6, flexShrink: 0 } }, rec && /* @__PURE__ */ React.createElement(ScoreBadge, { rec }), /* @__PURE__ */ React.createElement("span", { className: "mono", style: { padding: "3px 8px", borderRadius: 7, background: "var(--okbg)", color: "var(--okc)", border: "1px solid rgba(5,150,105,0.28)", fontSize: "0.74rem", fontWeight: 900 } }, v.level || "B1"))
+      /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 12, minWidth: 0 } }, /* @__PURE__ */ React.createElement("div", { style: { width: 32, height: 32, borderRadius: "50%", background: isLocked ? "var(--gold-soft)" : "var(--okbg)", color: isLocked ? "var(--gold)" : "var(--okc)", border: isLocked ? "1px solid var(--gold-border)" : "1px solid rgba(5,150,105,0.35)", fontWeight: 900, fontSize: "0.88rem", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 } }, isLocked ? /* @__PURE__ */ React.createElement(Icon.Lock, { c: "var(--gold)", s: 14 }) : i + 1), /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontWeight: 800, fontSize: "0.96rem", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" } }, /* @__PURE__ */ React.createElement(LessonTitle, { title: v.title, lang: userLang }))),
+      /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 6, flexShrink: 0 } }, rec && /* @__PURE__ */ React.createElement(ScoreBadge, { rec }), /* @__PURE__ */ React.createElement("span", { className: "mono", style: { padding: "3px 8px", borderRadius: 7, background: isLocked ? "var(--gold-soft)" : "var(--okbg)", color: isLocked ? "var(--gold)" : "var(--okc)", border: isLocked ? "1px solid var(--gold-border)" : "1px solid rgba(5,150,105,0.28)", fontSize: "0.74rem", fontWeight: 900 } }, isLocked ? "PRO" : v.level || "B1"))
     );
   })), /* @__PURE__ */ React.createElement("button", { type: "button", onClick: onClose, className: "auth-btn secondary" }, t("close_btn", userLang))));
 }
@@ -1813,7 +2300,11 @@ const Icon = {
   RotateCcw: ({ c = "currentColor", s = 16 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("path", { d: "M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" }), /* @__PURE__ */ React.createElement("path", { d: "M3 3v5h5" })),
   XCircle: ({ c = "currentColor", s = 15 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2.1", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("circle", { cx: "12", cy: "12", r: "10" }), /* @__PURE__ */ React.createElement("path", { d: "m15 9-6 6" }), /* @__PURE__ */ React.createElement("path", { d: "m9 9 6 6" })),
   Send: ({ c = "currentColor", s = 16 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("line", { x1: "22", y1: "2", x2: "11", y2: "13" }), /* @__PURE__ */ React.createElement("polygon", { points: "22 2 15 22 11 13 2 9 22 2" })),
-  Key: ({ c = "currentColor", s = 16 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("circle", { cx: "7.5", cy: "15.5", r: "5.5" }), /* @__PURE__ */ React.createElement("path", { d: "m21 2-9.6 9.6" }), /* @__PURE__ */ React.createElement("path", { d: "m15.5 7.5 3 3L22 7l-3-3" }))
+  Key: ({ c = "currentColor", s = 16 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("circle", { cx: "7.5", cy: "15.5", r: "5.5" }), /* @__PURE__ */ React.createElement("path", { d: "m21 2-9.6 9.6" }), /* @__PURE__ */ React.createElement("path", { d: "m15.5 7.5 3 3L22 7l-3-3" })),
+  Volume: ({ c = "currentColor", s = 17 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("polygon", { points: "11 5 6 9 2 9 2 15 6 15 11 19 11 5" }), /* @__PURE__ */ React.createElement("path", { d: "M15.54 8.46a5 5 0 0 1 0 7.07" }), /* @__PURE__ */ React.createElement("path", { d: "M19.07 4.93a10 10 0 0 1 0 14.14" })),
+  Users: ({ c = "currentColor", s = 17 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("path", { d: "M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" }), /* @__PURE__ */ React.createElement("circle", { cx: "9", cy: "7", r: "4" }), /* @__PURE__ */ React.createElement("path", { d: "M22 21v-2a4 4 0 0 0-3-3.87" }), /* @__PURE__ */ React.createElement("path", { d: "M16 3.13a4 4 0 0 1 0 7.75" })),
+  MicOff: ({ c = "currentColor", s = 17 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("line", { x1: "2", y1: "2", x2: "22", y2: "22" }), /* @__PURE__ */ React.createElement("path", { d: "M18.89 13.23A7.12 7.12 0 0 0 19 12v-2" }), /* @__PURE__ */ React.createElement("path", { d: "M5 10v2a7 7 0 0 0 12 5" }), /* @__PURE__ */ React.createElement("path", { d: "M15 9.34V5a3 3 0 0 0-5.68-1.33" }), /* @__PURE__ */ React.createElement("path", { d: "M9 9v3a3 3 0 0 0 5.12 2.12" }), /* @__PURE__ */ React.createElement("line", { x1: "12", y1: "19", x2: "12", y2: "22" })),
+  PhoneCall: ({ c = "currentColor", s = 17 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("path", { d: "M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" }))
 };
 const themeInk = (isB2) => isB2 ? "var(--b2-ink)" : "var(--primary-ink)";
 const themeSoft = (isB2) => isB2 ? "var(--b2-soft)" : "var(--primary-soft)";
@@ -3087,20 +3578,40 @@ function pickGermanVoice(role) {
   }
   return deVoices[0];
 }
-function estimateAudioDuration(segments) {
-  if (!Array.isArray(segments) || segments.length === 0) return 0;
-  let totalSec = 0;
+function computeAudioTimeline(segments) {
+  if (!Array.isArray(segments) || segments.length === 0) return { totalSec: 0, segs: [] };
+  let cursor = 0;
+  const segs = [];
   for (let i = 0; i < segments.length; i++) {
     const seg = segments[i];
-    if (!seg?.text || seg.text === "Audio nicht verf\xFCgbar") continue;
-    const words = seg.text.trim().split(/\s+/).length;
-    const rate = seg.rate || 0.99;
-    const speechSec = Math.max(1.1, words / (2.4 * rate));
+    if (!seg?.text || seg.text === "Audio nicht verf\xFCgbar") {
+      segs.push({ segIdx: i, startSec: cursor, chunkStarts: [], endSec: cursor, skipped: true });
+      continue;
+    }
     const ctx = inferSegmentContext(seg, segments[i - 1]);
-    const sfxSec = (ctx.sfxStart ? 0.72 : 0) + (ctx.sfxEnd ? 0.62 : 0);
-    totalSec += speechSec + sfxSec + 0.08;
+    const sfxStartDur = ctx.sfxStart ? 0.85 : 0;
+    const sfxEndDur = ctx.sfxEnd ? 0.72 : 0;
+    const rate = Number(seg.rate) || 0.98;
+    const chunks = splitGermanChunks(seg.text, 225);
+    const startSec = cursor;
+    cursor += sfxStartDur;
+    const chunkStarts = [];
+    for (let c = 0; c < chunks.length; c++) {
+      chunkStarts.push(cursor);
+      const ch = chunks[c];
+      const words = ch.trim().split(/\s+/).filter(Boolean).length;
+      const punctCount = (ch.match(/[.!?]/g) || []).length;
+      const commaCount = (ch.match(/[,;:]/g) || []).length;
+      const speechSec = Math.max(0.9, words / (2.06 * rate) + punctCount * 0.28 + commaCount * 0.12);
+      cursor += speechSec;
+    }
+    cursor += sfxEndDur + 0.12;
+    segs.push({ segIdx: i, startSec, chunkStarts, endSec: cursor, skipped: false });
   }
-  return Math.max(1, Math.round(totalSec));
+  return { totalSec: Math.max(1, Math.round(cursor)), segs };
+}
+function estimateAudioDuration(segments) {
+  return computeAudioTimeline(segments).totalSec;
 }
 function formatMMSS(sec) {
   const s = Math.max(0, Math.round(sec || 0));
@@ -3124,13 +3635,30 @@ const HorenCard = React.memo(function HorenCard2({ exam, userLang, showTranslati
   const playbackTokenRef = useRef(0);
   const audioInterval = useRef(null);
   const keepaliveInterval = useRef(null);
+  const isPlayingRef = useRef(false);
+  const posRef = useRef({ segIdx: 0, chunkIdx: 0, elapsedSec: 0 });
+  const elapsedRef = useRef(0);
   const pts = 5;
   const total = (exam.items?.length || 0) * pts;
   const score = (exam.items || []).filter((it) => ans[it.n] === it.c).length * pts;
   const themeColor = isB2 ? "var(--b2)" : "var(--primary)";
   const btnInk = themeInk(isB2);
-  const estimatedTotalSec = useMemo(() => estimateAudioDuration(exam.audio || []), [exam]);
-  const stopPlayback = useCallback(() => {
+  const timeline = useMemo(() => computeAudioTimeline(exam.audio || []), [exam]);
+  const estimatedTotalSec = timeline.totalSec;
+  const persistCurrentPosition = useCallback(() => {
+    if (!exam?.id) return;
+    const curSec = Math.max(0, Number(elapsedRef.current || 0));
+    if (curSec > 0 && curSec < Math.max(1, estimatedTotalSec - 1)) {
+      writeHorenBookmark(exam.id, {
+        segIdx: posRef.current.segIdx || 0,
+        chunkIdx: posRef.current.chunkIdx || 0,
+        elapsedSec: curSec,
+        totalSec: estimatedTotalSec
+      });
+    }
+  }, [exam?.id, estimatedTotalSec]);
+  const stopPlayback = useCallback((opts = {}) => {
+    const { resetPosition = false, saveBookmark = true } = opts;
     playbackTokenRef.current += 1;
     clearInterval(audioInterval.current);
     clearInterval(keepaliveInterval.current);
@@ -3139,23 +3667,77 @@ const HorenCard = React.memo(function HorenCard2({ exam, userLang, showTranslati
       if (window.speechSynthesis) window.speechSynthesis.cancel();
     } catch {
     }
+    isPlayingRef.current = false;
     setIsPlaying(false);
     setSpeakerLabel("");
-  }, []);
+    if (resetPosition) {
+      posRef.current = { segIdx: 0, chunkIdx: 0, elapsedSec: 0 };
+      elapsedRef.current = 0;
+      setAudioTime(0);
+      if (exam?.id) clearHorenBookmark(exam.id);
+    } else if (saveBookmark) {
+      persistCurrentPosition();
+    }
+  }, [exam?.id, persistCurrentPosition]);
   useEffect(() => {
     setAns({});
     setDone(false);
     setShowStory(false);
-    setAudioTime(0);
+    const saved = readHorenBookmark(exam.id);
+    if (saved && saved.elapsedSec > 0 && saved.elapsedSec < Math.max(1, estimatedTotalSec - 1)) {
+      const clamped = Math.min(estimatedTotalSec, Math.round(saved.elapsedSec));
+      posRef.current = {
+        segIdx: Math.max(0, Number(saved.segIdx || 0)),
+        chunkIdx: Math.max(0, Number(saved.chunkIdx || 0)),
+        elapsedSec: clamped
+      };
+      elapsedRef.current = clamped;
+      setAudioTime(clamped);
+    } else {
+      posRef.current = { segIdx: 0, chunkIdx: 0, elapsedSec: 0 };
+      elapsedRef.current = 0;
+      setAudioTime(0);
+    }
     try {
       if (window.speechSynthesis) window.speechSynthesis.getVoices();
     } catch {
     }
-    return () => stopPlayback();
-  }, [stopPlayback, exam.id]);
-  const playHorenAudio = async (segments) => {
+    return () => {
+      stopPlayback({ resetPosition: false, saveBookmark: true });
+    };
+  }, [stopPlayback, exam.id, estimatedTotalSec]);
+  useEffect(() => {
+    const onPauseOthers = (e) => {
+      if (e?.detail?.exceptId !== exam.id && isPlayingRef.current) {
+        stopPlayback({ resetPosition: false, saveBookmark: true });
+      }
+    };
+    const onVisChange = () => {
+      if (document.visibilityState === "hidden") {
+        persistCurrentPosition();
+        if (isPlayingRef.current) {
+          stopPlayback({ resetPosition: false, saveBookmark: true });
+        }
+      }
+    };
+    const onPageHide = () => {
+      persistCurrentPosition();
+      if (isPlayingRef.current) {
+        stopPlayback({ resetPosition: false, saveBookmark: true });
+      }
+    };
+    window.addEventListener("tz-horen-pause-others", onPauseOthers);
+    document.addEventListener("visibilitychange", onVisChange);
+    window.addEventListener("pagehide", onPageHide);
+    return () => {
+      window.removeEventListener("tz-horen-pause-others", onPauseOthers);
+      document.removeEventListener("visibilitychange", onVisChange);
+      window.removeEventListener("pagehide", onPageHide);
+    };
+  }, [exam.id, persistCurrentPosition, stopPlayback]);
+  const playHorenAudio = async (segments, startSegIdx = 0, startChunkIdx = 0) => {
     if (!window.speechSynthesis) {
-      stopPlayback();
+      stopPlayback({ resetPosition: false, saveBookmark: true });
       return;
     }
     SfxEngine.unlock();
@@ -3217,7 +3799,8 @@ const HorenCard = React.memo(function HorenCard2({ exam, userLang, showTranslati
         finish();
       }
     });
-    for (let i = 0; i < segments.length; i++) {
+    const safeStartSeg = Math.max(0, Math.min(segments.length - 1, startSegIdx));
+    for (let i = safeStartSeg; i < segments.length; i++) {
       if (playbackTokenRef.current !== token) return;
       const seg = segments[i];
       if (!seg?.text || seg.text === "Audio nicht verf\xFCgbar") continue;
@@ -3225,7 +3808,8 @@ const HorenCard = React.memo(function HorenCard2({ exam, userLang, showTranslati
       setSpeakerLabel(
         ctx.role === "female" ? "Sprecherin" : ctx.role === "male" ? "Sprecher" : ctx.role === "child" ? "Kind / Jugend" : "Ansager"
       );
-      if (ctx.sfxStart) {
+      const firstChunkInSeg = i === safeStartSeg ? Math.max(0, startChunkIdx) : 0;
+      if (ctx.sfxStart && firstChunkInSeg === 0) {
         SfxEngine.stopAmbience();
         await SfxEngine.play(ctx.sfxStart);
         if (playbackTokenRef.current !== token) return;
@@ -3236,8 +3820,21 @@ const HorenCard = React.memo(function HorenCard2({ exam, userLang, showTranslati
         SfxEngine.stopAmbience();
       }
       const chunks = splitGermanChunks(seg.text, 225);
-      for (let c = 0; c < chunks.length; c++) {
+      const segTimeMeta = timeline.segs[i];
+      for (let c = firstChunkInSeg; c < chunks.length; c++) {
         if (playbackTokenRef.current !== token) return;
+        const chunkStartTime = segTimeMeta?.chunkStarts?.[c];
+        posRef.current = {
+          segIdx: i,
+          chunkIdx: c,
+          elapsedSec: typeof chunkStartTime === "number" ? Math.round(chunkStartTime) : elapsedRef.current
+        };
+        if (typeof chunkStartTime === "number" && Math.abs(elapsedRef.current - chunkStartTime) >= 4) {
+          const synced = Math.round(chunkStartTime);
+          elapsedRef.current = synced;
+          setAudioTime(synced);
+        }
+        persistCurrentPosition();
         const ch = chunks[c];
         await speakChunk(ch, ctx.role, seg.pitch, seg.rate);
         if (playbackTokenRef.current !== token) return;
@@ -3257,21 +3854,36 @@ const HorenCard = React.memo(function HorenCard2({ exam, userLang, showTranslati
       }
     }
     if (playbackTokenRef.current === token) {
-      stopPlayback();
+      stopPlayback({ resetPosition: true, saveBookmark: false });
     }
   };
   const toggleAudio = () => {
     if (isPlaying) {
-      stopPlayback();
+      stopPlayback({ resetPosition: false, saveBookmark: true });
       return;
     }
+    window.dispatchEvent(new CustomEvent("tz-horen-pause-others", { detail: { exceptId: exam.id } }));
+    const shouldRestart = elapsedRef.current >= Math.max(1, estimatedTotalSec - 1);
+    const startSeg = shouldRestart ? 0 : posRef.current.segIdx || 0;
+    const startChunk = shouldRestart ? 0 : posRef.current.chunkIdx || 0;
+    if (shouldRestart) {
+      posRef.current = { segIdx: 0, chunkIdx: 0, elapsedSec: 0 };
+      elapsedRef.current = 0;
+      setAudioTime(0);
+    }
+    isPlayingRef.current = true;
     setIsPlaying(true);
-    setAudioTime(0);
     clearInterval(audioInterval.current);
     audioInterval.current = setInterval(() => {
-      setAudioTime((prev) => prev < estimatedTotalSec ? prev + 1 : prev);
+      setAudioTime((prev) => {
+        const next = prev < estimatedTotalSec ? prev + 1 : prev;
+        elapsedRef.current = next;
+        posRef.current.elapsedSec = next;
+        if (next % 5 === 0) persistCurrentPosition();
+        return next;
+      });
     }, 1e3);
-    playHorenAudio(exam.audio || []);
+    playHorenAudio(exam.audio || [], startSeg, startChunk);
   };
   const pickHoren = (n, c) => {
     if (!done) setAns((prev) => ({ ...prev, [n]: prev[n] === c ? void 0 : c }));
@@ -3279,6 +3891,22 @@ const HorenCard = React.memo(function HorenCard2({ exam, userLang, showTranslati
   const hasAudio = Array.isArray(exam.audio) && exam.audio.some((a) => a.text && a.text !== "Audio nicht verf\xFCgbar");
   const storyText = exam.story || exam.items?.[0]?.story;
   const pct = estimatedTotalSec > 0 ? Math.min(100, Math.round(audioTime / estimatedTotalSec * 100)) : 0;
+  const horenVoiceItems = useMemo(() => {
+    if (!done) return [];
+    return (exam.items || []).map((it) => {
+      const picked = ans[it.n] || "";
+      const kws = Array.isArray(it.keywords) && it.keywords.length > 0 ? it.keywords : getSahlaOptionKeywords(it.de || "");
+      return {
+        n: it.n,
+        de: it.de || "",
+        picked,
+        correct: it.c,
+        isCorrect: picked === it.c,
+        explain: it.explain || it.exp || storyText || "",
+        keywords: kws
+      };
+    });
+  }, [done, exam.items, ans, storyText]);
   return /* @__PURE__ */ React.createElement("div", { className: "card", style: { padding: 18 } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 12, gap: 8 } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 8, minWidth: 0, flex: 1 } }, /* @__PURE__ */ React.createElement("h3", { className: "de", style: { fontSize: "1.08rem", fontWeight: 900, margin: 0, minWidth: 0, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" } }, /* @__PURE__ */ React.createElement(LessonTitle, { title: exam.title, lang: userLang })), versionsCount > 1 && onOpenVersions && /* @__PURE__ */ React.createElement(
     "button",
     {
@@ -3289,7 +3917,7 @@ const HorenCard = React.memo(function HorenCard2({ exam, userLang, showTranslati
     },
     /* @__PURE__ */ React.createElement(Icon.Layers, { c: "var(--okc)", s: 12 }),
     /* @__PURE__ */ React.createElement("span", null, versionsCount, " ", t("mods_short", userLang))
-  )), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 6, flexShrink: 0 } }, scoreRec && /* @__PURE__ */ React.createElement(ScoreBadge, { rec: scoreRec }), customControls, /* @__PURE__ */ React.createElement("span", { style: { fontSize: "0.78rem", fontWeight: 800, color: "var(--muted)" } }, exam.sub))), !hasAudio ? /* @__PURE__ */ React.createElement("div", { style: { background: "var(--surface)", padding: 12, borderRadius: 14, marginBottom: 16, color: "var(--muted)", fontWeight: 700, fontSize: "0.88rem" } }, t("no_audio", userLang)) : /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 12, background: "var(--surface)", padding: 12, borderRadius: 16, marginBottom: 16, border: "1px solid var(--line)" } }, /* @__PURE__ */ React.createElement(
+  )), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 6, flexShrink: 0 } }, scoreRec && /* @__PURE__ */ React.createElement(ScoreBadge, { rec: scoreRec }), customControls, /* @__PURE__ */ React.createElement("span", { style: { fontSize: "0.78rem", fontWeight: 800, color: "var(--muted)" } }, exam.sub))), !hasAudio ? /* @__PURE__ */ React.createElement("div", { style: { background: "var(--surface)", padding: 12, borderRadius: 14, marginBottom: 16, color: "var(--muted)", fontWeight: 700, fontSize: "0.88rem" } }, t("no_audio", userLang)) : /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 10, background: "var(--surface)", padding: 12, borderRadius: 16, marginBottom: 16, border: `1px solid ${!isPlaying && audioTime > 0 ? "var(--gold-border)" : "var(--line)"}` } }, /* @__PURE__ */ React.createElement(
     "button",
     {
       onClick: toggleAudio,
@@ -3297,7 +3925,18 @@ const HorenCard = React.memo(function HorenCard2({ exam, userLang, showTranslati
       style: { width: 46, height: 46, borderRadius: "50%", flexShrink: 0, background: isPlaying ? "var(--badc)" : themeColor, color: isPlaying ? "#FFFFFF" : btnInk, display: "flex", alignItems: "center", justifyContent: "center", border: "none", cursor: "pointer" }
     },
     isPlaying ? /* @__PURE__ */ React.createElement(Icon.Pause, { c: "#FFFFFF" }) : /* @__PURE__ */ React.createElement(Icon.Play, { c: btnInk })
-  ), /* @__PURE__ */ React.createElement("div", { style: { flex: 1, minWidth: 0 } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", fontWeight: 800, color: "var(--muted)", fontSize: "0.82rem", marginBottom: 6 } }, /* @__PURE__ */ React.createElement("span", { dir: "ltr", className: "mono" }, formatMMSS(audioTime), " / ", formatMMSS(estimatedTotalSec)), /* @__PURE__ */ React.createElement("span", { className: "de", style: { color: isPlaying ? themeColor : "var(--muted)" } }, speakerLabel || "DE Audio")), /* @__PURE__ */ React.createElement("div", { style: { height: 6, background: "var(--line)", borderRadius: 99, overflow: "hidden" } }, /* @__PURE__ */ React.createElement("div", { style: { height: "100%", width: `${pct}%`, background: themeColor, transition: "width 0.9s linear" } })))), /* @__PURE__ */ React.createElement("div", { style: { border: "1px solid var(--line)", borderRadius: 14, overflow: "hidden", marginBottom: 16 } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", background: "var(--surface)", borderBottom: "1px solid var(--line)", fontWeight: 900, color: "var(--muted)", fontSize: "0.78rem", padding: "8px 0" } }, /* @__PURE__ */ React.createElement("div", { style: { width: 58, flexShrink: 0, textAlign: "center", lineHeight: 1.15 } }, /* @__PURE__ */ React.createElement("div", { className: "mono", style: { fontSize: "0.84rem", color: "var(--ink)" } }, "R"), /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.65rem", fontWeight: 800, color: "var(--okc)", marginTop: 2 } }, t("horen_r_lbl", userLang))), /* @__PURE__ */ React.createElement("div", { style: { width: 58, flexShrink: 0, textAlign: "center", lineHeight: 1.15 } }, /* @__PURE__ */ React.createElement("div", { className: "mono", style: { fontSize: "0.84rem", color: "var(--ink)" } }, "F"), /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.65rem", fontWeight: 800, color: "var(--badc)", marginTop: 2 } }, t("horen_f_lbl", userLang))), /* @__PURE__ */ React.createElement("div", { style: { flex: 1, minWidth: 0, paddingInline: 12 } }, t("horen_stmt_lbl", userLang))), (exam.items || []).map((it) => {
+  ), /* @__PURE__ */ React.createElement("div", { style: { flex: 1, minWidth: 0 } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", fontWeight: 800, color: "var(--muted)", fontSize: "0.82rem", marginBottom: 6, gap: 6 } }, /* @__PURE__ */ React.createElement("span", { dir: "ltr", className: "mono", style: { color: !isPlaying && audioTime > 0 ? "var(--gold)" : "var(--muted)" } }, formatMMSS(audioTime), " / ", formatMMSS(estimatedTotalSec)), /* @__PURE__ */ React.createElement("span", { className: "de", style: { color: isPlaying ? themeColor : !isPlaying && audioTime > 0 ? "var(--gold)" : "var(--muted)", overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" } }, speakerLabel || (!isPlaying && audioTime > 0 ? `${t("audio_saved_pos", userLang)} ${formatMMSS(audioTime)}` : "DE Audio"))), /* @__PURE__ */ React.createElement("div", { style: { height: 6, background: "var(--line)", borderRadius: 99, overflow: "hidden" } }, /* @__PURE__ */ React.createElement("div", { style: { height: "100%", width: `${pct}%`, background: !isPlaying && audioTime > 0 ? "var(--gold)" : themeColor, transition: "width 0.9s linear" } }))), !isPlaying && audioTime > 0 && /* @__PURE__ */ React.createElement(
+    "button",
+    {
+      type: "button",
+      onClick: () => stopPlayback({ resetPosition: true, saveBookmark: false }),
+      title: t("audio_restart_btn", userLang),
+      "aria-label": t("audio_restart_btn", userLang),
+      className: "btnI",
+      style: { width: 34, height: 34, padding: 0, flexShrink: 0 }
+    },
+    /* @__PURE__ */ React.createElement(Icon.RotateCcw, { c: "var(--text)", s: 15 })
+  )), /* @__PURE__ */ React.createElement("div", { style: { border: "1px solid var(--line)", borderRadius: 14, overflow: "hidden", marginBottom: 16 } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", background: "var(--surface)", borderBottom: "1px solid var(--line)", fontWeight: 900, color: "var(--muted)", fontSize: "0.78rem", padding: "8px 0" } }, /* @__PURE__ */ React.createElement("div", { style: { width: 58, flexShrink: 0, textAlign: "center", lineHeight: 1.15 } }, /* @__PURE__ */ React.createElement("div", { className: "mono", style: { fontSize: "0.84rem", color: "var(--ink)" } }, "R"), /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.65rem", fontWeight: 800, color: "var(--okc)", marginTop: 2 } }, t("horen_r_lbl", userLang))), /* @__PURE__ */ React.createElement("div", { style: { width: 58, flexShrink: 0, textAlign: "center", lineHeight: 1.15 } }, /* @__PURE__ */ React.createElement("div", { className: "mono", style: { fontSize: "0.84rem", color: "var(--ink)" } }, "F"), /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.65rem", fontWeight: 800, color: "var(--badc)", marginTop: 2 } }, t("horen_f_lbl", userLang))), /* @__PURE__ */ React.createElement("div", { style: { flex: 1, minWidth: 0, paddingInline: 12 } }, t("horen_stmt_lbl", userLang))), (exam.items || []).map((it) => {
     const isR = ans[it.n] === "R";
     const isF = ans[it.n] === "F";
     const isCorrect = ans[it.n] === it.c;
@@ -3314,7 +3953,7 @@ const HorenCard = React.memo(function HorenCard2({ exam, userLang, showTranslati
       if (isR) rCls += " sel";
       if (isF) fCls += " sel";
     }
-    return /* @__PURE__ */ React.createElement("div", { key: it.n, style: { display: "flex", alignItems: "center", borderBottom: "1px solid var(--line)", padding: "10px 0", background: done ? isCorrect ? "var(--okbg)" : "var(--badbg)" : isR || isF ? "var(--sel-bg)" : "var(--card)" } }, /* @__PURE__ */ React.createElement("div", { style: { width: 58, flexShrink: 0, display: "flex", justifyContent: "center" } }, /* @__PURE__ */ React.createElement("div", { className: rCls, onClick: () => pickHoren(it.n, "R") })), /* @__PURE__ */ React.createElement("div", { style: { width: 58, flexShrink: 0, display: "flex", justifyContent: "center" } }, /* @__PURE__ */ React.createElement("div", { className: fCls, onClick: () => pickHoren(it.n, "F") })), /* @__PURE__ */ React.createElement("div", { style: { flex: 1, minWidth: 0, fontSize: "0.92rem", lineHeight: 1.6, paddingInline: 12, color: !done && (isR || isF) ? "var(--sel-ink)" : "var(--text)" } }, /* @__PURE__ */ React.createElement("span", { className: "mono", style: { opacity: 0.65, fontWeight: 800, marginInlineEnd: 6 } }, it.n, "."), /* @__PURE__ */ React.createElement("span", { className: "de" }, it.de), showTranslation && /* @__PURE__ */ React.createElement("div", { className: "t2-ar", style: { marginTop: 6 } }, /* @__PURE__ */ React.createElement(SmartTrans, { obj: it, lang: userLang }))));
+    return /* @__PURE__ */ React.createElement("div", { key: it.n, style: { display: "flex", alignItems: "center", borderBottom: "1px solid var(--line)", padding: "10px 0", background: done ? isCorrect ? "var(--okbg)" : "var(--badbg)" : isR || isF ? "var(--sel-bg)" : "var(--card)" } }, /* @__PURE__ */ React.createElement("div", { style: { width: 58, flexShrink: 0, display: "flex", justifyContent: "center" } }, /* @__PURE__ */ React.createElement("div", { className: rCls, onClick: () => pickHoren(it.n, "R") })), /* @__PURE__ */ React.createElement("div", { style: { width: 58, flexShrink: 0, display: "flex", justifyContent: "center" } }, /* @__PURE__ */ React.createElement("div", { className: fCls, onClick: () => pickHoren(it.n, "F") })), /* @__PURE__ */ React.createElement("div", { style: { flex: 1, minWidth: 0, fontSize: "0.92rem", lineHeight: 1.6, paddingInline: 12, color: !done && (isR || isF) ? "var(--sel-ink)" : "var(--text)" } }, /* @__PURE__ */ React.createElement("span", { className: "mono", style: { opacity: 0.65, fontWeight: 800, marginInlineEnd: 6 } }, it.n, "."), /* @__PURE__ */ React.createElement("span", { className: "de" }, renderHighlightedText(it.de, Array.isArray(it.keywords) && it.keywords.length > 0 ? it.keywords : getSahlaOptionKeywords(it.de || ""), done)), showTranslation && /* @__PURE__ */ React.createElement("div", { className: "t2-ar", style: { marginTop: 6 } }, /* @__PURE__ */ React.createElement(SmartTrans, { obj: it, lang: userLang }))));
   })), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", gap: 10 } }, /* @__PURE__ */ React.createElement(
     "button",
     {
@@ -3346,7 +3985,19 @@ const HorenCard = React.memo(function HorenCard2({ exam, userLang, showTranslati
   ) : /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 10 } }, /* @__PURE__ */ React.createElement("span", { className: "mono", style: { fontWeight: 900, color: total > 0 && score / total >= 0.6 ? "var(--okc)" : "var(--badc)" } }, score, " / ", total), /* @__PURE__ */ React.createElement("button", { onClick: () => {
     setDone(false);
     setAns({});
-  }, style: { background: "var(--surface)", border: "1px solid var(--line)", padding: "7px 12px", borderRadius: 8, fontWeight: 800, cursor: "pointer", color: "var(--text)" } }, t("reset_btn", userLang)))), showStory && /* @__PURE__ */ React.createElement("div", { className: "t2-ar", style: { marginTop: 12 } }, storyText ? /* @__PURE__ */ React.createElement(AutoTrans, { text: storyText, lang: userLang }) : /* @__PURE__ */ React.createElement(AutoTrans, { text: "\u0644\u0627 \u062A\u0648\u062C\u062F \u0642\u0635\u0629 \u0645\u0633\u0627\u0639\u062F\u0629 \u0644\u0647\u0630\u0627 \u0627\u0644\u062F\u0631\u0633 \u062D\u0627\u0644\u064A\u0627\u064B.", lang: userLang })));
+  }, style: { background: "var(--surface)", border: "1px solid var(--line)", padding: "7px 12px", borderRadius: 8, fontWeight: 800, cursor: "pointer", color: "var(--text)" } }, t("reset_btn", userLang)))), done && /* @__PURE__ */ React.createElement(
+    VoiceExplanationPlayer,
+    {
+      compact: true,
+      lessonTitle: stripVariantTitle(exam.title),
+      level: exam.level || (isB2 ? "B2" : "B1"),
+      sectionType: exam.sub || "H\xF6ren",
+      userLang,
+      score,
+      max: total,
+      items: horenVoiceItems
+    }
+  ), showStory && /* @__PURE__ */ React.createElement("div", { className: "t2-ar", style: { marginTop: 12 } }, storyText ? /* @__PURE__ */ React.createElement(AutoTrans, { text: storyText, lang: userLang }) : /* @__PURE__ */ React.createElement(AutoTrans, { text: "\u0644\u0627 \u062A\u0648\u062C\u062F \u0642\u0635\u0629 \u0645\u0633\u0627\u0639\u062F\u0629 \u0644\u0647\u0630\u0627 \u0627\u0644\u062F\u0631\u0633 \u062D\u0627\u0644\u064A\u0627\u064B.", lang: userLang })));
 });
 function normalizeCodeNums(sol) {
   if (!Array.isArray(sol)) return [];
@@ -3358,20 +4009,26 @@ function isCodeCardCorrect(pickedArr, solArr) {
   if (b.length === 0 || a.length !== b.length) return false;
   return a.every((v, idx) => v === b[idx]);
 }
-function HorenView({ level, onChangeLevel, userLang, hasAccess, catalogMap, onUpgrade, bundleLoading }) {
+function HorenView({ level, onChangeLevel, userLang, hasAccess, catalogMap, onUpgrade, bundleLoading, activeTeilProp, onChangeTeil, modeProp, onChangeMode, codeTeilProp, onChangeCodeTeil }) {
   const isB2 = level === "B2";
   const themeColor = isB2 ? "var(--b2)" : "var(--primary)";
   const btnInk = themeInk(isB2);
   const softBg = themeSoft(isB2);
-  const [mode, setMode] = useState("sentences");
-  const [activeTeil, setActiveTeil] = useState(null);
+  const [localMode, setLocalMode] = useState("sentences");
+  const [localActiveTeil, setLocalActiveTeil] = useState(null);
+  const [localCodeTeil, setLocalCodeTeil] = useState("teil2");
+  const mode = modeProp ?? localMode;
+  const setMode = onChangeMode ?? setLocalMode;
+  const activeTeil = activeTeilProp !== void 0 ? activeTeilProp : localActiveTeil;
+  const setActiveTeil = onChangeTeil ?? setLocalActiveTeil;
+  const codeTeil = codeTeilProp ?? localCodeTeil;
+  const setCodeTeil = onChangeCodeTeil ?? setLocalCodeTeil;
   const [showTrans, setShowTrans] = useState(false);
   const [search, setSearch] = useState("");
   const [sortMode, setSortMode] = useState("default");
   const [visibleCount, setVisibleCount] = useState(12);
   const [versionModal, setVersionModal] = useState(null);
   const [selectedVerMap, setSelectedVerMap] = useState({});
-  const [codeTeil, setCodeTeil] = useState("teil2");
   const [selectedCodes, setSelectedCodes] = useState({});
   const [codesChecked, setCodesChecked] = useState({ teil1: false, teil2: false, teil3: false });
   const [cardChecked, setCardChecked] = useState({});
@@ -3418,7 +4075,24 @@ function HorenView({ level, onChangeLevel, userLang, hasAccess, catalogMap, onUp
       });
     };
     const handleCheckSingleCard = (cardKey) => {
-      setCardChecked((prev) => ({ ...prev, [cardKey]: true }));
+      const nextMap = { ...cardChecked, [cardKey]: true };
+      setCardChecked(nextMap);
+      const checkedNow = activeItems.filter((c, idx) => Boolean(isChecked || nextMap[getCardKey(c, idx)])).length;
+      const correctNow = activeItems.filter((c, idx) => {
+        const ck = getCardKey(c, idx);
+        return Boolean(isChecked || nextMap[ck]) && isCodeCardCorrect(selectedCodes[ck], c.solution);
+      }).length;
+      if (activeItems.length > 0) {
+        saveLessonProgress(`horen_codes_${level}_${codeTeil}`, {
+          score: correctNow,
+          completedCards: checkedNow,
+          max: activeItems.length,
+          passed: checkedNow > 0 && correctNow / Math.max(1, checkedNow) >= 0.6,
+          title: `H\xF6ren ${level} ${codeTeil.toUpperCase()} (${t("codes_tag", userLang)})`,
+          level,
+          section: "H\xF6ren Codes"
+        });
+      }
     };
     const handleRetrySingleCard = (cardKey) => {
       setSelectedCodes((prev) => {
@@ -3451,6 +4125,7 @@ function HorenView({ level, onChangeLevel, userLang, hasAccess, catalogMap, onUp
       if (activeItems.length > 0) {
         saveLessonProgress(`horen_codes_${level}_${codeTeil}`, {
           score: nextCorrect,
+          completedCards: activeItems.length,
           max: activeItems.length,
           passed: nextCorrect / activeItems.length >= 0.6,
           title: `H\xF6ren ${level} ${codeTeil.toUpperCase()} (${t("codes_tag", userLang)})`,
@@ -3493,7 +4168,14 @@ function HorenView({ level, onChangeLevel, userLang, hasAccess, catalogMap, onUp
     const scoreRatio = totalCards > 0 ? correctCount / totalCards : 0;
     const resultStatusKey = scoreRatio === 1 ? "codes_perfect" : scoreRatio >= 0.6 ? "codes_good_job" : "codes_needs_practice";
     const dirAttr = isRtlLang(userLang) ? "rtl" : "ltr";
-    return /* @__PURE__ */ React.createElement("div", { className: "container-main", style: { paddingBottom: activeItems.length > 0 ? 116 : 90 } }, /* @__PURE__ */ React.createElement("div", { className: "section-top-row" }, /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("h1", { className: "de", style: { margin: 0, fontSize: "1.55rem", fontWeight: 900 } }, "H\xF6ren ", level, " \xB7 ", t("codes_tab", userLang)), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 8, marginTop: 4, fontSize: "0.8rem", fontWeight: 800, color: "var(--muted)" } }, /* @__PURE__ */ React.createElement("span", { className: "de", style: { padding: "2px 8px", borderRadius: 6, background: softBg, color: themeColor } }, level), /* @__PURE__ */ React.createElement("span", null, "\u2022"), /* @__PURE__ */ React.createElement("span", null, codeTeil === "teil1" ? "Teil 1" : codeTeil === "teil2" ? "Teil 2" : "Teil 3", " - ", t("codes_tag", userLang)))), /* @__PURE__ */ React.createElement(LevelSwitcher, { level, onChange: onChangeLevel })), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", gap: 8, marginBottom: 14, background: "var(--card)", padding: 6, borderRadius: 14, border: "1px solid var(--line)" } }, /* @__PURE__ */ React.createElement(
+    const totalCodesInTeil = hasAccess ? activeItems.length : activeItems.length + activeCat.length;
+    const checkedInActiveTeil = activeItems.filter((c, idx) => {
+      const ck = getCardKey(c, idx);
+      return Boolean(isChecked || cardChecked[ck]);
+    }).length;
+    const savedCodesRec = progress.scores?.[`horen_codes_${level}_${codeTeil}`];
+    const doneCodesDisplay = checkedInActiveTeil > 0 ? checkedInActiveTeil : savedCodesRec ? savedCodesRec.completedCards ?? savedCodesRec.score ?? 0 : 0;
+    return /* @__PURE__ */ React.createElement("div", { className: "container-main", style: { paddingBottom: activeItems.length > 0 ? 116 : 90 } }, /* @__PURE__ */ React.createElement("div", { className: "section-top-row" }, /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 10 } }, /* @__PURE__ */ React.createElement("h1", { className: "de", style: { margin: 0, fontSize: "1.55rem", fontWeight: 900 } }, "H\xF6ren ", level, " \xB7 ", t("codes_tab", userLang)), /* @__PURE__ */ React.createElement(ProgressCounterPill, { completed: doneCodesDisplay, total: totalCodesInTeil })), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 8, marginTop: 4, fontSize: "0.8rem", fontWeight: 800, color: "var(--muted)" } }, /* @__PURE__ */ React.createElement("span", { className: "de", style: { padding: "2px 8px", borderRadius: 6, background: softBg, color: themeColor } }, level), /* @__PURE__ */ React.createElement("span", null, "\u2022"), /* @__PURE__ */ React.createElement("span", null, codeTeil === "teil1" ? "Teil 1" : codeTeil === "teil2" ? "Teil 2" : "Teil 3", " - ", t("codes_tag", userLang)))), /* @__PURE__ */ React.createElement(LevelSwitcher, { level, onChange: onChangeLevel })), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", gap: 8, marginBottom: 14, background: "var(--card)", padding: 6, borderRadius: 14, border: "1px solid var(--line)" } }, /* @__PURE__ */ React.createElement(
       "button",
       {
         onClick: () => setMode("sentences"),
@@ -3587,6 +4269,32 @@ function HorenView({ level, onChangeLevel, userLang, hasAccess, catalogMap, onUp
         },
         /* @__PURE__ */ React.createElement(CodeSvg.List, { c: "var(--text)", s: 16 }),
         /* @__PURE__ */ React.createElement("span", null, t("codes_back_list", userLang))
+      )),
+      /* @__PURE__ */ React.createElement("div", { style: { width: "100%" } }, /* @__PURE__ */ React.createElement(
+        VoiceExplanationPlayer,
+        {
+          compact: true,
+          lessonTitle: `H\xF6ren ${level} ${codeTeil.toUpperCase()} Codes`,
+          level,
+          sectionType: "H\xF6ren Codes",
+          userLang,
+          score: correctCount,
+          max: totalCards,
+          items: activeItems.map((c, idx) => {
+            const ck = getCardKey(c, idx);
+            const p = Array.isArray(selectedCodes[ck]) ? selectedCodes[ck] : [];
+            const s = normalizeCodeNums(c.solution);
+            return {
+              n: idx + 1,
+              de: c.title || "",
+              picked: p.join(", "),
+              correct: s.join(", "),
+              isCorrect: isCodeCardCorrect(p, s),
+              explain: c.story || "",
+              keywords: getSahlaOptionKeywords(c.title || "")
+            };
+          })
+        }
       ))
     ), activeItems.length > 0 && /* @__PURE__ */ React.createElement("div", { style: { display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(310px, 1fr))", gap: 14, marginBottom: 16 } }, activeItems.map((c, idx) => {
       const cardKey = getCardKey(c, idx);
@@ -3851,12 +4559,13 @@ function HorenView({ level, onChangeLevel, userLang, hasAccess, catalogMap, onUp
       const arr = hasAccess ? horenData[k] || [] : (horenData[k] || []).slice(0, FREE_PREVIEW_LIMIT);
       const grps = groupLessonsList(arr);
       const doneCnt = grps.filter((g) => Boolean(getGroupProgress(g, progress.scores))).length;
-      const catCnt = !hasAccess ? (catalogMap[`${isB2 ? "b2" : "b1"}_horen_${k === "teil1" ? "t1" : k === "teil2" ? "t2" : "t3"}`] || []).length : 0;
-      return { teil, k, grps, doneCnt, catCnt };
+      const catList = catalogMap[`${isB2 ? "b2" : "b1"}_horen_${k === "teil1" ? "t1" : k === "teil2" ? "t2" : "t3"}`] || [];
+      const totalCount = countTotalTopicGroups(grps, catList, hasAccess);
+      return { teil, k, grps, doneCnt, totalCount };
     });
-    const totalAllGroups = teilMetaList.reduce((acc, m) => acc + m.grps.length, 0);
+    const totalAllGroups = teilMetaList.reduce((acc, m) => acc + m.totalCount, 0);
     const totalAllDone = teilMetaList.reduce((acc, m) => acc + m.doneCnt, 0);
-    return /* @__PURE__ */ React.createElement("div", { className: "container-main" }, /* @__PURE__ */ React.createElement("div", { className: "section-top-row" }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 10 } }, /* @__PURE__ */ React.createElement("h1", { className: "de", style: { fontSize: "1.7rem", fontWeight: 900, margin: 0 } }, "H\xF6ren"), /* @__PURE__ */ React.createElement(ProgressCounterPill, { completed: totalAllDone, total: totalAllGroups })), /* @__PURE__ */ React.createElement(LevelSwitcher, { level, onChange: onChangeLevel })), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", gap: 8, marginBottom: 18, background: "var(--card)", padding: 6, borderRadius: 14, border: "1px solid var(--line)" } }, /* @__PURE__ */ React.createElement("button", { onClick: () => setMode("sentences"), style: { flex: 1, padding: 11, borderRadius: 10, border: "none", fontWeight: 900, cursor: "pointer", background: "var(--ink)", color: "var(--card)" } }, t("sentences_tab", userLang)), /* @__PURE__ */ React.createElement("button", { onClick: () => setMode("codes"), style: { flex: 1, padding: 11, borderRadius: 10, border: "none", fontWeight: 800, cursor: "pointer", background: "transparent", color: "var(--muted)" } }, t("codes_tab", userLang))), teilMetaList.map((tm) => /* @__PURE__ */ React.createElement("div", { key: tm.teil, className: "card", style: { padding: 18, cursor: "pointer" }, onClick: () => setActiveTeil(tm.teil) }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center" } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 14 } }, /* @__PURE__ */ React.createElement("div", { style: { width: 46, height: 46, borderRadius: 14, background: "var(--surface)", border: "1px solid var(--line)", display: "flex", alignItems: "center", justifyContent: "center" } }, /* @__PURE__ */ React.createElement(Icon.Headphones, { c: "var(--ink)" })), /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontWeight: 900, fontSize: "1.15rem" } }, tm.teil), /* @__PURE__ */ React.createElement("div", { className: "mono", style: { color: "var(--muted)", fontSize: "0.8rem", fontWeight: 700 } }, tm.grps.length + tm.catCnt, " \xB7 ", level))), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 8 } }, /* @__PURE__ */ React.createElement(ProgressCounterPill, { completed: tm.doneCnt, total: tm.grps.length }), /* @__PURE__ */ React.createElement(Icon.Right, { c: "var(--muted)" }))))));
+    return /* @__PURE__ */ React.createElement("div", { className: "container-main" }, /* @__PURE__ */ React.createElement("div", { className: "section-top-row" }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 10 } }, /* @__PURE__ */ React.createElement("h1", { className: "de", style: { fontSize: "1.7rem", fontWeight: 900, margin: 0 } }, "H\xF6ren"), /* @__PURE__ */ React.createElement(ProgressCounterPill, { completed: totalAllDone, total: totalAllGroups })), /* @__PURE__ */ React.createElement(LevelSwitcher, { level, onChange: onChangeLevel })), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", gap: 8, marginBottom: 18, background: "var(--card)", padding: 6, borderRadius: 14, border: "1px solid var(--line)" } }, /* @__PURE__ */ React.createElement("button", { onClick: () => setMode("sentences"), style: { flex: 1, padding: 11, borderRadius: 10, border: "none", fontWeight: 900, cursor: "pointer", background: "var(--ink)", color: "var(--card)" } }, t("sentences_tab", userLang)), /* @__PURE__ */ React.createElement("button", { onClick: () => setMode("codes"), style: { flex: 1, padding: 11, borderRadius: 10, border: "none", fontWeight: 800, cursor: "pointer", background: "transparent", color: "var(--muted)" } }, t("codes_tab", userLang))), teilMetaList.map((tm) => /* @__PURE__ */ React.createElement("div", { key: tm.teil, className: "card", style: { padding: 18, cursor: "pointer" }, onClick: () => setActiveTeil(tm.teil) }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center" } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 14 } }, /* @__PURE__ */ React.createElement("div", { style: { width: 46, height: 46, borderRadius: 14, background: "var(--surface)", border: "1px solid var(--line)", display: "flex", alignItems: "center", justifyContent: "center" } }, /* @__PURE__ */ React.createElement(Icon.Headphones, { c: "var(--ink)" })), /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontWeight: 900, fontSize: "1.15rem" } }, tm.teil), /* @__PURE__ */ React.createElement("div", { className: "mono", style: { color: "var(--muted)", fontSize: "0.8rem", fontWeight: 700 } }, tm.totalCount, " \xB7 ", level))), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 8 } }, /* @__PURE__ */ React.createElement(ProgressCounterPill, { completed: tm.doneCnt, total: tm.totalCount }), /* @__PURE__ */ React.createElement(Icon.Right, { c: "var(--muted)" }))))));
   }
   const key = activeTeil === "Teile 1" ? "teil1" : activeTeil === "Teile 2" ? "teil2" : "teil3";
   const regId = `${isB2 ? "b2" : "b1"}_horen_${key === "teil1" ? "t1" : key === "teil2" ? "t2" : "t3"}`;
@@ -3864,11 +4573,20 @@ function HorenView({ level, onChangeLevel, userLang, hasAccess, catalogMap, onUp
   const allowedArr = hasAccess ? rawArr : rawArr.slice(0, FREE_PREVIEW_LIMIT);
   const sectionSortKey = `horen_${level}_${key}`;
   const allGrouped = groupLessonsList(allowedArr);
-  const completedCount = allGrouped.filter((g) => Boolean(getGroupProgress(g, progress.scores))).length;
-  const filteredGrouped = allGrouped.filter((g) => !search || g.displayTitle.toLowerCase().includes(search.toLowerCase()));
+  const allCatForTeil = catalogMap[regId] || [];
+  const { enrichedUnlocked, lockedGroups } = attachLockedCatalogMods(allGrouped, allCatForTeil, hasAccess, level);
+  const totalTeilTopics = countTotalTopicGroups(enrichedUnlocked, allCatForTeil, hasAccess);
+  const completedCount = enrichedUnlocked.filter((g) => Boolean(getGroupProgress(g, progress.scores))).length;
+  const q = search.toLowerCase();
+  const filteredGrouped = enrichedUnlocked.filter(
+    (g) => !q || g.displayTitle.toLowerCase().includes(q) || g.versions.some((v) => String(v.title || "").toLowerCase().includes(q))
+  );
   const examsGrouped = sortGroupedLessons(filteredGrouped, sortMode, progress.scores, sectionSortKey);
-  const unlockedSet = new Set(allGrouped.map((g) => g.baseKey));
-  const catalogLocked = !hasAccess ? (catalogMap[regId] || []).filter((c) => !unlockedSet.has(normalizeTitle(c.title)) && (!search || c.title?.toLowerCase().includes(search.toLowerCase()))) : [];
+  const filteredLockedGroups = !hasAccess ? lockedGroups.filter(
+    (g) => !q || g.displayTitle.toLowerCase().includes(q) || g.versions.some((v) => String(v.title || "").toLowerCase().includes(q))
+  ) : [];
+  const firstLockedCat = filteredLockedGroups[0]?.versions?.[0];
+  const hideFirstLockedAfterTeaser = Boolean(firstLockedCat?.is_teaser && filteredLockedGroups[0]?.versions?.length === 1);
   const moveCustomGroup = (baseKey, dir) => {
     const curKeys = examsGrouped.map((g) => g.baseKey);
     const idx = curKeys.indexOf(baseKey);
@@ -3878,7 +4596,7 @@ function HorenView({ level, onChangeLevel, userLang, hasAccess, catalogMap, onUp
     [next[idx], next[target]] = [next[target], next[idx]];
     saveCustomOrderIds(sectionSortKey, next);
   };
-  return /* @__PURE__ */ React.createElement("div", { className: "container-main" }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", justifyContent: "space-between", gap: 10, marginBottom: 14 } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 10, minWidth: 0, flex: 1 } }, /* @__PURE__ */ React.createElement("button", { onClick: () => setActiveTeil(null), className: "btnI" }, /* @__PURE__ */ React.createElement(Icon.Left, null)), /* @__PURE__ */ React.createElement("h2", { className: "de", style: { margin: 0, fontWeight: 900, fontSize: "1.15rem", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" } }, activeTeil, " \xB7 ", level), /* @__PURE__ */ React.createElement(ProgressCounterPill, { completed: completedCount, total: allGrouped.length })), /* @__PURE__ */ React.createElement("button", { onClick: () => setShowTrans(!showTrans), className: `btnI ${showTrans ? "active" : ""}` }, /* @__PURE__ */ React.createElement(Icon.Translate, { c: "var(--text)", s: 16 }), /* @__PURE__ */ React.createElement("span", null, t("translate_btn", userLang)))), /* @__PURE__ */ React.createElement(
+  return /* @__PURE__ */ React.createElement("div", { className: "container-main" }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", justifyContent: "space-between", gap: 10, marginBottom: 14 } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 10, minWidth: 0, flex: 1 } }, /* @__PURE__ */ React.createElement("button", { onClick: () => setActiveTeil(null), className: "btnI" }, /* @__PURE__ */ React.createElement(Icon.Left, null)), /* @__PURE__ */ React.createElement("h2", { className: "de", style: { margin: 0, fontWeight: 900, fontSize: "1.15rem", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" } }, activeTeil, " \xB7 ", level), /* @__PURE__ */ React.createElement(ProgressCounterPill, { completed: completedCount, total: totalTeilTopics })), /* @__PURE__ */ React.createElement("button", { onClick: () => setShowTrans(!showTrans), className: `btnI ${showTrans ? "active" : ""}` }, /* @__PURE__ */ React.createElement(Icon.Translate, { c: "var(--text)", s: 16 }), /* @__PURE__ */ React.createElement("span", null, t("translate_btn", userLang)))), /* @__PURE__ */ React.createElement(
     "input",
     {
       type: "text",
@@ -3890,6 +4608,7 @@ function HorenView({ level, onChangeLevel, userLang, hasAccess, catalogMap, onUp
   ), /* @__PURE__ */ React.createElement(SortDropdown, { sortMode, onChange: setSortMode, userLang }), bundleLoading && /* @__PURE__ */ React.createElement("div", { className: "card", style: { padding: 14, textAlign: "center", color: "var(--muted)" } }, t("loading_lessons", userLang)), examsGrouped.slice(0, visibleCount).map((grp) => {
     const activeVer = selectedVerMap[grp.baseKey] || grp.versions[0];
     const grpScore = getGroupProgress(grp, progress.scores);
+    const totalVerCount = grp.versions.length + (grp.lockedVersions?.length || 0);
     const customCtrl = sortMode === "custom" ? /* @__PURE__ */ React.createElement("div", { style: { display: "inline-flex", gap: 3 } }, /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => moveCustomGroup(grp.baseKey, -1), className: "btnI", style: { width: 26, height: 26 } }, /* @__PURE__ */ React.createElement(Icon.ArrowUp, { s: 12 })), /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => moveCustomGroup(grp.baseKey, 1), className: "btnI", style: { width: 26, height: 26 } }, /* @__PURE__ */ React.createElement(Icon.ArrowDown, { s: 12 }))) : null;
     return /* @__PURE__ */ React.createElement(
       HorenCard,
@@ -3901,7 +4620,7 @@ function HorenView({ level, onChangeLevel, userLang, hasAccess, catalogMap, onUp
         isB2,
         hasAccess,
         onUpgrade,
-        versionsCount: grp.versions.length,
+        versionsCount: totalVerCount,
         scoreRec: grpScore,
         customControls: customCtrl,
         onOpenVersions: () => setVersionModal(grp)
@@ -3916,7 +4635,24 @@ function HorenView({ level, onChangeLevel, userLang, hasAccess, catalogMap, onUp
       style: { marginBottom: 14 }
     },
     /* @__PURE__ */ React.createElement(AutoTrans, { text: `\u0639\u0631\u0636 \u0627\u0644\u0645\u0632\u064A\u062F (${examsGrouped.length - visibleCount})`, lang: userLang })
-  ), !hasAccess && catalogLocked.length > 0 && /* @__PURE__ */ React.createElement(React.Fragment, null, catalogLocked[0].is_teaser && /* @__PURE__ */ React.createElement(TeaserLockCard, { catalogItem: catalogLocked[0], userLang, onUpgrade }), catalogLocked.slice(catalogLocked[0].is_teaser ? 1 : 0).map((cat) => /* @__PURE__ */ React.createElement("div", { key: cat.lesson_key, className: "card", onClick: onUpgrade, style: { padding: 16, cursor: "pointer", display: "flex", justifyContent: "space-between", alignItems: "center" } }, /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontWeight: 800 } }, /* @__PURE__ */ React.createElement(LessonTitle, { title: cat.title, lang: userLang })), /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.78rem", color: "var(--muted)" } }, "#", cat.lesson_order, " \xB7 ", t("pro_badge", userLang))), /* @__PURE__ */ React.createElement(Icon.Lock, { c: "var(--gold)" })))), /* @__PURE__ */ React.createElement(
+  ), !hasAccess && filteredLockedGroups.length > 0 && /* @__PURE__ */ React.createElement(React.Fragment, null, firstLockedCat?.is_teaser && /* @__PURE__ */ React.createElement(TeaserLockCard, { catalogItem: firstLockedCat, userLang, onUpgrade }), filteredLockedGroups.slice(hideFirstLockedAfterTeaser ? 1 : 0).map((grp, idx) => {
+    const firstVer = grp.versions[0] || {};
+    const verCount = grp.versions.length;
+    return /* @__PURE__ */ React.createElement(
+      "div",
+      {
+        key: grp.baseKey || firstVer.id || idx,
+        className: "card",
+        onClick: () => {
+          if (verCount > 1) setVersionModal(grp);
+          else onUpgrade();
+        },
+        style: { padding: 16, cursor: "pointer", display: "flex", justifyContent: "space-between", alignItems: "center", gap: 10 }
+      },
+      /* @__PURE__ */ React.createElement("div", { style: { minWidth: 0, flex: 1 } }, /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontWeight: 800, whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" } }, /* @__PURE__ */ React.createElement(LessonTitle, { title: grp.displayTitle, lang: userLang })), /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.78rem", color: "var(--muted)" } }, firstVer.lesson_order ? `#${firstVer.lesson_order} \xB7 ` : "", t("pro_badge", userLang))),
+      /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 8, flexShrink: 0 } }, verCount > 1 && /* @__PURE__ */ React.createElement("span", { className: "badge-mods" }, /* @__PURE__ */ React.createElement(Icon.Layers, { c: "var(--okc)", s: 12 }), /* @__PURE__ */ React.createElement("span", null, verCount, " ", t("mods_short", userLang))), /* @__PURE__ */ React.createElement(Icon.Lock, { c: "var(--gold)" }))
+    );
+  })), /* @__PURE__ */ React.createElement(
     VersionsModal,
     {
       group: versionModal,
@@ -3928,6 +4664,7 @@ function HorenView({ level, onChangeLevel, userLang, hasAccess, catalogMap, onUp
         }
         setVersionModal(null);
       },
+      onUpgrade,
       onClose: () => setVersionModal(null)
     }
   ));
@@ -4012,8 +4749,6 @@ function ExamView({ exam, onBack, userLang, timerSeconds, examList, onOpenExam, 
   const [openSummaries, setOpenSummaries] = useState({});
   const [excluded, setExcluded] = useState({});
   const [shuffleSeed, setShuffleSeed] = useState(0);
-  const [matchingLayout, setMatchingLayout] = useState("situations");
-  const [activeSitKey, setActiveSitKey] = useState(null);
   useEffect(() => {
     setAns({});
     setDone(null);
@@ -4025,7 +4760,6 @@ function ExamView({ exam, onBack, userLang, timerSeconds, examList, onOpenExam, 
     setOpenSummaries({});
     setExcluded({});
     setShuffleSeed(0);
-    setActiveSitKey(null);
     window.scrollTo({ top: 0, behavior: "smooth" });
   }, [exam.id, timerSeconds]);
   const sections = exam._isFull ? exam.sections || [] : [exam];
@@ -4076,6 +4810,45 @@ function ExamView({ exam, onBack, userLang, timerSeconds, examList, onOpenExam, 
   const handleExpire = useCallback(() => {
     triggerFinishExam();
   }, [triggerFinishExam]);
+  const voiceItems = useMemo(() => {
+    if (done === null) return [];
+    const list = [];
+    sections.forEach((sec, sIdx) => {
+      const prefix = exam._isFull ? `s${sIdx}_` : "";
+      const keyOf = (n) => `${prefix}${n}`;
+      const rawHeadings = sec.options || [];
+      const baseAds = sec.type === "matching" ? [
+        ...sec.ads || [],
+        ...(sec.items || []).some((it) => String(it.c).toUpperCase() === "X") ? [{ k: "X", t: "Keine passende Anzeige", de: "F\xFCr diese Situation gibt es keine passende Anzeige." }] : []
+      ] : [];
+      (sec.items || []).forEach((it) => {
+        const picked = ans[keyOf(it.n)] || "";
+        const isCorrect = String(picked).toLowerCase() === String(it.c || "").toLowerCase();
+        let kws = Array.isArray(it.keywords) && it.keywords.length > 0 ? it.keywords : [];
+        if (kws.length === 0) {
+          if (sec.type === "headings") {
+            const corrOpt = rawHeadings.find((o) => String(o.k).toLowerCase() === String(it.c).toLowerCase());
+            kws = getSahlaEvidenceKeywordsForText(it.de || "", corrOpt ? [corrOpt.de] : []);
+          } else if (sec.type === "matching") {
+            const corrAd = baseAds.find((a) => String(a.k).toUpperCase() === String(it.c).toUpperCase());
+            kws = corrAd ? getSahlaEvidenceKeywordsForText(it.de || "", [`${corrAd.t || ""} ${corrAd.de || ""}`]) : getSahlaOptionKeywords(it.de || "");
+          } else {
+            kws = getSahlaOptionKeywords(it.q || it.de || "");
+          }
+        }
+        list.push({
+          n: it.n,
+          de: it.q || it.de || "",
+          picked,
+          correct: it.c,
+          isCorrect,
+          explain: it.explain || it.exp || it.summaryAr || it.summary || it.story || "",
+          keywords: kws
+        });
+      });
+    });
+    return list;
+  }, [done, sections, ans, exam]);
   const listArr = Array.isArray(examList) ? examList : [];
   const currentIdx = listArr.findIndex((x) => x.id === exam.id);
   const prevExam = !exam._isFull && currentIdx > 0 ? listArr[currentIdx - 1] : null;
@@ -4108,7 +4881,6 @@ function ExamView({ exam, onBack, userLang, timerSeconds, examList, onOpenExam, 
         return next;
       });
       if (modalGap) setModalGap(null);
-      if (sec.type === "matching") setActiveSitKey(null);
     };
     const pickSprach2 = (w) => {
       if (done !== null) return;
@@ -4232,92 +5004,6 @@ function ExamView({ exam, onBack, userLang, timerSeconds, examList, onOpenExam, 
         }
         return getSahlaOptionKeywords(it.de);
       };
-      if (matchingLayout === "situations") {
-        const sitItems = shuffleSeed > 0 ? shuffleWithSeed(sec.items || [], shuffleSeed + 7) : sec.items || [];
-        const activeSitObj = sitItems.find((it) => keyOf(it.n) === activeSitKey) || null;
-        return /* @__PURE__ */ React.createElement("div", { key: sIdx, style: { marginBottom: 24 } }, sectionBanner, /* @__PURE__ */ React.createElement("div", { className: "card", style: { padding: 14 } }, /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontWeight: 900, fontSize: "0.82rem", color: "var(--muted)", letterSpacing: "0.06em", marginBottom: 10 } }, t("situations_label", userLang).toUpperCase(), " (", sec.items?.length || 0, ")"), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", flexDirection: "column", gap: 8 } }, sitItems.map((it) => {
-          const sKey = keyOf(it.n);
-          const chosenAdK = ans[sKey];
-          const isActive = activeSitKey === sKey;
-          const isDone = done !== null;
-          const isCorrect = isDone && String(chosenAdK || "").toUpperCase() === String(it.c).toUpperCase();
-          let cls = "opt";
-          if (isDone) cls = isCorrect ? "opt good" : "opt bad";
-          else if (isActive) cls = "opt sel";
-          return /* @__PURE__ */ React.createElement(
-            "div",
-            {
-              key: it.n,
-              className: cls,
-              onClick: () => {
-                if (isDone) return;
-                setActiveSitKey((prev) => prev === sKey ? null : sKey);
-              },
-              style: { marginBottom: 0, alignItems: "center" }
-            },
-            /* @__PURE__ */ React.createElement(
-              "div",
-              {
-                className: "letter",
-                style: isDone ? { background: isCorrect ? "var(--okc)" : "var(--badc)", color: "#FFFFFF", borderColor: isCorrect ? "var(--okc)" : "var(--badc)" } : isActive ? { background: "var(--gold-btn-bg)", color: "var(--sel-ink)", borderColor: "var(--sel-border)" } : chosenAdK ? { background: "var(--okbg)", color: "var(--okc)", borderColor: "var(--okc)" } : void 0
-              },
-              it.n
-            ),
-            /* @__PURE__ */ React.createElement("div", { className: "de", style: { flex: 1, fontSize: "0.92rem", lineHeight: 1.55 } }, renderHighlightedText(it.de, sitEvidenceKws(it), showKeywords), showTranslation && /* @__PURE__ */ React.createElement("div", { className: "t2-ar" }, /* @__PURE__ */ React.createElement(SmartTrans, { obj: it, lang: userLang }))),
-            chosenAdK && /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 4, flexShrink: 0 } }, /* @__PURE__ */ React.createElement("span", { className: "mono", style: { padding: "4px 9px", borderRadius: 8, background: isDone ? isCorrect ? "var(--okc)" : "var(--badc)" : "var(--ink)", color: isDone ? "#FFFFFF" : "var(--card)", fontWeight: 900, fontSize: "0.82rem" } }, chosenAdK), isDone && !isCorrect && /* @__PURE__ */ React.createElement("span", { className: "mono", style: { padding: "4px 9px", borderRadius: 8, background: "var(--okc)", color: "#FFFFFF", fontWeight: 900, fontSize: "0.82rem" } }, it.c)),
-            isDone && !chosenAdK && /* @__PURE__ */ React.createElement("span", { className: "mono", style: { padding: "4px 9px", borderRadius: 8, background: "var(--okc)", color: "#FFFFFF", fontWeight: 900, fontSize: "0.82rem", flexShrink: 0 } }, it.c)
-          );
-        })), activeSitObj && done === null && /* @__PURE__ */ React.createElement("div", { style: { marginTop: 10, padding: "8px 12px", borderRadius: 10, background: "var(--sel-bg)", color: "var(--sel-ink)", border: "1px solid var(--sel-border)", fontSize: "0.8rem", fontWeight: 800, display: "flex", justifyContent: "space-between", alignItems: "center" } }, /* @__PURE__ */ React.createElement("span", null, "#", activeSitObj.n, ": ", t("click_slot_hint", userLang)), /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => setActiveSitKey(null), className: "btnI", style: { width: 26, height: 26 } }, /* @__PURE__ */ React.createElement(Icon.X, { s: 13 })))), adsWithX.map((ad) => {
-          const adKwList = adEvidenceKws(ad);
-          const sumKey = `${prefix}ad_${ad.k}`;
-          const isSumOpen = Boolean(openSummaries[sumKey]) || showTranslation;
-          const matchedSitsForAd = (sec.items || []).filter((it) => {
-            if (done !== null) return String(it.c).toUpperCase() === String(ad.k).toUpperCase();
-            return ans[keyOf(it.n)] === ad.k;
-          });
-          const wrongPickedForAd = done !== null ? (sec.items || []).filter((it) => ans[keyOf(it.n)] === ad.k && String(it.c).toUpperCase() !== String(ad.k).toUpperCase()) : [];
-          const isHighlightedTarget = activeSitObj && ans[keyOf(activeSitObj.n)] === ad.k;
-          return /* @__PURE__ */ React.createElement(
-            "div",
-            {
-              key: ad.k,
-              className: "card",
-              onClick: () => {
-                if (done === null && activeSitObj) pick(activeSitObj, ad.k);
-              },
-              style: {
-                padding: 16,
-                cursor: done === null && activeSitObj ? "pointer" : "default",
-                borderColor: isHighlightedTarget ? "var(--sel-border)" : activeSitObj && done === null ? "var(--ink)" : "var(--line)"
-              }
-            },
-            /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", gap: 8, marginBottom: 8 } }, /* @__PURE__ */ React.createElement("span", { className: "de", style: { color: "var(--muted)", fontWeight: 900, fontSize: "0.82rem", letterSpacing: "0.06em" } }, "ANZEIGE ", ad.k), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 6 } }, done === null && activeSitObj && /* @__PURE__ */ React.createElement("span", { style: { padding: "4px 10px", borderRadius: 8, background: "var(--sel-bg)", color: "var(--sel-ink)", border: "1px solid var(--sel-border)", fontSize: "0.74rem", fontWeight: 900 } }, "+ #", activeSitObj.n), (ad.summary || ad.summaryAr || ad.ar) && /* @__PURE__ */ React.createElement(
-              "button",
-              {
-                type: "button",
-                onClick: (e) => {
-                  e.stopPropagation();
-                  toggleSummary(sumKey);
-                },
-                style: { background: "var(--surface)", border: "1px solid var(--line)", borderRadius: 8, padding: "4px 10px", fontSize: "0.74rem", fontWeight: 800, color: "var(--ink)", cursor: "pointer", display: "inline-flex", alignItems: "center", gap: 5 }
-              },
-              /* @__PURE__ */ React.createElement(Icon.Translate, { c: "var(--ink)", s: 13 }),
-              /* @__PURE__ */ React.createElement("span", null, t("ad_summary", userLang))
-            ))),
-            ad.t && /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontWeight: 900, fontSize: "1.03rem", marginBottom: 6 } }, ad.t),
-            ad.de && /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontSize: "0.94rem", color: "var(--text)", lineHeight: 1.72, whiteSpace: "pre-wrap" } }, renderHighlightedText(ad.de, adKwList, showKeywords)),
-            isSumOpen && (ad.summary || ad.summaryAr || ad.ar) && /* @__PURE__ */ React.createElement("div", { className: "t2-ar" }, /* @__PURE__ */ React.createElement(SmartTrans, { obj: ad, lang: userLang })),
-            matchedSitsForAd.map((it) => /* @__PURE__ */ React.createElement("div", { key: `m_${it.n}`, className: "sit-matched-box", onClick: (e) => {
-              e.stopPropagation();
-              if (done === null) pick(it, ad.k);
-            } }, /* @__PURE__ */ React.createElement("div", { className: "sit-matched-num" }, it.n), /* @__PURE__ */ React.createElement("div", { style: { flex: 1, padding: "10px 12px", display: "flex", justifyContent: "space-between", alignItems: "center", gap: 8 } }, /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontSize: "0.88rem", lineHeight: 1.5, fontWeight: 700, color: "var(--ink)" } }, renderHighlightedText(it.de, sitEvidenceKws(it), showKeywords)), done === null && /* @__PURE__ */ React.createElement("button", { type: "button", onClick: (e) => {
-              e.stopPropagation();
-              pick(it, ad.k);
-            }, className: "btnI", style: { width: 26, height: 26, flexShrink: 0 } }, /* @__PURE__ */ React.createElement(Icon.X, { s: 13 }))))),
-            wrongPickedForAd.map((it) => /* @__PURE__ */ React.createElement("div", { key: `w_${it.n}`, style: { marginTop: 10, borderRadius: 12, border: "1.5px dashed var(--badc)", background: "var(--badbg)", padding: "9px 12px", display: "flex", alignItems: "center", gap: 8, direction: "ltr" } }, /* @__PURE__ */ React.createElement("span", { className: "mono", style: { padding: "2px 8px", borderRadius: 6, background: "var(--badc)", color: "#FFFFFF", fontWeight: 900, fontSize: "0.8rem" } }, it.n), /* @__PURE__ */ React.createElement("span", { className: "de", style: { fontSize: "0.86rem", color: "var(--badc)", textDecoration: "line-through" } }, it.de)))
-          );
-        }));
-      }
       return /* @__PURE__ */ React.createElement("div", { key: sIdx, style: { marginBottom: 24 } }, sectionBanner, adsWithX.map((ad) => {
         const adKwList = adEvidenceKws(ad);
         const sumKey = `${prefix}ad_${ad.k}`;
@@ -4500,16 +5186,6 @@ function ExamView({ exam, onBack, userLang, timerSeconds, examList, onOpenExam, 
       style: showKeywords ? { borderColor: "var(--sel-border)", background: "var(--sel-bg)", color: "var(--sel-ink)" } : void 0
     },
     /* @__PURE__ */ React.createElement(Icon.Highlighter, { c: showKeywords ? "var(--sel-ink)" : "var(--text)", s: 15 })
-  ), currentSection?.type === "matching" && /* @__PURE__ */ React.createElement(
-    "button",
-    {
-      type: "button",
-      onClick: () => setMatchingLayout((m) => m === "situations" ? "ads" : "situations"),
-      className: `btnI ${matchingLayout === "ads" ? "active" : ""}`,
-      title: t("layout_btn", userLang),
-      "aria-label": t("layout_btn", userLang)
-    },
-    /* @__PURE__ */ React.createElement(Icon.List, { c: "var(--text)", s: 15 })
   ), /* @__PURE__ */ React.createElement(
     "button",
     {
@@ -4540,7 +5216,18 @@ function ExamView({ exam, onBack, userLang, timerSeconds, examList, onOpenExam, 
     },
     /* @__PURE__ */ React.createElement(Icon.Spark, { c: "var(--gold-btn-ink)", s: 16 }),
     /* @__PURE__ */ React.createElement("span", null, t("new_random", userLang))
-  ))), exam._isFull && /* @__PURE__ */ React.createElement("div", { style: { display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(150px, 1fr))", gap: 8, marginTop: 16, paddingTop: 14, borderTop: "1px solid var(--line)" } }, sectionResults.map((r) => {
+  ))), /* @__PURE__ */ React.createElement(
+    VoiceExplanationPlayer,
+    {
+      lessonTitle: stripVariantTitle(exam.title),
+      level: exam.level || "B1",
+      sectionType: exam.sub || "Lesen",
+      userLang,
+      score,
+      max: total,
+      items: voiceItems
+    }
+  ), exam._isFull && /* @__PURE__ */ React.createElement("div", { style: { display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(150px, 1fr))", gap: 8, marginTop: 16, paddingTop: 14, borderTop: "1px solid var(--line)" } }, sectionResults.map((r) => {
     const secPass = r.max > 0 && r.score / r.max >= 0.6;
     return /* @__PURE__ */ React.createElement(
       "button",
@@ -4637,9 +5324,11 @@ function ExamView({ exam, onBack, userLang, timerSeconds, examList, onOpenExam, 
     /* @__PURE__ */ React.createElement(Icon.Right, { s: 16 })
   ) : nextExam && onOpenExam ? /* @__PURE__ */ React.createElement("button", { onClick: () => onOpenExam(nextExam), className: "btn-prev-bar" }, /* @__PURE__ */ React.createElement("span", null, t("next_btn_short", userLang)), /* @__PURE__ */ React.createElement(Icon.Right, { s: 16 })) : onRetryRandom ? /* @__PURE__ */ React.createElement("button", { type: "button", onClick: onRetryRandom, className: "btn-prev-bar gold-cta" }, /* @__PURE__ */ React.createElement(Icon.Spark, { c: "var(--gold-btn-ink)", s: 15 }), /* @__PURE__ */ React.createElement("span", null, t("new_random", userLang))) : null)));
 }
-function LesenView({ level, onChangeLevel, userLang, hasAccess, catalogMap, onOpenExam, onGoPruefung, onUpgrade, bundleLoading }) {
+function LesenView({ level, onChangeLevel, userLang, hasAccess, catalogMap, onOpenExam, onGoPruefung, onUpgrade, bundleLoading, activeTabProp, onChangeTab }) {
   const isB2 = level === "B2";
-  const [activeTab, setActiveTab] = useState("Teile 1");
+  const [localActiveTab, setLocalActiveTab] = useState("Teile 1");
+  const activeTab = activeTabProp || localActiveTab;
+  const setActiveTab = onChangeTab || setLocalActiveTab;
   const [search, setSearch] = useState("");
   const [sortMode, setSortMode] = useState("default");
   const [visibleCount, setVisibleCount] = useState(28);
@@ -4659,23 +5348,35 @@ function LesenView({ level, onChangeLevel, userLang, hasAccess, catalogMap, onOp
   const currentTabMeta = tabMap.find((x) => x.id === activeTab) || tabMap[1];
   const allRawExams = window.SAHLA_DATA?.[isB2 ? "b2" : "b1"]?.lesen?.[currentTabMeta.key] || [];
   const rawExams = hasAccess ? allRawExams : allRawExams.slice(0, FREE_PREVIEW_LIMIT);
-  const catalogItems = !hasAccess ? catalogMap[currentTabMeta.reg] || [] : [];
+  const allCatalogForTab = catalogMap[currentTabMeta.reg] || [];
+  const catalogItems = !hasAccess ? allCatalogForTab : [];
   const sectionSortKey = `lesen_${level}_${currentTabMeta.key}`;
   const allGrouped = useMemo(() => groupLessonsList(rawExams), [rawExams]);
+  const { enrichedUnlocked, lockedGroups } = useMemo(
+    () => attachLockedCatalogMods(allGrouped, allCatalogForTab, hasAccess, level),
+    [allGrouped, allCatalogForTab, hasAccess, level]
+  );
+  const totalTeilTopics = useMemo(
+    () => countTotalTopicGroups(enrichedUnlocked, allCatalogForTab, hasAccess),
+    [enrichedUnlocked, allCatalogForTab, hasAccess]
+  );
   const completedGroupsCount = useMemo(() => {
-    return allGrouped.filter((g) => Boolean(getGroupProgress(g, progress.scores))).length;
-  }, [allGrouped, progress.scores]);
+    return enrichedUnlocked.filter((g) => Boolean(getGroupProgress(g, progress.scores))).length;
+  }, [enrichedUnlocked, progress.scores]);
   const groupedUnlocked = useMemo(() => {
-    const filtered = allGrouped.filter((g) => !search || g.displayTitle.toLowerCase().includes(search.toLowerCase()));
+    const q = search.toLowerCase();
+    const filtered = enrichedUnlocked.filter(
+      (g) => !q || g.displayTitle.toLowerCase().includes(q) || g.versions.some((v) => String(v.title || "").toLowerCase().includes(q))
+    );
     return sortGroupedLessons(filtered, sortMode, progress.scores, sectionSortKey);
-  }, [allGrouped, search, sortMode, progress.scores, sectionSortKey]);
-  const unlockedNormSet = useMemo(() => new Set(allGrouped.map((g) => g.baseKey)), [allGrouped]);
-  const filteredLocked = useMemo(() => {
-    return catalogItems.filter((c) => {
-      if (unlockedNormSet.has(normalizeTitle(c.title))) return false;
-      return !search || c.title.toLowerCase().includes(search.toLowerCase());
-    });
-  }, [catalogItems, unlockedNormSet, search]);
+  }, [enrichedUnlocked, search, sortMode, progress.scores, sectionSortKey]);
+  const filteredLockedGroups = useMemo(() => {
+    if (hasAccess) return [];
+    const q = search.toLowerCase();
+    return lockedGroups.filter(
+      (g) => !q || g.displayTitle.toLowerCase().includes(q) || g.versions.some((v) => String(v.title || "").toLowerCase().includes(q))
+    );
+  }, [lockedGroups, hasAccess, search]);
   const moveCustomGroup = (baseKey, dir) => {
     const curKeys = groupedUnlocked.map((g) => g.baseKey);
     const idx = curKeys.indexOf(baseKey);
@@ -4685,7 +5386,9 @@ function LesenView({ level, onChangeLevel, userLang, hasAccess, catalogMap, onOp
     [next[idx], next[target]] = [next[target], next[idx]];
     saveCustomOrderIds(sectionSortKey, next);
   };
-  return /* @__PURE__ */ React.createElement("div", { className: "container-main" }, /* @__PURE__ */ React.createElement("div", { className: "section-top-row" }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 10 } }, /* @__PURE__ */ React.createElement("h1", { className: "de", style: { fontSize: "1.7rem", fontWeight: 900, margin: 0 } }, "Lesen"), /* @__PURE__ */ React.createElement(ProgressCounterPill, { completed: completedGroupsCount, total: allGrouped.length })), /* @__PURE__ */ React.createElement(LevelSwitcher, { level, onChange: onChangeLevel })), /* @__PURE__ */ React.createElement("div", { style: { display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: 8, background: "var(--card)", padding: 8, borderRadius: 16, border: "1px solid var(--line)", marginBottom: 14 } }, tabMap.map((tb) => {
+  const firstLockedCat = filteredLockedGroups[0]?.versions?.[0];
+  const hideFirstLockedAfterTeaser = Boolean(firstLockedCat?.is_teaser && filteredLockedGroups[0]?.versions?.length === 1);
+  return /* @__PURE__ */ React.createElement("div", { className: "container-main" }, /* @__PURE__ */ React.createElement("div", { className: "section-top-row" }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 10 } }, /* @__PURE__ */ React.createElement("h1", { className: "de", style: { fontSize: "1.7rem", fontWeight: 900, margin: 0 } }, "Lesen"), /* @__PURE__ */ React.createElement(ProgressCounterPill, { completed: completedGroupsCount, total: totalTeilTopics })), /* @__PURE__ */ React.createElement(LevelSwitcher, { level, onChange: onChangeLevel })), /* @__PURE__ */ React.createElement("div", { style: { display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: 8, background: "var(--card)", padding: 8, borderRadius: 16, border: "1px solid var(--line)", marginBottom: 14 } }, tabMap.map((tb) => {
     const active = tb.id === activeTab;
     const TbIcon = tb.IconComp;
     return /* @__PURE__ */ React.createElement(
@@ -4729,18 +5432,19 @@ function LesenView({ level, onChangeLevel, userLang, hasAccess, catalogMap, onOp
   ), /* @__PURE__ */ React.createElement(SortDropdown, { sortMode, onChange: setSortMode, userLang }), bundleLoading && /* @__PURE__ */ React.createElement("div", { className: "card", style: { padding: 14, textAlign: "center", color: "var(--muted)" } }, t("loading_lessons", userLang)), groupedUnlocked.slice(0, visibleCount).map((grp, idx) => {
     const grpScore = getGroupProgress(grp, progress.scores);
     const tabChipLabel = `Nur ${activeTab.replace("Teile", "Teil")}`;
+    const totalVerCount = grp.versions.length + (grp.lockedVersions?.length || 0);
     return /* @__PURE__ */ React.createElement(
       "div",
       {
         key: grp.baseKey || idx,
         className: "card",
         onClick: () => {
-          if (grp.versions.length > 1) setVersionModal(grp);
+          if (totalVerCount > 1) setVersionModal(grp);
           else onOpenExam(grp.versions[0], rawExams);
         },
         style: { padding: "16px 18px", cursor: "pointer" }
       },
-      /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", gap: 10 } }, /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontWeight: 900, fontSize: "1.08rem", color: "var(--ink)", minWidth: 0, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" } }, /* @__PURE__ */ React.createElement(LessonTitle, { title: grp.displayTitle, lang: userLang })), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 6, flexShrink: 0 } }, grp.versions.length > 1 && /* @__PURE__ */ React.createElement("span", { className: "badge-mods" }, /* @__PURE__ */ React.createElement(Icon.Layers, { c: "var(--okc)", s: 12 }), /* @__PURE__ */ React.createElement("span", null, grp.versions.length, " ", t("mods_short", userLang))), sortMode === "custom" && /* @__PURE__ */ React.createElement("div", { style: { display: "inline-flex", gap: 4 }, onClick: (e) => e.stopPropagation() }, /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => moveCustomGroup(grp.baseKey, -1), className: "btnI", style: { width: 28, height: 28 } }, /* @__PURE__ */ React.createElement(Icon.ArrowUp, { s: 13 })), /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => moveCustomGroup(grp.baseKey, 1), className: "btnI", style: { width: 28, height: 28 } }, /* @__PURE__ */ React.createElement(Icon.ArrowDown, { s: 13 }))))),
+      /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", gap: 10 } }, /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontWeight: 900, fontSize: "1.08rem", color: "var(--ink)", minWidth: 0, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" } }, /* @__PURE__ */ React.createElement(LessonTitle, { title: grp.displayTitle, lang: userLang })), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 6, flexShrink: 0 } }, totalVerCount > 1 && /* @__PURE__ */ React.createElement("span", { className: "badge-mods" }, /* @__PURE__ */ React.createElement(Icon.Layers, { c: "var(--okc)", s: 12 }), /* @__PURE__ */ React.createElement("span", null, totalVerCount, " ", t("mods_short", userLang))), sortMode === "custom" && /* @__PURE__ */ React.createElement("div", { style: { display: "inline-flex", gap: 4 }, onClick: (e) => e.stopPropagation() }, /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => moveCustomGroup(grp.baseKey, -1), className: "btnI", style: { width: 28, height: 28 } }, /* @__PURE__ */ React.createElement(Icon.ArrowUp, { s: 13 })), /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => moveCustomGroup(grp.baseKey, 1), className: "btnI", style: { width: 28, height: 28 } }, /* @__PURE__ */ React.createElement(Icon.ArrowDown, { s: 13 }))))),
       /* @__PURE__ */ React.createElement("div", { style: { borderTop: "1px solid var(--line)", marginTop: 11, paddingTop: 10, display: "flex", justifyContent: "space-between", alignItems: "center", gap: 8 } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 8 } }, /* @__PURE__ */ React.createElement("span", { className: "mono", style: { padding: "2px 8px", borderRadius: 7, background: "var(--surface)", border: "1px solid var(--line)", fontSize: "0.74rem", fontWeight: 900, color: "var(--ink)" } }, level), /* @__PURE__ */ React.createElement("span", { className: "de", style: { fontSize: "0.78rem", fontWeight: 700, color: "var(--muted)" } }, tabChipLabel)), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 6 } }, /* @__PURE__ */ React.createElement(ScoreBadge, { rec: grpScore }), /* @__PURE__ */ React.createElement(Icon.Right, { c: "var(--muted)", s: 16 })))
     );
   }), groupedUnlocked.length > visibleCount && /* @__PURE__ */ React.createElement(
@@ -4752,17 +5456,24 @@ function LesenView({ level, onChangeLevel, userLang, hasAccess, catalogMap, onOp
       style: { marginBottom: 14 }
     },
     /* @__PURE__ */ React.createElement(AutoTrans, { text: `\u0639\u0631\u0636 \u0627\u0644\u0645\u0632\u064A\u062F (${groupedUnlocked.length - visibleCount})`, lang: userLang })
-  ), !hasAccess && filteredLocked.length > 0 && /* @__PURE__ */ React.createElement(React.Fragment, null, filteredLocked[0].is_teaser && /* @__PURE__ */ React.createElement(TeaserLockCard, { catalogItem: filteredLocked[0], userLang, onUpgrade }), filteredLocked.slice(filteredLocked[0].is_teaser ? 1 : 0).map((cat) => /* @__PURE__ */ React.createElement(
-    "div",
-    {
-      key: cat.lesson_key,
-      className: "card",
-      onClick: onUpgrade,
-      style: { padding: 16, cursor: "pointer", display: "flex", justifyContent: "space-between", alignItems: "center" }
-    },
-    /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontWeight: 800 } }, /* @__PURE__ */ React.createElement(LessonTitle, { title: cat.title, lang: userLang })), /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.78rem", color: "var(--muted)" } }, "#", cat.lesson_order, " \xB7 ", t("pro_badge", userLang))),
-    /* @__PURE__ */ React.createElement(Icon.Lock, { c: "var(--gold)" })
-  ))), /* @__PURE__ */ React.createElement(
+  ), !hasAccess && filteredLockedGroups.length > 0 && /* @__PURE__ */ React.createElement(React.Fragment, null, firstLockedCat?.is_teaser && /* @__PURE__ */ React.createElement(TeaserLockCard, { catalogItem: firstLockedCat, userLang, onUpgrade }), filteredLockedGroups.slice(hideFirstLockedAfterTeaser ? 1 : 0).map((grp, idx) => {
+    const firstVer = grp.versions[0] || {};
+    const verCount = grp.versions.length;
+    return /* @__PURE__ */ React.createElement(
+      "div",
+      {
+        key: grp.baseKey || firstVer.id || idx,
+        className: "card",
+        onClick: () => {
+          if (verCount > 1) setVersionModal(grp);
+          else onUpgrade();
+        },
+        style: { padding: 16, cursor: "pointer", display: "flex", justifyContent: "space-between", alignItems: "center", gap: 10 }
+      },
+      /* @__PURE__ */ React.createElement("div", { style: { minWidth: 0, flex: 1 } }, /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontWeight: 800, whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" } }, /* @__PURE__ */ React.createElement(LessonTitle, { title: grp.displayTitle, lang: userLang })), /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.78rem", color: "var(--muted)" } }, firstVer.lesson_order ? `#${firstVer.lesson_order} \xB7 ` : "", t("pro_badge", userLang))),
+      /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 8, flexShrink: 0 } }, verCount > 1 && /* @__PURE__ */ React.createElement("span", { className: "badge-mods" }, /* @__PURE__ */ React.createElement(Icon.Layers, { c: "var(--okc)", s: 12 }), /* @__PURE__ */ React.createElement("span", null, verCount, " ", t("mods_short", userLang))), /* @__PURE__ */ React.createElement(Icon.Lock, { c: "var(--gold)" }))
+    );
+  })), /* @__PURE__ */ React.createElement(
     VersionsModal,
     {
       group: versionModal,
@@ -4772,6 +5483,7 @@ function LesenView({ level, onChangeLevel, userLang, hasAccess, catalogMap, onOp
         onOpenExam(v, rawExams);
         setVersionModal(null);
       },
+      onUpgrade,
       onClose: () => setVersionModal(null)
     }
   ));
@@ -4939,7 +5651,18 @@ function SchreibenDetail({ lesson, onBack, userLang, lessonList, onOpenLesson, d
     },
     /* @__PURE__ */ React.createElement(Icon.Spark, { c: "var(--check-ink)", s: 17 }),
     /* @__PURE__ */ React.createElement("span", null, analyzing ? t("analyzing_txt", userLang) : t("analyze_btn", userLang))
-  )), analyzing && /* @__PURE__ */ React.createElement("div", { className: "card", style: { padding: 24, textAlign: "center", color: "var(--muted)", fontWeight: 800 } }, t("analyzing_txt", userLang)), report && !analyzing && /* @__PURE__ */ React.createElement("div", { className: "card", style: { padding: 18 } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: 14, marginBottom: 16 } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 14 } }, /* @__PURE__ */ React.createElement(ScoreRing, { score: report.total45, max: 45, color: report.total45 >= 27 ? "var(--okc)" : "var(--gold)" }), /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, fontSize: "1.1rem" } }, t("score_report", userLang)), /* @__PURE__ */ React.createElement("div", { className: "mono", style: { color: "var(--muted)", fontSize: "0.84rem", marginTop: 4 } }, report.pct, "% \xB7 ", report.wordCount, " ", t("words_word", userLang)))), /* @__PURE__ */ React.createElement("div", { className: "no-print", style: { display: "flex", gap: 6 } }, /* @__PURE__ */ React.createElement("button", { type: "button", onClick: copySubmitted, className: "btnI" }, /* @__PURE__ */ React.createElement(Icon.Copy, { s: 15 }), /* @__PURE__ */ React.createElement("span", null, copied ? t("copied_btn", userLang) : t("copy_btn", userLang))), /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => window.print(), className: "btnI" }, /* @__PURE__ */ React.createElement(Icon.Print, { s: 15 }), /* @__PURE__ */ React.createElement("span", null, t("print_pdf", userLang))))), /* @__PURE__ */ React.createElement("div", { style: { display: "grid", gridTemplateColumns: "repeat(2, 1fr)", gap: 8, marginBottom: 16 } }, report.criteria.map((c) => /* @__PURE__ */ React.createElement("div", { key: c.key, style: { padding: 10, borderRadius: 12, background: "var(--surface)", border: "1px solid var(--line)" } }, /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontSize: "0.78rem", fontWeight: 800, color: "var(--muted)" } }, c.label), /* @__PURE__ */ React.createElement("div", { className: "mono", style: { fontSize: "1.05rem", fontWeight: 900, marginTop: 2, color: c.score >= 3 ? "var(--okc)" : "var(--gold)" } }, c.score, " / ", c.max)))), /* @__PURE__ */ React.createElement("div", { style: { marginBottom: 14 } }, /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, fontSize: "0.88rem", marginBottom: 6 } }, t("your_text", userLang)), /* @__PURE__ */ React.createElement("div", { className: "de", style: { padding: 12, borderRadius: 12, background: "var(--surface)", border: "1px solid var(--line)", whiteSpace: "pre-wrap", lineHeight: 1.7, fontSize: "0.9rem" } }, draft)), Array.isArray(report.sentenceFeedback) && report.sentenceFeedback.length > 0 && /* @__PURE__ */ React.createElement("div", { style: { marginBottom: 14 } }, /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, fontSize: "0.88rem", marginBottom: 8, color: "var(--gold)" } }, t("sentence_fixes_title", userLang), " (", report.sentenceFeedback.length, ")"), report.sentenceFeedback.map((sf, idx) => /* @__PURE__ */ React.createElement("div", { key: idx, style: { padding: 12, borderRadius: 12, background: "var(--surface)", border: "1px solid var(--line)", marginBottom: 8 } }, /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontSize: "0.76rem", fontWeight: 900, color: "var(--gold)", marginBottom: 4 } }, sf.type), /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontSize: "0.84rem", color: "var(--badc)", marginBottom: 4 } }, /* @__PURE__ */ React.createElement("span", { style: { fontWeight: 800, marginInlineEnd: 6 } }, t("written_lbl", userLang), ":"), /* @__PURE__ */ React.createElement("span", { style: { textDecoration: "line-through", opacity: 0.9 } }, sf.original)), /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontSize: "0.86rem", color: "var(--okc)", fontWeight: 800, marginBottom: 6 } }, /* @__PURE__ */ React.createElement("span", { style: { marginInlineEnd: 6 } }, t("better_lbl", userLang), ":"), /* @__PURE__ */ React.createElement("span", null, sf.better)), /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.82rem", color: "var(--muted)", lineHeight: 1.55 } }, /* @__PURE__ */ React.createElement(AutoTrans, { text: sf.issue, lang: userLang }))))), report.mistakes.length > 0 && /* @__PURE__ */ React.createElement("div", { style: { marginBottom: 14 } }, /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, fontSize: "0.88rem", marginBottom: 8, color: "var(--badc)" } }, t("mistakes_title", userLang), " (", report.mistakes.length, ")"), report.mistakes.map((m, idx) => /* @__PURE__ */ React.createElement("div", { key: idx, style: { padding: 10, borderRadius: 12, background: "var(--badbg)", border: "1px solid var(--line)", marginBottom: 8 } }, /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontWeight: 900, fontSize: "0.82rem", color: "var(--badc)" } }, m.type), /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontSize: "0.88rem", marginTop: 2 } }, /* @__PURE__ */ React.createElement(AutoTrans, { text: m.issue, lang: userLang })), /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontSize: "0.84rem", color: "var(--muted)", marginTop: 4 } }, /* @__PURE__ */ React.createElement(AutoTrans, { text: m.suggestion, lang: userLang }))))), Array.isArray(report.recommendedPhrases) && report.recommendedPhrases.length > 0 && /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, fontSize: "0.88rem", marginBottom: 8, color: themeColor } }, t("recommended_phrases_lbl", userLang)), /* @__PURE__ */ React.createElement("div", { style: { padding: 12, borderRadius: 12, background: "var(--surface)", border: "1px solid var(--line)" } }, report.recommendedPhrases.map((p, i) => /* @__PURE__ */ React.createElement("div", { key: i, className: "de", style: { fontSize: "0.86rem", lineHeight: 1.65, padding: "4px 0", borderBottom: i < report.recommendedPhrases.length - 1 ? "1px solid var(--line)" : "none" } }, "\u2022 ", p)))))))), /* @__PURE__ */ React.createElement("div", { className: "bottom-bar no-print" }, /* @__PURE__ */ React.createElement("div", { className: "bottom-bar-inner" }, prevLesson && onOpenLesson && /* @__PURE__ */ React.createElement("button", { onClick: () => onOpenLesson(prevLesson), className: "btn-prev-bar" }, /* @__PURE__ */ React.createElement(Icon.Left, { s: 16 }), /* @__PURE__ */ React.createElement("span", null, t("prev_lesson", userLang))), /* @__PURE__ */ React.createElement("button", { onClick: onBack, className: "btn-correct-bar" }, t("back_btn", userLang), " ", curIdx >= 0 ? `(${curIdx + 1}/${listArr.length})` : ""), nextLesson && onOpenLesson && /* @__PURE__ */ React.createElement("button", { onClick: () => onOpenLesson(nextLesson), className: "btn-prev-bar" }, /* @__PURE__ */ React.createElement("span", null, t("next_lesson", userLang)), /* @__PURE__ */ React.createElement(Icon.Right, { s: 16 })))));
+  )), analyzing && /* @__PURE__ */ React.createElement("div", { className: "card", style: { padding: 24, textAlign: "center", color: "var(--muted)", fontWeight: 800 } }, t("analyzing_txt", userLang)), report && !analyzing && /* @__PURE__ */ React.createElement("div", { className: "card", style: { padding: 18 } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: 14, marginBottom: 16 } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 14 } }, /* @__PURE__ */ React.createElement(ScoreRing, { score: report.total45, max: 45, color: report.total45 >= 27 ? "var(--okc)" : "var(--gold)" }), /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, fontSize: "1.1rem" } }, t("score_report", userLang)), /* @__PURE__ */ React.createElement("div", { className: "mono", style: { color: "var(--muted)", fontSize: "0.84rem", marginTop: 4 } }, report.pct, "% \xB7 ", report.wordCount, " ", t("words_word", userLang)))), /* @__PURE__ */ React.createElement("div", { className: "no-print", style: { display: "flex", gap: 6 } }, /* @__PURE__ */ React.createElement("button", { type: "button", onClick: copySubmitted, className: "btnI" }, /* @__PURE__ */ React.createElement(Icon.Copy, { s: 15 }), /* @__PURE__ */ React.createElement("span", null, copied ? t("copied_btn", userLang) : t("copy_btn", userLang))), /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => window.print(), className: "btnI" }, /* @__PURE__ */ React.createElement(Icon.Print, { s: 15 }), /* @__PURE__ */ React.createElement("span", null, t("print_pdf", userLang))))), /* @__PURE__ */ React.createElement(
+    VoiceExplanationPlayer,
+    {
+      lessonTitle: stripVariantTitle(lesson.title),
+      level: lesson.level || "B1",
+      sectionType: "Schreiben",
+      userLang,
+      score: report.total45,
+      max: 45,
+      report
+    }
+  ), /* @__PURE__ */ React.createElement("div", { style: { display: "grid", gridTemplateColumns: "repeat(2, 1fr)", gap: 8, marginBottom: 16 } }, report.criteria.map((c) => /* @__PURE__ */ React.createElement("div", { key: c.key, style: { padding: 10, borderRadius: 12, background: "var(--surface)", border: "1px solid var(--line)" } }, /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontSize: "0.78rem", fontWeight: 800, color: "var(--muted)" } }, c.label), /* @__PURE__ */ React.createElement("div", { className: "mono", style: { fontSize: "1.05rem", fontWeight: 900, marginTop: 2, color: c.score >= 3 ? "var(--okc)" : "var(--gold)" } }, c.score, " / ", c.max)))), /* @__PURE__ */ React.createElement("div", { style: { marginBottom: 14 } }, /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, fontSize: "0.88rem", marginBottom: 6 } }, t("your_text", userLang)), /* @__PURE__ */ React.createElement("div", { className: "de", style: { padding: 12, borderRadius: 12, background: "var(--surface)", border: "1px solid var(--line)", whiteSpace: "pre-wrap", lineHeight: 1.7, fontSize: "0.9rem" } }, draft)), Array.isArray(report.sentenceFeedback) && report.sentenceFeedback.length > 0 && /* @__PURE__ */ React.createElement("div", { style: { marginBottom: 14 } }, /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, fontSize: "0.88rem", marginBottom: 8, color: "var(--gold)" } }, t("sentence_fixes_title", userLang), " (", report.sentenceFeedback.length, ")"), report.sentenceFeedback.map((sf, idx) => /* @__PURE__ */ React.createElement("div", { key: idx, style: { padding: 12, borderRadius: 12, background: "var(--surface)", border: "1px solid var(--line)", marginBottom: 8 } }, /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontSize: "0.76rem", fontWeight: 900, color: "var(--gold)", marginBottom: 4 } }, sf.type), /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontSize: "0.84rem", color: "var(--badc)", marginBottom: 4 } }, /* @__PURE__ */ React.createElement("span", { style: { fontWeight: 800, marginInlineEnd: 6 } }, t("written_lbl", userLang), ":"), /* @__PURE__ */ React.createElement("span", { style: { textDecoration: "line-through", opacity: 0.9 } }, sf.original)), /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontSize: "0.86rem", color: "var(--okc)", fontWeight: 800, marginBottom: 6 } }, /* @__PURE__ */ React.createElement("span", { style: { marginInlineEnd: 6 } }, t("better_lbl", userLang), ":"), /* @__PURE__ */ React.createElement("span", null, sf.better)), /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.82rem", color: "var(--muted)", lineHeight: 1.55 } }, /* @__PURE__ */ React.createElement(AutoTrans, { text: sf.issue, lang: userLang }))))), report.mistakes.length > 0 && /* @__PURE__ */ React.createElement("div", { style: { marginBottom: 14 } }, /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, fontSize: "0.88rem", marginBottom: 8, color: "var(--badc)" } }, t("mistakes_title", userLang), " (", report.mistakes.length, ")"), report.mistakes.map((m, idx) => /* @__PURE__ */ React.createElement("div", { key: idx, style: { padding: 10, borderRadius: 12, background: "var(--badbg)", border: "1px solid var(--line)", marginBottom: 8 } }, /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontWeight: 900, fontSize: "0.82rem", color: "var(--badc)" } }, m.type), /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontSize: "0.88rem", marginTop: 2 } }, /* @__PURE__ */ React.createElement(AutoTrans, { text: m.issue, lang: userLang })), /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontSize: "0.84rem", color: "var(--muted)", marginTop: 4 } }, /* @__PURE__ */ React.createElement(AutoTrans, { text: m.suggestion, lang: userLang }))))), Array.isArray(report.recommendedPhrases) && report.recommendedPhrases.length > 0 && /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, fontSize: "0.88rem", marginBottom: 8, color: themeColor } }, t("recommended_phrases_lbl", userLang)), /* @__PURE__ */ React.createElement("div", { style: { padding: 12, borderRadius: 12, background: "var(--surface)", border: "1px solid var(--line)" } }, report.recommendedPhrases.map((p, i) => /* @__PURE__ */ React.createElement("div", { key: i, className: "de", style: { fontSize: "0.86rem", lineHeight: 1.65, padding: "4px 0", borderBottom: i < report.recommendedPhrases.length - 1 ? "1px solid var(--line)" : "none" } }, "\u2022 ", p)))))))), /* @__PURE__ */ React.createElement("div", { className: "bottom-bar no-print" }, /* @__PURE__ */ React.createElement("div", { className: "bottom-bar-inner" }, prevLesson && onOpenLesson && /* @__PURE__ */ React.createElement("button", { onClick: () => onOpenLesson(prevLesson), className: "btn-prev-bar" }, /* @__PURE__ */ React.createElement(Icon.Left, { s: 16 }), /* @__PURE__ */ React.createElement("span", null, t("prev_lesson", userLang))), /* @__PURE__ */ React.createElement("button", { onClick: onBack, className: "btn-correct-bar" }, t("back_btn", userLang), " ", curIdx >= 0 ? `(${curIdx + 1}/${listArr.length})` : ""), nextLesson && onOpenLesson && /* @__PURE__ */ React.createElement("button", { onClick: () => onOpenLesson(nextLesson), className: "btn-prev-bar" }, /* @__PURE__ */ React.createElement("span", null, t("next_lesson", userLang)), /* @__PURE__ */ React.createElement(Icon.Right, { s: 16 })))));
 }
 function SchreibenView({ level, onChangeLevel, userLang, hasAccess, catalogMap, onOpenSchreiben, onUpgrade, bundleLoading }) {
   const isB2 = level === "B2";
@@ -4951,18 +5674,32 @@ function SchreibenView({ level, onChangeLevel, userLang, hasAccess, catalogMap, 
   const rawList = hasAccess ? allList : allList.slice(0, FREE_PREVIEW_LIMIT);
   const sectionSortKey = `schreiben_${level}`;
   const allGrouped = useMemo(() => groupLessonsList(rawList), [rawList]);
+  const allCatalog = catalogMap[`${isB2 ? "b2" : "b1"}_schreiben`] || [];
+  const { enrichedUnlocked, lockedGroups } = useMemo(
+    () => attachLockedCatalogMods(allGrouped, allCatalog, hasAccess, level),
+    [allGrouped, allCatalog, hasAccess, level]
+  );
+  const totalTopics = useMemo(() => countTotalTopicGroups(enrichedUnlocked, allCatalog, hasAccess), [enrichedUnlocked, allCatalog, hasAccess]);
   const completedCount = useMemo(
-    () => allGrouped.filter((g) => Boolean(getGroupProgress(g, progress.scores))).length,
-    [allGrouped, progress.scores]
+    () => enrichedUnlocked.filter((g) => Boolean(getGroupProgress(g, progress.scores))).length,
+    [enrichedUnlocked, progress.scores]
   );
   const list = useMemo(() => {
-    const filtered = allGrouped.filter((g) => !search || g.displayTitle.toLowerCase().includes(search.toLowerCase()));
+    const q = search.toLowerCase();
+    const filtered = enrichedUnlocked.filter(
+      (g) => !q || g.displayTitle.toLowerCase().includes(q) || g.versions.some((v) => String(v.title || "").toLowerCase().includes(q))
+    );
     return sortGroupedLessons(filtered, sortMode, progress.scores, sectionSortKey);
-  }, [allGrouped, search, sortMode, progress.scores, sectionSortKey]);
-  const unlockedSet = useMemo(() => new Set(allGrouped.map((g) => g.baseKey)), [allGrouped]);
-  const cat = !hasAccess ? (catalogMap[`${isB2 ? "b2" : "b1"}_schreiben`] || []).filter(
-    (c) => !unlockedSet.has(normalizeTitle(c.title)) && (!search || c.title?.toLowerCase().includes(search.toLowerCase()))
-  ) : [];
+  }, [enrichedUnlocked, search, sortMode, progress.scores, sectionSortKey]);
+  const filteredLockedGroups = useMemo(() => {
+    if (hasAccess) return [];
+    const q = search.toLowerCase();
+    return lockedGroups.filter(
+      (g) => !q || g.displayTitle.toLowerCase().includes(q) || g.versions.some((v) => String(v.title || "").toLowerCase().includes(q))
+    );
+  }, [lockedGroups, hasAccess, search]);
+  const firstLockedCat = filteredLockedGroups[0]?.versions?.[0];
+  const hideFirstLockedAfterTeaser = Boolean(firstLockedCat?.is_teaser && filteredLockedGroups[0]?.versions?.length === 1);
   const moveCustomGroup = (baseKey, dir) => {
     const curKeys = list.map((g) => g.baseKey);
     const idx = curKeys.indexOf(baseKey);
@@ -4972,7 +5709,7 @@ function SchreibenView({ level, onChangeLevel, userLang, hasAccess, catalogMap, 
     [next[idx], next[target]] = [next[target], next[idx]];
     saveCustomOrderIds(sectionSortKey, next);
   };
-  return /* @__PURE__ */ React.createElement("div", { className: "container-main" }, /* @__PURE__ */ React.createElement("div", { className: "section-top-row" }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 10 } }, /* @__PURE__ */ React.createElement("h1", { className: "de", style: { fontSize: "1.7rem", fontWeight: 900, margin: 0 } }, "Schreiben"), /* @__PURE__ */ React.createElement(ProgressCounterPill, { completed: completedCount, total: allGrouped.length })), /* @__PURE__ */ React.createElement(LevelSwitcher, { level, onChange: onChangeLevel })), /* @__PURE__ */ React.createElement(
+  return /* @__PURE__ */ React.createElement("div", { className: "container-main" }, /* @__PURE__ */ React.createElement("div", { className: "section-top-row" }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 10 } }, /* @__PURE__ */ React.createElement("h1", { className: "de", style: { fontSize: "1.7rem", fontWeight: 900, margin: 0 } }, "Schreiben"), /* @__PURE__ */ React.createElement(ProgressCounterPill, { completed: completedCount, total: totalTopics })), /* @__PURE__ */ React.createElement(LevelSwitcher, { level, onChange: onChangeLevel })), /* @__PURE__ */ React.createElement(
     "input",
     {
       type: "text",
@@ -4984,21 +5721,39 @@ function SchreibenView({ level, onChangeLevel, userLang, hasAccess, catalogMap, 
   ), /* @__PURE__ */ React.createElement(SortDropdown, { sortMode, onChange: setSortMode, userLang }), bundleLoading && /* @__PURE__ */ React.createElement("div", { className: "card", style: { padding: 14, textAlign: "center", color: "var(--muted)" } }, t("loading_lessons", userLang)), list.map((grp, idx) => {
     const first = grp.versions[0];
     const grpScore = getGroupProgress(grp, progress.scores);
+    const totalVerCount = grp.versions.length + (grp.lockedVersions?.length || 0);
     return /* @__PURE__ */ React.createElement(
       "div",
       {
         key: grp.baseKey || idx,
         className: "card",
         onClick: () => {
-          if (grp.versions.length > 1) setVersionModal(grp);
+          if (totalVerCount > 1) setVersionModal(grp);
           else onOpenSchreiben(first, rawList);
         },
         style: { padding: "16px 18px", cursor: "pointer" }
       },
-      /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", gap: 10 } }, /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontWeight: 900, fontSize: "1.06rem", color: "var(--ink)", minWidth: 0, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" } }, /* @__PURE__ */ React.createElement(LessonTitle, { title: grp.displayTitle, lang: userLang })), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 6, flexShrink: 0 } }, grp.versions.length > 1 && /* @__PURE__ */ React.createElement("span", { className: "badge-mods" }, /* @__PURE__ */ React.createElement(Icon.Layers, { c: "var(--okc)", s: 12 }), /* @__PURE__ */ React.createElement("span", null, grp.versions.length, " ", t("mods_short", userLang))), sortMode === "custom" && /* @__PURE__ */ React.createElement("div", { style: { display: "inline-flex", gap: 4 }, onClick: (e) => e.stopPropagation() }, /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => moveCustomGroup(grp.baseKey, -1), className: "btnI", style: { width: 28, height: 28 } }, /* @__PURE__ */ React.createElement(Icon.ArrowUp, { s: 13 })), /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => moveCustomGroup(grp.baseKey, 1), className: "btnI", style: { width: 28, height: 28 } }, /* @__PURE__ */ React.createElement(Icon.ArrowDown, { s: 13 }))))),
+      /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", gap: 10 } }, /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontWeight: 900, fontSize: "1.06rem", color: "var(--ink)", minWidth: 0, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" } }, /* @__PURE__ */ React.createElement(LessonTitle, { title: grp.displayTitle, lang: userLang })), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 6, flexShrink: 0 } }, totalVerCount > 1 && /* @__PURE__ */ React.createElement("span", { className: "badge-mods" }, /* @__PURE__ */ React.createElement(Icon.Layers, { c: "var(--okc)", s: 12 }), /* @__PURE__ */ React.createElement("span", null, totalVerCount, " ", t("mods_short", userLang))), sortMode === "custom" && /* @__PURE__ */ React.createElement("div", { style: { display: "inline-flex", gap: 4 }, onClick: (e) => e.stopPropagation() }, /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => moveCustomGroup(grp.baseKey, -1), className: "btnI", style: { width: 28, height: 28 } }, /* @__PURE__ */ React.createElement(Icon.ArrowUp, { s: 13 })), /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => moveCustomGroup(grp.baseKey, 1), className: "btnI", style: { width: 28, height: 28 } }, /* @__PURE__ */ React.createElement(Icon.ArrowDown, { s: 13 }))))),
       /* @__PURE__ */ React.createElement("div", { style: { borderTop: "1px solid var(--line)", marginTop: 10, paddingTop: 9, display: "flex", justifyContent: "space-between", alignItems: "center", gap: 8 } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 8 } }, /* @__PURE__ */ React.createElement("span", { className: "mono", style: { padding: "2px 8px", borderRadius: 7, background: "var(--surface)", border: "1px solid var(--line)", fontSize: "0.74rem", fontWeight: 900 } }, level), /* @__PURE__ */ React.createElement("span", { className: "mono", style: { fontSize: "0.76rem", color: "var(--muted)", fontWeight: 700 } }, first?.wordRange || (isB2 ? "150-180" : "80-120"))), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 6 } }, /* @__PURE__ */ React.createElement(ScoreBadge, { rec: grpScore }), /* @__PURE__ */ React.createElement(Icon.Right, { c: "var(--muted)", s: 16 })))
     );
-  }), !hasAccess && cat.length > 0 && /* @__PURE__ */ React.createElement(React.Fragment, null, cat[0].is_teaser && /* @__PURE__ */ React.createElement(TeaserLockCard, { catalogItem: cat[0], userLang, onUpgrade }), cat.slice(cat[0].is_teaser ? 1 : 0).map((c) => /* @__PURE__ */ React.createElement("div", { key: c.lesson_key, className: "card", onClick: onUpgrade, style: { padding: 16, cursor: "pointer", display: "flex", justifyContent: "space-between", alignItems: "center" } }, /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontWeight: 800 } }, /* @__PURE__ */ React.createElement(LessonTitle, { title: c.title, lang: userLang })), /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.78rem", color: "var(--muted)" } }, "#", c.lesson_order, " \xB7 ", t("pro_badge", userLang))), /* @__PURE__ */ React.createElement(Icon.Lock, { c: "var(--gold)" })))), /* @__PURE__ */ React.createElement(
+  }), !hasAccess && filteredLockedGroups.length > 0 && /* @__PURE__ */ React.createElement(React.Fragment, null, firstLockedCat?.is_teaser && /* @__PURE__ */ React.createElement(TeaserLockCard, { catalogItem: firstLockedCat, userLang, onUpgrade }), filteredLockedGroups.slice(hideFirstLockedAfterTeaser ? 1 : 0).map((grp, idx) => {
+    const firstVer = grp.versions[0] || {};
+    const verCount = grp.versions.length;
+    return /* @__PURE__ */ React.createElement(
+      "div",
+      {
+        key: grp.baseKey || firstVer.id || idx,
+        className: "card",
+        onClick: () => {
+          if (verCount > 1) setVersionModal(grp);
+          else onUpgrade();
+        },
+        style: { padding: 16, cursor: "pointer", display: "flex", justifyContent: "space-between", alignItems: "center", gap: 10 }
+      },
+      /* @__PURE__ */ React.createElement("div", { style: { minWidth: 0, flex: 1 } }, /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontWeight: 800, whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" } }, /* @__PURE__ */ React.createElement(LessonTitle, { title: grp.displayTitle, lang: userLang })), /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.78rem", color: "var(--muted)" } }, firstVer.lesson_order ? `#${firstVer.lesson_order} \xB7 ` : "", t("pro_badge", userLang))),
+      /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 8, flexShrink: 0 } }, verCount > 1 && /* @__PURE__ */ React.createElement("span", { className: "badge-mods" }, /* @__PURE__ */ React.createElement(Icon.Layers, { c: "var(--okc)", s: 12 }), /* @__PURE__ */ React.createElement("span", null, verCount, " ", t("mods_short", userLang))), /* @__PURE__ */ React.createElement(Icon.Lock, { c: "var(--gold)" }))
+    );
+  })), /* @__PURE__ */ React.createElement(
     VersionsModal,
     {
       group: versionModal,
@@ -5008,11 +5763,464 @@ function SchreibenView({ level, onChangeLevel, userLang, hasAccess, catalogMap, 
         onOpenSchreiben(v, rawList);
         setVersionModal(null);
       },
+      onUpgrade,
       onClose: () => setVersionModal(null)
     }
   ));
 }
-function SprechenDetail({ lesson, onBack, userLang, lessonList, onOpenLesson, dark, onToggleDark }) {
+function PeerSprechenPanel({ lesson, user, profile, initialPeerRoom, userLang, isB2, themeColor, btnInk }) {
+  const [expanded, setExpanded] = useState(() => Boolean(initialPeerRoom?.room_code));
+  const [friendIdInput, setFriendIdInput] = useState("");
+  const [room, setRoom] = useState(() => initialPeerRoom || null);
+  const [statusMsg, setStatusMsg] = useState("");
+  const [errMsg, setErrMsg] = useState("");
+  const [busy, setBusy] = useState(false);
+  const [copiedId, setCopiedId] = useState(false);
+  const [callActive, setCallActive] = useState(false);
+  const [micMuted, setMicMuted] = useState(false);
+  const [sttActive, setSttActive] = useState(false);
+  const [interimText, setInterimText] = useState("");
+  const [turnDraft, setTurnDraft] = useState("");
+  const [transcript, setTranscript] = useState([]);
+  const [grading, setGrading] = useState(false);
+  const [aiReport, setAiReport] = useState(() => initialPeerRoom?.ai_report || null);
+  const channelRef = useRef(null);
+  const pcRef = useRef(null);
+  const localStreamRef = useRef(null);
+  const remoteAudioRef = useRef(null);
+  const sttRef = useRef(null);
+  const myRole = room && profile?.id ? room.host_user_id === profile.id ? "A" : "B" : "A";
+  const myName = profile?.username || user?.username || (myRole === "A" ? "Partner A" : "Partner B");
+  useEffect(() => {
+    if (initialPeerRoom?.room_code) {
+      setRoom(initialPeerRoom);
+      setExpanded(true);
+      if (initialPeerRoom.ai_report) setAiReport(initialPeerRoom.ai_report);
+    }
+  }, [initialPeerRoom]);
+  const stopCallAndStreams = useCallback(() => {
+    try {
+      if (sttRef.current) {
+        sttRef.current.onend = null;
+        sttRef.current.stop();
+        sttRef.current = null;
+      }
+    } catch {
+    }
+    setSttActive(false);
+    try {
+      if (localStreamRef.current) {
+        localStreamRef.current.getTracks().forEach((tr) => tr.stop());
+        localStreamRef.current = null;
+      }
+    } catch {
+    }
+    try {
+      if (pcRef.current) {
+        pcRef.current.close();
+        pcRef.current = null;
+      }
+    } catch {
+    }
+    setCallActive(false);
+    setMicMuted(false);
+  }, []);
+  useEffect(() => {
+    return () => {
+      stopCallAndStreams();
+      if (channelRef.current) {
+        try {
+          sb.removeChannel(channelRef.current);
+        } catch {
+        }
+        channelRef.current = null;
+      }
+    };
+  }, [stopCallAndStreams]);
+  useEffect(() => {
+    if (!room?.id || room.status !== "pending") return;
+    let alive = true;
+    const poll = async () => {
+      try {
+        const { data } = await sb.rpc("rpc_peer_exam", { p_action: "poll_invites", p_payload: {} });
+        if (!alive || !Array.isArray(data?.sessions)) return;
+        const found = data.sessions.find((s) => s.id === room.id);
+        if (found) {
+          setRoom(found);
+          if (found.status === "active") setStatusMsg("");
+        } else {
+          setRoom((prev) => prev ? { ...prev, status: "declined" } : prev);
+        }
+      } catch {
+      }
+    };
+    const pid = setInterval(poll, 3500);
+    return () => {
+      alive = false;
+      clearInterval(pid);
+    };
+  }, [room?.id, room?.status]);
+  useEffect(() => {
+    if (!room?.room_code || !profile?.id || room.status !== "active") return;
+    const roomCode = room.room_code;
+    const isHost = room.host_user_id === profile.id;
+    const chan = sb.channel(`peer_room_${roomCode}`, { config: { broadcast: { self: false } } });
+    channelRef.current = chan;
+    let readyResolve;
+    const mediaReady = new Promise((res) => {
+      readyResolve = res;
+    });
+    const createPeer = () => {
+      if (pcRef.current) return pcRef.current;
+      const pc = new RTCPeerConnection({
+        iceServers: [{ urls: "stun:stun.l.google.com:19302" }, { urls: "stun:stun1.l.google.com:19302" }]
+      });
+      pc.onicecandidate = (ev) => {
+        if (ev.candidate && channelRef.current) {
+          channelRef.current.send({
+            type: "broadcast",
+            event: "signal",
+            payload: { kind: "ice", candidate: ev.candidate, from: profile.id }
+          });
+        }
+      };
+      pc.ontrack = (ev) => {
+        if (remoteAudioRef.current && ev.streams?.[0]) {
+          remoteAudioRef.current.srcObject = ev.streams[0];
+        }
+      };
+      if (localStreamRef.current) {
+        localStreamRef.current.getTracks().forEach((tr) => pc.addTrack(tr, localStreamRef.current));
+      }
+      pcRef.current = pc;
+      return pc;
+    };
+    const initMediaAndSignal = async () => {
+      try {
+        if (navigator.mediaDevices?.getUserMedia) {
+          const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+          localStreamRef.current = stream;
+          setCallActive(true);
+        }
+      } catch {
+        setStatusMsg(isRtlLang(userLang) ? "\u062A\u0646\u0628\u064A\u0647: \u062A\u0645 \u0645\u0646\u0639 \u0627\u0644\u0645\u064A\u0643\u0631\u0648\u0641\u0648\u0646\u060C \u064A\u0645\u0643\u0646\u0643 \u0627\u0633\u062A\u0639\u0645\u0627\u0644 \u0627\u0644\u0645\u062D\u0627\u062F\u062B\u0629 \u0627\u0644\u0645\u0643\u062A\u0648\u0628\u0629 \u0623\u0648 \u0627\u0644\u0633\u0645\u0627\u062D \u0628\u0627\u0644\u0645\u0627\u064A\u0643." : "Mic blocked: you can enable microphone or type turns below.");
+      } finally {
+        readyResolve();
+      }
+      const pc = createPeer();
+      if (isHost) {
+        try {
+          const offer = await pc.createOffer();
+          await pc.setLocalDescription(offer);
+          chan.send({
+            type: "broadcast",
+            event: "signal",
+            payload: { kind: "offer", sdp: offer, from: profile.id }
+          });
+        } catch {
+        }
+      }
+    };
+    chan.on("broadcast", { event: "signal" }, async ({ payload }) => {
+      if (!payload || payload.from === profile.id) return;
+      await mediaReady;
+      const pc = createPeer();
+      try {
+        if (payload.kind === "offer" && payload.sdp) {
+          await pc.setRemoteDescription(new RTCSessionDescription(payload.sdp));
+          const answer = await pc.createAnswer();
+          await pc.setLocalDescription(answer);
+          chan.send({
+            type: "broadcast",
+            event: "signal",
+            payload: { kind: "answer", sdp: answer, from: profile.id }
+          });
+        } else if (payload.kind === "answer" && payload.sdp) {
+          await pc.setRemoteDescription(new RTCSessionDescription(payload.sdp));
+        } else if (payload.kind === "ice" && payload.candidate) {
+          if (pc.remoteDescription) {
+            await pc.addIceCandidate(new RTCIceCandidate(payload.candidate));
+          }
+        }
+      } catch {
+      }
+    }).on("broadcast", { event: "turn" }, ({ payload }) => {
+      if (!payload?.text) return;
+      setTranscript((prev) => {
+        if (payload.id && prev.some((x) => x.id === payload.id)) return prev;
+        return [...prev, payload];
+      });
+    }).on("broadcast", { event: "ai_report" }, ({ payload }) => {
+      if (payload?.report) setAiReport(payload.report);
+    }).on("broadcast", { event: "end_session" }, () => {
+      stopCallAndStreams();
+      setRoom((prev) => prev ? { ...prev, status: "finished" } : prev);
+    }).subscribe((st) => {
+      if (st === "SUBSCRIBED") {
+        initMediaAndSignal();
+      }
+    });
+    return () => {
+      stopCallAndStreams();
+      try {
+        sb.removeChannel(chan);
+      } catch {
+      }
+      if (channelRef.current === chan) channelRef.current = null;
+    };
+  }, [room?.room_code, room?.status, room?.host_user_id, profile?.id, stopCallAndStreams, userLang]);
+  const copyMyFriendCode = () => {
+    const code = profile?.friend_code;
+    if (!code || !navigator.clipboard?.writeText) return;
+    navigator.clipboard.writeText(String(code)).then(() => {
+      setCopiedId(true);
+      setTimeout(() => setCopiedId(false), 2e3);
+    }).catch(() => {
+    });
+  };
+  const handleInviteFriend = async (e) => {
+    e.preventDefault();
+    const cleanCode = friendIdInput.replace(/[^0-9A-Za-z]/g, "").trim();
+    if (!cleanCode) return;
+    setBusy(true);
+    setErrMsg("");
+    setStatusMsg("");
+    try {
+      const { data, error } = await sb.rpc("rpc_peer_exam", {
+        p_action: "create_invite",
+        p_payload: {
+          friendCode: cleanCode,
+          lessonId: lesson.id,
+          lessonLevel: lesson.level || "B1",
+          lessonSub: lesson.sub || "Teil 1",
+          lessonTitle: stripVariantTitle(lesson.title)
+        }
+      });
+      if (error || !data?.ok) {
+        const errCode = data?.error || error?.message || "INVITE_FAILED";
+        setErrMsg(
+          errCode === "FRIEND_NOT_FOUND" ? isRtlLang(userLang) ? "\u0644\u0645 \u064A\u062A\u0645 \u0627\u0644\u0639\u062B\u0648\u0631 \u0639\u0644\u0649 \u0645\u0633\u062A\u062E\u062F\u0645 \u0628\u0647\u0630\u0627 \u0627\u0644\u0640 ID" : "Friend ID not found" : errCode === "CANNOT_INVITE_SELF" ? isRtlLang(userLang) ? "\u0644\u0627 \u064A\u0645\u0643\u0646\u0643 \u062F\u0639\u0648\u0629 \u062D\u0633\u0627\u0628\u0643 \u0627\u0644\u0634\u062E\u0635\u064A" : "Cannot invite yourself" : errCode
+        );
+        return;
+      }
+      setRoom(data.session);
+      setTranscript([]);
+      setAiReport(null);
+      setStatusMsg(isRtlLang(userLang) ? `\u062A\u0645 \u0625\u0631\u0633\u0627\u0644 \u0627\u0644\u062F\u0639\u0648\u0629 \u0625\u0644\u0649 ${data.session.guest_username}\u060C \u0641\u064A \u0627\u0646\u062A\u0638\u0627\u0631 \u0627\u0644\u0642\u0628\u0648\u0644...` : `Invite sent to ${data.session.guest_username}, waiting...`);
+    } catch (ex) {
+      setErrMsg(ex?.message || "INVITE_FAILED");
+    } finally {
+      setBusy(false);
+    }
+  };
+  const pushDialogueTurn = (rawText) => {
+    const clean = String(rawText || "").trim();
+    if (!clean) return;
+    const item = {
+      id: `${Date.now()}_${Math.random().toString(36).slice(2, 6)}`,
+      speakerRole: myRole,
+      speakerName: myName,
+      text: clean
+    };
+    setTranscript((prev) => [...prev, item]);
+    if (channelRef.current) {
+      channelRef.current.send({ type: "broadcast", event: "turn", payload: item });
+    }
+  };
+  const toggleMicMute = () => {
+    if (!localStreamRef.current) return;
+    const nextMuted = !micMuted;
+    localStreamRef.current.getAudioTracks().forEach((tr) => {
+      tr.enabled = !nextMuted;
+    });
+    setMicMuted(nextMuted);
+  };
+  const toggleGermanSpeechCapture = () => {
+    const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+    if (!SR) {
+      setErrMsg(isRtlLang(userLang) ? "\u0627\u0644\u0645\u062A\u0635\u0641\u062D \u0644\u0627 \u064A\u062F\u0639\u0645 \u0627\u0644\u062A\u0639\u0631\u0641 \u0627\u0644\u062A\u0644\u0642\u0627\u0626\u064A \u0639\u0644\u0649 \u0627\u0644\u0635\u0648\u062A\u060C \u0627\u0643\u062A\u0628 \u062C\u0645\u0644 \u0627\u0644\u062D\u0648\u0627\u0631 \u064A\u062F\u0648\u064A\u0627\u064B \u0623\u0633\u0641\u0644\u0647." : "Speech recognition unavailable here; type your German dialogue turns below.");
+      return;
+    }
+    if (sttActive && sttRef.current) {
+      try {
+        sttRef.current.onend = null;
+        sttRef.current.stop();
+      } catch {
+      }
+      sttRef.current = null;
+      setSttActive(false);
+      setInterimText("");
+      return;
+    }
+    try {
+      const rec = new SR();
+      rec.lang = "de-DE";
+      rec.continuous = true;
+      rec.interimResults = true;
+      rec.onresult = (ev) => {
+        let interim = "";
+        for (let i = ev.resultIndex; i < ev.results.length; i++) {
+          const res = ev.results[i];
+          if (res.isFinal) {
+            pushDialogueTurn(res[0]?.transcript || "");
+          } else {
+            interim += res[0]?.transcript || "";
+          }
+        }
+        setInterimText(interim);
+      };
+      rec.onerror = () => {
+        setSttActive(false);
+      };
+      rec.onend = () => {
+        if (sttRef.current === rec) {
+          try {
+            rec.start();
+          } catch {
+            setSttActive(false);
+          }
+        }
+      };
+      sttRef.current = rec;
+      rec.start();
+      setSttActive(true);
+    } catch {
+      setSttActive(false);
+    }
+  };
+  const runInternalAiGrading = async () => {
+    if (transcript.length === 0) {
+      setErrMsg(isRtlLang(userLang) ? "\u0633\u062C\u0644 \u0623\u0648 \u0623\u0636\u0641 \u0627\u0644\u062D\u0648\u0627\u0631 \u0628\u0627\u0644\u0623\u0644\u0645\u0627\u0646\u064A\u0629 \u0623\u0648\u0644\u0627\u064B \u0644\u064A\u0635\u062D\u062D\u0647 \u0627\u0644\u0645\u0635\u062D\u062D \u0627\u0644\u0630\u0643\u064A." : "Record or add German dialogue turns first.");
+      return;
+    }
+    setGrading(true);
+    setErrMsg("");
+    try {
+      const res = await fetch("/api/evaluate-peer-exam", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          lesson,
+          userLang,
+          speakerAName: room?.host_username || myName,
+          speakerBName: room?.guest_username || "Partner B",
+          transcript
+        })
+      });
+      const rawText = await res.text();
+      let json = null;
+      try {
+        json = JSON.parse(rawText);
+      } catch {
+      }
+      if (!res.ok || !json?.ok || !json?.report) {
+        const errHint = json?.error || (res.status === 404 ? isRtlLang(userLang) ? "\u062E\u0627\u062F\u0645 \u0627\u0644\u062A\u0635\u062D\u064A\u062D \u0627\u0644\u0630\u0643\u064A \u0645\u062A\u0627\u062D \u0641\u0642\u0637 \u0639\u0628\u0631 \u0631\u0627\u0628\u0637 \u0627\u0644\u062E\u0627\u062F\u0645 \u0627\u0644\u0646\u0634\u0637 (/api/evaluate-peer-exam)." : "AI evaluator endpoint (/api/evaluate-peer-exam) requires active server backend." : `HTTP ${res.status}`);
+        throw new Error(errHint);
+      }
+      setAiReport(json.report);
+      if (room?.id) {
+        sb.rpc("rpc_peer_exam", {
+          p_action: "save_report",
+          p_payload: { sessionId: room.id, aiReport: json.report, finish: false }
+        }).catch(() => {
+        });
+      }
+      if (channelRef.current) {
+        channelRef.current.send({ type: "broadcast", event: "ai_report", payload: { report: json.report } });
+      }
+    } catch (ex) {
+      setErrMsg(ex?.message || "AI evaluation unavailable");
+    } finally {
+      setGrading(false);
+    }
+  };
+  const endPeerSession = async () => {
+    stopCallAndStreams();
+    if (channelRef.current) {
+      try {
+        channelRef.current.send({ type: "broadcast", event: "end_session", payload: {} });
+      } catch {
+      }
+    }
+    if (room?.id) {
+      try {
+        await sb.rpc("rpc_peer_exam", {
+          p_action: "save_report",
+          p_payload: { sessionId: room.id, finish: true }
+        });
+      } catch {
+      }
+    }
+    setRoom(null);
+    setStatusMsg("");
+  };
+  return /* @__PURE__ */ React.createElement("div", { className: "card no-print", style: { padding: 16, borderColor: "var(--sel-border)", marginBottom: 14 } }, /* @__PURE__ */ React.createElement(
+    "div",
+    {
+      onClick: () => setExpanded((v) => !v),
+      style: { display: "flex", justifyContent: "space-between", alignItems: "center", gap: 10, cursor: "pointer" }
+    },
+    /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 9, minWidth: 0 } }, /* @__PURE__ */ React.createElement("div", { style: { width: 34, height: 34, borderRadius: 10, background: themeSoft(isB2), display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 } }, /* @__PURE__ */ React.createElement(Icon.Users, { c: themeColor, s: 18 })), /* @__PURE__ */ React.createElement("div", { style: { minWidth: 0 } }, /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, fontSize: "0.94rem", color: "var(--ink)" } }, t("friend_exam_title", userLang)), profile?.friend_code && /* @__PURE__ */ React.createElement("div", { className: "mono", style: { fontSize: "0.74rem", color: "var(--muted)", fontWeight: 800 } }, "ID: ", profile.friend_code))),
+    /* @__PURE__ */ React.createElement(Icon.ChevronDown, { c: "var(--muted)", s: 17 })
+  ), expanded && /* @__PURE__ */ React.createElement("div", { style: { marginTop: 12, paddingTop: 12, borderTop: "1px solid var(--line)" } }, !user || user.isGuest || !profile?.friend_code ? /* @__PURE__ */ React.createElement("div", { style: { padding: 12, borderRadius: 12, background: "var(--surface)", border: "1px solid var(--line)", fontSize: "0.84rem", color: "var(--muted)", fontWeight: 700 } }, isRtlLang(userLang) ? "\u0633\u062C\u0644 \u0627\u0644\u062F\u062E\u0648\u0644 \u0644\u062D\u0633\u0627\u0628\u0643 \u0628\u0627\u0634 \u064A\u0628\u0627\u0646 \u0631\u0642\u0645 \u0627\u0644\u0640 ID \u0627\u0644\u062E\u0627\u0635 \u0628\u0643 \u0648\u062A\u0642\u062F\u0631 \u062A\u062F\u0639\u0648 \u0635\u062F\u064A\u0642\u0643 \u0644\u0627\u0645\u062A\u062D\u0627\u0646 \u0627\u0644\u0645\u062D\u0627\u062F\u062B\u0629 \u0627\u0644\u0645\u0628\u0627\u0634\u0631." : "Sign in to get your numeric Friend ID and invite a friend for a live speaking exam.") : /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", gap: 8, padding: "8px 11px", borderRadius: 10, background: "var(--surface)", border: "1px solid var(--line)", marginBottom: 10 } }, /* @__PURE__ */ React.createElement("span", { style: { fontSize: "0.8rem", fontWeight: 800, color: "var(--muted)" } }, t("your_friend_id", userLang)), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 8 } }, /* @__PURE__ */ React.createElement("span", { dir: "ltr", className: "mono", style: { fontWeight: 900, fontSize: "0.95rem", color: "var(--ink)" } }, profile.friend_code), /* @__PURE__ */ React.createElement("button", { type: "button", onClick: copyMyFriendCode, className: "btnI", style: { height: 28, padding: "0 8px", fontSize: "0.74rem" } }, /* @__PURE__ */ React.createElement(Icon.Copy, { s: 13 }), /* @__PURE__ */ React.createElement("span", null, copiedId ? t("copied_btn", userLang) : t("copy_btn", userLang))))), (!room || room.status === "declined" || room.status === "finished") && /* @__PURE__ */ React.createElement("form", { onSubmit: handleInviteFriend, style: { display: "flex", gap: 6, marginBottom: 8 } }, /* @__PURE__ */ React.createElement(
+    "input",
+    {
+      type: "text",
+      dir: "ltr",
+      inputMode: "numeric",
+      value: friendIdInput,
+      onChange: (e) => setFriendIdInput(e.target.value),
+      placeholder: t("friend_id_ph", userLang),
+      className: "auth-input",
+      style: { marginBottom: 0, flex: 1, padding: "9px 11px", fontSize: "0.86rem" }
+    }
+  ), /* @__PURE__ */ React.createElement("button", { type: "submit", disabled: busy || !friendIdInput.trim(), className: "auth-btn btn-check-telc", style: { width: "auto", padding: "9px 12px", fontSize: "0.8rem" } }, /* @__PURE__ */ React.createElement(Icon.PhoneCall, { c: "var(--check-ink)", s: 15 }), /* @__PURE__ */ React.createElement("span", null, busy ? "..." : t("invite_friend_btn", userLang)))), room && room.status === "pending" && /* @__PURE__ */ React.createElement("div", { style: { padding: 12, borderRadius: 12, background: "var(--sel-bg)", border: "1px solid var(--sel-border)", marginBottom: 10, display: "flex", justifyContent: "space-between", alignItems: "center", gap: 8 } }, /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.84rem", fontWeight: 800, color: "var(--ink)" } }, isRtlLang(userLang) ? `\u0641\u064A \u0627\u0646\u062A\u0638\u0627\u0631 \u0642\u0628\u0648\u0644 ${room.guest_username} (#${room.guest_friend_code})...` : `Waiting for ${room.guest_username} (#${room.guest_friend_code})...`), /* @__PURE__ */ React.createElement("button", { type: "button", onClick: endPeerSession, className: "btn-prev-bar", style: { padding: "5px 10px", fontSize: "0.76rem" } }, t("end_session_btn", userLang))), room && room.status === "active" && /* @__PURE__ */ React.createElement("div", { style: { display: "flex", flexDirection: "column", gap: 10 } }, /* @__PURE__ */ React.createElement("audio", { ref: remoteAudioRef, autoPlay: true, playsInline: true }), /* @__PURE__ */ React.createElement("div", { style: { padding: 10, borderRadius: 12, background: "var(--okbg)", border: "1px solid var(--line)", display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: 8 } }, /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.82rem", fontWeight: 900, color: "var(--okc)" } }, room.host_username, " (A) & ", room.guest_username, " (B)"), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", gap: 6, flexWrap: "wrap" } }, callActive && /* @__PURE__ */ React.createElement("button", { type: "button", onClick: toggleMicMute, className: "btnI", style: { height: 32, fontSize: "0.75rem" } }, micMuted ? /* @__PURE__ */ React.createElement(Icon.MicOff, { c: "var(--badc)", s: 14 }) : /* @__PURE__ */ React.createElement(Icon.Mic, { c: "var(--okc)", s: 14 }), /* @__PURE__ */ React.createElement("span", null, micMuted ? t("mic_off", userLang) : t("mic_on", userLang))), /* @__PURE__ */ React.createElement(
+    "button",
+    {
+      type: "button",
+      onClick: toggleGermanSpeechCapture,
+      className: "btnI",
+      style: { height: 32, fontSize: "0.75rem", borderColor: sttActive ? "var(--okc)" : "var(--line)", color: sttActive ? "var(--okc)" : "var(--text)" }
+    },
+    /* @__PURE__ */ React.createElement(Icon.Mic, { c: sttActive ? "var(--okc)" : "var(--text)", s: 14 }),
+    /* @__PURE__ */ React.createElement("span", null, sttActive ? "DE Live REC" : "DE Dictation")
+  ), /* @__PURE__ */ React.createElement("button", { type: "button", onClick: endPeerSession, className: "btn-prev-bar", style: { padding: "5px 9px", fontSize: "0.75rem", color: "var(--badc)" } }, t("end_session_btn", userLang))))), statusMsg && /* @__PURE__ */ React.createElement("div", { style: { padding: 8, borderRadius: 9, background: "var(--surface)", color: "var(--muted)", fontSize: "0.8rem", fontWeight: 700, marginTop: 6 } }, statusMsg), errMsg && /* @__PURE__ */ React.createElement("div", { style: { padding: 8, borderRadius: 9, background: "var(--badbg)", color: "var(--badc)", fontSize: "0.8rem", fontWeight: 800, marginTop: 6 } }, errMsg), (room?.status === "active" || transcript.length > 0) && /* @__PURE__ */ React.createElement("div", { style: { marginTop: 10 } }, /* @__PURE__ */ React.createElement("div", { style: { maxHeight: 170, overflowY: "auto", padding: 10, borderRadius: 12, background: "var(--surface)", border: "1px solid var(--line)", marginBottom: 8 } }, transcript.length === 0 ? /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.8rem", color: "var(--muted)" } }, isRtlLang(userLang) ? "\u0627\u0628\u062F\u0624\u0648\u0627 \u0627\u0644\u062D\u0648\u0627\u0631 \u0628\u0627\u0644\u0623\u0644\u0645\u0627\u0646\u064A\u0629 \u062D\u0648\u0644 \u0645\u0648\u0636\u0648\u0639 \u0627\u0644\u062F\u0631\u0633..." : "Start your German dialogue on this lesson topic...") : transcript.map((item) => /* @__PURE__ */ React.createElement("div", { key: item.id, className: "de", style: { fontSize: "0.84rem", padding: "5px 0", borderBottom: "1px solid var(--line)" } }, /* @__PURE__ */ React.createElement("strong", { style: { color: item.speakerRole === "A" ? themeColor : "var(--gold)" } }, "[", item.speakerRole, "] ", item.speakerName, ":"), " ", /* @__PURE__ */ React.createElement("span", null, item.text))), interimText && /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontSize: "0.8rem", color: "var(--muted)", fontStyle: "italic", marginTop: 4 } }, "... ", interimText)), /* @__PURE__ */ React.createElement(
+    "form",
+    {
+      onSubmit: (e) => {
+        e.preventDefault();
+        if (!turnDraft.trim()) return;
+        pushDialogueTurn(turnDraft);
+        setTurnDraft("");
+      },
+      style: { display: "flex", gap: 6, marginBottom: 8 }
+    },
+    /* @__PURE__ */ React.createElement(
+      "input",
+      {
+        type: "text",
+        dir: "ltr",
+        value: turnDraft,
+        onChange: (e) => setTurnDraft(e.target.value),
+        placeholder: "Deutsch Satz...",
+        className: "auth-input",
+        style: { marginBottom: 0, flex: 1, padding: "8px 10px", fontSize: "0.84rem" }
+      }
+    ),
+    /* @__PURE__ */ React.createElement("button", { type: "submit", className: "auth-btn secondary", style: { width: "auto", padding: "8px 12px", fontSize: "0.78rem" } }, t("add_turn_btn", userLang))
+  ), /* @__PURE__ */ React.createElement(
+    "button",
+    {
+      type: "button",
+      disabled: grading || transcript.length === 0,
+      onClick: runInternalAiGrading,
+      className: "auth-btn btn-check-telc"
+    },
+    /* @__PURE__ */ React.createElement(Icon.Spark, { c: "var(--check-ink)", s: 16 }),
+    /* @__PURE__ */ React.createElement("span", null, grading ? t("analyzing_txt", userLang) : t("ai_grade_peer_btn", userLang))
+  )), aiReport && /* @__PURE__ */ React.createElement("div", { style: { marginTop: 12, padding: 14, borderRadius: 12, background: "var(--surface)", border: "1px solid var(--line)" } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 8 } }, /* @__PURE__ */ React.createElement("span", { style: { fontWeight: 900, fontSize: "0.96rem", color: aiReport.passed ? "var(--okc)" : "var(--gold)" } }, aiReport.overallScore, " / ", aiReport.maxScore || 75, " \xB7 ", aiReport.passed ? t("correct", userLang) : t("codes_needs_practice", userLang))), aiReport.overallSummary && /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.84rem", lineHeight: 1.6, marginBottom: 8 } }, aiReport.overallSummary), aiReport.topicAdherenceNote && /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.8rem", color: "var(--muted)", marginBottom: 10 } }, aiReport.topicAdherenceNote), [aiReport.speakerA, aiReport.speakerB].filter(Boolean).map((sp, i) => /* @__PURE__ */ React.createElement("div", { key: i, style: { padding: 10, borderRadius: 10, background: "var(--card)", border: "1px solid var(--line)", marginTop: 8 } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 6 } }, /* @__PURE__ */ React.createElement("strong", { className: "de" }, sp.name), /* @__PURE__ */ React.createElement("span", { className: "mono", style: { fontWeight: 900, color: themeColor } }, sp.score, " / ", sp.max || 25)), Array.isArray(sp.mistakes) && sp.mistakes.length > 0 && /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.8rem", color: "var(--badc)", marginBottom: 4 } }, sp.mistakes.map((m, j) => /* @__PURE__ */ React.createElement("div", { key: j }, "\u2022 ", m))), Array.isArray(sp.correctedSentences) && sp.correctedSentences.length > 0 && /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontSize: "0.82rem", color: "var(--okc)", marginBottom: 4 } }, sp.correctedSentences.map((c, j) => /* @__PURE__ */ React.createElement("div", { key: j }, "\u2192 ", c))), Array.isArray(sp.missingPoints) && sp.missingPoints.length > 0 && /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.78rem", color: "var(--muted)" } }, sp.missingPoints.map((mp, j) => /* @__PURE__ */ React.createElement("div", { key: j }, "- ", mp)))))))));
+}
+function SprechenDetail({ lesson, onBack, userLang, lessonList, onOpenLesson, dark, onToggleDark, user, profile, initialPeerRoom }) {
   const [showTrans, setShowTrans] = useState(false);
   const [showMuster, setShowMuster] = useState(false);
   const [checkedItems, setCheckedItems] = useState({});
@@ -5083,7 +6291,19 @@ function SprechenDetail({ lesson, onBack, userLang, lessonList, onOpenLesson, da
       /* @__PURE__ */ React.createElement("div", { style: { width: 22, height: 22, borderRadius: 6, border: `1.5px solid ${checked ? themeColor : "var(--line)"}`, background: checked ? themeColor : "var(--surface)", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0, marginTop: 2 } }, checked && /* @__PURE__ */ React.createElement(Icon.Check, { c: btnInk, s: 14 })),
       /* @__PURE__ */ React.createElement("div", { style: { flex: 1 } }, /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontWeight: 700, textDecoration: checked ? "line-through" : "none", opacity: checked ? 0.65 : 1 } }, c.de || c), (showTrans || c.ar) && c.ar && /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.84rem", color: "var(--muted)", marginTop: 2 } }, /* @__PURE__ */ React.createElement(AutoTrans, { text: c.ar, lang: userLang })))
     );
-  })), Array.isArray(lesson.sections) && lesson.sections.map((sec, idx) => /* @__PURE__ */ React.createElement("div", { key: idx, className: "card", style: { padding: 18 } }, /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontWeight: 900, marginBottom: 6 } }, sec.headingDe || sec.title), showTrans && sec.headingAr && /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.84rem", fontWeight: 800, color: themeColor, marginBottom: 6 } }, /* @__PURE__ */ React.createElement(AutoTrans, { text: sec.headingAr, lang: userLang })), /* @__PURE__ */ React.createElement("div", { className: "de", style: { lineHeight: 1.75, whiteSpace: "pre-wrap" } }, sec.de || sec.text), showTrans && (sec.ar || sec.textAr) && /* @__PURE__ */ React.createElement("div", { className: "t2-ar" }, /* @__PURE__ */ React.createElement(AutoTrans, { text: sec.ar || sec.textAr, lang: userLang })))), Array.isArray(lesson.leitfaden) && lesson.leitfaden.length > 0 && /* @__PURE__ */ React.createElement("div", { className: "card", style: { padding: 18 } }, /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontWeight: 900, marginBottom: 8, color: themeColor } }, "LEITFADEN"), lesson.leitfaden.map((item, idx) => /* @__PURE__ */ React.createElement("div", { key: idx, style: { padding: "8px 0", borderBottom: "1px solid var(--line)" } }, /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontWeight: 800 } }, item.step || item.title), showTrans && item.stepAr && /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.82rem", fontWeight: 700, color: themeColor, marginBottom: 4 } }, /* @__PURE__ */ React.createElement(AutoTrans, { text: item.stepAr, lang: userLang })), /* @__PURE__ */ React.createElement("div", { className: "de", style: { lineHeight: 1.7 } }, item.de || item.text), showTrans && item.ar && /* @__PURE__ */ React.createElement("div", { className: "t2-ar" }, /* @__PURE__ */ React.createElement(AutoTrans, { text: item.ar, lang: userLang }))))), Array.isArray(lesson.punkte) && lesson.punkte.length > 0 && /* @__PURE__ */ React.createElement("div", { className: "card", style: { padding: 18 } }, /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontWeight: 900, marginBottom: 8, color: themeColor } }, "PUNKTE"), lesson.punkte.map((p, idx) => /* @__PURE__ */ React.createElement("div", { key: idx, style: { padding: "6px 0" } }, /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontWeight: 700 } }, idx + 1, ". ", typeof p === "string" ? p : p.de), showTrans && typeof p === "object" && p.ar && /* @__PURE__ */ React.createElement("div", { className: "t2-ar" }, /* @__PURE__ */ React.createElement(AutoTrans, { text: p.ar, lang: userLang }))))), Array.isArray(lesson.redemittel) && lesson.redemittel.length > 0 && /* @__PURE__ */ React.createElement("div", { className: "card", style: { padding: 18 } }, /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontWeight: 900, marginBottom: 8, color: themeColor } }, "REDEMITTEL"), lesson.redemittel.map((r, idx) => /* @__PURE__ */ React.createElement("div", { key: idx, style: { padding: "6px 0", borderBottom: "1px solid var(--line)" } }, typeof r === "object" && r.role && /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontWeight: 900, fontSize: "0.82rem", color: themeColor, marginBottom: 2 } }, r.role, showTrans && r.roleAr ? /* @__PURE__ */ React.createElement(React.Fragment, null, " \xB7 ", /* @__PURE__ */ React.createElement(AutoTrans, { text: r.roleAr, lang: userLang })) : null), /* @__PURE__ */ React.createElement("div", { className: "de" }, typeof r === "string" ? r : r.de), showTrans && typeof r === "object" && r.ar && /* @__PURE__ */ React.createElement("div", { className: "t2-ar" }, /* @__PURE__ */ React.createElement(AutoTrans, { text: r.ar, lang: userLang }))))), hasMuster && /* @__PURE__ */ React.createElement("div", { className: "card", style: { padding: 16 } }, /* @__PURE__ */ React.createElement("button", { onClick: () => setShowMuster(!showMuster), className: "auth-btn secondary", style: { width: "100%" } }, /* @__PURE__ */ React.createElement(Icon.Eye, { s: 17 }), /* @__PURE__ */ React.createElement("span", null, showMuster ? t("hide_solution", userLang) : t("show_solution", userLang))), showMuster && /* @__PURE__ */ React.createElement("div", { style: { marginTop: 14, paddingTop: 12, borderTop: "1px solid var(--line)" } }, lesson.musterloesung && (lesson.musterloesung.de || typeof lesson.musterloesung === "string") && /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement("div", { className: "de", style: { lineHeight: 1.85, whiteSpace: "pre-wrap" } }, lesson.musterloesung.de || lesson.musterloesung), showTrans && lesson.musterloesung.ar && /* @__PURE__ */ React.createElement("div", { className: "t2-ar", style: { whiteSpace: "pre-wrap" } }, /* @__PURE__ */ React.createElement(AutoTrans, { text: lesson.musterloesung.ar, lang: userLang }))), lesson.text && /* @__PURE__ */ React.createElement("div", { style: { marginTop: lesson.musterloesung ? 12 : 0 } }, /* @__PURE__ */ React.createElement("div", { className: "de", style: { lineHeight: 1.85, whiteSpace: "pre-wrap" } }, lesson.text), showTrans && lesson.transText && /* @__PURE__ */ React.createElement("div", { className: "t2-ar", style: { whiteSpace: "pre-wrap" } }, /* @__PURE__ */ React.createElement(SmartTrans, { obj: lesson.transText, lang: userLang })))))), /* @__PURE__ */ React.createElement("div", { className: "split-sticky" }, /* @__PURE__ */ React.createElement("div", { className: "card no-print", style: { padding: 18 } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 10 } }, /* @__PURE__ */ React.createElement("span", { style: { fontWeight: 900 } }, t("prep_notes", userLang)), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 8 } }, /* @__PURE__ */ React.createElement("span", { dir: "ltr", className: "mono", style: { fontSize: "0.82rem", fontWeight: 900, color: (prepNotes.trim() ? prepNotes.trim().split(/\s+/).length : 0) >= (isB2 ? 65 : 45) ? "var(--okc)" : "var(--muted)" } }, prepNotes.trim() ? prepNotes.trim().split(/\s+/).length : 0, " / ", isB2 ? "75-150" : "55-110", " ", t("words_word", userLang)), /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => setPrepExpanded(!prepExpanded), className: "btnI", style: { minWidth: 32, height: 32 } }, /* @__PURE__ */ React.createElement(Icon.Expand, { s: 15 })))), /* @__PURE__ */ React.createElement(UmlautToolbar, { textareaRef: prepRef, value: prepNotes, onChange: setPrepNotes }), /* @__PURE__ */ React.createElement(
+  })), Array.isArray(lesson.sections) && lesson.sections.map((sec, idx) => /* @__PURE__ */ React.createElement("div", { key: idx, className: "card", style: { padding: 18 } }, /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontWeight: 900, marginBottom: 6 } }, sec.headingDe || sec.title), showTrans && sec.headingAr && /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.84rem", fontWeight: 800, color: themeColor, marginBottom: 6 } }, /* @__PURE__ */ React.createElement(AutoTrans, { text: sec.headingAr, lang: userLang })), /* @__PURE__ */ React.createElement("div", { className: "de", style: { lineHeight: 1.75, whiteSpace: "pre-wrap" } }, sec.de || sec.text), showTrans && (sec.ar || sec.textAr) && /* @__PURE__ */ React.createElement("div", { className: "t2-ar" }, /* @__PURE__ */ React.createElement(AutoTrans, { text: sec.ar || sec.textAr, lang: userLang })))), Array.isArray(lesson.leitfaden) && lesson.leitfaden.length > 0 && /* @__PURE__ */ React.createElement("div", { className: "card", style: { padding: 18 } }, /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontWeight: 900, marginBottom: 8, color: themeColor } }, "LEITFADEN"), lesson.leitfaden.map((item, idx) => /* @__PURE__ */ React.createElement("div", { key: idx, style: { padding: "8px 0", borderBottom: "1px solid var(--line)" } }, /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontWeight: 800 } }, item.step || item.title), showTrans && item.stepAr && /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.82rem", fontWeight: 700, color: themeColor, marginBottom: 4 } }, /* @__PURE__ */ React.createElement(AutoTrans, { text: item.stepAr, lang: userLang })), /* @__PURE__ */ React.createElement("div", { className: "de", style: { lineHeight: 1.7 } }, item.de || item.text), showTrans && item.ar && /* @__PURE__ */ React.createElement("div", { className: "t2-ar" }, /* @__PURE__ */ React.createElement(AutoTrans, { text: item.ar, lang: userLang }))))), Array.isArray(lesson.punkte) && lesson.punkte.length > 0 && /* @__PURE__ */ React.createElement("div", { className: "card", style: { padding: 18 } }, /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontWeight: 900, marginBottom: 8, color: themeColor } }, "PUNKTE"), lesson.punkte.map((p, idx) => /* @__PURE__ */ React.createElement("div", { key: idx, style: { padding: "6px 0" } }, /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontWeight: 700 } }, idx + 1, ". ", typeof p === "string" ? p : p.de), showTrans && typeof p === "object" && p.ar && /* @__PURE__ */ React.createElement("div", { className: "t2-ar" }, /* @__PURE__ */ React.createElement(AutoTrans, { text: p.ar, lang: userLang }))))), Array.isArray(lesson.redemittel) && lesson.redemittel.length > 0 && /* @__PURE__ */ React.createElement("div", { className: "card", style: { padding: 18 } }, /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontWeight: 900, marginBottom: 8, color: themeColor } }, "REDEMITTEL"), lesson.redemittel.map((r, idx) => /* @__PURE__ */ React.createElement("div", { key: idx, style: { padding: "6px 0", borderBottom: "1px solid var(--line)" } }, typeof r === "object" && r.role && /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontWeight: 900, fontSize: "0.82rem", color: themeColor, marginBottom: 2 } }, r.role, showTrans && r.roleAr ? /* @__PURE__ */ React.createElement(React.Fragment, null, " \xB7 ", /* @__PURE__ */ React.createElement(AutoTrans, { text: r.roleAr, lang: userLang })) : null), /* @__PURE__ */ React.createElement("div", { className: "de" }, typeof r === "string" ? r : r.de), showTrans && typeof r === "object" && r.ar && /* @__PURE__ */ React.createElement("div", { className: "t2-ar" }, /* @__PURE__ */ React.createElement(AutoTrans, { text: r.ar, lang: userLang }))))), hasMuster && /* @__PURE__ */ React.createElement("div", { className: "card", style: { padding: 16 } }, /* @__PURE__ */ React.createElement("button", { onClick: () => setShowMuster(!showMuster), className: "auth-btn secondary", style: { width: "100%" } }, /* @__PURE__ */ React.createElement(Icon.Eye, { s: 17 }), /* @__PURE__ */ React.createElement("span", null, showMuster ? t("hide_solution", userLang) : t("show_solution", userLang))), showMuster && /* @__PURE__ */ React.createElement("div", { style: { marginTop: 14, paddingTop: 12, borderTop: "1px solid var(--line)" } }, lesson.musterloesung && (lesson.musterloesung.de || typeof lesson.musterloesung === "string") && /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement("div", { className: "de", style: { lineHeight: 1.85, whiteSpace: "pre-wrap" } }, lesson.musterloesung.de || lesson.musterloesung), showTrans && lesson.musterloesung.ar && /* @__PURE__ */ React.createElement("div", { className: "t2-ar", style: { whiteSpace: "pre-wrap" } }, /* @__PURE__ */ React.createElement(AutoTrans, { text: lesson.musterloesung.ar, lang: userLang }))), lesson.text && /* @__PURE__ */ React.createElement("div", { style: { marginTop: lesson.musterloesung ? 12 : 0 } }, /* @__PURE__ */ React.createElement("div", { className: "de", style: { lineHeight: 1.85, whiteSpace: "pre-wrap" } }, lesson.text), showTrans && lesson.transText && /* @__PURE__ */ React.createElement("div", { className: "t2-ar", style: { whiteSpace: "pre-wrap" } }, /* @__PURE__ */ React.createElement(SmartTrans, { obj: lesson.transText, lang: userLang })))))), /* @__PURE__ */ React.createElement("div", { className: "split-sticky" }, /* @__PURE__ */ React.createElement(
+    PeerSprechenPanel,
+    {
+      lesson,
+      user,
+      profile,
+      initialPeerRoom,
+      userLang,
+      isB2,
+      themeColor,
+      btnInk
+    }
+  ), /* @__PURE__ */ React.createElement("div", { className: "card no-print", style: { padding: 18 } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 10 } }, /* @__PURE__ */ React.createElement("span", { style: { fontWeight: 900 } }, t("prep_notes", userLang)), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 8 } }, /* @__PURE__ */ React.createElement("span", { dir: "ltr", className: "mono", style: { fontSize: "0.82rem", fontWeight: 900, color: (prepNotes.trim() ? prepNotes.trim().split(/\s+/).length : 0) >= (isB2 ? 65 : 45) ? "var(--okc)" : "var(--muted)" } }, prepNotes.trim() ? prepNotes.trim().split(/\s+/).length : 0, " / ", isB2 ? "75-150" : "55-110", " ", t("words_word", userLang)), /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => setPrepExpanded(!prepExpanded), className: "btnI", style: { minWidth: 32, height: 32 } }, /* @__PURE__ */ React.createElement(Icon.Expand, { s: 15 })))), /* @__PURE__ */ React.createElement(UmlautToolbar, { textareaRef: prepRef, value: prepNotes, onChange: setPrepNotes }), /* @__PURE__ */ React.createElement(
     "textarea",
     {
       ref: prepRef,
@@ -5104,11 +6324,24 @@ function SprechenDetail({ lesson, onBack, userLang, lessonList, onOpenLesson, da
     },
     /* @__PURE__ */ React.createElement(Icon.Spark, { c: "var(--check-ink)", s: 17 }),
     /* @__PURE__ */ React.createElement("span", null, prepAnalyzing ? t("analyzing_txt", userLang) : t("analyze_btn", userLang))
-  )), prepAnalyzing && /* @__PURE__ */ React.createElement("div", { className: "card", style: { padding: 22, textAlign: "center", color: "var(--muted)", fontWeight: 800 } }, t("analyzing_txt", userLang)), prepResult && !prepAnalyzing && /* @__PURE__ */ React.createElement("div", { className: "card", style: { padding: 18 } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: 14, marginBottom: 16 } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 14 } }, /* @__PURE__ */ React.createElement(ScoreRing, { score: prepResult.total45, max: 45, color: prepResult.total45 >= 27 ? "var(--okc)" : "var(--gold)" }), /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, fontSize: "1.08rem" } }, t("score_report", userLang)), /* @__PURE__ */ React.createElement("div", { className: "mono", style: { color: "var(--muted)", fontSize: "0.84rem", marginTop: 4 } }, prepResult.pct, "% \xB7 ", prepResult.wordCount, " ", t("words_word", userLang)))), /* @__PURE__ */ React.createElement("div", { className: "no-print", style: { display: "flex", gap: 6 } }, /* @__PURE__ */ React.createElement("button", { type: "button", onClick: copyPrepNotes, className: "btnI" }, /* @__PURE__ */ React.createElement(Icon.Copy, { s: 15 }), /* @__PURE__ */ React.createElement("span", null, prepCopied ? t("copied_btn", userLang) : t("copy_btn", userLang))), /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => window.print(), className: "btnI" }, /* @__PURE__ */ React.createElement(Icon.Print, { s: 15 }), /* @__PURE__ */ React.createElement("span", null, t("print_pdf", userLang))))), Array.isArray(prepResult.criteria) && /* @__PURE__ */ React.createElement("div", { style: { display: "grid", gridTemplateColumns: "repeat(2, 1fr)", gap: 8, marginBottom: 14 } }, prepResult.criteria.map((c) => /* @__PURE__ */ React.createElement("div", { key: c.key, style: { padding: 10, borderRadius: 12, background: "var(--surface)", border: "1px solid var(--line)" } }, /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontSize: "0.78rem", fontWeight: 800, color: "var(--muted)" } }, c.label), /* @__PURE__ */ React.createElement("div", { className: "mono", style: { fontSize: "1.05rem", fontWeight: 900, marginTop: 2, color: c.score >= 3 ? "var(--okc)" : "var(--gold)" } }, c.score, " / ", c.max)))), Array.isArray(prepResult.sentenceFeedback) && prepResult.sentenceFeedback.length > 0 && /* @__PURE__ */ React.createElement("div", { style: { marginBottom: 14 } }, /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, fontSize: "0.88rem", marginBottom: 8, color: "var(--gold)" } }, t("sentence_fixes_title", userLang), " (", prepResult.sentenceFeedback.length, ")"), prepResult.sentenceFeedback.map((sf, idx) => /* @__PURE__ */ React.createElement("div", { key: idx, style: { padding: 12, borderRadius: 12, background: "var(--surface)", border: "1px solid var(--line)", marginBottom: 8 } }, /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontSize: "0.76rem", fontWeight: 900, color: "var(--gold)", marginBottom: 4 } }, sf.type), /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontSize: "0.84rem", color: "var(--badc)", marginBottom: 4 } }, /* @__PURE__ */ React.createElement("span", { style: { fontWeight: 800, marginInlineEnd: 6 } }, t("written_lbl", userLang), ":"), /* @__PURE__ */ React.createElement("span", { style: { textDecoration: "line-through", opacity: 0.9 } }, sf.original)), /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontSize: "0.86rem", color: "var(--okc)", fontWeight: 800, marginBottom: 6 } }, /* @__PURE__ */ React.createElement("span", { style: { marginInlineEnd: 6 } }, t("better_lbl", userLang), ":"), /* @__PURE__ */ React.createElement("span", null, sf.better)), /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.82rem", color: "var(--muted)", lineHeight: 1.55 } }, /* @__PURE__ */ React.createElement(AutoTrans, { text: sf.issue, lang: userLang }))))), Array.isArray(prepResult.mistakes) && prepResult.mistakes.length > 0 && /* @__PURE__ */ React.createElement("div", { style: { marginBottom: 14 } }, /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, fontSize: "0.88rem", marginBottom: 8, color: "var(--badc)" } }, t("mistakes_title", userLang), " (", prepResult.mistakes.length, ")"), prepResult.mistakes.map((m, idx) => /* @__PURE__ */ React.createElement("div", { key: idx, style: { padding: 10, borderRadius: 12, background: "var(--badbg)", border: "1px solid var(--line)", marginBottom: 8 } }, /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontWeight: 900, fontSize: "0.82rem", color: "var(--badc)" } }, m.type), /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontSize: "0.88rem", marginTop: 2 } }, /* @__PURE__ */ React.createElement(AutoTrans, { text: m.issue, lang: userLang })), /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontSize: "0.84rem", color: "var(--muted)", marginTop: 4 } }, /* @__PURE__ */ React.createElement(AutoTrans, { text: m.suggestion, lang: userLang }))))), Array.isArray(prepResult.recommendedPhrases) && prepResult.recommendedPhrases.length > 0 && /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, fontSize: "0.88rem", marginBottom: 8, color: themeColor } }, t("recommended_phrases_lbl", userLang)), /* @__PURE__ */ React.createElement("div", { style: { padding: 12, borderRadius: 12, background: "var(--surface)", border: "1px solid var(--line)" } }, prepResult.recommendedPhrases.map((p, i) => /* @__PURE__ */ React.createElement("div", { key: i, className: "de", style: { fontSize: "0.86rem", lineHeight: 1.65, padding: "4px 0", borderBottom: i < prepResult.recommendedPhrases.length - 1 ? "1px solid var(--line)" : "none" } }, "\u2022 ", p)))))))), /* @__PURE__ */ React.createElement("div", { className: "bottom-bar" }, /* @__PURE__ */ React.createElement("div", { className: "bottom-bar-inner" }, prevLesson && onOpenLesson && /* @__PURE__ */ React.createElement("button", { onClick: () => onOpenLesson(prevLesson), className: "btn-prev-bar" }, /* @__PURE__ */ React.createElement(Icon.Left, { s: 16 }), /* @__PURE__ */ React.createElement("span", null, t("prev_lesson", userLang))), /* @__PURE__ */ React.createElement("button", { onClick: onBack, className: "btn-correct-bar" }, t("back_btn", userLang), " ", curIdx >= 0 ? `(${curIdx + 1}/${listArr.length})` : ""), nextLesson && onOpenLesson && /* @__PURE__ */ React.createElement("button", { onClick: () => onOpenLesson(nextLesson), className: "btn-prev-bar" }, /* @__PURE__ */ React.createElement("span", null, t("next_lesson", userLang)), /* @__PURE__ */ React.createElement(Icon.Right, { s: 16 })))));
+  )), prepAnalyzing && /* @__PURE__ */ React.createElement("div", { className: "card", style: { padding: 22, textAlign: "center", color: "var(--muted)", fontWeight: 800 } }, t("analyzing_txt", userLang)), prepResult && !prepAnalyzing && /* @__PURE__ */ React.createElement("div", { className: "card", style: { padding: 18 } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: 14, marginBottom: 16 } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 14 } }, /* @__PURE__ */ React.createElement(ScoreRing, { score: prepResult.total45, max: 45, color: prepResult.total45 >= 27 ? "var(--okc)" : "var(--gold)" }), /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, fontSize: "1.08rem" } }, t("score_report", userLang)), /* @__PURE__ */ React.createElement("div", { className: "mono", style: { color: "var(--muted)", fontSize: "0.84rem", marginTop: 4 } }, prepResult.pct, "% \xB7 ", prepResult.wordCount, " ", t("words_word", userLang)))), /* @__PURE__ */ React.createElement("div", { className: "no-print", style: { display: "flex", gap: 6 } }, /* @__PURE__ */ React.createElement("button", { type: "button", onClick: copyPrepNotes, className: "btnI" }, /* @__PURE__ */ React.createElement(Icon.Copy, { s: 15 }), /* @__PURE__ */ React.createElement("span", null, prepCopied ? t("copied_btn", userLang) : t("copy_btn", userLang))), /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => window.print(), className: "btnI" }, /* @__PURE__ */ React.createElement(Icon.Print, { s: 15 }), /* @__PURE__ */ React.createElement("span", null, t("print_pdf", userLang))))), /* @__PURE__ */ React.createElement(
+    VoiceExplanationPlayer,
+    {
+      lessonTitle: stripVariantTitle(lesson.title),
+      level: lesson.level || "B1",
+      sectionType: lesson.sub || "Sprechen",
+      userLang,
+      score: prepResult.total45,
+      max: 45,
+      report: prepResult
+    }
+  ), Array.isArray(prepResult.criteria) && /* @__PURE__ */ React.createElement("div", { style: { display: "grid", gridTemplateColumns: "repeat(2, 1fr)", gap: 8, marginBottom: 14 } }, prepResult.criteria.map((c) => /* @__PURE__ */ React.createElement("div", { key: c.key, style: { padding: 10, borderRadius: 12, background: "var(--surface)", border: "1px solid var(--line)" } }, /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontSize: "0.78rem", fontWeight: 800, color: "var(--muted)" } }, c.label), /* @__PURE__ */ React.createElement("div", { className: "mono", style: { fontSize: "1.05rem", fontWeight: 900, marginTop: 2, color: c.score >= 3 ? "var(--okc)" : "var(--gold)" } }, c.score, " / ", c.max)))), Array.isArray(prepResult.sentenceFeedback) && prepResult.sentenceFeedback.length > 0 && /* @__PURE__ */ React.createElement("div", { style: { marginBottom: 14 } }, /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, fontSize: "0.88rem", marginBottom: 8, color: "var(--gold)" } }, t("sentence_fixes_title", userLang), " (", prepResult.sentenceFeedback.length, ")"), prepResult.sentenceFeedback.map((sf, idx) => /* @__PURE__ */ React.createElement("div", { key: idx, style: { padding: 12, borderRadius: 12, background: "var(--surface)", border: "1px solid var(--line)", marginBottom: 8 } }, /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontSize: "0.76rem", fontWeight: 900, color: "var(--gold)", marginBottom: 4 } }, sf.type), /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontSize: "0.84rem", color: "var(--badc)", marginBottom: 4 } }, /* @__PURE__ */ React.createElement("span", { style: { fontWeight: 800, marginInlineEnd: 6 } }, t("written_lbl", userLang), ":"), /* @__PURE__ */ React.createElement("span", { style: { textDecoration: "line-through", opacity: 0.9 } }, sf.original)), /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontSize: "0.86rem", color: "var(--okc)", fontWeight: 800, marginBottom: 6 } }, /* @__PURE__ */ React.createElement("span", { style: { marginInlineEnd: 6 } }, t("better_lbl", userLang), ":"), /* @__PURE__ */ React.createElement("span", null, sf.better)), /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.82rem", color: "var(--muted)", lineHeight: 1.55 } }, /* @__PURE__ */ React.createElement(AutoTrans, { text: sf.issue, lang: userLang }))))), Array.isArray(prepResult.mistakes) && prepResult.mistakes.length > 0 && /* @__PURE__ */ React.createElement("div", { style: { marginBottom: 14 } }, /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, fontSize: "0.88rem", marginBottom: 8, color: "var(--badc)" } }, t("mistakes_title", userLang), " (", prepResult.mistakes.length, ")"), prepResult.mistakes.map((m, idx) => /* @__PURE__ */ React.createElement("div", { key: idx, style: { padding: 10, borderRadius: 12, background: "var(--badbg)", border: "1px solid var(--line)", marginBottom: 8 } }, /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontWeight: 900, fontSize: "0.82rem", color: "var(--badc)" } }, m.type), /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontSize: "0.88rem", marginTop: 2 } }, /* @__PURE__ */ React.createElement(AutoTrans, { text: m.issue, lang: userLang })), /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontSize: "0.84rem", color: "var(--muted)", marginTop: 4 } }, /* @__PURE__ */ React.createElement(AutoTrans, { text: m.suggestion, lang: userLang }))))), Array.isArray(prepResult.recommendedPhrases) && prepResult.recommendedPhrases.length > 0 && /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, fontSize: "0.88rem", marginBottom: 8, color: themeColor } }, t("recommended_phrases_lbl", userLang)), /* @__PURE__ */ React.createElement("div", { style: { padding: 12, borderRadius: 12, background: "var(--surface)", border: "1px solid var(--line)" } }, prepResult.recommendedPhrases.map((p, i) => /* @__PURE__ */ React.createElement("div", { key: i, className: "de", style: { fontSize: "0.86rem", lineHeight: 1.65, padding: "4px 0", borderBottom: i < prepResult.recommendedPhrases.length - 1 ? "1px solid var(--line)" : "none" } }, "\u2022 ", p)))))))), /* @__PURE__ */ React.createElement("div", { className: "bottom-bar" }, /* @__PURE__ */ React.createElement("div", { className: "bottom-bar-inner" }, prevLesson && onOpenLesson && /* @__PURE__ */ React.createElement("button", { onClick: () => onOpenLesson(prevLesson), className: "btn-prev-bar" }, /* @__PURE__ */ React.createElement(Icon.Left, { s: 16 }), /* @__PURE__ */ React.createElement("span", null, t("prev_lesson", userLang))), /* @__PURE__ */ React.createElement("button", { onClick: onBack, className: "btn-correct-bar" }, t("back_btn", userLang), " ", curIdx >= 0 ? `(${curIdx + 1}/${listArr.length})` : ""), nextLesson && onOpenLesson && /* @__PURE__ */ React.createElement("button", { onClick: () => onOpenLesson(nextLesson), className: "btn-prev-bar" }, /* @__PURE__ */ React.createElement("span", null, t("next_lesson", userLang)), /* @__PURE__ */ React.createElement(Icon.Right, { s: 16 })))));
 }
-function SprechenView({ level, onChangeLevel, userLang, hasAccess, catalogMap, onOpenSprechen, onUpgrade, bundleLoading }) {
+function SprechenView({ level, onChangeLevel, userLang, hasAccess, catalogMap, onOpenSprechen, onUpgrade, bundleLoading, tabProp, onChangeTab }) {
   const isB2 = level === "B2";
-  const [tab, setTab] = useState("Teil 1");
+  const [localTab, setLocalTab] = useState("Teil 1");
+  const tab = tabProp ?? localTab;
+  const setTab = onChangeTab ?? setLocalTab;
   const [search, setSearch] = useState("");
   const [sortMode, setSortMode] = useState("default");
   const [versionModal, setVersionModal] = useState(null);
@@ -5119,18 +6352,32 @@ function SprechenView({ level, onChangeLevel, userLang, hasAccess, catalogMap, o
   const rawList = hasAccess ? allList : allList.slice(0, FREE_PREVIEW_LIMIT);
   const sectionSortKey = `sprechen_${level}_${key}`;
   const allGrouped = useMemo(() => groupLessonsList(rawList), [rawList]);
+  const allCatalog = catalogMap[regId] || [];
+  const { enrichedUnlocked, lockedGroups } = useMemo(
+    () => attachLockedCatalogMods(allGrouped, allCatalog, hasAccess, level),
+    [allGrouped, allCatalog, hasAccess, level]
+  );
+  const totalTeilTopics = useMemo(() => countTotalTopicGroups(enrichedUnlocked, allCatalog, hasAccess), [enrichedUnlocked, allCatalog, hasAccess]);
   const completedCount = useMemo(
-    () => allGrouped.filter((g) => Boolean(getGroupProgress(g, progress.scores))).length,
-    [allGrouped, progress.scores]
+    () => enrichedUnlocked.filter((g) => Boolean(getGroupProgress(g, progress.scores))).length,
+    [enrichedUnlocked, progress.scores]
   );
   const list = useMemo(() => {
-    const filtered = allGrouped.filter((g) => !search || g.displayTitle.toLowerCase().includes(search.toLowerCase()));
+    const q = search.toLowerCase();
+    const filtered = enrichedUnlocked.filter(
+      (g) => !q || g.displayTitle.toLowerCase().includes(q) || g.versions.some((v) => String(v.title || "").toLowerCase().includes(q))
+    );
     return sortGroupedLessons(filtered, sortMode, progress.scores, sectionSortKey);
-  }, [allGrouped, search, sortMode, progress.scores, sectionSortKey]);
-  const unlockedSet = useMemo(() => new Set(allGrouped.map((g) => g.baseKey)), [allGrouped]);
-  const cat = !hasAccess ? (catalogMap[regId] || []).filter(
-    (c) => !unlockedSet.has(normalizeTitle(c.title)) && (!search || c.title?.toLowerCase().includes(search.toLowerCase()))
-  ) : [];
+  }, [enrichedUnlocked, search, sortMode, progress.scores, sectionSortKey]);
+  const filteredLockedGroups = useMemo(() => {
+    if (hasAccess) return [];
+    const q = search.toLowerCase();
+    return lockedGroups.filter(
+      (g) => !q || g.displayTitle.toLowerCase().includes(q) || g.versions.some((v) => String(v.title || "").toLowerCase().includes(q))
+    );
+  }, [lockedGroups, hasAccess, search]);
+  const firstLockedCat = filteredLockedGroups[0]?.versions?.[0];
+  const hideFirstLockedAfterTeaser = Boolean(firstLockedCat?.is_teaser && filteredLockedGroups[0]?.versions?.length === 1);
   const moveCustomGroup = (baseKey, dir) => {
     const curKeys = list.map((g) => g.baseKey);
     const idx = curKeys.indexOf(baseKey);
@@ -5140,7 +6387,7 @@ function SprechenView({ level, onChangeLevel, userLang, hasAccess, catalogMap, o
     [next[idx], next[target]] = [next[target], next[idx]];
     saveCustomOrderIds(sectionSortKey, next);
   };
-  return /* @__PURE__ */ React.createElement("div", { className: "container-main" }, /* @__PURE__ */ React.createElement("div", { className: "section-top-row" }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 10 } }, /* @__PURE__ */ React.createElement("h1", { className: "de", style: { fontSize: "1.7rem", fontWeight: 900, margin: 0 } }, "Sprechen"), /* @__PURE__ */ React.createElement(ProgressCounterPill, { completed: completedCount, total: allGrouped.length })), /* @__PURE__ */ React.createElement(LevelSwitcher, { level, onChange: onChangeLevel })), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", gap: 8, marginBottom: 14, background: "var(--card)", padding: 6, borderRadius: 14, border: "1px solid var(--line)" } }, ["Teil 1", "Teil 2", "Teil 3"].map((tb) => {
+  return /* @__PURE__ */ React.createElement("div", { className: "container-main" }, /* @__PURE__ */ React.createElement("div", { className: "section-top-row" }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 10 } }, /* @__PURE__ */ React.createElement("h1", { className: "de", style: { fontSize: "1.7rem", fontWeight: 900, margin: 0 } }, "Sprechen"), /* @__PURE__ */ React.createElement(ProgressCounterPill, { completed: completedCount, total: totalTeilTopics })), /* @__PURE__ */ React.createElement(LevelSwitcher, { level, onChange: onChangeLevel })), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", gap: 8, marginBottom: 14, background: "var(--card)", padding: 6, borderRadius: 14, border: "1px solid var(--line)" } }, ["Teil 1", "Teil 2", "Teil 3"].map((tb) => {
     const active = tab === tb;
     return /* @__PURE__ */ React.createElement(
       "button",
@@ -5163,22 +6410,40 @@ function SprechenView({ level, onChangeLevel, userLang, hasAccess, catalogMap, o
   ), /* @__PURE__ */ React.createElement(SortDropdown, { sortMode, onChange: setSortMode, userLang }), bundleLoading && /* @__PURE__ */ React.createElement("div", { className: "card", style: { padding: 14, textAlign: "center", color: "var(--muted)" } }, t("loading_lessons", userLang)), list.map((grp, idx) => {
     const first = grp.versions[0];
     const grpScore = getGroupProgress(grp, progress.scores);
+    const totalVerCount = grp.versions.length + (grp.lockedVersions?.length || 0);
     return /* @__PURE__ */ React.createElement(
       "div",
       {
         key: grp.baseKey || idx,
         className: "card",
         onClick: () => {
-          if (grp.versions.length > 1) setVersionModal(grp);
+          if (totalVerCount > 1) setVersionModal(grp);
           else onOpenSprechen(first, rawList);
         },
         style: { padding: "16px 18px", cursor: "pointer" }
       },
-      /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", gap: 10 } }, /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontWeight: 900, fontSize: "1.06rem", color: "var(--ink)", minWidth: 0, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" } }, /* @__PURE__ */ React.createElement(LessonTitle, { title: grp.displayTitle, lang: userLang })), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 6, flexShrink: 0 } }, grp.versions.length > 1 && /* @__PURE__ */ React.createElement("span", { className: "badge-mods" }, /* @__PURE__ */ React.createElement(Icon.Layers, { c: "var(--okc)", s: 12 }), /* @__PURE__ */ React.createElement("span", null, grp.versions.length, " ", t("mods_short", userLang))), sortMode === "custom" && /* @__PURE__ */ React.createElement("div", { style: { display: "inline-flex", gap: 4 }, onClick: (e) => e.stopPropagation() }, /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => moveCustomGroup(grp.baseKey, -1), className: "btnI", style: { width: 28, height: 28 } }, /* @__PURE__ */ React.createElement(Icon.ArrowUp, { s: 13 })), /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => moveCustomGroup(grp.baseKey, 1), className: "btnI", style: { width: 28, height: 28 } }, /* @__PURE__ */ React.createElement(Icon.ArrowDown, { s: 13 }))))),
+      /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", gap: 10 } }, /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontWeight: 900, fontSize: "1.06rem", color: "var(--ink)", minWidth: 0, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" } }, /* @__PURE__ */ React.createElement(LessonTitle, { title: grp.displayTitle, lang: userLang })), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 6, flexShrink: 0 } }, totalVerCount > 1 && /* @__PURE__ */ React.createElement("span", { className: "badge-mods" }, /* @__PURE__ */ React.createElement(Icon.Layers, { c: "var(--okc)", s: 12 }), /* @__PURE__ */ React.createElement("span", null, totalVerCount, " ", t("mods_short", userLang))), sortMode === "custom" && /* @__PURE__ */ React.createElement("div", { style: { display: "inline-flex", gap: 4 }, onClick: (e) => e.stopPropagation() }, /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => moveCustomGroup(grp.baseKey, -1), className: "btnI", style: { width: 28, height: 28 } }, /* @__PURE__ */ React.createElement(Icon.ArrowUp, { s: 13 })), /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => moveCustomGroup(grp.baseKey, 1), className: "btnI", style: { width: 28, height: 28 } }, /* @__PURE__ */ React.createElement(Icon.ArrowDown, { s: 13 }))))),
       first?.titleAr && /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.82rem", color: "var(--muted)", marginTop: 4 } }, /* @__PURE__ */ React.createElement(AutoTrans, { text: first.titleAr, lang: userLang })),
       /* @__PURE__ */ React.createElement("div", { style: { borderTop: "1px solid var(--line)", marginTop: 10, paddingTop: 9, display: "flex", justifyContent: "space-between", alignItems: "center", gap: 8 } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 8 } }, /* @__PURE__ */ React.createElement("span", { className: "mono", style: { padding: "2px 8px", borderRadius: 7, background: "var(--surface)", border: "1px solid var(--line)", fontSize: "0.74rem", fontWeight: 900 } }, level), /* @__PURE__ */ React.createElement("span", { className: "de", style: { fontSize: "0.78rem", fontWeight: 700, color: "var(--muted)" } }, "Nur ", tab)), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 6 } }, /* @__PURE__ */ React.createElement(ScoreBadge, { rec: grpScore }), /* @__PURE__ */ React.createElement(Icon.Right, { c: "var(--muted)", s: 16 })))
     );
-  }), !hasAccess && cat.length > 0 && /* @__PURE__ */ React.createElement(React.Fragment, null, cat[0].is_teaser && /* @__PURE__ */ React.createElement(TeaserLockCard, { catalogItem: cat[0], userLang, onUpgrade }), cat.slice(cat[0].is_teaser ? 1 : 0).map((c) => /* @__PURE__ */ React.createElement("div", { key: c.lesson_key, className: "card", onClick: onUpgrade, style: { padding: 16, cursor: "pointer", display: "flex", justifyContent: "space-between", alignItems: "center" } }, /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontWeight: 800 } }, /* @__PURE__ */ React.createElement(LessonTitle, { title: c.title, lang: userLang })), /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.78rem", color: "var(--muted)" } }, "#", c.lesson_order, " \xB7 ", t("pro_badge", userLang))), /* @__PURE__ */ React.createElement(Icon.Lock, { c: "var(--gold)" })))), /* @__PURE__ */ React.createElement(
+  }), !hasAccess && filteredLockedGroups.length > 0 && /* @__PURE__ */ React.createElement(React.Fragment, null, firstLockedCat?.is_teaser && /* @__PURE__ */ React.createElement(TeaserLockCard, { catalogItem: firstLockedCat, userLang, onUpgrade }), filteredLockedGroups.slice(hideFirstLockedAfterTeaser ? 1 : 0).map((grp, idx) => {
+    const firstVer = grp.versions[0] || {};
+    const verCount = grp.versions.length;
+    return /* @__PURE__ */ React.createElement(
+      "div",
+      {
+        key: grp.baseKey || firstVer.id || idx,
+        className: "card",
+        onClick: () => {
+          if (verCount > 1) setVersionModal(grp);
+          else onUpgrade();
+        },
+        style: { padding: 16, cursor: "pointer", display: "flex", justifyContent: "space-between", alignItems: "center", gap: 10 }
+      },
+      /* @__PURE__ */ React.createElement("div", { style: { minWidth: 0, flex: 1 } }, /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontWeight: 800, whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" } }, /* @__PURE__ */ React.createElement(LessonTitle, { title: grp.displayTitle, lang: userLang })), /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.78rem", color: "var(--muted)" } }, firstVer.lesson_order ? `#${firstVer.lesson_order} \xB7 ` : "", t("pro_badge", userLang))),
+      /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 8, flexShrink: 0 } }, verCount > 1 && /* @__PURE__ */ React.createElement("span", { className: "badge-mods" }, /* @__PURE__ */ React.createElement(Icon.Layers, { c: "var(--okc)", s: 12 }), /* @__PURE__ */ React.createElement("span", null, verCount, " ", t("mods_short", userLang))), /* @__PURE__ */ React.createElement(Icon.Lock, { c: "var(--gold)" }))
+    );
+  })), /* @__PURE__ */ React.createElement(
     VersionsModal,
     {
       group: versionModal,
@@ -5188,6 +6453,7 @@ function SprechenView({ level, onChangeLevel, userLang, hasAccess, catalogMap, o
         onOpenSprechen(v, rawList);
         setVersionModal(null);
       },
+      onUpgrade,
       onClose: () => setVersionModal(null)
     }
   ));
@@ -5504,6 +6770,10 @@ function AdminPanelModal({ userLang, initialPricing, initialAnnouncements, onPri
   const [annLevel, setAnnLevel] = useState("ALL");
   const [price15, setPrice15] = useState(String(initialPricing?.["15_days_mad"] || 30));
   const [price30, setPrice30] = useState(String(initialPricing?.monthly_mad || 50));
+  const [resetLookup, setResetLookup] = useState("");
+  const [customPw, setCustomPw] = useState("");
+  const [resetResult, setResetResult] = useState(null);
+  const [pwCopied, setPwCopied] = useState(false);
   const showOk = (m) => {
     setOkMsg(m);
     setTimeout(() => setOkMsg(""), 3e3);
@@ -5535,16 +6805,45 @@ function AdminPanelModal({ userLang, initialPricing, initialAnnouncements, onPri
   useEffect(() => {
     loadDashboard("");
   }, []);
-  const handleSetPlan = async (userId, days) => {
+  const handleSetPlan = async (userId, days, freeGrant = false) => {
     setBusyId(userId);
     setErr("");
     try {
-      const { data, error } = await sb.rpc("rpc_admin_action", { p_action: "set_plan", p_payload: { userId, days } });
+      const { data, error } = await sb.rpc("rpc_admin_action", {
+        p_action: "set_plan",
+        p_payload: { userId, days, freeGrant }
+      });
       if (error || !data?.ok) throw new Error(data?.error || "ERR");
       await loadDashboard(query);
-      showOk("Plan updated");
+      showOk(freeGrant ? "Free Pro access granted" : "Plan updated");
     } catch (e) {
       setErr(e?.message || "ERR");
+    } finally {
+      setBusyId("");
+    }
+  };
+  const handleResetPassword = async ({ userId, friendCode, passwordOverride }) => {
+    setBusyId(userId || "pw_gen");
+    setErr("");
+    try {
+      const { data, error } = await sb.rpc("rpc_admin_action", {
+        p_action: "reset_password",
+        p_payload: {
+          userId: userId || "",
+          friendCode: friendCode || "",
+          customPassword: passwordOverride || ""
+        }
+      });
+      if (error || !data?.ok) throw new Error(data?.error || "RESET_PASSWORD_ERR");
+      setResetResult({
+        username: data.username,
+        friendCode: data.friendCode,
+        newPassword: data.newPassword
+      });
+      setCustomPw("");
+      showOk("New password generated");
+    } catch (e) {
+      setErr(e?.message || "RESET_PASSWORD_ERR");
     } finally {
       setBusyId("");
     }
@@ -5665,22 +6964,77 @@ function AdminPanelModal({ userLang, initialPricing, initialAnnouncements, onPri
       },
       /* @__PURE__ */ React.createElement(AutoTrans, { text: tb.label, lang: userLang })
     );
-  })), tab === "users" && /* @__PURE__ */ React.createElement("form", { onSubmit: (e) => {
+  })), tab === "users" && /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement("form", { onSubmit: (e) => {
     e.preventDefault();
     loadDashboard(query);
-  }, style: { display: "flex", gap: 6, marginBottom: 12 } }, /* @__PURE__ */ React.createElement(
+  }, style: { display: "flex", gap: 6, marginBottom: 10 } }, /* @__PURE__ */ React.createElement(
     "input",
     {
       value: query,
       onChange: (e) => setQuery(e.target.value),
-      placeholder: t("username_ph", userLang),
+      placeholder: t("admin_lookup_id_ph", userLang),
       className: "auth-input",
       style: { marginBottom: 0, flex: 1, padding: "8px 12px" }
     }
-  ), /* @__PURE__ */ React.createElement("button", { type: "submit", className: "auth-btn btn-check-telc", style: { width: "auto", padding: "8px 14px" } }, "OK")), err && /* @__PURE__ */ React.createElement("div", { style: { padding: 10, borderRadius: 10, background: "var(--badbg)", color: "var(--badc)", fontSize: "0.84rem", fontWeight: 800, marginBottom: 10 } }, err), okMsg && /* @__PURE__ */ React.createElement("div", { style: { padding: 10, borderRadius: 10, background: "var(--okbg)", color: "var(--okc)", fontSize: "0.84rem", fontWeight: 800, marginBottom: 10 } }, okMsg), loading ? /* @__PURE__ */ React.createElement("div", { style: { textAlign: "center", padding: 24, color: "var(--muted)" } }, "...") : tab === "users" ? /* @__PURE__ */ React.createElement("div", { style: { display: "flex", flexDirection: "column", gap: 8 } }, users.map((u) => {
+  ), /* @__PURE__ */ React.createElement("button", { type: "submit", className: "auth-btn btn-check-telc", style: { width: "auto", padding: "8px 14px" } }, "OK")), /* @__PURE__ */ React.createElement(
+    "form",
+    {
+      onSubmit: (e) => {
+        e.preventDefault();
+        if (!resetLookup.trim()) return;
+        handleResetPassword({ friendCode: resetLookup.trim(), passwordOverride: customPw.trim() });
+      },
+      className: "card",
+      style: { padding: 12, marginBottom: 12, background: "var(--surface)" }
+    },
+    /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, fontSize: "0.84rem", marginBottom: 8, display: "flex", alignItems: "center", gap: 6 } }, /* @__PURE__ */ React.createElement(Icon.Key, { c: "var(--gold)", s: 15 }), /* @__PURE__ */ React.createElement("span", null, t("admin_gen_pw", userLang))),
+    /* @__PURE__ */ React.createElement("div", { style: { display: "grid", gridTemplateColumns: "1fr 1fr", gap: 6, marginBottom: 8 } }, /* @__PURE__ */ React.createElement(
+      "input",
+      {
+        dir: "ltr",
+        value: resetLookup,
+        onChange: (e) => setResetLookup(e.target.value),
+        placeholder: "ID / Username",
+        className: "auth-input",
+        style: { marginBottom: 0, padding: "7px 10px", fontSize: "0.82rem" }
+      }
+    ), /* @__PURE__ */ React.createElement(
+      "input",
+      {
+        dir: "ltr",
+        value: customPw,
+        onChange: (e) => setCustomPw(e.target.value),
+        placeholder: "Auto or custom (6+)",
+        className: "auth-input",
+        style: { marginBottom: 0, padding: "7px 10px", fontSize: "0.82rem" }
+      }
+    )),
+    /* @__PURE__ */ React.createElement("button", { type: "submit", disabled: busyId === "pw_gen" || !resetLookup.trim(), className: "gold-cta", style: { width: "100%", padding: "8px 12px", borderRadius: 10, fontSize: "0.8rem" } }, busyId === "pw_gen" ? "..." : t("admin_gen_pw", userLang)),
+    resetResult && /* @__PURE__ */ React.createElement("div", { style: { marginTop: 8, padding: 10, borderRadius: 10, background: "var(--okbg)", border: "1px solid var(--line)", display: "flex", justifyContent: "space-between", alignItems: "center", gap: 8 } }, /* @__PURE__ */ React.createElement("div", { className: "mono", style: { fontSize: "0.82rem", fontWeight: 900, color: "var(--okc)" } }, resetResult.username, " (#", resetResult.friendCode || "---", "): ", resetResult.newPassword), /* @__PURE__ */ React.createElement(
+      "button",
+      {
+        type: "button",
+        onClick: () => {
+          if (navigator.clipboard?.writeText) {
+            navigator.clipboard.writeText(resetResult.newPassword).then(() => {
+              setPwCopied(true);
+              setTimeout(() => setPwCopied(false), 2e3);
+            }).catch(() => {
+            });
+          }
+        },
+        className: "btnI",
+        style: { height: 28, padding: "0 8px", fontSize: "0.72rem" }
+      },
+      /* @__PURE__ */ React.createElement(Icon.Copy, { s: 13 }),
+      /* @__PURE__ */ React.createElement("span", null, pwCopied ? t("copied_btn", userLang) : t("copy_btn", userLang))
+    ))
+  )), err && /* @__PURE__ */ React.createElement("div", { style: { padding: 10, borderRadius: 10, background: "var(--badbg)", color: "var(--badc)", fontSize: "0.84rem", fontWeight: 800, marginBottom: 10 } }, err), okMsg && /* @__PURE__ */ React.createElement("div", { style: { padding: 10, borderRadius: 10, background: "var(--okbg)", color: "var(--okc)", fontSize: "0.84rem", fontWeight: 800, marginBottom: 10 } }, okMsg), loading ? /* @__PURE__ */ React.createElement("div", { style: { textAlign: "center", padding: 24, color: "var(--muted)" } }, "...") : tab === "users" ? /* @__PURE__ */ React.createElement("div", { style: { display: "flex", flexDirection: "column", gap: 8 } }, users.map((u) => {
     const isPro = Boolean(u.is_paid) && (!u.paid_until || new Date(u.paid_until).getTime() > Date.now());
     const isBusy = busyId === u.id;
-    return /* @__PURE__ */ React.createElement("div", { key: u.id, className: "card", style: { padding: 12, marginBottom: 0 } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 8 } }, /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("span", { className: "de", style: { fontWeight: 900 } }, u.username), u.role === "admin" && /* @__PURE__ */ React.createElement("span", { style: { marginInlineStart: 6, fontSize: "0.7rem", padding: "2px 6px", borderRadius: 6, background: "var(--sel-bg)", color: "var(--sel-ink)", fontWeight: 900 } }, "ADMIN")), /* @__PURE__ */ React.createElement("span", { className: "mono", style: { fontSize: "0.75rem", fontWeight: 900, color: u.is_banned ? "var(--badc)" : isPro ? "var(--okc)" : "var(--muted)" } }, u.is_banned ? "BANNED" : isPro ? `PRO (${u.plan_type})` : u.plan_type || "free")), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", flexWrap: "wrap", gap: 6 } }, /* @__PURE__ */ React.createElement("button", { disabled: isBusy, onClick: () => handleSetPlan(u.id, 15), className: "btn-prev-bar", style: { padding: "5px 9px", fontSize: "0.75rem" } }, "+15d"), /* @__PURE__ */ React.createElement("button", { disabled: isBusy, onClick: () => handleSetPlan(u.id, 30), className: "gold-cta", style: { padding: "5px 9px", borderRadius: 8, fontSize: "0.75rem" } }, "+30d"), /* @__PURE__ */ React.createElement("button", { disabled: isBusy, onClick: () => handleSetPlan(u.id, 3650), className: "btn-prev-bar", style: { padding: "5px 9px", fontSize: "0.75rem" } }, "Lifetime"), /* @__PURE__ */ React.createElement("button", { disabled: isBusy, onClick: () => handleResetDevice(u.id), className: "btn-prev-bar", style: { padding: "5px 9px", fontSize: "0.75rem" } }, /* @__PURE__ */ React.createElement(Icon.Key, { c: "var(--ink)", s: 12 }), /* @__PURE__ */ React.createElement("span", null, /* @__PURE__ */ React.createElement(AutoTrans, { text: "\u0641\u0643 \u0627\u0644\u062C\u0647\u0627\u0632", lang: userLang }))), isPro && /* @__PURE__ */ React.createElement("button", { disabled: isBusy, onClick: () => handleSetPlan(u.id, 0), className: "btn-prev-bar", style: { padding: "5px 9px", fontSize: "0.75rem", color: "var(--badc)" } }, "Revoke"), u.role !== "admin" && /* @__PURE__ */ React.createElement("button", { disabled: isBusy, onClick: () => handleToggleBan(u), className: "btn-prev-bar", style: { padding: "5px 9px", fontSize: "0.75rem", color: u.is_banned ? "var(--okc)" : "var(--badc)" } }, u.is_banned ? "Unban" : "Ban")));
+    const regDate = u.created_at ? String(u.created_at).slice(0, 16).replace("T", " ") : "-";
+    const platTxt = Array.isArray(u.platforms) && u.platforms.length > 0 ? u.platforms.join(", ") : "-";
+    return /* @__PURE__ */ React.createElement("div", { key: u.id, className: "card", style: { padding: 12, marginBottom: 0 } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 4 } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 6, flexWrap: "wrap" } }, /* @__PURE__ */ React.createElement("span", { className: "de", style: { fontWeight: 900 } }, u.username), /* @__PURE__ */ React.createElement("span", { className: "mono", style: { fontSize: "0.72rem", padding: "1px 6px", borderRadius: 6, background: "var(--surface)", border: "1px solid var(--line)", fontWeight: 900, color: "var(--ink)" } }, "#", u.friend_code || "---"), u.role === "admin" && /* @__PURE__ */ React.createElement("span", { style: { fontSize: "0.7rem", padding: "2px 6px", borderRadius: 6, background: "var(--sel-bg)", color: "var(--sel-ink)", fontWeight: 900 } }, "ADMIN")), /* @__PURE__ */ React.createElement("span", { className: "mono", style: { fontSize: "0.75rem", fontWeight: 900, color: u.is_banned ? "var(--badc)" : isPro ? "var(--okc)" : "var(--muted)" } }, u.is_banned ? "BANNED" : isPro ? `PRO (${u.plan_type})` : u.plan_type || "free")), /* @__PURE__ */ React.createElement("div", { className: "mono", style: { fontSize: "0.72rem", color: "var(--muted)", marginBottom: 8, display: "flex", flexWrap: "wrap", gap: 8 } }, /* @__PURE__ */ React.createElement("span", null, regDate), /* @__PURE__ */ React.createElement("span", null, "Devices: ", u.device_count || 0, " (", platTxt, ")"), /* @__PURE__ */ React.createElement("span", { style: { color: u.has_active_session ? "var(--okc)" : "var(--muted)" } }, u.has_active_session ? "Online/Active" : "Idle")), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", flexWrap: "wrap", gap: 6 } }, /* @__PURE__ */ React.createElement("button", { disabled: isBusy, onClick: () => handleSetPlan(u.id, 7, true), className: "btn-prev-bar", style: { padding: "5px 8px", fontSize: "0.74rem" } }, "+7d Free"), /* @__PURE__ */ React.createElement("button", { disabled: isBusy, onClick: () => handleSetPlan(u.id, 15, true), className: "btn-prev-bar", style: { padding: "5px 8px", fontSize: "0.74rem" } }, "+15d Free"), /* @__PURE__ */ React.createElement("button", { disabled: isBusy, onClick: () => handleSetPlan(u.id, 30, true), className: "gold-cta", style: { padding: "5px 8px", borderRadius: 8, fontSize: "0.74rem" } }, "+30d Free"), /* @__PURE__ */ React.createElement("button", { disabled: isBusy, onClick: () => handleSetPlan(u.id, 3650, true), className: "btn-prev-bar", style: { padding: "5px 8px", fontSize: "0.74rem" } }, "Lifetime Free"), /* @__PURE__ */ React.createElement("button", { disabled: isBusy, onClick: () => handleResetPassword({ userId: u.id }), className: "btn-prev-bar", style: { padding: "5px 8px", fontSize: "0.74rem" } }, /* @__PURE__ */ React.createElement(Icon.Key, { c: "var(--gold)", s: 12 }), /* @__PURE__ */ React.createElement("span", null, t("admin_gen_pw", userLang))), /* @__PURE__ */ React.createElement("button", { disabled: isBusy, onClick: () => handleResetDevice(u.id), className: "btn-prev-bar", style: { padding: "5px 8px", fontSize: "0.74rem" } }, /* @__PURE__ */ React.createElement("span", null, /* @__PURE__ */ React.createElement(AutoTrans, { text: "\u0641\u0643 \u0627\u0644\u062C\u0647\u0627\u0632", lang: userLang }))), isPro && /* @__PURE__ */ React.createElement("button", { disabled: isBusy, onClick: () => handleSetPlan(u.id, 0, false), className: "btn-prev-bar", style: { padding: "5px 8px", fontSize: "0.74rem", color: "var(--badc)" } }, "Revoke"), u.role !== "admin" && /* @__PURE__ */ React.createElement("button", { disabled: isBusy, onClick: () => handleToggleBan(u), className: "btn-prev-bar", style: { padding: "5px 8px", fontSize: "0.74rem", color: u.is_banned ? "var(--okc)" : "var(--badc)" } }, u.is_banned ? "Unban" : "Ban")));
   })) : tab === "payments" ? /* @__PURE__ */ React.createElement("div", { style: { display: "flex", flexDirection: "column", gap: 8 } }, payments.map((p) => {
     const isBusy = busyId === p.id;
     return /* @__PURE__ */ React.createElement("div", { key: p.id, className: "card", style: { padding: 12, marginBottom: 0 } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 6 } }, /* @__PURE__ */ React.createElement("span", { className: "de", style: { fontWeight: 900 } }, p.username), /* @__PURE__ */ React.createElement("span", { className: "mono", style: { fontSize: "0.75rem", fontWeight: 900, color: p.status === "completed" ? "var(--okc)" : p.status === "pending" ? "var(--gold)" : "var(--badc)" } }, p.status)), /* @__PURE__ */ React.createElement("div", { className: "mono", style: { fontSize: "0.8rem", color: "var(--muted)", marginBottom: 8 } }, p.plan_type, " \xB7 ", p.amount, " ", p.currency, " \xB7 ", p.provider), p.status === "pending" && /* @__PURE__ */ React.createElement("div", { style: { display: "flex", gap: 6 } }, /* @__PURE__ */ React.createElement("button", { disabled: isBusy, onClick: () => handlePaymentAction(p.id, "approve_payment"), className: "gold-cta", style: { flex: 1, padding: 7, borderRadius: 8, fontSize: "0.78rem" } }, /* @__PURE__ */ React.createElement(AutoTrans, { text: "\u062A\u0641\u0639\u064A\u0644", lang: userLang })), /* @__PURE__ */ React.createElement("button", { disabled: isBusy, onClick: () => handlePaymentAction(p.id, "reject_payment"), className: "btn-prev-bar", style: { flex: 1, padding: 7, fontSize: "0.78rem", color: "var(--badc)" } }, /* @__PURE__ */ React.createElement(AutoTrans, { text: "\u0631\u0641\u0636", lang: userLang }))));
@@ -5742,7 +7096,20 @@ function SettingsModal({ user, profile, userLang, level, onChangeLevel, appScale
     return Math.max(0, Math.ceil(diff / 864e5));
   }, [profile]);
   const scalePct = Math.round((appScale || 1) * 100);
-  return /* @__PURE__ */ React.createElement("div", { className: "overlay", onClick: onClose }, /* @__PURE__ */ React.createElement("div", { className: "sheet", style: { maxHeight: "88vh", overflowY: "auto" }, onClick: (e) => e.stopPropagation() }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 14 } }, /* @__PURE__ */ React.createElement("h2", { style: { margin: 0, fontWeight: 900, fontSize: "1.15rem" } }, t("settings", userLang)), /* @__PURE__ */ React.createElement("button", { type: "button", onClick: onClose, className: "btnI" }, /* @__PURE__ */ React.createElement(Icon.X, null))), /* @__PURE__ */ React.createElement("div", { className: "card", style: { padding: 14, display: "flex", justifyContent: "space-between", alignItems: "center", gap: 10 } }, /* @__PURE__ */ React.createElement("div", { style: { minWidth: 0 } }, /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontWeight: 900, fontSize: "1.05rem", overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" } }, profile?.username || user?.username || t("guest_badge", userLang)), /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.82rem", color: "var(--red)", fontWeight: 800, marginTop: 2 } }, accessBadgeText, daysLeft !== null ? ` \xB7 ${t("days_left", userLang)}: ${daysLeft}` : "")), profile?.role === "admin" && !user?.isGuest && /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => {
+  return /* @__PURE__ */ React.createElement("div", { className: "overlay", onClick: onClose }, /* @__PURE__ */ React.createElement("div", { className: "sheet", style: { maxHeight: "88vh", overflowY: "auto" }, onClick: (e) => e.stopPropagation() }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 14 } }, /* @__PURE__ */ React.createElement("h2", { style: { margin: 0, fontWeight: 900, fontSize: "1.15rem" } }, t("settings", userLang)), /* @__PURE__ */ React.createElement("button", { type: "button", onClick: onClose, className: "btnI" }, /* @__PURE__ */ React.createElement(Icon.X, null))), /* @__PURE__ */ React.createElement("div", { className: "card", style: { padding: 14, display: "flex", justifyContent: "space-between", alignItems: "center", gap: 10 } }, /* @__PURE__ */ React.createElement("div", { style: { minWidth: 0 } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 8, flexWrap: "wrap" } }, /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontWeight: 900, fontSize: "1.05rem", overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" } }, profile?.username || user?.username || t("guest_badge", userLang)), profile?.friend_code && !user?.isGuest && /* @__PURE__ */ React.createElement(
+    "button",
+    {
+      type: "button",
+      onClick: () => {
+        if (navigator.clipboard?.writeText) navigator.clipboard.writeText(String(profile.friend_code)).catch(() => {
+        });
+      },
+      className: "mono",
+      style: { padding: "2px 8px", borderRadius: 7, background: "var(--surface)", border: "1px solid var(--line)", fontSize: "0.76rem", fontWeight: 900, color: "var(--ink)", cursor: "pointer", display: "inline-flex", alignItems: "center", gap: 4 }
+    },
+    /* @__PURE__ */ React.createElement("span", null, "ID: ", profile.friend_code),
+    /* @__PURE__ */ React.createElement(Icon.Copy, { s: 11, c: "var(--muted)" })
+  )), /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.82rem", color: "var(--red)", fontWeight: 800, marginTop: 2 } }, accessBadgeText, daysLeft !== null ? ` \xB7 ${t("days_left", userLang)}: ${daysLeft}` : "")), profile?.role === "admin" && !user?.isGuest && /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => {
     onClose();
     onOpenAdmin();
   }, className: "gold-cta", style: { padding: "7px 12px", borderRadius: 10, fontSize: "0.8rem", display: "flex", alignItems: "center", gap: 5, flexShrink: 0 } }, /* @__PURE__ */ React.createElement(Icon.Shield, { c: "var(--gold-btn-ink)", s: 15 }), /* @__PURE__ */ React.createElement("span", null, t("admin_panel", userLang)))), onChangeLevel && /* @__PURE__ */ React.createElement("div", { className: "card", style: { padding: 12, display: "flex", justifyContent: "space-between", alignItems: "center", gap: 10 } }, /* @__PURE__ */ React.createElement("span", { style: { fontWeight: 900, fontSize: "0.88rem" } }, t("level_label", userLang)), /* @__PURE__ */ React.createElement(LevelSwitcher, { level, onChange: onChangeLevel })), onChangeScale && /* @__PURE__ */ React.createElement("div", { className: "card", style: { padding: 13 } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 10, gap: 8 } }, /* @__PURE__ */ React.createElement("span", { style: { fontWeight: 900, fontSize: "0.88rem" } }, t("display_zoom_label", userLang)), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 6 } }, /* @__PURE__ */ React.createElement("span", { className: "mono", style: { fontSize: "0.82rem", fontWeight: 900, color: "var(--red)", background: "var(--red-soft)", padding: "2px 8px", borderRadius: 7 } }, scalePct, "%"), /* @__PURE__ */ React.createElement(
@@ -5834,6 +7201,14 @@ function App() {
   const [activeExam, setActiveExam] = useState(null);
   const [activeSchreiben, setActiveSchreiben] = useState(null);
   const [activeSprechen, setActiveSprechen] = useState(null);
+  const [lesenTab, setLesenTab] = useState("Teile 1");
+  const [horenTeil, setHorenTeil] = useState(null);
+  const [horenMode, setHorenMode] = useState("sentences");
+  const [horenCodeTeil, setHorenCodeTeil] = useState("teil2");
+  const [sprechenTab, setSprechenTab] = useState("Teil 1");
+  const scrollRestoreRef = useRef(0);
+  const [incomingInvite, setIncomingInvite] = useState(null);
+  const [activePeerRoom, setActivePeerRoom] = useState(null);
   const [upgradeModal, setUpgradeModal] = useState(false);
   const [settingsModal, setSettingsModal] = useState(false);
   const [adminModal, setAdminModal] = useState(false);
@@ -5841,6 +7216,15 @@ function App() {
   const [announcements, setAnnouncements] = useState(() => readProgressStore().announcements || []);
   const [kickedMessage, setKickedMessage] = useState("");
   const [billingStatus, setBillingStatus] = useState("");
+  const restoreListScroll = useCallback(() => {
+    const y = scrollRestoreRef.current || 0;
+    requestAnimationFrame(() => {
+      try {
+        window.scrollTo({ top: y, behavior: "auto" });
+      } catch {
+      }
+    });
+  }, []);
   useEffect(() => {
     document.documentElement.classList.toggle("dark", dark);
     localStorage.setItem("tz_dark", dark ? "1" : "0");
@@ -5863,9 +7247,21 @@ function App() {
     setAdminModal(false);
     setUpgradeModal(false);
   }, []);
-  const forceLogout = useCallback((msg) => {
+  const forceLogout = useCallback((msg, hardWipe = false) => {
     try {
       localStorage.removeItem("tz_session_id");
+      localStorage.removeItem("tz_catalog_cache_v2");
+      if (hardWipe) {
+        localStorage.removeItem(PROGRESS_STORE_KEY);
+        localStorage.removeItem(HOREN_POS_KEY);
+      }
+      sessionStorage.clear();
+    } catch {
+    }
+    try {
+      if (navigator.serviceWorker?.controller) {
+        navigator.serviceWorker.controller.postMessage({ type: "PURGE_ALL_CACHES" });
+      }
     } catch {
     }
     setSessionId("");
@@ -5912,25 +7308,35 @@ function App() {
       if (mounted) setIsReady(true);
     });
     try {
-      const cachedCat = localStorage.getItem("tz_catalog_cache_v1");
+      const cachedCat = localStorage.getItem("tz_catalog_cache_v2");
       if (cachedCat) setCatalogMap(JSON.parse(cachedCat));
     } catch {
     }
-    sb.from("lesson_catalog").select("registry_id, lesson_key, lesson_order, title, subtitle, is_teaser, teaser_snippet").order("lesson_order", { ascending: true }).then(({ data }) => {
-      if (mounted && Array.isArray(data)) {
-        const grouped = {};
-        for (const row of data) {
-          if (!grouped[row.registry_id]) grouped[row.registry_id] = [];
-          grouped[row.registry_id].push(row);
+    (async () => {
+      try {
+        const allRows = [];
+        const pageSize = 1e3;
+        for (let from = 0; from < 5e3; from += pageSize) {
+          const { data, error } = await sb.from("lesson_catalog").select("registry_id, lesson_key, lesson_order, title, subtitle, is_teaser, teaser_snippet").order("registry_id", { ascending: true }).order("lesson_order", { ascending: true }).range(from, from + pageSize - 1);
+          if (error || !Array.isArray(data) || data.length === 0) break;
+          allRows.push(...data);
+          if (data.length < pageSize) break;
         }
-        setCatalogMap(grouped);
-        try {
-          localStorage.setItem("tz_catalog_cache_v1", JSON.stringify(grouped));
-        } catch {
+        if (mounted && allRows.length > 0) {
+          const grouped = {};
+          for (const row of allRows) {
+            if (!grouped[row.registry_id]) grouped[row.registry_id] = [];
+            grouped[row.registry_id].push(row);
+          }
+          setCatalogMap(grouped);
+          try {
+            localStorage.setItem("tz_catalog_cache_v2", JSON.stringify(grouped));
+          } catch {
+          }
         }
+      } catch {
       }
-    }).catch(() => {
-    });
+    })();
     sb.from("app_settings").select("key, value").in("key", ["pricing", "announcements"]).then(({ data }) => {
       if (!mounted || !Array.isArray(data)) return;
       for (const row of data) {
@@ -5985,10 +7391,10 @@ function App() {
     if (!profile?.id || !sessionId || user?.isGuest) return;
     const verifySession = async () => {
       try {
-        const { data } = await sb.from("profiles").select("active_session_id, is_banned, is_paid, plan_type, paid_until, trial_ends_at, role").eq("id", profile.id).single();
+        const { data } = await sb.from("profiles").select("active_session_id, is_banned, is_paid, plan_type, paid_until, trial_ends_at, role, friend_code, created_at").eq("id", profile.id).single();
         if (!data) return;
         if (data.is_banned || data.active_session_id && data.active_session_id !== sessionId) {
-          forceLogout(t("session_kicked", userLang));
+          forceLogout(t("session_kicked", userLang), Boolean(data.is_banned));
           return;
         }
         setProfile((prev) => prev ? { ...prev, ...data } : prev);
@@ -6002,7 +7408,7 @@ function App() {
         const next = payload?.new;
         if (!next) return;
         if (next.is_banned || next.active_session_id && next.active_session_id !== sessionId) {
-          forceLogout(t("session_kicked", userLang));
+          forceLogout(t("session_kicked", userLang), Boolean(next.is_banned));
         } else {
           setProfile((prev) => prev ? { ...prev, ...next } : prev);
         }
@@ -6022,6 +7428,37 @@ function App() {
       sb.removeChannel(channel);
     };
   }, [profile?.id, sessionId, user?.isGuest, forceLogout, userLang]);
+  useEffect(() => {
+    if (!profile?.id || user?.isGuest) {
+      setIncomingInvite(null);
+      return;
+    }
+    const pollInvites = async () => {
+      try {
+        const { data } = await sb.rpc("rpc_peer_exam", { p_action: "poll_invites", p_payload: {} });
+        if (!Array.isArray(data?.sessions)) return;
+        const pendingForMe = data.sessions.find((s) => s.guest_user_id === profile.id && s.status === "pending");
+        setIncomingInvite(pendingForMe || null);
+      } catch {
+      }
+    };
+    pollInvites();
+    const invChan = sb.channel(`peer_invites_${profile.id}`).on(
+      "postgres_changes",
+      { event: "*", schema: "public", table: "peer_exam_sessions", filter: `guest_user_id=eq.${profile.id}` },
+      (payload) => {
+        const row = payload?.new;
+        if (!row) return;
+        if (row.status === "pending") setIncomingInvite(row);
+        else if (incomingInvite?.id === row.id) setIncomingInvite(null);
+      }
+    ).subscribe();
+    const pId = setInterval(pollInvites, 7e3);
+    return () => {
+      clearInterval(pId);
+      sb.removeChannel(invChan);
+    };
+  }, [profile?.id, user?.isGuest, incomingInvite?.id]);
   const hasAccess = useMemo(() => {
     if (!profile || !user || user.isGuest) return false;
     const now = Date.now();
@@ -6219,7 +7656,41 @@ function App() {
     }
     setUpgradeModal(true);
   };
+  const handleRespondInvite = async (accept) => {
+    if (!incomingInvite?.id) return;
+    const inv = incomingInvite;
+    setIncomingInvite(null);
+    try {
+      const { data } = await sb.rpc("rpc_peer_exam", {
+        p_action: "respond_invite",
+        p_payload: { sessionId: inv.id, accept }
+      });
+      if (!accept || !data?.ok || !data?.session) return;
+      const sess = data.session;
+      const targetLvl = sess.lesson_level === "B2" ? "B2" : "B1";
+      setLevel(targetLvl);
+      setView("sprechen");
+      if (sess.lesson_sub) setSprechenTab(sess.lesson_sub);
+      if (hasAccess) {
+        await ensureBundleLoaded(`${targetLvl.toLowerCase()}_sprechen.json`);
+      }
+      const sp = window.SAHLA_DATA?.[targetLvl.toLowerCase()]?.sprechen || {};
+      const pool = [...sp.teil1 || [], ...sp.teil2 || [], ...sp.teil3 || []];
+      const found = pool.find((x) => String(x.id) === String(sess.lesson_id)) || {
+        id: sess.lesson_id,
+        level: targetLvl,
+        sub: sess.lesson_sub || "Teil 1",
+        title: sess.lesson_title || "Sprechen"
+      };
+      setActivePeerRoom(sess);
+      setActiveExam(null);
+      setActiveSchreiben(null);
+      setActiveSprechen({ lesson: found, lessonList: pool });
+    } catch {
+    }
+  };
   if (!isReady) return /* @__PURE__ */ React.createElement(SplashScreen, null);
+  const inviteBanner = incomingInvite && !user?.isGuest ? /* @__PURE__ */ React.createElement("div", { style: { position: "fixed", top: 14, left: 12, right: 12, zIndex: 9999, display: "flex", justifyContent: "center", pointerEvents: "none" } }, /* @__PURE__ */ React.createElement("div", { className: "card", style: { maxWidth: 460, width: "100%", padding: 14, borderColor: "var(--gold-border)", background: "var(--card)", boxShadow: "0 14px 36px rgba(0,0,0,0.32)", pointerEvents: "auto" } }, /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, fontSize: "0.9rem", color: "var(--gold)", marginBottom: 4 } }, t("incoming_invite", userLang)), /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontWeight: 800, fontSize: "0.88rem", marginBottom: 10 } }, incomingInvite.host_username, " (#", incomingInvite.host_friend_code, ") \xB7 ", incomingInvite.lesson_level, " ", incomingInvite.lesson_sub, " \xB7 ", incomingInvite.lesson_title), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", gap: 8 } }, /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => handleRespondInvite(true), className: "auth-btn btn-check-telc", style: { flex: 1, padding: "8px 12px", fontSize: "0.82rem" } }, t("accept_invite", userLang)), /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => handleRespondInvite(false), className: "btn-prev-bar", style: { flex: 1, padding: "8px 12px", fontSize: "0.82rem", color: "var(--badc)" } }, t("decline_invite", userLang))))) : null;
   const noticeModal = kickedMessage ? /* @__PURE__ */ React.createElement("div", { className: "overlay", onClick: () => setKickedMessage("") }, /* @__PURE__ */ React.createElement("div", { className: "sheet", onClick: (e) => e.stopPropagation() }, /* @__PURE__ */ React.createElement("h3", { style: { margin: "0 0 10px", fontWeight: 900, color: "var(--badc)" } }, t("session_notice_title", userLang)), /* @__PURE__ */ React.createElement("p", { style: { lineHeight: 1.7, color: "var(--text)", marginBottom: 16 } }, kickedMessage), /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => setKickedMessage(""), className: "auth-btn" }, t("ok_btn", userLang)))) : null;
   if (!langPicked) {
     return /* @__PURE__ */ React.createElement(
@@ -6250,7 +7721,7 @@ function App() {
     ));
   }
   if (activeExam) {
-    return /* @__PURE__ */ React.createElement("div", { style: { direction: isRtlLang(userLang) ? "rtl" : "ltr" } }, noticeModal, /* @__PURE__ */ React.createElement(
+    return /* @__PURE__ */ React.createElement("div", { style: { direction: isRtlLang(userLang) ? "rtl" : "ltr" } }, noticeModal, inviteBanner, /* @__PURE__ */ React.createElement(
       ExamView,
       {
         exam: activeExam.exam,
@@ -6258,7 +7729,10 @@ function App() {
         examList: activeExam.examList,
         onRetryRandom: activeExam.onRetryRandom,
         onOpenExam: (ex, list) => setActiveExam({ exam: ex, timerSeconds: activeExam.timerSeconds, examList: list || activeExam.examList, onRetryRandom: activeExam.onRetryRandom }),
-        onBack: () => setActiveExam(null),
+        onBack: () => {
+          setActiveExam(null);
+          restoreListScroll();
+        },
         userLang,
         dark,
         onToggleDark: () => setDark(!dark)
@@ -6266,13 +7740,16 @@ function App() {
     ));
   }
   if (activeSchreiben) {
-    return /* @__PURE__ */ React.createElement("div", { style: { direction: isRtlLang(userLang) ? "rtl" : "ltr" } }, noticeModal, /* @__PURE__ */ React.createElement(
+    return /* @__PURE__ */ React.createElement("div", { style: { direction: isRtlLang(userLang) ? "rtl" : "ltr" } }, noticeModal, inviteBanner, /* @__PURE__ */ React.createElement(
       SchreibenDetail,
       {
         lesson: activeSchreiben.lesson,
         lessonList: activeSchreiben.lessonList,
         onOpenLesson: (les) => setActiveSchreiben({ lesson: les, lessonList: activeSchreiben.lessonList }),
-        onBack: () => setActiveSchreiben(null),
+        onBack: () => {
+          setActiveSchreiben(null);
+          restoreListScroll();
+        },
         userLang,
         dark,
         onToggleDark: () => setDark(!dark)
@@ -6280,21 +7757,28 @@ function App() {
     ));
   }
   if (activeSprechen) {
-    return /* @__PURE__ */ React.createElement("div", { style: { direction: isRtlLang(userLang) ? "rtl" : "ltr" } }, noticeModal, /* @__PURE__ */ React.createElement(
+    return /* @__PURE__ */ React.createElement("div", { style: { direction: isRtlLang(userLang) ? "rtl" : "ltr" } }, noticeModal, inviteBanner, /* @__PURE__ */ React.createElement(
       SprechenDetail,
       {
         lesson: activeSprechen.lesson,
         lessonList: activeSprechen.lessonList,
         onOpenLesson: (les) => setActiveSprechen({ lesson: les, lessonList: activeSprechen.lessonList }),
-        onBack: () => setActiveSprechen(null),
+        onBack: () => {
+          setActiveSprechen(null);
+          setActivePeerRoom(null);
+          restoreListScroll();
+        },
         userLang,
         dark,
-        onToggleDark: () => setDark(!dark)
+        onToggleDark: () => setDark(!dark),
+        user,
+        profile,
+        initialPeerRoom: activePeerRoom
       }
     ));
   }
   const activeColor = level === "B2" ? "var(--b2)" : "var(--primary)";
-  return /* @__PURE__ */ React.createElement("div", { style: { direction: isRtlLang(userLang) ? "rtl" : "ltr" } }, noticeModal, /* @__PURE__ */ React.createElement("header", { className: "header" }, /* @__PURE__ */ React.createElement("div", { className: "brand" }, /* @__PURE__ */ React.createElement(LogoImage, { size: 38 }), /* @__PURE__ */ React.createElement("div", { className: "brand-text" }, /* @__PURE__ */ React.createElement("div", { className: "header-title de" }, "Deutshflix"), /* @__PURE__ */ React.createElement("div", { className: "header-subtitle" }, accessBadgeText, " \xB7 ", level))), /* @__PURE__ */ React.createElement("div", { className: "header-actions" }, profile?.role === "admin" && !user?.isGuest && /* @__PURE__ */ React.createElement(
+  return /* @__PURE__ */ React.createElement("div", { style: { direction: isRtlLang(userLang) ? "rtl" : "ltr" } }, noticeModal, inviteBanner, /* @__PURE__ */ React.createElement("header", { className: "header" }, /* @__PURE__ */ React.createElement("div", { className: "brand" }, /* @__PURE__ */ React.createElement(LogoImage, { size: 38 }), /* @__PURE__ */ React.createElement("div", { className: "brand-text" }, /* @__PURE__ */ React.createElement("div", { className: "header-title de" }, "Deutshflix"), /* @__PURE__ */ React.createElement("div", { className: "header-subtitle" }, accessBadgeText, " \xB7 ", level))), /* @__PURE__ */ React.createElement("div", { className: "header-actions" }, profile?.role === "admin" && !user?.isGuest && /* @__PURE__ */ React.createElement(
     "button",
     {
       type: "button",
@@ -6334,8 +7818,13 @@ function App() {
       hasAccess,
       catalogMap,
       bundleLoading,
+      activeTabProp: lesenTab,
+      onChangeTab: setLesenTab,
       onGoPruefung: () => setView("pruefung"),
-      onOpenExam: (ex, list) => setActiveExam({ exam: ex, timerSeconds: null, examList: list }),
+      onOpenExam: (ex, list) => {
+        scrollRestoreRef.current = window.scrollY || 0;
+        setActiveExam({ exam: ex, timerSeconds: null, examList: list });
+      },
       onUpgrade: openUpgradeHandler
     }
   ), view === "horen" && /* @__PURE__ */ React.createElement(
@@ -6347,6 +7836,12 @@ function App() {
       hasAccess,
       catalogMap,
       bundleLoading,
+      activeTeilProp: horenTeil,
+      onChangeTeil: setHorenTeil,
+      modeProp: horenMode,
+      onChangeMode: setHorenMode,
+      codeTeilProp: horenCodeTeil,
+      onChangeCodeTeil: setHorenCodeTeil,
       onUpgrade: openUpgradeHandler
     }
   ), view === "schreiben" && /* @__PURE__ */ React.createElement(
@@ -6358,7 +7853,10 @@ function App() {
       hasAccess,
       catalogMap,
       bundleLoading,
-      onOpenSchreiben: (les, list) => setActiveSchreiben({ lesson: les, lessonList: list }),
+      onOpenSchreiben: (les, list) => {
+        scrollRestoreRef.current = window.scrollY || 0;
+        setActiveSchreiben({ lesson: les, lessonList: list });
+      },
       onUpgrade: openUpgradeHandler
     }
   ), view === "sprechen" && /* @__PURE__ */ React.createElement(
@@ -6370,7 +7868,12 @@ function App() {
       hasAccess,
       catalogMap,
       bundleLoading,
-      onOpenSprechen: (les, list) => setActiveSprechen({ lesson: les, lessonList: list }),
+      tabProp: sprechenTab,
+      onChangeTab: setSprechenTab,
+      onOpenSprechen: (les, list) => {
+        scrollRestoreRef.current = window.scrollY || 0;
+        setActiveSprechen({ lesson: les, lessonList: list });
+      },
       onUpgrade: openUpgradeHandler
     }
   ), view === "pruefung" && /* @__PURE__ */ React.createElement(
