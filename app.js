@@ -2304,7 +2304,13 @@ const Icon = {
   Volume: ({ c = "currentColor", s = 17 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("polygon", { points: "11 5 6 9 2 9 2 15 6 15 11 19 11 5" }), /* @__PURE__ */ React.createElement("path", { d: "M15.54 8.46a5 5 0 0 1 0 7.07" }), /* @__PURE__ */ React.createElement("path", { d: "M19.07 4.93a10 10 0 0 1 0 14.14" })),
   Users: ({ c = "currentColor", s = 17 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("path", { d: "M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" }), /* @__PURE__ */ React.createElement("circle", { cx: "9", cy: "7", r: "4" }), /* @__PURE__ */ React.createElement("path", { d: "M22 21v-2a4 4 0 0 0-3-3.87" }), /* @__PURE__ */ React.createElement("path", { d: "M16 3.13a4 4 0 0 1 0 7.75" })),
   MicOff: ({ c = "currentColor", s = 17 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("line", { x1: "2", y1: "2", x2: "22", y2: "22" }), /* @__PURE__ */ React.createElement("path", { d: "M18.89 13.23A7.12 7.12 0 0 0 19 12v-2" }), /* @__PURE__ */ React.createElement("path", { d: "M5 10v2a7 7 0 0 0 12 5" }), /* @__PURE__ */ React.createElement("path", { d: "M15 9.34V5a3 3 0 0 0-5.68-1.33" }), /* @__PURE__ */ React.createElement("path", { d: "M9 9v3a3 3 0 0 0 5.12 2.12" }), /* @__PURE__ */ React.createElement("line", { x1: "12", y1: "19", x2: "12", y2: "22" })),
-  PhoneCall: ({ c = "currentColor", s = 17 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("path", { d: "M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" }))
+  PhoneCall: ({ c = "currentColor", s = 17 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("path", { d: "M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" })),
+  Trash: ({ c = "currentColor", s = 15 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("polyline", { points: "3 6 5 6 21 6" }), /* @__PURE__ */ React.createElement("path", { d: "M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2" }), /* @__PURE__ */ React.createElement("line", { x1: "10", y1: "11", x2: "10", y2: "17" }), /* @__PURE__ */ React.createElement("line", { x1: "14", y1: "11", x2: "14", y2: "17" })),
+  Search: ({ c = "currentColor", s = 16 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("circle", { cx: "11", cy: "11", r: "8" }), /* @__PURE__ */ React.createElement("line", { x1: "21", y1: "21", x2: "16.65", y2: "16.65" })),
+  Ban: ({ c = "currentColor", s = 15 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("circle", { cx: "12", cy: "12", r: "10" }), /* @__PURE__ */ React.createElement("line", { x1: "4.93", y1: "4.93", x2: "19.07", y2: "19.07" })),
+  UserCheck: ({ c = "currentColor", s = 16 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("path", { d: "M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" }), /* @__PURE__ */ React.createElement("circle", { cx: "8.5", cy: "7", r: "4" }), /* @__PURE__ */ React.createElement("polyline", { points: "17 11 19 13 23 9" })),
+  UserX: ({ c = "currentColor", s = 16 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("path", { d: "M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" }), /* @__PURE__ */ React.createElement("circle", { cx: "8.5", cy: "7", r: "4" }), /* @__PURE__ */ React.createElement("line", { x1: "18", y1: "8", x2: "23", y2: "13" }), /* @__PURE__ */ React.createElement("line", { x1: "23", y1: "8", x2: "18", y2: "13" })),
+  Refresh: ({ c = "currentColor", s = 16 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("polyline", { points: "23 4 23 10 17 10" }), /* @__PURE__ */ React.createElement("polyline", { points: "1 20 1 14 7 14" }), /* @__PURE__ */ React.createElement("path", { d: "M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15" }))
 };
 const themeInk = (isB2) => isB2 ? "var(--b2-ink)" : "var(--primary-ink)";
 const themeSoft = (isB2) => isB2 ? "var(--b2-soft)" : "var(--primary-soft)";
@@ -6593,8 +6599,8 @@ function AuthScreen({ userLang, onAuth, onGuest, dark, onToggleDark }) {
   const handleSubmit = async (e) => {
     e.preventDefault();
     setErr("");
-    const clean = username.trim().toLowerCase();
-    if (!/^[a-z0-9_.-]{3,24}$/.test(clean)) {
+    const clean = username.trim().toLowerCase().replace(/\s+/g, " ");
+    if (!/^[a-z0-9_.\s-]{3,32}$/.test(clean) || clean.replace(/\s+/g, "").length < 3) {
       setErr(t("bad_username", userLang));
       return;
     }
@@ -6686,7 +6692,7 @@ function AuthScreen({ userLang, onAuth, onGuest, dark, onToggleDark }) {
 function TeaserLockCard({ catalogItem, userLang, onUpgrade }) {
   return /* @__PURE__ */ React.createElement("div", { className: "card", style: { padding: 16, borderColor: "var(--gold-border)" } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 8, gap: 8 } }, /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontWeight: 900, fontSize: "1rem", minWidth: 0, overflow: "hidden", textOverflow: "ellipsis" } }, /* @__PURE__ */ React.createElement(LessonTitle, { title: catalogItem.title, lang: userLang })), /* @__PURE__ */ React.createElement("span", { style: { background: "var(--gold-soft)", color: "var(--gold)", border: "1px solid var(--gold-border)", padding: "3px 10px", borderRadius: 8, fontSize: "0.75rem", fontWeight: 900, flexShrink: 0 } }, t("pro_badge", userLang))), catalogItem.teaser_snippet && /* @__PURE__ */ React.createElement("div", { className: "de blur-lock", style: { fontSize: "0.88rem", color: "var(--muted)", lineHeight: 1.6, marginBottom: 12 } }, catalogItem.teaser_snippet), /* @__PURE__ */ React.createElement("button", { type: "button", onClick: onUpgrade, className: "gold-cta", style: { width: "100%", padding: "11px 14px", borderRadius: 12, display: "flex", alignItems: "center", justifyContent: "center", gap: 8 } }, /* @__PURE__ */ React.createElement(Icon.Crown, { s: 17, c: "var(--gold-btn-ink)" }), /* @__PURE__ */ React.createElement("span", null, t("upgrade_gold", userLang))));
 }
-function NotificationsModal({ userLang, announcements, onContinueLast, onClose }) {
+function NotificationsModal({ userLang, announcements, privateNotices = [], onContinueLast, onClose }) {
   const progress = useProgressState();
   const [remState, setRemState] = useState(() => Boolean(progress.remindersEnabled));
   const [testNote, setTestNote] = useState("");
@@ -6751,32 +6757,92 @@ function NotificationsModal({ userLang, announcements, onContinueLast, onClose }
     },
     /* @__PURE__ */ React.createElement(Icon.Send, { c: "var(--text)", s: 14 }),
     /* @__PURE__ */ React.createElement("span", null, t("test_reminder", userLang))
-  ), testNote && /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.78rem", fontWeight: 800, color: "var(--okc)", textAlign: "center" } }, /* @__PURE__ */ React.createElement(AutoTrans, { text: testNote, lang: userLang })))), mergedAnnouncements.length === 0 ? /* @__PURE__ */ React.createElement("div", { className: "card", style: { padding: 18, textAlign: "center", color: "var(--muted)", fontSize: "0.88rem", marginBottom: 0 } }, t("no_notifications", userLang)) : /* @__PURE__ */ React.createElement("div", { style: { display: "flex", flexDirection: "column", gap: 8 } }, mergedAnnouncements.map((item, idx) => /* @__PURE__ */ React.createElement("div", { key: item.id || idx, className: "card", style: { padding: 14, marginBottom: 0 } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", gap: 8, marginBottom: 6 } }, /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, fontSize: "0.96rem", color: "var(--ink)" } }, /* @__PURE__ */ React.createElement(AutoTrans, { text: item.title, lang: userLang })), /* @__PURE__ */ React.createElement("span", { className: "mono", style: { padding: "2px 8px", borderRadius: 7, background: "var(--sel-bg)", color: "var(--sel-ink)", border: "1px solid var(--sel-border)", fontSize: "0.7rem", fontWeight: 900, flexShrink: 0 } }, item.level || "ALL")), item.body && /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.86rem", color: "var(--muted)", lineHeight: 1.65 } }, /* @__PURE__ */ React.createElement(AutoTrans, { text: item.body, lang: userLang })), item.date && /* @__PURE__ */ React.createElement("div", { className: "mono", style: { fontSize: "0.72rem", color: "var(--muted)", marginTop: 6 } }, item.date))))));
+  ), testNote && /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.78rem", fontWeight: 800, color: "var(--okc)", textAlign: "center" } }, /* @__PURE__ */ React.createElement(AutoTrans, { text: testNote, lang: userLang })))), Array.isArray(privateNotices) && privateNotices.length > 0 && /* @__PURE__ */ React.createElement("div", { style: { display: "flex", flexDirection: "column", gap: 8, marginBottom: 12 } }, privateNotices.map((pn) => /* @__PURE__ */ React.createElement("div", { key: pn.id, className: "card", style: { padding: 14, marginBottom: 0, borderColor: "var(--gold-border)", background: "var(--gold-soft)" } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", gap: 8, marginBottom: 6 } }, /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, fontSize: "0.96rem", color: "var(--ink)" } }, pn.title), /* @__PURE__ */ React.createElement("span", { style: { padding: "2px 8px", borderRadius: 7, background: "var(--check-bg)", color: "var(--check-ink)", fontSize: "0.7rem", fontWeight: 900, flexShrink: 0 } }, pn.sender_label || "\u0631\u0633\u0627\u0644\u0629 \u062E\u0627\u0635\u0629 \u0645\u0646 \u0627\u0644\u0625\u062F\u0627\u0631\u0629")), /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.86rem", color: "var(--text)", lineHeight: 1.65 } }, pn.body), pn.created_at && /* @__PURE__ */ React.createElement("div", { className: "mono", style: { fontSize: "0.72rem", color: "var(--muted)", marginTop: 6 } }, String(pn.created_at).slice(0, 16).replace("T", " "))))), mergedAnnouncements.length === 0 && (!privateNotices || privateNotices.length === 0) ? /* @__PURE__ */ React.createElement("div", { className: "card", style: { padding: 18, textAlign: "center", color: "var(--muted)", fontSize: "0.88rem", marginBottom: 0 } }, t("no_notifications", userLang)) : mergedAnnouncements.length > 0 ? /* @__PURE__ */ React.createElement("div", { style: { display: "flex", flexDirection: "column", gap: 8 } }, mergedAnnouncements.map((item, idx) => /* @__PURE__ */ React.createElement("div", { key: item.id || idx, className: "card", style: { padding: 14, marginBottom: 0 } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", gap: 8, marginBottom: 6 } }, /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, fontSize: "0.96rem", color: "var(--ink)" } }, /* @__PURE__ */ React.createElement(AutoTrans, { text: item.title, lang: userLang })), /* @__PURE__ */ React.createElement("span", { className: "mono", style: { padding: "2px 8px", borderRadius: 7, background: "var(--sel-bg)", color: "var(--sel-ink)", border: "1px solid var(--sel-border)", fontSize: "0.7rem", fontWeight: 900, flexShrink: 0 } }, item.level || "ALL")), item.body && /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.86rem", color: "var(--muted)", lineHeight: 1.65 } }, /* @__PURE__ */ React.createElement(AutoTrans, { text: item.body, lang: userLang })), item.date && /* @__PURE__ */ React.createElement("div", { className: "mono", style: { fontSize: "0.72rem", color: "var(--muted)", marginTop: 6 } }, item.date)))) : null));
 }
 function AdminPanelModal({ userLang, initialPricing, initialAnnouncements, onPricingUpdated, onAnnouncementsUpdated, onClose }) {
   const [tab, setTab] = useState("users");
   const [query, setQuery] = useState("");
+  const [statusFilter, setStatusFilter] = useState("all");
   const [loading, setLoading] = useState(true);
   const [busyId, setBusyId] = useState("");
   const [err, setErr] = useState("");
   const [okMsg, setOkMsg] = useState("");
-  const [stats, setStats] = useState({ totalUsers: 0, paidUsers: 0, pendingPayments: 0 });
+  const [stats, setStats] = useState({ totalUsers: 0, paidUsers: 0, freeUsers: 0, bannedUsers: 0, activeNow: 0, pendingPayments: 0, totalRevenueMad: 0 });
   const [users, setUsers] = useState([]);
   const [payments, setPayments] = useState([]);
   const [securityLogs, setSecurityLogs] = useState([]);
+  const [directNotices, setDirectNotices] = useState([]);
   const [announcements, setAnnouncements] = useState(() => Array.isArray(initialAnnouncements) ? initialAnnouncements : []);
   const [annTitle, setAnnTitle] = useState("");
   const [annBody, setAnnBody] = useState("");
   const [annLevel, setAnnLevel] = useState("ALL");
+  const [directTarget, setDirectTarget] = useState("");
+  const [directTitle, setDirectTitle] = useState("");
+  const [directBody, setDirectBody] = useState("");
   const [price15, setPrice15] = useState(String(initialPricing?.["15_days_mad"] || 30));
   const [price30, setPrice30] = useState(String(initialPricing?.monthly_mad || 50));
   const [resetLookup, setResetLookup] = useState("");
   const [customPw, setCustomPw] = useState("");
   const [resetResult, setResetResult] = useState(null);
   const [pwCopied, setPwCopied] = useState(false);
+  const [customDaysByUser, setCustomDaysByUser] = useState({});
+  const [noticeDraftUser, setNoticeDraftUser] = useState(null);
+  const [noticeDraftTitle, setNoticeDraftTitle] = useState("");
+  const [noticeDraftBody, setNoticeDraftBody] = useState("");
+  const [confirmDeleteUser, setConfirmDeleteUser] = useState(null);
+  const [aiInput, setAiInput] = useState("");
+  const [aiBusy, setAiBusy] = useState(false);
+  const [aiError, setAiError] = useState("");
+  const [aiResponse, setAiResponse] = useState(null);
   const showOk = (m) => {
     setOkMsg(m);
-    setTimeout(() => setOkMsg(""), 3e3);
+    setTimeout(() => setOkMsg(""), 4e3);
+  };
+  const translatePlatformAr = (p) => {
+    if (p === "android_huawei") return "\u062A\u0637\u0628\u064A\u0642 \u0627\u0644\u0647\u0627\u062A\u0641";
+    if (p === "web_pwa") return "\u0645\u062A\u0635\u0641\u062D \u0627\u0644\u0648\u064A\u0628";
+    if (p === "ios_pwa") return "\u0647\u0627\u062A\u0641 \u0622\u064A\u0641\u0648\u0646";
+    if (p === "desktop_pwa") return "\u0627\u0644\u062D\u0627\u0633\u0648\u0628";
+    return "\u063A\u064A\u0631 \u0645\u062D\u062F\u062F";
+  };
+  const translatePlanAr = (plan) => {
+    if (plan === "lifetime") return "\u0645\u062F\u0649 \u0627\u0644\u062D\u064A\u0627\u0629";
+    if (plan === "1_day") return "\u064A\u0648\u0645 \u0648\u0627\u062D\u062F";
+    if (plan === "7_days") return "\u0633\u0628\u0639\u0629 \u0623\u064A\u0627\u0645";
+    if (plan === "15_days") return "\u062E\u0645\u0633\u0629 \u0639\u0634\u0631 \u064A\u0648\u0645\u0627\u064B";
+    if (plan === "monthly") return "\u0634\u0647\u0631 \u0643\u0627\u0645\u0644";
+    if (plan === "90_days") return "\u062A\u0633\u0639\u0648\u0646 \u064A\u0648\u0645\u0627\u064B";
+    if (plan === "trial") return "\u0641\u062A\u0631\u0629 \u062A\u062C\u0631\u064A\u0628\u064A\u0629";
+    if (plan === "free") return "\u0645\u062C\u0627\u0646\u064A \u063A\u064A\u0631 \u062F\u0627\u0641\u0639";
+    if (String(plan || "").startsWith("custom_")) return `\u0645\u062F\u0629 \u0645\u062E\u0635\u0635\u0629 (${String(plan).replace("custom_", "").replace("d", "")} \u064A\u0648\u0645)`;
+    return "\u0645\u062C\u0627\u0646\u064A";
+  };
+  const translateEventAr = (ev) => {
+    const map = {
+      reserved_admin_impersonation_blocked: "\u0645\u0646\u0639 \u0645\u062D\u0627\u0648\u0644\u0629 \u0627\u0646\u062A\u062D\u0627\u0644 \u0627\u0633\u0645 \u0627\u0644\u0645\u0634\u0631\u0641 \u0627\u0644\u0645\u062D\u062C\u0648\u0632",
+      duplicate_trial_blocked: "\u0645\u0646\u0639 \u062A\u0643\u0631\u0627\u0631 \u0627\u0644\u062A\u062C\u0631\u0628\u0629 \u0627\u0644\u0645\u062C\u0627\u0646\u064A\u0629 \u0639\u0644\u0649 \u0646\u0641\u0633 \u0627\u0644\u062C\u0647\u0627\u0632",
+      admin_password_reset: "\u062A\u0648\u0644\u064A\u062F \u0643\u0644\u0645\u0629 \u0633\u0631 \u062C\u062F\u064A\u062F\u0629 \u0645\u0646 \u0627\u0644\u0625\u062F\u0627\u0631\u0629",
+      admin_device_reset: "\u0641\u0643 \u0642\u0641\u0644 \u0627\u0644\u062C\u0647\u0627\u0632 \u0645\u0646 \u0627\u0644\u0625\u062F\u0627\u0631\u0629",
+      admin_session_kicked: "\u0637\u0631\u062F \u0627\u0644\u062C\u0644\u0633\u0629 \u0627\u0644\u0646\u0634\u0637\u0629 \u0641\u0648\u0631\u0627\u064B",
+      admin_marked_unpaid: "\u0625\u063A\u0644\u0627\u0642 \u0627\u0644\u0627\u0634\u062A\u0631\u0627\u0643 \u0648\u0627\u0644\u062A\u062D\u0648\u064A\u0644 \u0625\u0644\u0649 \u063A\u064A\u0631 \u062F\u0627\u0641\u0639",
+      admin_plan_updated: "\u062A\u0639\u062F\u064A\u0644 \u0645\u062F\u0629 \u0627\u0644\u0627\u0634\u062A\u0631\u0627\u0643",
+      admin_direct_notice_sent: "\u0625\u0631\u0633\u0627\u0644 \u0625\u0634\u0639\u0627\u0631 \u062E\u0627\u0635 \u0644\u0644\u0645\u0633\u062A\u062E\u062F\u0645",
+      admin_user_deleted: "\u062D\u0630\u0641 \u062D\u0633\u0627\u0628 \u0645\u0633\u062A\u062E\u062F\u0645 \u0646\u0647\u0627\u0626\u064A\u0627\u064B \u0645\u0646 \u0627\u0644\u0642\u0627\u0639\u062F\u0629",
+      admin_banned_user: "\u062D\u0638\u0631 \u0648\u062A\u0648\u0642\u064A\u0641 \u062D\u0633\u0627\u0628 \u0645\u0633\u062A\u062E\u062F\u0645",
+      admin_unbanned_user: "\u0631\u0641\u0639 \u0627\u0644\u062D\u0638\u0631 \u0639\u0646 \u062D\u0633\u0627\u0628 \u0645\u0633\u062A\u062E\u062F\u0645",
+      admin_bulk_expire_overdue: "\u062A\u0646\u0638\u064A\u0641 \u0627\u0644\u0627\u0634\u062A\u0631\u0627\u0643\u0627\u062A \u0627\u0644\u0645\u0646\u062A\u0647\u064A\u0629 \u062A\u0644\u0642\u0627\u0626\u064A\u0627\u064B",
+      admin_bulk_kick_sessions: "\u0625\u063A\u0644\u0627\u0642 \u0627\u0644\u062C\u0644\u0633\u0627\u062A \u0627\u0644\u0646\u0634\u0637\u0629 \u0644\u0644\u0623\u0639\u0636\u0627\u0621"
+    };
+    return map[ev] || "\u062D\u062F\u062B \u0646\u0638\u0627\u0645\u064A \u0645\u0633\u062C\u0644";
+  };
+  const translateErrorAr = (raw) => {
+    const msg = String(raw || "");
+    if (/ADMIN_ONLY|MISSING_AUTH/i.test(msg)) return "\u063A\u064A\u0631 \u0645\u0635\u0631\u062D \u0644\u0643: \u064A\u0644\u0632\u0645 \u0635\u0644\u0627\u062D\u064A\u0629 \u0627\u0644\u0645\u0634\u0631\u0641 \u0627\u0644\u0623\u0639\u0644\u0649 \u0648\u062A\u0641\u0639\u064A\u0644 \u0627\u0644\u062A\u0648\u0643\u0646 \u0627\u0644\u0623\u0645\u0646\u064A.";
+    if (/USER_NOT_FOUND/i.test(msg)) return "\u0644\u0645 \u064A\u062A\u0645 \u0627\u0644\u0639\u062B\u0648\u0631 \u0639\u0644\u0649 \u0647\u0630\u0627 \u0627\u0644\u062D\u0633\u0627\u0628\u060C \u062A\u0623\u0643\u062F \u0645\u0646 \u0627\u0644\u0627\u0633\u0645 \u0623\u0648 \u0627\u0644\u0645\u0639\u0631\u0651\u0641 \u0627\u0644\u0631\u0642\u0645\u064A.";
+    if (/CANNOT_DELETE_ADMIN|CANNOT_BAN_OWNER|CANNOT_DELETE_SELF|CANNOT_BAN_SELF|CANNOT_KICK_SELF/i.test(msg)) return "\u0639\u0645\u0644\u064A\u0629 \u0645\u062D\u0645\u064A\u0629: \u0644\u0627 \u064A\u0645\u0643\u0646 \u062D\u0630\u0641 \u0623\u0648 \u062D\u0638\u0631 \u062D\u0633\u0627\u0628 \u0627\u0644\u0645\u0634\u0631\u0641 \u0627\u0644\u0631\u0626\u064A\u0633\u064A.";
+    if (/PASSWORD_MIN_6_CHARS/i.test(msg)) return "\u064A\u062C\u0628 \u0623\u0646 \u062A\u062A\u0643\u0648\u0646 \u0643\u0644\u0645\u0629 \u0627\u0644\u0633\u0631 \u0645\u0646 6 \u0623\u062D\u0631\u0641 \u0639\u0644\u0649 \u0627\u0644\u0623\u0642\u0644.";
+    if (/EMPTY_NOTICE_BODY/i.test(msg)) return "\u064A\u0631\u062C\u0649 \u0643\u062A\u0627\u0628\u0629 \u0646\u0635 \u0627\u0644\u0631\u0633\u0627\u0644\u0629 \u0642\u0628\u0644 \u0627\u0644\u0625\u0631\u0633\u0627\u0644.";
+    return msg || "\u062D\u062F\u062B \u062E\u0637\u0623 \u063A\u064A\u0631 \u0645\u062A\u0648\u0642\u0639\u060C \u064A\u0631\u062C\u0649 \u0627\u0644\u062A\u0623\u0643\u062F \u0645\u0646 \u062A\u062D\u062F\u064A\u062B \u0645\u0644\u0641 \u0627\u0644\u0642\u0627\u0639\u062F\u0629 \u0641\u064A Supabase.";
   };
   const loadDashboard = async (q = "") => {
     setLoading(true);
@@ -6787,17 +6853,18 @@ function AdminPanelModal({ userLang, initialPricing, initialAnnouncements, onPri
         p_payload: { query: q }
       });
       if (error || !data?.ok) throw new Error(data?.error || error?.message || "ADMIN_ERR");
-      setStats(data.stats || { totalUsers: 0, paidUsers: 0, pendingPayments: 0 });
+      setStats(data.stats || { totalUsers: 0, paidUsers: 0, freeUsers: 0, bannedUsers: 0, activeNow: 0, pendingPayments: 0, totalRevenueMad: 0 });
       setUsers(data.users || []);
       setPayments(data.payments || []);
       if (Array.isArray(data.securityLogs)) setSecurityLogs(data.securityLogs);
+      if (Array.isArray(data.directNotices)) setDirectNotices(data.directNotices);
       if (Array.isArray(data.announcements)) setAnnouncements(data.announcements);
       if (data.pricing) {
         setPrice15(String(data.pricing["15_days_mad"] || 30));
         setPrice30(String(data.pricing.monthly_mad || 50));
       }
     } catch (e) {
-      setErr(e?.message || "Failed to load admin data");
+      setErr(translateErrorAr(e?.message));
     } finally {
       setLoading(false);
     }
@@ -6805,19 +6872,67 @@ function AdminPanelModal({ userLang, initialPricing, initialAnnouncements, onPri
   useEffect(() => {
     loadDashboard("");
   }, []);
-  const handleSetPlan = async (userId, days, freeGrant = false) => {
+  const handleSetPlan = async (userId, days, freeGrant = false, paidStatus = "") => {
     setBusyId(userId);
     setErr("");
     try {
       const { data, error } = await sb.rpc("rpc_admin_action", {
         p_action: "set_plan",
-        p_payload: { userId, days, freeGrant }
+        p_payload: { userId, days, freeGrant, paidStatus }
       });
       if (error || !data?.ok) throw new Error(data?.error || "ERR");
       await loadDashboard(query);
-      showOk(freeGrant ? "Free Pro access granted" : "Plan updated");
+      if (paidStatus === "unpaid" || days <= 0) {
+        showOk("\u062A\u0645 \u0625\u063A\u0644\u0627\u0642 \u0627\u0644\u0627\u0634\u062A\u0631\u0627\u0643 \u0648\u062A\u062D\u0648\u064A\u0644 \u0627\u0644\u062D\u0633\u0627\u0628 \u0625\u0644\u0649 \u063A\u064A\u0631 \u062F\u0627\u0641\u0639 \u0628\u0646\u062C\u0627\u062D");
+      } else {
+        showOk(freeGrant ? `\u062A\u0645 \u0645\u0646\u062D ${days >= 3650 ? "\u0645\u062F\u0649 \u0627\u0644\u062D\u064A\u0627\u0629" : `${days} \u064A\u0648\u0645`} \u0645\u062C\u0627\u0646\u0627\u064B \u0628\u0646\u062C\u0627\u062D` : `\u062A\u0645 \u0627\u0639\u062A\u0645\u0627\u062F \u0627\u0644\u062F\u0641\u0639 \u0648\u062A\u0641\u0639\u064A\u0644 ${days >= 3650 ? "\u0645\u062F\u0649 \u0627\u0644\u062D\u064A\u0627\u0629" : `${days} \u064A\u0648\u0645`} \u0628\u0646\u062C\u0627\u062D`);
+      }
     } catch (e) {
-      setErr(e?.message || "ERR");
+      setErr(translateErrorAr(e?.message));
+    } finally {
+      setBusyId("");
+    }
+  };
+  const handleSendDirectNotice = async ({ userId, friendCode, title, body }) => {
+    setBusyId(userId || "direct_notice");
+    setErr("");
+    try {
+      const { data, error } = await sb.rpc("rpc_admin_action", {
+        p_action: "send_direct_notice",
+        p_payload: {
+          userId: userId || "",
+          friendCode: friendCode || "",
+          title: title || "\u0631\u0633\u0627\u0644\u0629 \u062E\u0627\u0635\u0629 \u0645\u0646 \u0627\u0644\u0625\u062F\u0627\u0631\u0629",
+          body: body || ""
+        }
+      });
+      if (error || !data?.ok) throw new Error(data?.error || "ERR");
+      setNoticeDraftUser(null);
+      setNoticeDraftTitle("");
+      setNoticeDraftBody("");
+      setDirectTarget("");
+      setDirectTitle("");
+      setDirectBody("");
+      await loadDashboard(query);
+      showOk(`\u062A\u0645 \u0625\u0631\u0633\u0627\u0644 \u0627\u0644\u0625\u0634\u0639\u0627\u0631 \u0627\u0644\u062E\u0627\u0635 \u0625\u0644\u0649 ${data.username || "\u0627\u0644\u0645\u0633\u062A\u062E\u062F\u0645"} \u0641\u0648\u0631\u0627\u064B`);
+    } catch (e) {
+      setErr(translateErrorAr(e?.message));
+    } finally {
+      setBusyId("");
+    }
+  };
+  const handleDeleteDirectNotice = async (noticeId) => {
+    setBusyId(noticeId);
+    try {
+      const { data, error } = await sb.rpc("rpc_admin_action", {
+        p_action: "delete_direct_notice",
+        p_payload: { noticeId }
+      });
+      if (error || !data?.ok) throw new Error(data?.error || "ERR");
+      await loadDashboard(query);
+      showOk("\u062A\u0645 \u062D\u0630\u0641 \u0627\u0644\u0631\u0633\u0627\u0644\u0629 \u0627\u0644\u062E\u0627\u0635\u0629 \u0645\u0646 \u0627\u0644\u0633\u062C\u0644");
+    } catch (e) {
+      setErr(translateErrorAr(e?.message));
     } finally {
       setBusyId("");
     }
@@ -6841,9 +6956,10 @@ function AdminPanelModal({ userLang, initialPricing, initialAnnouncements, onPri
         newPassword: data.newPassword
       });
       setCustomPw("");
-      showOk("New password generated");
+      await loadDashboard(query);
+      showOk("\u062A\u0645 \u062A\u0648\u0644\u064A\u062F \u0643\u0644\u0645\u0629 \u0627\u0644\u0633\u0631 \u0627\u0644\u062C\u062F\u064A\u062F\u0629 \u0648\u0625\u063A\u0644\u0627\u0642 \u0627\u0644\u062C\u0644\u0633\u0629 \u0627\u0644\u0633\u0627\u0628\u0642\u0629");
     } catch (e) {
-      setErr(e?.message || "RESET_PASSWORD_ERR");
+      setErr(translateErrorAr(e?.message));
     } finally {
       setBusyId("");
     }
@@ -6853,11 +6969,25 @@ function AdminPanelModal({ userLang, initialPricing, initialAnnouncements, onPri
     setErr("");
     try {
       const { data, error } = await sb.rpc("rpc_admin_action", { p_action: "reset_device", p_payload: { userId } });
-      if (error || !data?.ok) throw new Error(data?.error || "RUN_SQL_UPDATE");
+      if (error || !data?.ok) throw new Error(data?.error || "ERR");
       await loadDashboard(query);
-      showOk("Device lock cleared");
+      showOk("\u062A\u0645 \u0641\u0643 \u0642\u0641\u0644 \u0627\u0644\u062C\u0647\u0627\u0632 \u0628\u0646\u062C\u0627\u062D\u060C \u064A\u0645\u0643\u0646 \u0644\u0644\u0639\u0636\u0648 \u0627\u0644\u062F\u062E\u0648\u0644 \u0645\u0646 \u0647\u0627\u062A\u0641 \u062C\u062F\u064A\u062F");
     } catch (e) {
-      setErr(e?.message || "ERR");
+      setErr(translateErrorAr(e?.message));
+    } finally {
+      setBusyId("");
+    }
+  };
+  const handleKickSession = async (userId) => {
+    setBusyId(userId);
+    setErr("");
+    try {
+      const { data, error } = await sb.rpc("rpc_admin_action", { p_action: "kick_session", p_payload: { userId } });
+      if (error || !data?.ok) throw new Error(data?.error || "ERR");
+      await loadDashboard(query);
+      showOk("\u062A\u0645 \u0637\u0631\u062F \u0627\u0644\u0645\u0633\u062A\u062E\u062F\u0645 \u0645\u0646 \u062C\u0644\u0633\u062A\u0647 \u0627\u0644\u062D\u0627\u0644\u064A\u0629 \u0641\u0648\u0631\u0627\u064B");
+    } catch (e) {
+      setErr(translateErrorAr(e?.message));
     } finally {
       setBusyId("");
     }
@@ -6869,9 +6999,38 @@ function AdminPanelModal({ userLang, initialPricing, initialAnnouncements, onPri
       const { data, error } = await sb.rpc("rpc_admin_action", { p_action: "toggle_ban", p_payload: { userId: u.id, isBanned: !u.is_banned } });
       if (error || !data?.ok) throw new Error(data?.error || "ERR");
       await loadDashboard(query);
-      showOk(u.is_banned ? "User unbanned" : "User banned");
+      showOk(u.is_banned ? "\u062A\u0645 \u0631\u0641\u0639 \u0627\u0644\u062D\u0638\u0631 \u0639\u0646 \u0627\u0644\u062D\u0633\u0627\u0628 \u0628\u0646\u062C\u0627\u062D" : "\u062A\u0645 \u062D\u0638\u0631 \u0627\u0644\u062D\u0633\u0627\u0628 \u0648\u0637\u0631\u062F\u0647 \u0645\u0646 \u0627\u0644\u062A\u0637\u0628\u064A\u0642 \u0641\u0648\u0631\u0627\u064B");
     } catch (e) {
-      setErr(e?.message || "ERR");
+      setErr(translateErrorAr(e?.message));
+    } finally {
+      setBusyId("");
+    }
+  };
+  const handleDeleteUser = async (userId) => {
+    setBusyId(userId);
+    setErr("");
+    try {
+      const { data, error } = await sb.rpc("rpc_admin_action", { p_action: "delete_user", p_payload: { userId } });
+      if (error || !data?.ok) throw new Error(data?.error || "ERR");
+      setConfirmDeleteUser(null);
+      await loadDashboard(query);
+      showOk(`\u062A\u0645 \u062D\u0630\u0641 \u0627\u0644\u062D\u0633\u0627\u0628 (${data.deletedUsername || ""}) \u0646\u0647\u0627\u0626\u064A\u0627\u064B \u0645\u0646 \u0627\u0644\u062A\u0637\u0628\u064A\u0642 \u0648\u0642\u0627\u0639\u062F\u0629 \u0627\u0644\u0628\u064A\u0627\u0646\u0627\u062A`);
+    } catch (e) {
+      setErr(translateErrorAr(e?.message));
+    } finally {
+      setBusyId("");
+    }
+  };
+  const handleBulkOp = async (op) => {
+    setBusyId(op);
+    setErr("");
+    try {
+      const { data, error } = await sb.rpc("rpc_admin_action", { p_action: "bulk_action", p_payload: { op } });
+      if (error || !data?.ok) throw new Error(data?.error || "ERR");
+      await loadDashboard(query);
+      showOk(`\u062A\u0645 \u062A\u0646\u0641\u064A\u0630 \u0627\u0644\u0639\u0645\u0644\u064A\u0629 \u0627\u0644\u062C\u0645\u0627\u0639\u064A\u0629 \u0639\u0644\u0649 ${data.affected || 0} \u062D\u0633\u0627\u0628`);
+    } catch (e) {
+      setErr(translateErrorAr(e?.message));
     } finally {
       setBusyId("");
     }
@@ -6883,9 +7042,9 @@ function AdminPanelModal({ userLang, initialPricing, initialAnnouncements, onPri
       const { data, error } = await sb.rpc("rpc_admin_action", { p_action: action, p_payload: { paymentId } });
       if (error || !data?.ok) throw new Error(data?.error || "ERR");
       await loadDashboard(query);
-      showOk(action === "approve_payment" ? "Payment approved" : "Payment rejected");
+      showOk(action === "approve_payment" ? "\u062A\u0645 \u062A\u0623\u0643\u064A\u062F \u0627\u0644\u062F\u0641\u0639 \u0648\u062A\u0641\u0639\u064A\u0644 \u0627\u0644\u0627\u0634\u062A\u0631\u0627\u0643 \u0628\u0646\u062C\u0627\u062D" : "\u062A\u0645 \u0631\u0641\u0636 \u0637\u0644\u0628 \u0627\u0644\u062F\u0641\u0639");
     } catch (e) {
-      setErr(e?.message || "ERR");
+      setErr(translateErrorAr(e?.message));
     } finally {
       setBusyId("");
     }
@@ -6902,9 +7061,9 @@ function AdminPanelModal({ userLang, initialPricing, initialAnnouncements, onPri
         p_payload: { announcements: nextList }
       });
       if (error || !data?.ok) throw new Error(data?.error || "ERR");
-      showOk("Published to all users");
+      showOk("\u062A\u0645 \u0646\u0634\u0631 \u0627\u0644\u0625\u0639\u0644\u0627\u0646 \u0627\u0644\u0639\u0627\u0645 \u0644\u062C\u0645\u064A\u0639 \u0627\u0644\u0645\u0633\u062A\u062E\u062F\u0645\u064A\u0646");
     } catch {
-      showOk("Saved locally (run SQL RPC update for global sync)");
+      showOk("\u062A\u0645 \u0627\u0644\u062D\u0641\u0638 \u0645\u062D\u0644\u064A\u0627\u064B (\u0642\u0645 \u0628\u062A\u062D\u062F\u064A\u062B \u0642\u0627\u0639\u062F\u0629 \u0627\u0644\u0628\u064A\u0627\u0646\u0627\u062A \u0644\u0644\u0645\u0632\u0627\u0645\u0646\u0629 \u0627\u0644\u0634\u0627\u0645\u0644\u0629)");
     }
   };
   const handleAddAnnouncement = async (e) => {
@@ -6934,17 +7093,225 @@ function AdminPanelModal({ userLang, initialPricing, initialAnnouncements, onPri
         p_action: "update_pricing",
         p_payload: nextPricing
       });
-      if (error || !data?.ok) throw new Error(data?.error || "RUN_SQL_UPDATE");
-      showOk("Pricing updated");
+      if (error || !data?.ok) throw new Error(data?.error || "ERR");
+      showOk("\u062A\u0645 \u062D\u0641\u0638 \u0627\u0644\u0623\u0633\u0639\u0627\u0631 \u0627\u0644\u062C\u062F\u064A\u062F\u0629 \u0648\u062A\u0639\u0645\u064A\u0645\u0647\u0627 \u0628\u0646\u062C\u0627\u062D");
     } catch (ex) {
-      setErr(ex?.message || "Pricing update error");
+      setErr(translateErrorAr(ex?.message));
     }
   };
-  return /* @__PURE__ */ React.createElement("div", { className: "overlay", onClick: onClose }, /* @__PURE__ */ React.createElement("div", { className: "sheet", style: { maxHeight: "90vh", overflowY: "auto" }, onClick: (e) => e.stopPropagation() }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 14 } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 8 } }, /* @__PURE__ */ React.createElement(Icon.Shield, { c: "var(--gold)", s: 22 }), /* @__PURE__ */ React.createElement("h2", { style: { margin: 0, fontWeight: 900, fontSize: "1.15rem" } }, t("admin_panel", userLang))), /* @__PURE__ */ React.createElement("button", { type: "button", onClick: onClose, className: "btnI" }, /* @__PURE__ */ React.createElement(Icon.X, null))), /* @__PURE__ */ React.createElement("div", { style: { display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: 8, marginBottom: 12 } }, /* @__PURE__ */ React.createElement("div", { className: "card", style: { padding: 10, marginBottom: 0, textAlign: "center" } }, /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.75rem", color: "var(--muted)" } }, /* @__PURE__ */ React.createElement(AutoTrans, { text: "\u0627\u0644\u0645\u0633\u062A\u062E\u062F\u0645\u0648\u0646", lang: userLang })), /* @__PURE__ */ React.createElement("div", { className: "mono", style: { fontWeight: 900, fontSize: "1.1rem" } }, stats.totalUsers)), /* @__PURE__ */ React.createElement("div", { className: "card", style: { padding: 10, marginBottom: 0, textAlign: "center" } }, /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.75rem", color: "var(--muted)" } }, /* @__PURE__ */ React.createElement(AutoTrans, { text: "\u0627\u0644\u0645\u0634\u062A\u0631\u0643\u0648\u0646", lang: userLang })), /* @__PURE__ */ React.createElement("div", { className: "mono", style: { fontWeight: 900, fontSize: "1.1rem", color: "var(--okc)" } }, stats.paidUsers)), /* @__PURE__ */ React.createElement("div", { className: "card", style: { padding: 10, marginBottom: 0, textAlign: "center" } }, /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.75rem", color: "var(--muted)" } }, /* @__PURE__ */ React.createElement(AutoTrans, { text: "\u0637\u0644\u0628\u0627\u062A \u0645\u0639\u0644\u0642\u0629", lang: userLang })), /* @__PURE__ */ React.createElement("div", { className: "mono", style: { fontWeight: 900, fontSize: "1.1rem", color: "var(--gold)" } }, stats.pendingPayments))), /* @__PURE__ */ React.createElement("div", { style: { display: "grid", gridTemplateColumns: "repeat(2, 1fr)", gap: 6, marginBottom: 12 } }, [
-    { id: "users", label: "\u0627\u0644\u0645\u0633\u062A\u062E\u062F\u0645\u0648\u0646" },
-    { id: "payments", label: `\u0627\u0644\u0645\u062F\u0641\u0648\u0639\u0627\u062A (${stats.pendingPayments})` },
-    { id: "announcements", label: "\u0646\u0634\u0631 \u0625\u0634\u0639\u0627\u0631 / \u062A\u0646\u0628\u064A\u0647" },
-    { id: "settings", label: "\u0627\u0644\u0623\u0633\u0639\u0627\u0631 \u0648\u0627\u0644\u0623\u0645\u0627\u0646" }
+  const runAdminAiCommand = async (promptOverride) => {
+    const promptTxt = (typeof promptOverride === "string" ? promptOverride : aiInput).trim();
+    if (!promptTxt) return;
+    if (typeof promptOverride === "string") setAiInput(promptOverride);
+    setAiBusy(true);
+    setAiError("");
+    setAiResponse(null);
+    try {
+      const { data: sessData } = await sb.auth.getSession();
+      const token = sessData?.session?.access_token;
+      if (!token) throw new Error("\u0627\u0646\u062A\u0647\u062A \u062C\u0644\u0633\u0629 \u0627\u0644\u0645\u0635\u0627\u062F\u0642\u0629\u060C \u064A\u0631\u062C\u0649 \u0625\u0639\u0627\u062F\u0629 \u062A\u0633\u062C\u064A\u0644 \u0627\u0644\u062F\u062E\u0648\u0644");
+      const res = await fetch("/api/admin-ai", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Authorization: `Bearer ${token}`
+        },
+        body: JSON.stringify({
+          instruction: promptTxt,
+          usersSummary: users,
+          stats
+        })
+      });
+      const rawText = await res.text();
+      let json = null;
+      try {
+        json = JSON.parse(rawText);
+      } catch {
+      }
+      if (!res.ok || !json?.ok) {
+        if (res.status === 404) {
+          throw new Error("\u062E\u062F\u0645\u0629 \u0627\u0644\u0645\u0633\u0627\u0639\u062F \u0627\u0644\u0630\u0643\u064A \u062A\u062A\u0637\u0644\u0628 \u062A\u0634\u063A\u064A\u0644 \u0627\u0644\u062E\u0627\u062F\u0645 \u0627\u0644\u062F\u0627\u0639\u0645 \u0644\u0644\u0630\u0643\u0627\u0621 \u0627\u0644\u0627\u0635\u0637\u0646\u0627\u0639\u064A. \u064A\u0645\u0643\u0646\u0643 \u0641\u064A \u0627\u0644\u0645\u0642\u0627\u0628\u0644 \u0627\u0644\u0628\u062D\u062B \u0648\u062A\u0646\u0641\u064A\u0630 \u0643\u0644 \u0627\u0644\u0623\u0648\u0627\u0645\u0631 \u0645\u0628\u0627\u0634\u0631\u0629 \u0645\u0646 \u062A\u0628\u0648\u064A\u0628 \u0627\u0644\u0623\u0639\u0636\u0627\u0621 \u0648\u0627\u0644\u062D\u0633\u0627\u0628\u0627\u062A.");
+        }
+        throw new Error(json?.error || `\u062A\u0639\u0630\u0631 \u0627\u0644\u0627\u062A\u0635\u0627\u0644 \u0628\u0627\u0644\u0645\u0633\u0627\u0639\u062F \u0627\u0644\u0630\u0643\u064A (\u0631\u0645\u0632 ${res.status})`);
+      }
+      setAiResponse(json.result);
+    } catch (ex) {
+      setAiError(translateErrorAr(ex?.message));
+    } finally {
+      setAiBusy(false);
+    }
+  };
+  const executeAiProposedAction = async () => {
+    const act = aiResponse?.proposedAction;
+    if (!act || act.actionType === "NONE" || act.actionType === "FILTER_USERS") return;
+    const tid = act.targetUserId;
+    if (act.actionType === "EXPIRE_OVERDUE") {
+      await handleBulkOp("expire_overdue");
+    } else if (act.actionType === "GRANT_PRO" && tid) {
+      await handleSetPlan(tid, act.days || 30, Boolean(act.freeGrant));
+    } else if (act.actionType === "MARK_UNPAID" && tid) {
+      await handleSetPlan(tid, 0, false, "unpaid");
+    } else if (act.actionType === "RESET_PASSWORD" && tid) {
+      await handleResetPassword({ userId: tid });
+    } else if (act.actionType === "SEND_NOTICE" && tid) {
+      await handleSendDirectNotice({ userId: tid, title: act.noticeTitle || "\u0631\u0633\u0627\u0644\u0629 \u0645\u0646 \u0627\u0644\u0625\u062F\u0627\u0631\u0629", body: act.noticeBody || "" });
+    } else if (act.actionType === "TOGGLE_BAN" && tid) {
+      await handleToggleBan({ id: tid, is_banned: !act.banState });
+    } else if (act.actionType === "RESET_DEVICE" && tid) {
+      await handleResetDevice(tid);
+    } else if (act.actionType === "KICK_SESSION" && tid) {
+      await handleKickSession(tid);
+    } else if (act.actionType === "DELETE_USER" && tid) {
+      const targetObj = users.find((u) => u.id === tid) || { id: tid, username: act.targetUsername || "" };
+      setConfirmDeleteUser(targetObj);
+      return;
+    }
+    setAiResponse((prev) => prev ? { ...prev, proposedAction: { ...prev.proposedAction, actionType: "NONE" } } : null);
+  };
+  const filteredUsers = useMemo(() => {
+    const q = query.trim().toLowerCase();
+    return users.filter((u) => {
+      const isActivePaid = Boolean(u.is_paid) && (!u.paid_until || new Date(u.paid_until).getTime() > Date.now());
+      const isFreeGrant = isActivePaid && Number(u.total_paid_mad || 0) === 0;
+      if (statusFilter === "paid" && !isActivePaid) return false;
+      if (statusFilter === "free_grant" && !isFreeGrant) return false;
+      if (statusFilter === "unpaid" && (isActivePaid || u.is_banned)) return false;
+      if (statusFilter === "banned" && !u.is_banned) return false;
+      if (statusFilter === "online" && !u.has_active_session) return false;
+      if (!q) return true;
+      return String(u.username || "").toLowerCase().includes(q) || String(u.friend_code || "").toLowerCase().includes(q) || String(u.id || "").toLowerCase().includes(q);
+    });
+  }, [users, query, statusFilter]);
+  const aiMatchedUsers = useMemo(() => {
+    const ids = Array.isArray(aiResponse?.matchedUserIds) ? aiResponse.matchedUserIds : [];
+    if (ids.length === 0) return [];
+    const setIds = new Set(ids);
+    return users.filter((u) => setIds.has(u.id));
+  }, [aiResponse, users]);
+  const renderUserCard = (u) => {
+    const isPro = Boolean(u.is_paid) && (!u.paid_until || new Date(u.paid_until).getTime() > Date.now());
+    const isFreeGrant = isPro && Number(u.total_paid_mad || 0) === 0;
+    const isBusy = busyId === u.id;
+    const regDate = u.created_at ? String(u.created_at).slice(0, 16).replace("T", " ") : "-";
+    const expDate = !isPro ? "\u063A\u064A\u0631 \u0645\u0641\u0639\u0651\u0644" : u.paid_until ? String(u.paid_until).slice(0, 10) : "\u0645\u062F\u0649 \u0627\u0644\u062D\u064A\u0627\u0629";
+    const platTxt = Array.isArray(u.platforms) && u.platforms.length > 0 ? u.platforms.map(translatePlatformAr).join("\u060C ") : "\u063A\u064A\u0631 \u0645\u062D\u062F\u062F";
+    const customDaysVal = customDaysByUser[u.id] ?? "";
+    return /* @__PURE__ */ React.createElement(
+      "div",
+      {
+        key: u.id,
+        className: "card",
+        style: {
+          padding: 14,
+          marginBottom: 0,
+          borderColor: u.is_banned ? "var(--badc)" : isPro ? "var(--gold-border)" : "var(--line)",
+          background: "var(--card)"
+        }
+      },
+      /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "flex-start", gap: 10, marginBottom: 8, flexWrap: "wrap" } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 8, flexWrap: "wrap" } }, /* @__PURE__ */ React.createElement("span", { style: { fontWeight: 900, fontSize: "1rem", color: "var(--ink)" } }, u.username), /* @__PURE__ */ React.createElement("span", { className: "mono", style: { fontSize: "0.74rem", padding: "2px 8px", borderRadius: 7, background: "var(--surface)", border: "1px solid var(--line)", fontWeight: 900, color: "var(--text)" } }, "\u0627\u0644\u0645\u0639\u0631\u0651\u0641: ", u.friend_code || "---"), u.role === "admin" && /* @__PURE__ */ React.createElement("span", { style: { fontSize: "0.72rem", padding: "2px 8px", borderRadius: 7, background: "var(--sel-bg)", color: "var(--sel-ink)", border: "1px solid var(--sel-border)", fontWeight: 900 } }, "\u0627\u0644\u0645\u0634\u0631\u0641 \u0627\u0644\u0623\u0639\u0644\u0649")), /* @__PURE__ */ React.createElement(
+        "span",
+        {
+          style: {
+            fontSize: "0.75rem",
+            fontWeight: 900,
+            padding: "3px 9px",
+            borderRadius: 8,
+            background: u.is_banned ? "var(--badbg)" : isPro ? "var(--okbg)" : "var(--surface)",
+            color: u.is_banned ? "var(--badc)" : isPro ? "var(--okc)" : "var(--muted)",
+            border: "1px solid var(--line)"
+          }
+        },
+        u.is_banned ? "\u062D\u0633\u0627\u0628 \u0645\u062D\u0638\u0648\u0631 \u0648\u0645\u0648\u0642\u0648\u0641" : isFreeGrant ? `\u0645\u0646\u062D\u0629 \u0645\u062C\u0627\u0646\u064A\u0629 (${translatePlanAr(u.plan_type)})` : isPro ? `\u062F\u0627\u0641\u0639 \u0648\u0645\u0641\u0639\u0651\u0644 (${translatePlanAr(u.plan_type)})` : "\u063A\u064A\u0631 \u062F\u0627\u0641\u0639 (\u0645\u062C\u0627\u0646\u064A)"
+      )),
+      /* @__PURE__ */ React.createElement("div", { style: { display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(145px, 1fr))", gap: 6, padding: 9, borderRadius: 10, background: "var(--surface)", fontSize: "0.76rem", color: "var(--muted)", marginBottom: 10 } }, /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("strong", { style: { color: "var(--text)" } }, "\u062A\u0627\u0631\u064A\u062E \u0627\u0644\u062A\u0633\u062C\u064A\u0644:"), " ", /* @__PURE__ */ React.createElement("span", { dir: "ltr", className: "mono" }, regDate)), /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("strong", { style: { color: "var(--text)" } }, "\u0627\u0644\u0635\u0644\u0627\u062D\u064A\u0629 \u062D\u062A\u0649:"), " ", /* @__PURE__ */ React.createElement("span", { dir: "ltr", className: "mono" }, expDate)), /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("strong", { style: { color: "var(--text)" } }, "\u0627\u0644\u0623\u062C\u0647\u0632\u0629 (", u.device_count || 0, "):"), " ", platTxt), /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("strong", { style: { color: "var(--text)" } }, "\u0627\u0644\u062D\u0627\u0644\u0629:"), " ", /* @__PURE__ */ React.createElement("span", { style: { fontWeight: 900, color: u.has_active_session ? "var(--okc)" : "var(--muted)" } }, u.has_active_session ? "\u0645\u062A\u0635\u0644 \u0627\u0644\u0622\u0646" : "\u063A\u064A\u0631 \u0645\u062A\u0635\u0644"))),
+      /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.74rem", fontWeight: 900, color: "var(--muted)", marginBottom: 5 } }, "\u0645\u0646\u062D \u0627\u0634\u062A\u0631\u0627\u0643 \u0645\u062C\u0627\u0646\u064A \u0633\u0631\u064A\u0639 \u0623\u0648 \u062A\u0645\u062F\u064A\u062F \u0627\u0644\u0645\u062F\u0629:"),
+      /* @__PURE__ */ React.createElement("div", { style: { display: "flex", flexWrap: "wrap", gap: 5, marginBottom: 8 } }, /* @__PURE__ */ React.createElement("button", { type: "button", disabled: isBusy, onClick: () => handleSetPlan(u.id, 1, true), className: "btn-prev-bar", style: { padding: "5px 9px", fontSize: "0.74rem" } }, "+ 1 \u064A\u0648\u0645 \u0645\u062C\u0627\u0646\u0627\u064B"), /* @__PURE__ */ React.createElement("button", { type: "button", disabled: isBusy, onClick: () => handleSetPlan(u.id, 7, true), className: "btn-prev-bar", style: { padding: "5px 9px", fontSize: "0.74rem" } }, "+ 7 \u0623\u064A\u0627\u0645 \u0645\u062C\u0627\u0646\u0627\u064B"), /* @__PURE__ */ React.createElement("button", { type: "button", disabled: isBusy, onClick: () => handleSetPlan(u.id, 15, true), className: "btn-prev-bar", style: { padding: "5px 9px", fontSize: "0.74rem" } }, "+ 15 \u064A\u0648\u0645\u0627\u064B \u0645\u062C\u0627\u0646\u0627\u064B"), /* @__PURE__ */ React.createElement("button", { type: "button", disabled: isBusy, onClick: () => handleSetPlan(u.id, 30, true), className: "gold-cta", style: { padding: "5px 10px", borderRadius: 8, fontSize: "0.74rem" } }, "+ 30 \u064A\u0648\u0645\u0627\u064B \u0645\u062C\u0627\u0646\u0627\u064B"), /* @__PURE__ */ React.createElement("button", { type: "button", disabled: isBusy, onClick: () => handleSetPlan(u.id, 90, true), className: "gold-cta", style: { padding: "5px 10px", borderRadius: 8, fontSize: "0.74rem" } }, "+ 90 \u064A\u0648\u0645\u0627\u064B \u0645\u062C\u0627\u0646\u0627\u064B"), /* @__PURE__ */ React.createElement("button", { type: "button", disabled: isBusy, onClick: () => handleSetPlan(u.id, 3650, true), className: "btn-prev-bar", style: { padding: "5px 9px", fontSize: "0.74rem" } }, "\u0645\u062F\u0649 \u0627\u0644\u062D\u064A\u0627\u0629 \u0645\u062C\u0627\u0646\u0627\u064B")),
+      /* @__PURE__ */ React.createElement("div", { style: { display: "flex", flexWrap: "wrap", gap: 5, alignItems: "center", marginBottom: 8 } }, /* @__PURE__ */ React.createElement(
+        "input",
+        {
+          type: "number",
+          min: "1",
+          max: "3650",
+          value: customDaysVal,
+          onChange: (e) => setCustomDaysByUser((prev) => ({ ...prev, [u.id]: e.target.value })),
+          placeholder: "\u0639\u062F\u062F \u0627\u0644\u0623\u064A\u0627\u0645 (\u0645\u062B\u0644\u0627\u064B: 45)",
+          className: "auth-input",
+          style: { width: 145, marginBottom: 0, padding: "5px 9px", fontSize: "0.75rem" }
+        }
+      ), /* @__PURE__ */ React.createElement(
+        "button",
+        {
+          type: "button",
+          disabled: isBusy,
+          onClick: () => handleSetPlan(u.id, Math.max(1, Number(customDaysVal) || 30), true),
+          className: "btn-prev-bar",
+          style: { padding: "6px 10px", fontSize: "0.74rem", color: "var(--gold)" }
+        },
+        "\u062A\u0641\u0639\u064A\u0644 \u0645\u062C\u0627\u0646\u064A \u0645\u062E\u0635\u0635"
+      ), /* @__PURE__ */ React.createElement(
+        "button",
+        {
+          type: "button",
+          disabled: isBusy,
+          onClick: () => handleSetPlan(u.id, Math.max(1, Number(customDaysVal) || 30), false),
+          className: "btn-prev-bar",
+          style: { padding: "6px 10px", fontSize: "0.74rem", color: "var(--okc)" }
+        },
+        "\u0627\u0639\u062A\u0645\u0627\u062F \u0643\u0640 \u062F\u0627\u0641\u0639"
+      ), /* @__PURE__ */ React.createElement(
+        "button",
+        {
+          type: "button",
+          disabled: isBusy,
+          onClick: () => handleSetPlan(u.id, 0, false, "unpaid"),
+          className: "btn-prev-bar",
+          style: { padding: "6px 10px", fontSize: "0.74rem", color: "var(--badc)" }
+        },
+        "\u0625\u063A\u0644\u0627\u0642 \u0627\u0644\u0627\u0634\u062A\u0631\u0627\u0643 (\u063A\u064A\u0631 \u062F\u0627\u0641\u0639)"
+      )),
+      /* @__PURE__ */ React.createElement("div", { style: { display: "flex", flexWrap: "wrap", gap: 5, paddingTop: 6, borderTop: "1px solid var(--line)" } }, /* @__PURE__ */ React.createElement("button", { type: "button", disabled: isBusy, onClick: () => handleResetPassword({ userId: u.id }), className: "btn-prev-bar", style: { padding: "5px 9px", fontSize: "0.74rem", display: "inline-flex", alignItems: "center", gap: 4 } }, /* @__PURE__ */ React.createElement(Icon.Key, { c: "var(--gold)", s: 12 }), /* @__PURE__ */ React.createElement("span", null, "\u062A\u0648\u0644\u064A\u062F \u0643\u0644\u0645\u0629 \u0633\u0631 \u062C\u062F\u064A\u062F\u0629")), /* @__PURE__ */ React.createElement(
+        "button",
+        {
+          type: "button",
+          disabled: isBusy,
+          onClick: () => {
+            setNoticeDraftUser(u);
+            setNoticeDraftTitle("\u062A\u0646\u0628\u064A\u0647 \u062E\u0627\u0635 \u0645\u0646 \u0627\u0644\u0625\u062F\u0627\u0631\u0629");
+            setNoticeDraftBody("");
+          },
+          className: "btn-prev-bar",
+          style: { padding: "5px 9px", fontSize: "0.74rem", display: "inline-flex", alignItems: "center", gap: 4, color: "var(--ink)" }
+        },
+        /* @__PURE__ */ React.createElement(Icon.Send, { c: "var(--gold)", s: 12 }),
+        /* @__PURE__ */ React.createElement("span", null, "\u0625\u0631\u0633\u0627\u0644 \u0631\u0633\u0627\u0644\u0629 \u0641\u064A \u0627\u0644\u0625\u0634\u0639\u0627\u0631\u0627\u062A")
+      ), /* @__PURE__ */ React.createElement("button", { type: "button", disabled: isBusy, onClick: () => handleResetDevice(u.id), className: "btn-prev-bar", style: { padding: "5px 9px", fontSize: "0.74rem" } }, "\u0641\u0643 \u0642\u0641\u0644 \u0627\u0644\u062C\u0647\u0627\u0632"), u.role !== "admin" && /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement("button", { type: "button", disabled: isBusy, onClick: () => handleKickSession(u.id), className: "btn-prev-bar", style: { padding: "5px 9px", fontSize: "0.74rem" } }, "\u0637\u0631\u062F \u0645\u0646 \u0627\u0644\u062C\u0644\u0633\u0629 \u0627\u0644\u0622\u0646"), /* @__PURE__ */ React.createElement("button", { type: "button", disabled: isBusy, onClick: () => handleToggleBan(u), className: "btn-prev-bar", style: { padding: "5px 9px", fontSize: "0.74rem", color: u.is_banned ? "var(--okc)" : "var(--badc)", display: "inline-flex", alignItems: "center", gap: 4 } }, /* @__PURE__ */ React.createElement(Icon.Ban, { c: u.is_banned ? "var(--okc)" : "var(--badc)", s: 12 }), /* @__PURE__ */ React.createElement("span", null, u.is_banned ? "\u0641\u0643 \u0627\u0644\u062D\u0638\u0631" : "\u062D\u0638\u0631 \u0627\u0644\u062D\u0633\u0627\u0628")), /* @__PURE__ */ React.createElement(
+        "button",
+        {
+          type: "button",
+          disabled: isBusy,
+          onClick: () => setConfirmDeleteUser(u),
+          className: "btn-prev-bar",
+          style: { padding: "5px 9px", fontSize: "0.74rem", color: "var(--badc)", borderColor: "var(--badc)", display: "inline-flex", alignItems: "center", gap: 4 }
+        },
+        /* @__PURE__ */ React.createElement(Icon.Trash, { c: "var(--badc)", s: 12 }),
+        /* @__PURE__ */ React.createElement("span", null, "\u062D\u0630\u0641 \u0646\u0647\u0627\u0626\u064A")
+      )))
+    );
+  };
+  return /* @__PURE__ */ React.createElement("div", { className: "overlay", dir: "rtl", onClick: onClose }, /* @__PURE__ */ React.createElement("div", { className: "sheet", style: { maxWidth: 820, width: "96%", maxHeight: "92vh", overflowY: "auto", direction: "rtl" }, onClick: (e) => e.stopPropagation() }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 14, gap: 10, paddingBottom: 12, borderBottom: "1px solid var(--line)" } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 10 } }, /* @__PURE__ */ React.createElement("div", { style: { width: 40, height: 40, borderRadius: 12, background: "var(--gold-soft)", border: "1px solid var(--gold-border)", display: "flex", alignItems: "center", justifyContent: "center" } }, /* @__PURE__ */ React.createElement(Icon.Shield, { c: "var(--gold)", s: 22 })), /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("h2", { style: { margin: 0, fontWeight: 900, fontSize: "1.15rem", color: "var(--ink)" } }, "\u0645\u0631\u0643\u0632 \u0627\u0644\u0642\u064A\u0627\u062F\u0629 \u0648\u0627\u0644\u0625\u062F\u0627\u0631\u0629 \u0627\u0644\u0634\u0627\u0645\u0644"), /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.76rem", color: "var(--muted)", fontWeight: 700 } }, "\u062A\u062D\u0643\u0645 \u0643\u0627\u0645\u0644 \u0641\u064A \u0627\u0644\u0623\u0639\u0636\u0627\u0621 \u0648\u0627\u0644\u0627\u0634\u062A\u0631\u0627\u0643\u0627\u062A \u0648\u0627\u0644\u0623\u0645\u0627\u0646 \u0648\u0627\u0644\u0645\u0633\u0627\u0639\u062F \u0627\u0644\u0630\u0643\u064A"))), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 6 } }, /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => loadDashboard(query), className: "btnI", "aria-label": "\u062A\u062D\u062F\u064A\u062B", title: "\u062A\u062D\u062F\u064A\u062B \u0627\u0644\u0628\u064A\u0627\u0646\u0627\u062A" }, /* @__PURE__ */ React.createElement(Icon.Refresh, { s: 16 })), /* @__PURE__ */ React.createElement("button", { type: "button", onClick: onClose, className: "btnI", "aria-label": "\u0625\u063A\u0644\u0627\u0642" }, /* @__PURE__ */ React.createElement(Icon.X, null)))), /* @__PURE__ */ React.createElement("div", { style: { display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(115px, 1fr))", gap: 8, marginBottom: 14 } }, [
+    { lbl: "\u0625\u062C\u0645\u0627\u0644\u064A \u0627\u0644\u062D\u0633\u0627\u0628\u0627\u062A", val: stats.totalUsers || 0, c: "var(--ink)", I: Icon.Users },
+    { lbl: "\u0645\u0641\u0639\u0651\u0644\u0648\u0646 \u0648\u062F\u0627\u0641\u0639\u0648\u0646", val: stats.paidUsers || 0, c: "var(--okc)", I: Icon.UserCheck },
+    { lbl: "\u063A\u064A\u0631 \u062F\u0627\u0641\u0639\u064A\u0646", val: stats.freeUsers || 0, c: "var(--muted)", I: Icon.UserX },
+    { lbl: "\u062D\u0633\u0627\u0628\u0627\u062A \u0645\u062D\u0638\u0648\u0631\u0629", val: stats.bannedUsers || 0, c: "var(--badc)", I: Icon.Ban },
+    { lbl: "\u0645\u062A\u0635\u0644\u0648\u0646 \u0627\u0644\u0622\u0646", val: stats.activeNow || 0, c: "var(--gold)", I: Icon.Spark },
+    { lbl: "\u0637\u0644\u0628\u0627\u062A \u0645\u0639\u0644\u0642\u0629", val: stats.pendingPayments || 0, c: "var(--gold)", I: Icon.Clock }
+  ].map((st, idx) => /* @__PURE__ */ React.createElement("div", { key: idx, className: "card", style: { padding: 10, marginBottom: 0, textAlign: "center" } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "center", marginBottom: 4 } }, /* @__PURE__ */ React.createElement(st.I, { c: st.c, s: 16 })), /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.72rem", color: "var(--muted)", fontWeight: 800 } }, st.lbl), /* @__PURE__ */ React.createElement("div", { className: "mono", style: { fontWeight: 900, fontSize: "1.12rem", color: st.c } }, st.val)))), /* @__PURE__ */ React.createElement("div", { style: { display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(115px, 1fr))", gap: 6, marginBottom: 14 } }, [
+    { id: "users", label: "\u0627\u0644\u0623\u0639\u0636\u0627\u0621 \u0648\u0627\u0644\u062D\u0633\u0627\u0628\u0627\u062A", I: Icon.Users },
+    { id: "ai", label: "\u0627\u0644\u0645\u0633\u0627\u0639\u062F \u0627\u0644\u0630\u0643\u064A \u0644\u0644\u0642\u0627\u0639\u062F\u0629", I: Icon.Spark },
+    { id: "payments", label: `\u0627\u0644\u0637\u0644\u0628\u0627\u062A \u0627\u0644\u0645\u0627\u0644\u064A\u0629 (${stats.pendingPayments || 0})`, I: Icon.Crown },
+    { id: "announcements", label: "\u0627\u0644\u0625\u0634\u0639\u0627\u0631\u0627\u062A \u0648\u0627\u0644\u0631\u0633\u0627\u0626\u0644", I: Icon.Bell },
+    { id: "security", label: "\u0633\u062C\u0644 \u0627\u0644\u0623\u0645\u0627\u0646", I: Icon.Shield },
+    { id: "settings", label: "\u0627\u0644\u0623\u0633\u0639\u0627\u0631 \u0648\u0627\u0644\u0635\u064A\u0627\u0646\u0629", I: Icon.Gear }
   ].map((tb) => {
     const active = tab === tb.id;
     return /* @__PURE__ */ React.createElement(
@@ -6956,27 +7323,122 @@ function AdminPanelModal({ userLang, initialPricing, initialAnnouncements, onPri
         className: "auth-btn",
         style: {
           padding: "9px 8px",
-          fontSize: "0.8rem",
+          fontSize: "0.78rem",
           background: active ? "var(--check-bg)" : "var(--surface)",
           color: active ? "var(--check-ink)" : "var(--text)",
-          border: "1px solid var(--line)"
+          border: active ? "1.5px solid var(--gold-border)" : "1px solid var(--line)",
+          display: "flex",
+          alignItems: "center",
+          justifyContent: "center",
+          gap: 6
         }
       },
-      /* @__PURE__ */ React.createElement(AutoTrans, { text: tb.label, lang: userLang })
+      /* @__PURE__ */ React.createElement(tb.I, { c: active ? "var(--check-ink)" : "var(--gold)", s: 15 }),
+      /* @__PURE__ */ React.createElement("span", null, tb.label)
     );
-  })), tab === "users" && /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement("form", { onSubmit: (e) => {
+  })), err && /* @__PURE__ */ React.createElement("div", { style: { padding: 11, borderRadius: 11, background: "var(--badbg)", color: "var(--badc)", fontSize: "0.84rem", fontWeight: 800, marginBottom: 12 } }, err), okMsg && /* @__PURE__ */ React.createElement("div", { style: { padding: 11, borderRadius: 11, background: "var(--okbg)", color: "var(--okc)", fontSize: "0.84rem", fontWeight: 800, marginBottom: 12 } }, okMsg), noticeDraftUser && /* @__PURE__ */ React.createElement("div", { className: "card", style: { padding: 14, marginBottom: 12, borderColor: "var(--gold-border)", background: "var(--gold-soft)" } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 8 } }, /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, fontSize: "0.92rem", color: "var(--ink)" } }, "\u0625\u0631\u0633\u0627\u0644 \u0631\u0633\u0627\u0644\u0629 \u062E\u0627\u0635\u0629 \u0625\u0644\u0649: ", noticeDraftUser.username, " (\u0627\u0644\u0645\u0639\u0631\u0651\u0641: ", noticeDraftUser.friend_code || "---", ")"), /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => setNoticeDraftUser(null), className: "btnI", style: { width: 28, height: 28 } }, /* @__PURE__ */ React.createElement(Icon.X, { s: 14 }))), /* @__PURE__ */ React.createElement(
+    "input",
+    {
+      value: noticeDraftTitle,
+      onChange: (e) => setNoticeDraftTitle(e.target.value),
+      placeholder: "\u0639\u0646\u0648\u0627\u0646 \u0627\u0644\u0631\u0633\u0627\u0644\u0629...",
+      className: "auth-input",
+      style: { marginBottom: 8 }
+    }
+  ), /* @__PURE__ */ React.createElement(
+    "textarea",
+    {
+      value: noticeDraftBody,
+      onChange: (e) => setNoticeDraftBody(e.target.value),
+      placeholder: "\u0627\u0643\u062A\u0628 \u0646\u0635 \u0627\u0644\u0631\u0633\u0627\u0644\u0629 \u0627\u0644\u062E\u0627\u0635\u0629 \u0627\u0644\u062A\u064A \u0633\u062A\u0638\u0647\u0631 \u0641\u064A \u062C\u0631\u0633 \u0627\u0644\u0625\u0634\u0639\u0627\u0631\u0627\u062A \u0644\u0647\u0630\u0627 \u0627\u0644\u0634\u062E\u0635 \u0648\u062D\u062F\u0647...",
+      style: { width: "100%", minHeight: 75, padding: 10, borderRadius: 10, border: "1px solid var(--line)", background: "var(--card)", color: "var(--text)", marginBottom: 8 }
+    }
+  ), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", gap: 8 } }, /* @__PURE__ */ React.createElement(
+    "button",
+    {
+      type: "button",
+      disabled: busyId === noticeDraftUser.id || !noticeDraftBody.trim(),
+      onClick: () => handleSendDirectNotice({ userId: noticeDraftUser.id, title: noticeDraftTitle, body: noticeDraftBody }),
+      className: "gold-cta",
+      style: { flex: 1, padding: 9, borderRadius: 10, fontSize: "0.84rem" }
+    },
+    "\u0625\u0631\u0633\u0627\u0644 \u0627\u0644\u0631\u0633\u0627\u0644\u0629 \u0627\u0644\u062E\u0627\u0635\u0629 \u0627\u0644\u0622\u0646"
+  ), /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => setNoticeDraftUser(null), className: "btn-prev-bar", style: { padding: "9px 14px", fontSize: "0.82rem" } }, "\u0625\u0644\u063A\u0627\u0621"))), confirmDeleteUser && /* @__PURE__ */ React.createElement("div", { className: "card", style: { padding: 14, marginBottom: 12, borderColor: "var(--badc)", background: "var(--badbg)" } }, /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, fontSize: "0.95rem", color: "var(--badc)", marginBottom: 6 } }, "\u062A\u0623\u0643\u064A\u062F \u0627\u0644\u062D\u0630\u0641 \u0627\u0644\u0646\u0647\u0627\u0626\u064A \u0644\u0644\u062D\u0633\u0627\u0628"), /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.84rem", color: "var(--text)", lineHeight: 1.65, marginBottom: 10 } }, "\u0647\u0644 \u0623\u0646\u062A \u0645\u062A\u0623\u0643\u062F \u0645\u0646 \u062D\u0630\u0641 \u062D\u0633\u0627\u0628 ", /* @__PURE__ */ React.createElement("strong", null, confirmDeleteUser.username), " (\u0627\u0644\u0645\u0639\u0631\u0651\u0641: ", confirmDeleteUser.friend_code || "---", ") \u0646\u0647\u0627\u0626\u064A\u0627\u064B \u0645\u0646 \u0627\u0644\u062A\u0637\u0628\u064A\u0642 \u0648\u0642\u0627\u0639\u062F\u0629 \u0627\u0644\u0628\u064A\u0627\u0646\u0627\u062A\u061F \u0633\u064A\u062A\u0645 \u0645\u0633\u062D \u0628\u064A\u0627\u0646\u0627\u062A\u0647 \u0648\u0623\u062C\u0647\u0632\u062A\u0647 \u0648\u0645\u062F\u0641\u0648\u0639\u0627\u062A\u0647 \u0648\u062C\u0644\u0633\u062A\u0647 \u0648\u0644\u0627 \u064A\u0645\u0643\u0646 \u0627\u0644\u062A\u0631\u0627\u062C\u0639 \u0639\u0646 \u0647\u0630\u0627 \u0627\u0644\u0625\u062C\u0631\u0627\u0621."), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", gap: 8 } }, /* @__PURE__ */ React.createElement(
+    "button",
+    {
+      type: "button",
+      disabled: busyId === confirmDeleteUser.id,
+      onClick: () => handleDeleteUser(confirmDeleteUser.id),
+      className: "auth-btn",
+      style: { flex: 1, background: "var(--badc)", color: "#fff", padding: "9px 12px", fontSize: "0.84rem" }
+    },
+    "\u0646\u0639\u0645\u060C \u0627\u062D\u0630\u0641 \u0627\u0644\u062D\u0633\u0627\u0628 \u0646\u0647\u0627\u0626\u064A\u0627\u064B \u0627\u0644\u0622\u0646"
+  ), /* @__PURE__ */ React.createElement(
+    "button",
+    {
+      type: "button",
+      onClick: () => setConfirmDeleteUser(null),
+      className: "btn-prev-bar",
+      style: { padding: "9px 14px", fontSize: "0.82rem" }
+    },
+    "\u062A\u0631\u0627\u062C\u0639 \u0648\u0625\u0644\u063A\u0627\u0621"
+  ))), resetResult && /* @__PURE__ */ React.createElement("div", { style: { marginBottom: 12, padding: 12, borderRadius: 12, background: "var(--okbg)", border: "1px solid var(--okc)", display: "flex", justifyContent: "space-between", alignItems: "center", gap: 8, flexWrap: "wrap" } }, /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.84rem", fontWeight: 900, color: "var(--okc)" } }, "\u0627\u0644\u062D\u0633\u0627\u0628: ", resetResult.username, " (\u0627\u0644\u0645\u0639\u0631\u0651\u0641: ", resetResult.friendCode || "---", ") \xB7 \u0643\u0644\u0645\u0629 \u0627\u0644\u0633\u0631 \u0627\u0644\u062C\u062F\u064A\u062F\u0629:", " ", /* @__PURE__ */ React.createElement("span", { dir: "ltr", className: "mono", style: { padding: "2px 8px", borderRadius: 6, background: "var(--card)", border: "1px solid var(--line)" } }, resetResult.newPassword)), /* @__PURE__ */ React.createElement(
+    "button",
+    {
+      type: "button",
+      onClick: () => {
+        if (navigator.clipboard?.writeText) {
+          navigator.clipboard.writeText(resetResult.newPassword).then(() => {
+            setPwCopied(true);
+            setTimeout(() => setPwCopied(false), 2500);
+          }).catch(() => {
+          });
+        }
+      },
+      className: "btnI",
+      style: { height: 30, padding: "0 10px", fontSize: "0.76rem", width: "auto", gap: 5 }
+    },
+    /* @__PURE__ */ React.createElement(Icon.Copy, { s: 13 }),
+    /* @__PURE__ */ React.createElement("span", null, pwCopied ? "\u062A\u0645 \u0627\u0644\u0646\u0633\u062E" : "\u0646\u0633\u062E \u0643\u0644\u0645\u0629 \u0627\u0644\u0633\u0631")
+  )), loading ? /* @__PURE__ */ React.createElement("div", { style: { textAlign: "center", padding: 28, color: "var(--muted)", fontWeight: 800 } }, "\u062C\u0627\u0631\u064A \u062A\u062D\u0645\u064A\u0644 \u0627\u0644\u0628\u064A\u0627\u0646\u0627\u062A...") : tab === "users" ? /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", flexWrap: "wrap", gap: 6, marginBottom: 10 } }, [
+    { id: "all", label: `\u0627\u0644\u0643\u0644 (${users.length})` },
+    { id: "paid", label: "\u062F\u0627\u0641\u0639 \u0648\u0645\u0641\u0639\u0651\u0644" },
+    { id: "free_grant", label: "\u0645\u0646\u062D\u0629 \u0645\u062C\u0627\u0646\u064A\u0629" },
+    { id: "unpaid", label: "\u063A\u064A\u0631 \u062F\u0627\u0641\u0639 / \u0645\u062C\u0627\u0646\u064A" },
+    { id: "online", label: "\u0645\u062A\u0635\u0644 \u0627\u0644\u0622\u0646" },
+    { id: "banned", label: "\u0645\u062D\u0638\u0648\u0631" }
+  ].map((flt) => /* @__PURE__ */ React.createElement(
+    "button",
+    {
+      key: flt.id,
+      type: "button",
+      onClick: () => setStatusFilter(flt.id),
+      className: "btn-prev-bar",
+      style: {
+        padding: "6px 11px",
+        fontSize: "0.76rem",
+        background: statusFilter === flt.id ? "var(--check-bg)" : "var(--surface)",
+        color: statusFilter === flt.id ? "var(--check-ink)" : "var(--text)",
+        borderColor: statusFilter === flt.id ? "var(--gold-border)" : "var(--line)"
+      }
+    },
+    flt.label
+  ))), /* @__PURE__ */ React.createElement("form", { onSubmit: (e) => {
     e.preventDefault();
     loadDashboard(query);
-  }, style: { display: "flex", gap: 6, marginBottom: 10 } }, /* @__PURE__ */ React.createElement(
+  }, style: { display: "flex", gap: 6, marginBottom: 12 } }, /* @__PURE__ */ React.createElement(
     "input",
     {
       value: query,
       onChange: (e) => setQuery(e.target.value),
-      placeholder: t("admin_lookup_id_ph", userLang),
+      placeholder: "\u0627\u0628\u062D\u062B \u0628\u0627\u0644\u0627\u0633\u0645 \u0623\u0648 \u0627\u0644\u0645\u0639\u0631\u0651\u0641 \u0627\u0644\u0631\u0642\u0645\u064A \u0627\u0644\u0645\u0643\u0648\u0646 \u0645\u0646 8 \u0623\u0631\u0642\u0627\u0645...",
       className: "auth-input",
-      style: { marginBottom: 0, flex: 1, padding: "8px 12px" }
+      style: { marginBottom: 0, flex: 1, padding: "9px 12px" }
     }
-  ), /* @__PURE__ */ React.createElement("button", { type: "submit", className: "auth-btn btn-check-telc", style: { width: "auto", padding: "8px 14px" } }, "OK")), /* @__PURE__ */ React.createElement(
+  ), /* @__PURE__ */ React.createElement("button", { type: "submit", className: "auth-btn btn-check-telc", style: { width: "auto", padding: "8px 16px", display: "inline-flex", alignItems: "center", gap: 5 } }, /* @__PURE__ */ React.createElement(Icon.Search, { c: "var(--check-ink)", s: 15 }), /* @__PURE__ */ React.createElement("span", null, "\u0628\u062D\u062B")), query && /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => {
+    setQuery("");
+    loadDashboard("");
+  }, className: "btn-prev-bar", style: { padding: "8px 12px", fontSize: "0.78rem" } }, "\u0645\u0633\u062D")), /* @__PURE__ */ React.createElement(
     "form",
     {
       onSubmit: (e) => {
@@ -6985,65 +7447,125 @@ function AdminPanelModal({ userLang, initialPricing, initialAnnouncements, onPri
         handleResetPassword({ friendCode: resetLookup.trim(), passwordOverride: customPw.trim() });
       },
       className: "card",
-      style: { padding: 12, marginBottom: 12, background: "var(--surface)" }
+      style: { padding: 13, marginBottom: 12, background: "var(--surface)" }
     },
-    /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, fontSize: "0.84rem", marginBottom: 8, display: "flex", alignItems: "center", gap: 6 } }, /* @__PURE__ */ React.createElement(Icon.Key, { c: "var(--gold)", s: 15 }), /* @__PURE__ */ React.createElement("span", null, t("admin_gen_pw", userLang))),
+    /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, fontSize: "0.86rem", marginBottom: 4, display: "flex", alignItems: "center", gap: 6 } }, /* @__PURE__ */ React.createElement(Icon.Key, { c: "var(--gold)", s: 15 }), /* @__PURE__ */ React.createElement("span", null, "\u062A\u0648\u0644\u064A\u062F \u0643\u0644\u0645\u0629 \u0633\u0631 \u062C\u062F\u064A\u062F\u0629 \u0641\u0648\u0631\u064A\u0629 \u0628\u0627\u0644\u0645\u0639\u0631\u0651\u0641 \u0627\u0644\u0631\u0642\u0645\u064A \u0623\u0648 \u0627\u0644\u0627\u0633\u0645")),
+    /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.76rem", color: "var(--muted)", marginBottom: 8 } }, "\u064A\u062A\u0645 \u0627\u0633\u062A\u0628\u062F\u0627\u0644 \u0643\u0644\u0645\u0629 \u0627\u0644\u0633\u0631 \u0645\u0628\u0627\u0634\u0631\u0629 \u062F\u0648\u0646 \u0639\u0631\u0636 \u0643\u0644\u0645\u0629 \u0627\u0644\u0633\u0631 \u0627\u0644\u0642\u062F\u064A\u0645\u0629\u060C \u0648\u0625\u063A\u0644\u0627\u0642 \u0627\u0644\u062C\u0644\u0633\u0629 \u0627\u0644\u0633\u0627\u0628\u0642\u0629 \u0644\u0644\u0639\u0636\u0648."),
     /* @__PURE__ */ React.createElement("div", { style: { display: "grid", gridTemplateColumns: "1fr 1fr", gap: 6, marginBottom: 8 } }, /* @__PURE__ */ React.createElement(
       "input",
       {
-        dir: "ltr",
         value: resetLookup,
         onChange: (e) => setResetLookup(e.target.value),
-        placeholder: "ID / Username",
+        placeholder: "\u0627\u0644\u0645\u0639\u0631\u0651\u0641 \u0627\u0644\u0631\u0642\u0645\u064A \u0623\u0648 \u0627\u0633\u0645 \u0627\u0644\u062D\u0633\u0627\u0628",
         className: "auth-input",
-        style: { marginBottom: 0, padding: "7px 10px", fontSize: "0.82rem" }
+        style: { marginBottom: 0, padding: "8px 10px", fontSize: "0.8rem" }
       }
     ), /* @__PURE__ */ React.createElement(
       "input",
       {
-        dir: "ltr",
         value: customPw,
         onChange: (e) => setCustomPw(e.target.value),
-        placeholder: "Auto or custom (6+)",
+        placeholder: "\u0643\u0644\u0645\u0629 \u0633\u0631 \u0645\u062E\u0635\u0635\u0629 \u0623\u0648 \u0627\u062A\u0631\u0643\u0647 \u0644\u0644\u062A\u0648\u0644\u064A\u062F \u0627\u0644\u062A\u0644\u0642\u0627\u0626\u064A",
         className: "auth-input",
-        style: { marginBottom: 0, padding: "7px 10px", fontSize: "0.82rem" }
+        style: { marginBottom: 0, padding: "8px 10px", fontSize: "0.8rem" }
       }
     )),
-    /* @__PURE__ */ React.createElement("button", { type: "submit", disabled: busyId === "pw_gen" || !resetLookup.trim(), className: "gold-cta", style: { width: "100%", padding: "8px 12px", borderRadius: 10, fontSize: "0.8rem" } }, busyId === "pw_gen" ? "..." : t("admin_gen_pw", userLang)),
-    resetResult && /* @__PURE__ */ React.createElement("div", { style: { marginTop: 8, padding: 10, borderRadius: 10, background: "var(--okbg)", border: "1px solid var(--line)", display: "flex", justifyContent: "space-between", alignItems: "center", gap: 8 } }, /* @__PURE__ */ React.createElement("div", { className: "mono", style: { fontSize: "0.82rem", fontWeight: 900, color: "var(--okc)" } }, resetResult.username, " (#", resetResult.friendCode || "---", "): ", resetResult.newPassword), /* @__PURE__ */ React.createElement(
-      "button",
-      {
-        type: "button",
-        onClick: () => {
-          if (navigator.clipboard?.writeText) {
-            navigator.clipboard.writeText(resetResult.newPassword).then(() => {
-              setPwCopied(true);
-              setTimeout(() => setPwCopied(false), 2e3);
-            }).catch(() => {
-            });
-          }
-        },
-        className: "btnI",
-        style: { height: 28, padding: "0 8px", fontSize: "0.72rem" }
-      },
-      /* @__PURE__ */ React.createElement(Icon.Copy, { s: 13 }),
-      /* @__PURE__ */ React.createElement("span", null, pwCopied ? t("copied_btn", userLang) : t("copy_btn", userLang))
-    ))
-  )), err && /* @__PURE__ */ React.createElement("div", { style: { padding: 10, borderRadius: 10, background: "var(--badbg)", color: "var(--badc)", fontSize: "0.84rem", fontWeight: 800, marginBottom: 10 } }, err), okMsg && /* @__PURE__ */ React.createElement("div", { style: { padding: 10, borderRadius: 10, background: "var(--okbg)", color: "var(--okc)", fontSize: "0.84rem", fontWeight: 800, marginBottom: 10 } }, okMsg), loading ? /* @__PURE__ */ React.createElement("div", { style: { textAlign: "center", padding: 24, color: "var(--muted)" } }, "...") : tab === "users" ? /* @__PURE__ */ React.createElement("div", { style: { display: "flex", flexDirection: "column", gap: 8 } }, users.map((u) => {
-    const isPro = Boolean(u.is_paid) && (!u.paid_until || new Date(u.paid_until).getTime() > Date.now());
-    const isBusy = busyId === u.id;
-    const regDate = u.created_at ? String(u.created_at).slice(0, 16).replace("T", " ") : "-";
-    const platTxt = Array.isArray(u.platforms) && u.platforms.length > 0 ? u.platforms.join(", ") : "-";
-    return /* @__PURE__ */ React.createElement("div", { key: u.id, className: "card", style: { padding: 12, marginBottom: 0 } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 4 } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 6, flexWrap: "wrap" } }, /* @__PURE__ */ React.createElement("span", { className: "de", style: { fontWeight: 900 } }, u.username), /* @__PURE__ */ React.createElement("span", { className: "mono", style: { fontSize: "0.72rem", padding: "1px 6px", borderRadius: 6, background: "var(--surface)", border: "1px solid var(--line)", fontWeight: 900, color: "var(--ink)" } }, "#", u.friend_code || "---"), u.role === "admin" && /* @__PURE__ */ React.createElement("span", { style: { fontSize: "0.7rem", padding: "2px 6px", borderRadius: 6, background: "var(--sel-bg)", color: "var(--sel-ink)", fontWeight: 900 } }, "ADMIN")), /* @__PURE__ */ React.createElement("span", { className: "mono", style: { fontSize: "0.75rem", fontWeight: 900, color: u.is_banned ? "var(--badc)" : isPro ? "var(--okc)" : "var(--muted)" } }, u.is_banned ? "BANNED" : isPro ? `PRO (${u.plan_type})` : u.plan_type || "free")), /* @__PURE__ */ React.createElement("div", { className: "mono", style: { fontSize: "0.72rem", color: "var(--muted)", marginBottom: 8, display: "flex", flexWrap: "wrap", gap: 8 } }, /* @__PURE__ */ React.createElement("span", null, regDate), /* @__PURE__ */ React.createElement("span", null, "Devices: ", u.device_count || 0, " (", platTxt, ")"), /* @__PURE__ */ React.createElement("span", { style: { color: u.has_active_session ? "var(--okc)" : "var(--muted)" } }, u.has_active_session ? "Online/Active" : "Idle")), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", flexWrap: "wrap", gap: 6 } }, /* @__PURE__ */ React.createElement("button", { disabled: isBusy, onClick: () => handleSetPlan(u.id, 7, true), className: "btn-prev-bar", style: { padding: "5px 8px", fontSize: "0.74rem" } }, "+7d Free"), /* @__PURE__ */ React.createElement("button", { disabled: isBusy, onClick: () => handleSetPlan(u.id, 15, true), className: "btn-prev-bar", style: { padding: "5px 8px", fontSize: "0.74rem" } }, "+15d Free"), /* @__PURE__ */ React.createElement("button", { disabled: isBusy, onClick: () => handleSetPlan(u.id, 30, true), className: "gold-cta", style: { padding: "5px 8px", borderRadius: 8, fontSize: "0.74rem" } }, "+30d Free"), /* @__PURE__ */ React.createElement("button", { disabled: isBusy, onClick: () => handleSetPlan(u.id, 3650, true), className: "btn-prev-bar", style: { padding: "5px 8px", fontSize: "0.74rem" } }, "Lifetime Free"), /* @__PURE__ */ React.createElement("button", { disabled: isBusy, onClick: () => handleResetPassword({ userId: u.id }), className: "btn-prev-bar", style: { padding: "5px 8px", fontSize: "0.74rem" } }, /* @__PURE__ */ React.createElement(Icon.Key, { c: "var(--gold)", s: 12 }), /* @__PURE__ */ React.createElement("span", null, t("admin_gen_pw", userLang))), /* @__PURE__ */ React.createElement("button", { disabled: isBusy, onClick: () => handleResetDevice(u.id), className: "btn-prev-bar", style: { padding: "5px 8px", fontSize: "0.74rem" } }, /* @__PURE__ */ React.createElement("span", null, /* @__PURE__ */ React.createElement(AutoTrans, { text: "\u0641\u0643 \u0627\u0644\u062C\u0647\u0627\u0632", lang: userLang }))), isPro && /* @__PURE__ */ React.createElement("button", { disabled: isBusy, onClick: () => handleSetPlan(u.id, 0, false), className: "btn-prev-bar", style: { padding: "5px 8px", fontSize: "0.74rem", color: "var(--badc)" } }, "Revoke"), u.role !== "admin" && /* @__PURE__ */ React.createElement("button", { disabled: isBusy, onClick: () => handleToggleBan(u), className: "btn-prev-bar", style: { padding: "5px 8px", fontSize: "0.74rem", color: u.is_banned ? "var(--okc)" : "var(--badc)" } }, u.is_banned ? "Unban" : "Ban")));
-  })) : tab === "payments" ? /* @__PURE__ */ React.createElement("div", { style: { display: "flex", flexDirection: "column", gap: 8 } }, payments.map((p) => {
+    /* @__PURE__ */ React.createElement("button", { type: "submit", disabled: busyId === "pw_gen" || !resetLookup.trim(), className: "gold-cta", style: { width: "100%", padding: "9px 12px", borderRadius: 10, fontSize: "0.82rem" } }, busyId === "pw_gen" ? "\u062C\u0627\u0631\u064A \u0627\u0644\u062A\u0648\u0644\u064A\u062F..." : "\u062A\u0648\u0644\u064A\u062F \u0643\u0644\u0645\u0629 \u0633\u0631 \u062C\u062F\u064A\u062F\u0629 \u0627\u0644\u0622\u0646")
+  ), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", flexDirection: "column", gap: 10 } }, filteredUsers.length === 0 ? /* @__PURE__ */ React.createElement("div", { className: "card", style: { padding: 20, textAlign: "center", color: "var(--muted)" } }, "\u0644\u0627 \u062A\u0648\u062C\u062F \u062D\u0633\u0627\u0628\u0627\u062A \u0645\u0637\u0627\u0628\u0642\u0629 \u0644\u0647\u0630\u0627 \u0627\u0644\u0628\u062D\u062B \u0623\u0648 \u0627\u0644\u062A\u0635\u0641\u064A\u0629.") : filteredUsers.map(renderUserCard))) : tab === "ai" ? /* @__PURE__ */ React.createElement("div", { style: { display: "flex", flexDirection: "column", gap: 12 } }, /* @__PURE__ */ React.createElement("div", { className: "card", style: { padding: 14, marginBottom: 0, background: "var(--surface)", borderColor: "var(--gold-border)" } }, /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, fontSize: "0.96rem", color: "var(--ink)", marginBottom: 6, display: "flex", alignItems: "center", gap: 7 } }, /* @__PURE__ */ React.createElement(Icon.Spark, { c: "var(--gold)", s: 18 }), /* @__PURE__ */ React.createElement("span", null, "\u0627\u0644\u0645\u0633\u0627\u0639\u062F \u0627\u0644\u0630\u0643\u064A \u0627\u0644\u062F\u0627\u062E\u0644\u064A \u0644\u0644\u0628\u062D\u062B \u0648\u0625\u062F\u0627\u0631\u0629 \u0642\u0627\u0639\u062F\u0629 \u0627\u0644\u0628\u064A\u0627\u0646\u0627\u062A")), /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.8rem", color: "var(--muted)", lineHeight: 1.65, marginBottom: 10 } }, "\u0627\u0633\u0623\u0644\u0647 \u0628\u0627\u0644\u0639\u0631\u0628\u064A\u0629 \u0623\u0648 \u0627\u0644\u062F\u0627\u0631\u062C\u0629 \u0639\u0646 \u0623\u064A \u0645\u0633\u062A\u062E\u062F\u0645 (\u062D\u062A\u0649 \u0644\u0648 \u0643\u062A\u0628\u062A \u0627\u0644\u0627\u0633\u0645 \u0628\u0627\u0644\u0639\u0631\u0628\u064A\u0629 \u0645\u062B\u0644 \u064A\u062D\u064A\u0649 \u0623\u0648 \u0645\u062D\u0645\u062F) \u0623\u0648 \u0627\u0637\u0644\u0628 \u0645\u0646\u0647 \u062A\u0641\u0639\u064A\u0644 \u0627\u0634\u062A\u0631\u0627\u0643\u060C \u0625\u063A\u0644\u0627\u0642 \u062D\u0633\u0627\u0628\u060C \u062A\u0648\u0644\u064A\u062F \u0643\u0644\u0645\u0629 \u0633\u0631\u060C \u0625\u0631\u0633\u0627\u0644 \u0625\u0634\u0639\u0627\u0631\u060C \u0623\u0648 \u062A\u0646\u0638\u064A\u0641 \u0627\u0644\u0642\u0627\u0639\u062F\u0629."), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", flexWrap: "wrap", gap: 6, marginBottom: 10 } }, [
+    "\u0627\u0639\u0631\u0636 \u0644\u064A \u062C\u0645\u064A\u0639 \u0627\u0644\u062D\u0633\u0627\u0628\u0627\u062A \u063A\u064A\u0631 \u0627\u0644\u062F\u0627\u0641\u0639\u0629 \u0648\u0627\u0644\u0645\u062C\u0627\u0646\u064A\u0629",
+    "\u0623\u0639\u0637\u0646\u064A \u0645\u0644\u062E\u0635\u0627\u064B \u0639\u0646 \u0627\u0644\u0645\u0633\u062C\u0644\u064A\u0646 \u0648\u0627\u0644\u0645\u062F\u0641\u0648\u0639\u064A\u0646 \u0648\u0627\u0644\u0645\u062A\u0635\u0644\u064A\u0646 \u0627\u0644\u0622\u0646",
+    "\u0646\u0638\u0651\u0641 \u062C\u0645\u064A\u0639 \u0627\u0644\u0627\u0634\u062A\u0631\u0627\u0643\u0627\u062A \u0627\u0644\u0645\u0646\u062A\u0647\u064A\u0629 \u0635\u0644\u0627\u062D\u064A\u062A\u0647\u0627",
+    "\u0627\u0628\u062D\u062B \u0639\u0646 \u0623\u062D\u062F\u062B 5 \u062D\u0633\u0627\u0628\u0627\u062A \u062A\u0645 \u062A\u0633\u062C\u064A\u0644\u0647\u0627"
+  ].map((qTxt, idx) => /* @__PURE__ */ React.createElement(
+    "button",
+    {
+      key: idx,
+      type: "button",
+      onClick: () => runAdminAiCommand(qTxt),
+      className: "btn-prev-bar",
+      style: { padding: "6px 10px", fontSize: "0.74rem" }
+    },
+    qTxt
+  ))), /* @__PURE__ */ React.createElement("form", { onSubmit: (e) => {
+    e.preventDefault();
+    runAdminAiCommand();
+  }, style: { display: "flex", gap: 8 } }, /* @__PURE__ */ React.createElement(
+    "input",
+    {
+      value: aiInput,
+      onChange: (e) => setAiInput(e.target.value),
+      placeholder: "\u0645\u062B\u0627\u0644: \u0627\u0645\u0646\u062D \u064A\u062D\u064A\u0649 \u062B\u0644\u0627\u062B\u064A\u0646 \u064A\u0648\u0645\u0627\u064B \u0645\u062C\u0627\u0646\u0627\u064B\u060C \u0623\u0648 \u0627\u0628\u062D\u062B \u0639\u0646 \u0627\u0644\u0645\u0633\u062A\u062E\u062F\u0645...",
+      className: "auth-input",
+      style: { marginBottom: 0, flex: 1, padding: "10px 12px" }
+    }
+  ), /* @__PURE__ */ React.createElement("button", { type: "submit", disabled: aiBusy || !aiInput.trim(), className: "gold-cta", style: { padding: "10px 18px", borderRadius: 11, fontSize: "0.84rem" } }, aiBusy ? "\u062C\u0627\u0631\u064A \u0627\u0644\u062A\u062D\u0644\u064A\u0644..." : "\u062A\u0646\u0641\u064A\u0630"))), aiError && /* @__PURE__ */ React.createElement("div", { style: { padding: 12, borderRadius: 11, background: "var(--badbg)", color: "var(--badc)", fontSize: "0.84rem", fontWeight: 800, lineHeight: 1.6 } }, aiError), aiResponse && /* @__PURE__ */ React.createElement("div", { style: { display: "flex", flexDirection: "column", gap: 10 } }, /* @__PURE__ */ React.createElement("div", { className: "card", style: { padding: 14, marginBottom: 0, borderColor: "var(--gold-border)" } }, /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, fontSize: "0.86rem", color: "var(--gold)", marginBottom: 6 } }, "\u062C\u0648\u0627\u0628 \u0627\u0644\u0645\u0633\u0627\u0639\u062F \u0627\u0644\u0630\u0643\u064A:"), /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.9rem", lineHeight: 1.75, color: "var(--text)" } }, aiResponse.replyArabic)), aiResponse.proposedAction && aiResponse.proposedAction.actionType !== "NONE" && aiResponse.proposedAction.actionType !== "FILTER_USERS" && /* @__PURE__ */ React.createElement("div", { className: "card", style: { padding: 14, marginBottom: 0, borderColor: "var(--okc)", background: "var(--okbg)" } }, /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, fontSize: "0.9rem", color: "var(--okc)", marginBottom: 6 } }, "\u0623\u0645\u0631 \u0642\u0627\u0639\u062F\u0629 \u0627\u0644\u0628\u064A\u0627\u0646\u0627\u062A \u0627\u0644\u062C\u0627\u0647\u0632 \u0644\u0644\u062A\u0646\u0641\u064A\u0630:"), /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.86rem", color: "var(--text)", lineHeight: 1.65, marginBottom: 10 } }, aiResponse.proposedAction.confirmationArabic), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", gap: 8 } }, /* @__PURE__ */ React.createElement(
+    "button",
+    {
+      type: "button",
+      onClick: executeAiProposedAction,
+      className: "auth-btn btn-check-telc",
+      style: { flex: 1, padding: "10px 14px", fontSize: "0.84rem" }
+    },
+    "\u062A\u0646\u0641\u064A\u0630 \u0627\u0644\u0623\u0645\u0631 \u0627\u0644\u0622\u0646 \u0641\u064A \u0642\u0627\u0639\u062F\u0629 \u0627\u0644\u0628\u064A\u0627\u0646\u0627\u062A"
+  ), /* @__PURE__ */ React.createElement(
+    "button",
+    {
+      type: "button",
+      onClick: () => setAiResponse((prev) => prev ? { ...prev, proposedAction: { ...prev.proposedAction, actionType: "NONE" } } : null),
+      className: "btn-prev-bar",
+      style: { padding: "10px 14px", fontSize: "0.82rem" }
+    },
+    "\u0625\u0644\u063A\u0627\u0621"
+  ))), aiMatchedUsers.length > 0 && /* @__PURE__ */ React.createElement("div", { style: { display: "flex", flexDirection: "column", gap: 8 } }, /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, fontSize: "0.86rem", color: "var(--ink)" } }, "\u0627\u0644\u062D\u0633\u0627\u0628\u0627\u062A \u0627\u0644\u0645\u0637\u0627\u0628\u0642\u0629 (", aiMatchedUsers.length, "):"), aiMatchedUsers.map(renderUserCard)))) : tab === "payments" ? /* @__PURE__ */ React.createElement("div", { style: { display: "flex", flexDirection: "column", gap: 8 } }, payments.length === 0 ? /* @__PURE__ */ React.createElement("div", { className: "card", style: { padding: 20, textAlign: "center", color: "var(--muted)" } }, "\u0644\u0627 \u062A\u0648\u062C\u062F \u0637\u0644\u0628\u0627\u062A \u062F\u0641\u0639 \u0645\u0633\u062C\u0644\u0629 \u062D\u062A\u0649 \u0627\u0644\u0622\u0646.") : payments.map((p) => {
     const isBusy = busyId === p.id;
-    return /* @__PURE__ */ React.createElement("div", { key: p.id, className: "card", style: { padding: 12, marginBottom: 0 } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 6 } }, /* @__PURE__ */ React.createElement("span", { className: "de", style: { fontWeight: 900 } }, p.username), /* @__PURE__ */ React.createElement("span", { className: "mono", style: { fontSize: "0.75rem", fontWeight: 900, color: p.status === "completed" ? "var(--okc)" : p.status === "pending" ? "var(--gold)" : "var(--badc)" } }, p.status)), /* @__PURE__ */ React.createElement("div", { className: "mono", style: { fontSize: "0.8rem", color: "var(--muted)", marginBottom: 8 } }, p.plan_type, " \xB7 ", p.amount, " ", p.currency, " \xB7 ", p.provider), p.status === "pending" && /* @__PURE__ */ React.createElement("div", { style: { display: "flex", gap: 6 } }, /* @__PURE__ */ React.createElement("button", { disabled: isBusy, onClick: () => handlePaymentAction(p.id, "approve_payment"), className: "gold-cta", style: { flex: 1, padding: 7, borderRadius: 8, fontSize: "0.78rem" } }, /* @__PURE__ */ React.createElement(AutoTrans, { text: "\u062A\u0641\u0639\u064A\u0644", lang: userLang })), /* @__PURE__ */ React.createElement("button", { disabled: isBusy, onClick: () => handlePaymentAction(p.id, "reject_payment"), className: "btn-prev-bar", style: { flex: 1, padding: 7, fontSize: "0.78rem", color: "var(--badc)" } }, /* @__PURE__ */ React.createElement(AutoTrans, { text: "\u0631\u0641\u0636", lang: userLang }))));
-  })) : tab === "announcements" ? /* @__PURE__ */ React.createElement("div", { style: { display: "flex", flexDirection: "column", gap: 12 } }, /* @__PURE__ */ React.createElement("form", { onSubmit: handleAddAnnouncement, className: "card", style: { padding: 14, marginBottom: 0 } }, /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, fontSize: "0.92rem", marginBottom: 8 } }, /* @__PURE__ */ React.createElement(AutoTrans, { text: "\u0625\u0631\u0633\u0627\u0644 \u062A\u0646\u0628\u064A\u0647 \u062C\u062F\u064A\u062F \u0644\u0644\u0645\u0633\u062A\u062E\u062F\u0645\u064A\u0646", lang: userLang })), /* @__PURE__ */ React.createElement(
+    const statusAr = p.status === "completed" ? "\u0645\u0624\u0643\u062F \u0648\u0645\u0641\u0639\u0651\u0644" : p.status === "pending" ? "\u0642\u064A\u062F \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629" : "\u0645\u0631\u0641\u0648\u0636";
+    return /* @__PURE__ */ React.createElement("div", { key: p.id, className: "card", style: { padding: 13, marginBottom: 0 } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 6 } }, /* @__PURE__ */ React.createElement("span", { style: { fontWeight: 900 } }, p.username, " (\u0627\u0644\u0645\u0639\u0631\u0651\u0641: ", p.friend_code || "---", ")"), /* @__PURE__ */ React.createElement("span", { style: { fontSize: "0.76rem", fontWeight: 900, color: p.status === "completed" ? "var(--okc)" : p.status === "pending" ? "var(--gold)" : "var(--badc)" } }, statusAr)), /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.8rem", color: "var(--muted)", marginBottom: 8 } }, translatePlanAr(p.plan_type), " \xB7 ", p.amount, " \u062F\u0631\u0647\u0645 \xB7 ", p.notes || "\u0637\u0644\u0628 \u0627\u0634\u062A\u0631\u0627\u0643"), p.status === "pending" && /* @__PURE__ */ React.createElement("div", { style: { display: "flex", gap: 6 } }, /* @__PURE__ */ React.createElement("button", { disabled: isBusy, onClick: () => handlePaymentAction(p.id, "approve_payment"), className: "gold-cta", style: { flex: 1, padding: 8, borderRadius: 8, fontSize: "0.78rem" } }, "\u0642\u0628\u0648\u0644 \u0648\u062A\u0641\u0639\u064A\u0644 \u0627\u0644\u0627\u0634\u062A\u0631\u0627\u0643"), /* @__PURE__ */ React.createElement("button", { disabled: isBusy, onClick: () => handlePaymentAction(p.id, "reject_payment"), className: "btn-prev-bar", style: { flex: 1, padding: 8, fontSize: "0.78rem", color: "var(--badc)" } }, "\u0631\u0641\u0636 \u0627\u0644\u0637\u0644\u0628")));
+  })) : tab === "announcements" ? /* @__PURE__ */ React.createElement("div", { style: { display: "flex", flexDirection: "column", gap: 12 } }, /* @__PURE__ */ React.createElement(
+    "form",
+    {
+      onSubmit: (e) => {
+        e.preventDefault();
+        if (!directTarget.trim() || !directBody.trim()) return;
+        handleSendDirectNotice({ friendCode: directTarget.trim(), title: directTitle.trim(), body: directBody.trim() });
+      },
+      className: "card",
+      style: { padding: 14, marginBottom: 0, borderColor: "var(--gold-border)" }
+    },
+    /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, fontSize: "0.94rem", marginBottom: 8, color: "var(--ink)" } }, "\u0625\u0631\u0633\u0627\u0644 \u0631\u0633\u0627\u0644\u0629 \u062E\u0627\u0635\u0629 \u0625\u0644\u0649 \u0634\u062E\u0635 \u0645\u062D\u062F\u062F \u0641\u064A \u062C\u0631\u0633 \u0627\u0644\u0625\u0634\u0639\u0627\u0631\u0627\u062A"),
+    /* @__PURE__ */ React.createElement(
+      "input",
+      {
+        value: directTarget,
+        onChange: (e) => setDirectTarget(e.target.value),
+        placeholder: "\u0627\u0644\u0645\u0639\u0631\u0651\u0641 \u0627\u0644\u0631\u0642\u0645\u064A \u0623\u0648 \u0627\u0633\u0645 \u0627\u0644\u062D\u0633\u0627\u0628",
+        className: "auth-input"
+      }
+    ),
+    /* @__PURE__ */ React.createElement(
+      "input",
+      {
+        value: directTitle,
+        onChange: (e) => setDirectTitle(e.target.value),
+        placeholder: "\u0639\u0646\u0648\u0627\u0646 \u0627\u0644\u0631\u0633\u0627\u0644\u0629 \u0627\u0644\u062E\u0627\u0635\u0629 (\u0645\u062B\u0627\u0644: \u062A\u0645 \u062A\u0641\u0639\u064A\u0644 \u0627\u0634\u062A\u0631\u0627\u0643\u0643)",
+        className: "auth-input"
+      }
+    ),
+    /* @__PURE__ */ React.createElement(
+      "textarea",
+      {
+        value: directBody,
+        onChange: (e) => setDirectBody(e.target.value),
+        placeholder: "\u0645\u062D\u062A\u0648\u0649 \u0627\u0644\u0631\u0633\u0627\u0644\u0629 \u0627\u0644\u062A\u064A \u0633\u064A\u0631\u0627\u0647\u0627 \u0647\u0630\u0627 \u0627\u0644\u0645\u0633\u062A\u062E\u062F\u0645 \u0648\u062D\u062F\u0647...",
+        style: { width: "100%", minHeight: 75, padding: 12, borderRadius: 12, border: "1px solid var(--line)", background: "var(--surface)", color: "var(--text)", marginBottom: 10 }
+      }
+    ),
+    /* @__PURE__ */ React.createElement("button", { type: "submit", disabled: busyId === "direct_notice", className: "gold-cta", style: { width: "100%", padding: 11, borderRadius: 11, fontSize: "0.86rem" } }, "\u0625\u0631\u0633\u0627\u0644 \u0627\u0644\u0631\u0633\u0627\u0644\u0629 \u0627\u0644\u062E\u0627\u0635\u0629 \u0627\u0644\u0622\u0646")
+  ), /* @__PURE__ */ React.createElement("form", { onSubmit: handleAddAnnouncement, className: "card", style: { padding: 14, marginBottom: 0 } }, /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, fontSize: "0.94rem", marginBottom: 8 } }, "\u0646\u0634\u0631 \u0625\u0639\u0644\u0627\u0646 \u0639\u0627\u0645 \u064A\u0638\u0647\u0631 \u0644\u062C\u0645\u064A\u0639 \u0627\u0644\u0645\u0633\u062A\u062E\u062F\u0645\u064A\u0646"), /* @__PURE__ */ React.createElement(
     "input",
     {
       value: annTitle,
       onChange: (e) => setAnnTitle(e.target.value),
-      placeholder: "\u0627\u0644\u0639\u0646\u0648\u0627\u0646 (\u0645\u062B\u0627\u0644: \u062A\u062D\u062F\u064A\u062B \u0645\u062D\u062A\u0648\u0649 B1 \u0648 B2)",
+      placeholder: "\u0639\u0646\u0648\u0627\u0646 \u0627\u0644\u0625\u0639\u0644\u0627\u0646 \u0627\u0644\u0639\u0627\u0645",
       className: "auth-input"
     }
   ), /* @__PURE__ */ React.createElement(
@@ -7053,18 +7575,18 @@ function AdminPanelModal({ userLang, initialPricing, initialAnnouncements, onPri
       onChange: (e) => setAnnLevel(e.target.value),
       className: "auth-input"
     },
-    /* @__PURE__ */ React.createElement("option", { value: "ALL" }, "ALL (B1 & B2)"),
-    /* @__PURE__ */ React.createElement("option", { value: "B1" }, "B1"),
-    /* @__PURE__ */ React.createElement("option", { value: "B2" }, "B2")
+    /* @__PURE__ */ React.createElement("option", { value: "ALL" }, "\u062C\u0645\u064A\u0639 \u0627\u0644\u0645\u0633\u062A\u0648\u064A\u0627\u062A"),
+    /* @__PURE__ */ React.createElement("option", { value: "B1" }, "\u0627\u0644\u0645\u0633\u062A\u0648\u0649 \u0627\u0644\u0623\u0648\u0644 \u0641\u0642\u0637"),
+    /* @__PURE__ */ React.createElement("option", { value: "B2" }, "\u0627\u0644\u0645\u0633\u062A\u0648\u0649 \u0627\u0644\u062B\u0627\u0646\u064A \u0641\u0642\u0637")
   ), /* @__PURE__ */ React.createElement(
     "textarea",
     {
       value: annBody,
       onChange: (e) => setAnnBody(e.target.value),
       placeholder: "\u062A\u0641\u0627\u0635\u064A\u0644 \u0627\u0644\u062A\u0646\u0628\u064A\u0647 \u0623\u0648 \u0627\u0644\u062A\u062D\u062F\u064A\u062B \u0627\u0644\u062C\u062F\u064A\u062F...",
-      style: { width: "100%", minHeight: 80, padding: 12, borderRadius: 12, border: "1px solid var(--line)", background: "var(--surface)", color: "var(--text)", marginBottom: 10 }
+      style: { width: "100%", minHeight: 75, padding: 12, borderRadius: 12, border: "1px solid var(--line)", background: "var(--surface)", color: "var(--text)", marginBottom: 10 }
     }
-  ), /* @__PURE__ */ React.createElement("button", { type: "submit", className: "auth-btn btn-check-telc" }, /* @__PURE__ */ React.createElement(Icon.Send, { c: "var(--check-ink)", s: 16 }), /* @__PURE__ */ React.createElement("span", null, /* @__PURE__ */ React.createElement(AutoTrans, { text: "\u0646\u0634\u0631 \u0627\u0644\u062A\u0646\u0628\u064A\u0647 \u0627\u0644\u0622\u0646", lang: userLang })))), announcements.map((a, idx) => /* @__PURE__ */ React.createElement("div", { key: a.id || idx, className: "card", style: { padding: 12, marginBottom: 0, display: "flex", justifyContent: "space-between", alignItems: "flex-start", gap: 10 } }, /* @__PURE__ */ React.createElement("div", { style: { minWidth: 0 } }, /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, fontSize: "0.9rem" } }, a.title, " (", a.level || "ALL", ")"), /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.8rem", color: "var(--muted)", marginTop: 2 } }, a.body)), /* @__PURE__ */ React.createElement(
+  ), /* @__PURE__ */ React.createElement("button", { type: "submit", className: "auth-btn btn-check-telc" }, /* @__PURE__ */ React.createElement(Icon.Send, { c: "var(--check-ink)", s: 16 }), /* @__PURE__ */ React.createElement("span", null, "\u0646\u0634\u0631 \u0627\u0644\u0625\u0639\u0644\u0627\u0646 \u0644\u0644\u062C\u0645\u064A\u0639 \u0627\u0644\u0622\u0646"))), directNotices.length > 0 && /* @__PURE__ */ React.createElement("div", { style: { display: "flex", flexDirection: "column", gap: 6 } }, /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, fontSize: "0.86rem", color: "var(--ink)" } }, "\u0622\u062E\u0631 \u0627\u0644\u0631\u0633\u0627\u0626\u0644 \u0627\u0644\u062E\u0627\u0635\u0629 \u0627\u0644\u0645\u0631\u0633\u0644\u0629 (", directNotices.length, "):"), directNotices.map((dn) => /* @__PURE__ */ React.createElement("div", { key: dn.id, className: "card", style: { padding: 11, marginBottom: 0, display: "flex", justifyContent: "space-between", alignItems: "flex-start", gap: 8 } }, /* @__PURE__ */ React.createElement("div", { style: { minWidth: 0 } }, /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, fontSize: "0.86rem" } }, "\u0625\u0644\u0649: ", dn.username, " (", dn.friend_code || "---", ") \xB7 ", dn.title), /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.8rem", color: "var(--muted)", marginTop: 2 } }, dn.body)), /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => handleDeleteDirectNotice(dn.id), className: "btnI", style: { width: 28, height: 28, color: "var(--badc)", flexShrink: 0 } }, /* @__PURE__ */ React.createElement(Icon.Trash, { c: "var(--badc)", s: 13 }))))), announcements.length > 0 && /* @__PURE__ */ React.createElement("div", { style: { display: "flex", flexDirection: "column", gap: 6 } }, /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, fontSize: "0.86rem", color: "var(--ink)" } }, "\u0627\u0644\u0625\u0639\u0644\u0627\u0646\u0627\u062A \u0627\u0644\u0639\u0627\u0645\u0629 \u0627\u0644\u062D\u0627\u0644\u064A\u0629 (", announcements.length, "):"), announcements.map((a, idx) => /* @__PURE__ */ React.createElement("div", { key: a.id || idx, className: "card", style: { padding: 12, marginBottom: 0, display: "flex", justifyContent: "space-between", alignItems: "flex-start", gap: 10 } }, /* @__PURE__ */ React.createElement("div", { style: { minWidth: 0 } }, /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, fontSize: "0.9rem" } }, a.title, " (", a.level === "B1" ? "\u0627\u0644\u0645\u0633\u062A\u0648\u0649 \u0627\u0644\u0623\u0648\u0644" : a.level === "B2" ? "\u0627\u0644\u0645\u0633\u062A\u0648\u0649 \u0627\u0644\u062B\u0627\u0646\u064A" : "\u0627\u0644\u062C\u0645\u064A\u0639", ")"), /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.8rem", color: "var(--muted)", marginTop: 2 } }, a.body)), /* @__PURE__ */ React.createElement(
     "button",
     {
       type: "button",
@@ -7073,7 +7595,27 @@ function AdminPanelModal({ userLang, initialPricing, initialAnnouncements, onPri
       style: { width: 30, height: 30, color: "var(--badc)", flexShrink: 0 }
     },
     /* @__PURE__ */ React.createElement(Icon.X, { c: "var(--badc)", s: 14 })
-  )))) : /* @__PURE__ */ React.createElement("div", { style: { display: "flex", flexDirection: "column", gap: 12 } }, /* @__PURE__ */ React.createElement("form", { onSubmit: handleSavePricing, className: "card", style: { padding: 14, marginBottom: 0 } }, /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, fontSize: "0.92rem", marginBottom: 10 } }, /* @__PURE__ */ React.createElement(AutoTrans, { text: "\u062A\u0639\u062F\u064A\u0644 \u0623\u0633\u0639\u0627\u0631 \u0627\u0644\u0628\u0627\u0642\u0627\u062A (MAD)", lang: userLang })), /* @__PURE__ */ React.createElement("div", { style: { display: "grid", gridTemplateColumns: "1fr 1fr", gap: 8, marginBottom: 10 } }, /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("label", { style: { fontSize: "0.76rem", color: "var(--muted)", fontWeight: 800 } }, "15 Days"), /* @__PURE__ */ React.createElement("input", { type: "number", value: price15, onChange: (e) => setPrice15(e.target.value), className: "auth-input", style: { marginBottom: 0, marginTop: 4 } })), /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("label", { style: { fontSize: "0.76rem", color: "var(--muted)", fontWeight: 800 } }, "Monthly (30d)"), /* @__PURE__ */ React.createElement("input", { type: "number", value: price30, onChange: (e) => setPrice30(e.target.value), className: "auth-input", style: { marginBottom: 0, marginTop: 4 } }))), /* @__PURE__ */ React.createElement("button", { type: "submit", className: "auth-btn btn-check-telc" }, /* @__PURE__ */ React.createElement(AutoTrans, { text: "\u062D\u0641\u0638 \u0627\u0644\u0623\u0633\u0639\u0627\u0631", lang: userLang }))), /* @__PURE__ */ React.createElement("div", { className: "card", style: { padding: 14, marginBottom: 0 } }, /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, fontSize: "0.9rem", marginBottom: 8 } }, /* @__PURE__ */ React.createElement(AutoTrans, { text: "\u0633\u062C\u0644 \u0627\u0644\u0623\u0645\u0627\u0646 \u0648\u062A\u0639\u062F\u062F \u0627\u0644\u0623\u062C\u0647\u0632\u0629", lang: userLang }), " (", securityLogs.length, ")"), securityLogs.length === 0 ? /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.8rem", color: "var(--muted)" } }, "No security events logged.") : /* @__PURE__ */ React.createElement("div", { style: { display: "flex", flexDirection: "column", gap: 6 } }, securityLogs.map((lg, i) => /* @__PURE__ */ React.createElement("div", { key: lg.id || i, style: { padding: 8, borderRadius: 8, background: "var(--surface)", border: "1px solid var(--line)", fontSize: "0.76rem" } }, /* @__PURE__ */ React.createElement("div", { className: "mono", style: { fontWeight: 900, color: "var(--ink)" } }, lg.event_type, " \xB7 ", lg.username || lg.user_id?.slice(0, 8)), /* @__PURE__ */ React.createElement("div", { className: "mono", style: { color: "var(--muted)", marginTop: 2 } }, lg.created_at?.slice(0, 19).replace("T", " ")))))))));
+  ))))) : tab === "security" ? /* @__PURE__ */ React.createElement("div", { className: "card", style: { padding: 14, marginBottom: 0 } }, /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, fontSize: "0.92rem", marginBottom: 10 } }, "\u0633\u062C\u0644 \u0627\u0644\u0623\u0645\u0627\u0646 \u0648\u0627\u0644\u0639\u0645\u0644\u064A\u0627\u062A \u0627\u0644\u062D\u0633\u0627\u0633\u0629 (", securityLogs.length, ")"), securityLogs.length === 0 ? /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.82rem", color: "var(--muted)" } }, "\u0644\u0627 \u062A\u0648\u062C\u062F \u0623\u062D\u062F\u0627\u062B \u0623\u0645\u0646\u064A\u0629 \u0645\u0633\u062C\u0644\u0629 \u062D\u062A\u0649 \u0627\u0644\u0622\u0646.") : /* @__PURE__ */ React.createElement("div", { style: { display: "flex", flexDirection: "column", gap: 6 } }, securityLogs.map((lg, i) => /* @__PURE__ */ React.createElement("div", { key: lg.id || i, style: { padding: 10, borderRadius: 10, background: "var(--surface)", border: "1px solid var(--line)", fontSize: "0.78rem" } }, /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, color: lg.event_type === "reserved_admin_impersonation_blocked" ? "var(--badc)" : "var(--ink)" } }, translateEventAr(lg.event_type), " \xB7 ", lg.username || "\u0645\u062C\u0647\u0648\u0644"), /* @__PURE__ */ React.createElement("div", { className: "mono", dir: "ltr", style: { color: "var(--muted)", marginTop: 3, fontSize: "0.74rem" } }, lg.created_at?.slice(0, 19).replace("T", " ")))))) : /* @__PURE__ */ React.createElement("div", { style: { display: "flex", flexDirection: "column", gap: 12 } }, /* @__PURE__ */ React.createElement("div", { className: "card", style: { padding: 14, marginBottom: 0 } }, /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, fontSize: "0.92rem", marginBottom: 6 } }, "\u0645\u0644\u062E\u0635 \u0627\u0644\u0639\u0627\u0626\u062F\u0627\u062A \u0648\u0627\u0644\u0635\u0644\u0627\u062D\u064A\u0627\u062A \u0627\u0644\u062C\u0645\u0627\u0639\u064A\u0629"), /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.84rem", color: "var(--okc)", fontWeight: 900, marginBottom: 10 } }, "\u0625\u062C\u0645\u0627\u0644\u064A \u0627\u0644\u0645\u062F\u0641\u0648\u0639\u0627\u062A \u0627\u0644\u0645\u0624\u0643\u062F\u0629: ", stats.totalRevenueMad || 0, " \u062F\u0631\u0647\u0645"), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", flexWrap: "wrap", gap: 8 } }, /* @__PURE__ */ React.createElement(
+    "button",
+    {
+      type: "button",
+      disabled: busyId === "expire_overdue",
+      onClick: () => handleBulkOp("expire_overdue"),
+      className: "btn-prev-bar",
+      style: { flex: 1, padding: "10px 12px", fontSize: "0.8rem" }
+    },
+    "\u062A\u0635\u0641\u064A\u0629 \u0648\u0625\u063A\u0644\u0627\u0642 \u0627\u0644\u0627\u0634\u062A\u0631\u0627\u0643\u0627\u062A \u0627\u0644\u0645\u0646\u062A\u0647\u064A\u0629 \u0635\u0644\u0627\u062D\u064A\u062A\u0647\u0627"
+  ), /* @__PURE__ */ React.createElement(
+    "button",
+    {
+      type: "button",
+      disabled: busyId === "kick_all_non_admin",
+      onClick: () => handleBulkOp("kick_all_non_admin"),
+      className: "btn-prev-bar",
+      style: { flex: 1, padding: "10px 12px", fontSize: "0.8rem", color: "var(--badc)" }
+    },
+    "\u0625\u063A\u0644\u0627\u0642 \u062C\u0645\u064A\u0639 \u062C\u0644\u0633\u0627\u062A \u0627\u0644\u0623\u0639\u0636\u0627\u0621 \u0627\u0644\u0639\u0627\u062F\u064A\u064A\u0646 \u0641\u0648\u0631\u0627\u064B"
+  ))), /* @__PURE__ */ React.createElement("form", { onSubmit: handleSavePricing, className: "card", style: { padding: 14, marginBottom: 0 } }, /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, fontSize: "0.92rem", marginBottom: 10 } }, "\u062A\u0639\u062F\u064A\u0644 \u0623\u0633\u0639\u0627\u0631 \u0627\u0644\u0628\u0627\u0642\u0627\u062A (\u0628\u0627\u0644\u062F\u0631\u0647\u0645 \u0627\u0644\u0645\u063A\u0631\u0628\u064A)"), /* @__PURE__ */ React.createElement("div", { style: { display: "grid", gridTemplateColumns: "1fr 1fr", gap: 8, marginBottom: 10 } }, /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("label", { style: { fontSize: "0.78rem", color: "var(--muted)", fontWeight: 800 } }, "\u0633\u0639\u0631 \u0628\u0627\u0642\u0629 15 \u064A\u0648\u0645\u0627\u064B"), /* @__PURE__ */ React.createElement("input", { type: "number", value: price15, onChange: (e) => setPrice15(e.target.value), className: "auth-input", style: { marginBottom: 0, marginTop: 4 } })), /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("label", { style: { fontSize: "0.78rem", color: "var(--muted)", fontWeight: 800 } }, "\u0633\u0639\u0631 \u0627\u0644\u0628\u0627\u0642\u0629 \u0627\u0644\u0634\u0647\u0631\u064A\u0629 (30 \u064A\u0648\u0645\u0627\u064B)"), /* @__PURE__ */ React.createElement("input", { type: "number", value: price30, onChange: (e) => setPrice30(e.target.value), className: "auth-input", style: { marginBottom: 0, marginTop: 4 } }))), /* @__PURE__ */ React.createElement("button", { type: "submit", className: "auth-btn btn-check-telc" }, "\u062D\u0641\u0638 \u0627\u0644\u0623\u0633\u0639\u0627\u0631 \u0627\u0644\u062C\u062F\u064A\u062F\u0629")))));
 }
 function UpgradeModal({ env, userLang, pricing, billingStatus, onHuaweiPay, onPwaPay, onClose }) {
   return /* @__PURE__ */ React.createElement("div", { className: "overlay", onClick: onClose }, /* @__PURE__ */ React.createElement("div", { className: "sheet", onClick: (e) => e.stopPropagation() }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 14 } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 8 } }, /* @__PURE__ */ React.createElement(Icon.Crown, { c: "var(--gold)", s: 22 }), /* @__PURE__ */ React.createElement("h2", { style: { margin: 0, fontWeight: 900, fontSize: "1.18rem" } }, t("upgrade_gold", userLang))), /* @__PURE__ */ React.createElement("button", { type: "button", onClick: onClose, className: "btnI" }, /* @__PURE__ */ React.createElement(Icon.X, null))), /* @__PURE__ */ React.createElement("p", { style: { color: "var(--muted)", fontSize: "0.88rem", lineHeight: 1.65, marginBottom: 16 } }, t("locked_desc", userLang)), billingStatus && /* @__PURE__ */ React.createElement("div", { style: { padding: 10, borderRadius: 10, background: "var(--gold-soft)", color: "var(--gold)", border: "1px solid var(--gold-border)", fontWeight: 800, fontSize: "0.84rem", marginBottom: 12 } }, /* @__PURE__ */ React.createElement(AutoTrans, { text: billingStatus, lang: userLang })), /* @__PURE__ */ React.createElement("div", { style: { display: "grid", gridTemplateColumns: "1fr", gap: 10 } }, /* @__PURE__ */ React.createElement("div", { className: "card", style: { padding: 16, marginBottom: 0 } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 10 } }, /* @__PURE__ */ React.createElement("span", { style: { fontWeight: 900 } }, t("plan_15", userLang)), /* @__PURE__ */ React.createElement("span", { className: "mono", style: { fontWeight: 900, color: "var(--ink)" } }, pricing["15_days_mad"] || 30, " MAD")), env.isCapacitor ? /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => onHuaweiPay("15_days"), className: "gold-cta", style: { width: "100%", padding: 11, borderRadius: 11 } }, t("pay_huawei", userLang)) : /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => onPwaPay("15_days"), className: "auth-btn" }, t("pay_whatsapp", userLang))), /* @__PURE__ */ React.createElement("div", { className: "card", style: { padding: 16, marginBottom: 0, borderColor: "var(--gold-border)" } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 10 } }, /* @__PURE__ */ React.createElement("span", { style: { fontWeight: 900 } }, t("plan_30", userLang)), /* @__PURE__ */ React.createElement("span", { className: "mono", style: { fontWeight: 900, color: "var(--red)" } }, pricing.monthly_mad || 50, " MAD")), env.isCapacitor ? /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => onHuaweiPay("monthly"), className: "gold-cta", style: { width: "100%", padding: 11, borderRadius: 11 } }, t("pay_huawei", userLang)) : /* @__PURE__ */ React.createElement("div", { style: { display: "flex", gap: 8 } }, /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => onPwaPay("monthly"), className: "auth-btn gold-cta", style: { flex: 2 } }, t("pay_whatsapp", userLang)), /* @__PURE__ */ React.createElement(
@@ -7214,6 +7756,7 @@ function App() {
   const [adminModal, setAdminModal] = useState(false);
   const [notificationsModal, setNotificationsModal] = useState(false);
   const [announcements, setAnnouncements] = useState(() => readProgressStore().announcements || []);
+  const [privateNotices, setPrivateNotices] = useState([]);
   const [kickedMessage, setKickedMessage] = useState("");
   const [billingStatus, setBillingStatus] = useState("");
   const restoreListScroll = useCallback(() => {
@@ -7267,6 +7810,7 @@ function App() {
     setSessionId("");
     setUser(null);
     setProfile(null);
+    setPrivateNotices([]);
     purgeProStateToFreeOnly();
     sb.auth.signOut().catch(() => {
     });
@@ -7459,6 +8003,28 @@ function App() {
       sb.removeChannel(invChan);
     };
   }, [profile?.id, user?.isGuest, incomingInvite?.id]);
+  useEffect(() => {
+    if (!profile?.id || user?.isGuest) {
+      setPrivateNotices([]);
+      return;
+    }
+    const fetchNotices = async () => {
+      try {
+        const { data } = await sb.from("user_notifications").select("id, title, body, sender_label, created_at").eq("user_id", profile.id).order("created_at", { ascending: false }).limit(20);
+        if (Array.isArray(data)) setPrivateNotices(data);
+      } catch {
+      }
+    };
+    fetchNotices();
+    const nChan = sb.channel(`user_notices_${profile.id}`).on(
+      "postgres_changes",
+      { event: "*", schema: "public", table: "user_notifications", filter: `user_id=eq.${profile.id}` },
+      () => fetchNotices()
+    ).subscribe();
+    return () => {
+      sb.removeChannel(nChan);
+    };
+  }, [profile?.id, user?.isGuest]);
   const hasAccess = useMemo(() => {
     if (!profile || !user || user.isGuest) return false;
     const now = Date.now();
@@ -7477,7 +8043,7 @@ function App() {
   const accessBadgeText = useMemo(() => {
     if (!user || user.isGuest) return t("guest_badge", userLang);
     if (!profile) return t("free_badge", userLang);
-    if (profile.role === "admin") return "ADMIN";
+    if (profile.role === "admin") return "\u0627\u0644\u062D\u0633\u0627\u0628 \u0627\u0644\u0631\u0626\u064A\u0633\u064A";
     const now = Date.now();
     if (profile.is_paid && (!profile.paid_until || new Date(profile.paid_until).getTime() > now)) return t("pro_badge", userLang);
     if (profile.trial_ends_at && new Date(profile.trial_ends_at).getTime() > now) {
@@ -7487,14 +8053,21 @@ function App() {
     return t("free_badge", userLang);
   }, [profile, user, userLang]);
   const handleAuth = async (username, password, mode) => {
-    const email = `${username}@torzuapp.com`;
+    const canonical = String(username || "").trim().toLowerCase().replace(/\s+/g, ".");
+    const email = `${canonical}@torzuapp.com`;
     if (mode === "signup") {
       const { data, error } = await sb.auth.signUp({
         email,
         password,
-        options: { data: { username } }
+        options: { data: { username: canonical } }
       });
-      if (error) throw error;
+      if (error) {
+        const em = String(error.message || "");
+        if (/USERNAME_RESERVED|Database error saving new user|already registered/i.test(em)) {
+          throw new Error("\u0647\u0630\u0627 \u0627\u0644\u0627\u0633\u0645 \u063A\u064A\u0631 \u0645\u062A\u0627\u062D \u0623\u0648 \u0645\u062D\u062C\u0648\u0632 \u0623\u0645\u0646\u064A\u0627\u064B\u060C \u064A\u0631\u062C\u0649 \u0627\u062E\u062A\u064A\u0627\u0631 \u0627\u0633\u0645 \u0622\u062E\u0631.");
+        }
+        throw error;
+      }
       if (!data.session) throw new Error("Please disable Confirm Email in Supabase Auth settings.");
       await startServerSession(data.user);
     } else {
@@ -7798,7 +8371,7 @@ function App() {
     },
     /* @__PURE__ */ React.createElement(Icon.Crown, { c: "var(--gold-btn-ink)", s: 14 }),
     /* @__PURE__ */ React.createElement("span", null, "PRO")
-  ), /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => setDark(!dark), className: "btnI", "aria-label": "Theme" }, dark ? /* @__PURE__ */ React.createElement(Icon.Sun, { s: 17 }) : /* @__PURE__ */ React.createElement(Icon.Moon, { s: 17 })), /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => setNotificationsModal(true), className: "btnI", "aria-label": t("notifications_title", userLang), style: { position: "relative" } }, /* @__PURE__ */ React.createElement(Icon.Bell, { s: 17 }), announcements.length > 0 && /* @__PURE__ */ React.createElement("span", { style: { position: "absolute", top: 6, right: 7, width: 7, height: 7, borderRadius: "50%", background: "var(--red)" } })), /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => setSettingsModal(true), className: "btnI", "aria-label": t("settings", userLang) }, /* @__PURE__ */ React.createElement(Icon.Gear, { s: 17 })), user?.isGuest && /* @__PURE__ */ React.createElement(
+  ), /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => setDark(!dark), className: "btnI", "aria-label": "Theme" }, dark ? /* @__PURE__ */ React.createElement(Icon.Sun, { s: 17 }) : /* @__PURE__ */ React.createElement(Icon.Moon, { s: 17 })), /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => setNotificationsModal(true), className: "btnI", "aria-label": t("notifications_title", userLang), style: { position: "relative" } }, /* @__PURE__ */ React.createElement(Icon.Bell, { s: 17 }), announcements.length + privateNotices.length > 0 && /* @__PURE__ */ React.createElement("span", { style: { position: "absolute", top: 6, right: 7, width: 7, height: 7, borderRadius: "50%", background: "var(--red)" } })), /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => setSettingsModal(true), className: "btnI", "aria-label": t("settings", userLang) }, /* @__PURE__ */ React.createElement(Icon.Gear, { s: 17 })), user?.isGuest && /* @__PURE__ */ React.createElement(
     "button",
     {
       type: "button",
@@ -7936,6 +8509,7 @@ function App() {
     {
       userLang,
       announcements,
+      privateNotices,
       onContinueLast: handleContinueLastLesson,
       onClose: () => setNotificationsModal(false)
     }
