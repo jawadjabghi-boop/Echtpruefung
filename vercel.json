@@ -1,7 +1,8 @@
 {
   "redirects": [
     { "source": "/(.*\\.(?:sql|env|map))", "destination": "/index.html", "permanent": false },
-    { "source": "/edge_functions/(.*)", "destination": "/index.html", "permanent": false }
+    { "source": "/edge_functions/(.*)", "destination": "/index.html", "permanent": false },
+    { "source": "/scripts/(.*)", "destination": "/index.html", "permanent": false }
   ],
   "headers": [
     {
@@ -9,6 +10,7 @@
       "headers": [
         { "key": "X-Frame-Options", "value": "DENY" },
         { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "X-Permitted-Cross-Domain-Policies", "value": "none" },
         { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
         { "key": "Strict-Transport-Security", "value": "max-age=31536000; includeSubDomains; preload" },
         { "key": "Permissions-Policy", "value": "geolocation=(), camera=(), microphone=(self)" },
