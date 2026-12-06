@@ -1,4 +1,6 @@
-const CACHE_NAME = 'deutshflix-shell-v13';
+const CACHE_NAME = 'deutshflix-shell-v14';
+const REMINDER_STATE_CACHE = 'deutshflix-reminder-state-v1';
+const REMINDER_STATE_PATH = './deutshflix-reminder-state.json';
 const SHELL_ASSETS = [
   './index.html',
   './manifest.json',
@@ -16,7 +18,7 @@ self.addEventListener('install', (event) => {
 self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys().then((keys) =>
-      Promise.all(keys.filter((k) => k !== CACHE_NAME).map((k) => caches.delete(k)))
+      Promise.all(keys.filter((k) => k !== CACHE_NAME && k !== REMINDER_STATE_CACHE).map((k) => caches.delete(k)))
     ).then(() => self.clients.claim())
   );
 });
@@ -47,12 +49,54 @@ self.addEventListener('message', (event) => {
         body: data.body || '',
         icon: './icon-192.png',
         badge: './icon-192.png',
-        tag: data.tag || 'deutshflix-reminder',
+        tag: data.tag || 'deutshflix-daily-study',
         renotify: true,
         data: { url: './index.html' },
       }).catch(() => {})
     );
   }
+});
+
+self.addEventListener('periodicsync', (event) => {
+  if (event.tag !== 'deutshflix-daily-study' || !self.registration?.showNotification) return;
+  event.waitUntil((async () => {
+    try {
+      const cache = await caches.open(REMINDER_STATE_CACHE);
+      const res = await cache.match(REMINDER_STATE_PATH);
+      const state = res ? await res.json() : null;
+      if (!state || state.remindersEnabled === false) return;
+      const todayStr = new Date().toISOString().slice(0, 10);
+      if (state.lastReminderDay === todayStr) return;
+      const lastTitle = state.lastLesson?.title ? String(state.lastLesson.title) : '';
+      const lang = state.userLang || 'ma';
+      let body = '';
+      if (lastTitle) {
+        if (lang === 'ar' || lang === 'ma') body = `واصل اليوم: ${lastTitle} · أكمل درسك اليومي الآن!`;
+        else if (lang === 'fr') body = `Continuez aujourd'hui : ${lastTitle}`;
+        else if (lang === 'de') body = `Heute weitermachen: ${lastTitle}`;
+        else body = `Continue today: ${lastTitle}`;
+      } else {
+        if (lang === 'ar' || lang === 'ma') body = 'واصل اليوم التمرين في Deutshflix · درس واحد في اليوم يقربك للنجاح!';
+        else if (lang === 'fr') body = "Continuez aujourd'hui sur Deutshflix !";
+        else if (lang === 'de') body = 'Heute weiterüben mit Deutshflix!';
+        else body = 'Continue your German practice today on Deutshflix!';
+      }
+      await self.registration.showNotification('Deutshflix · B1 / B2', {
+        body,
+        icon: './icon-192.png',
+        badge: './icon-192.png',
+        tag: 'deutshflix-daily-study',
+        renotify: true,
+        data: { url: './index.html' },
+      });
+      state.lastReminderDay = todayStr;
+      state.updatedAt = Date.now();
+      await cache.put(
+        REMINDER_STATE_PATH,
+        new Response(JSON.stringify(state), { headers: { 'Content-Type': 'application/json' } })
+      );
+    } catch {}
+  })());
 });
 
 self.addEventListener('fetch', (event) => {
