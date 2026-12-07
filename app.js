@@ -2614,9 +2614,6 @@ IconIndex=0\r
       return {};
     }
   }
-  function hasValidHorenAudio(ex) {
-    return Boolean(Array.isArray(ex?.audio) && ex.audio.some((s) => s?.text && !/nicht\s+verf(?:ü|u)gbar/i.test(String(s.text))));
-  }
   function capFreeSahlaData(raw) {
     const src = cloneDataSafe(raw || {});
     const cap = (arr) => Array.isArray(arr) ? arr.slice(0, FREE_PREVIEW_LIMIT) : [];
@@ -2628,13 +2625,9 @@ IconIndex=0\r
         }
       }
       if (src[lv].horen) {
-        if (lv === "b1") {
-          src[lv].horen.teil1 = [];
-        }
-        for (const k of lv === "b1" ? ["teil2", "teil3"] : ["teil1", "teil2", "teil3"]) {
+        for (const k of ["teil1", "teil2", "teil3"]) {
           if (Array.isArray(src[lv].horen[k])) {
-            const cleaned = lv === "b1" ? src[lv].horen[k].filter(hasValidHorenAudio) : src[lv].horen[k];
-            src[lv].horen[k] = cap(cleaned);
+            src[lv].horen[k] = cap(src[lv].horen[k]);
           }
         }
         if (src[lv].horen.codes) {
@@ -2658,7 +2651,10 @@ IconIndex=0\r
         src[lv].schreiben = cap(src[lv].schreiben);
       }
       if (src[lv].sprechen) {
-        for (const k of ["teil1", "teil2", "teil3"]) {
+        if (lv === "b1") {
+          src[lv].sprechen.teil1 = [];
+        }
+        for (const k of lv === "b1" ? ["teil2", "teil3"] : ["teil1", "teil2", "teil3"]) {
           if (Array.isArray(src[lv].sprechen[k])) src[lv].sprechen[k] = cap(src[lv].sprechen[k]);
         }
       }
@@ -2804,10 +2800,8 @@ IconIndex=0\r
       const lvl = bundlePath.startsWith("b1") ? "b1" : "b2";
       window.SAHLA_DATA[lvl] = window.SAHLA_DATA[lvl] || {};
       window.SAHLA_DATA[lvl].horen = window.SAHLA_DATA[lvl].horen || {};
-      if (lvl === "b1") window.SAHLA_DATA[lvl].horen.teil1 = [];
-      for (const k of lvl === "b1" ? ["teil2", "teil3"] : ["teil1", "teil2", "teil3"]) {
-        const mergedList = mergeArr(window.SAHLA_DATA[lvl].horen[k], data[k]);
-        window.SAHLA_DATA[lvl].horen[k] = lvl === "b1" ? mergedList.filter(hasValidHorenAudio) : mergedList;
+      for (const k of ["teil1", "teil2", "teil3"]) {
+        window.SAHLA_DATA[lvl].horen[k] = mergeArr(window.SAHLA_DATA[lvl].horen[k], data[k]);
       }
       if (data.codes) {
         window.SAHLA_DATA[lvl].horen.codes = window.SAHLA_DATA[lvl].horen.codes || {};
@@ -2825,7 +2819,8 @@ IconIndex=0\r
       const lvl = bundlePath.startsWith("b1") ? "b1" : "b2";
       window.SAHLA_DATA[lvl] = window.SAHLA_DATA[lvl] || {};
       window.SAHLA_DATA[lvl].sprechen = window.SAHLA_DATA[lvl].sprechen || {};
-      for (const k of ["teil1", "teil2", "teil3"]) {
+      if (lvl === "b1") window.SAHLA_DATA[lvl].sprechen.teil1 = [];
+      for (const k of lvl === "b1" ? ["teil2", "teil3"] : ["teil1", "teil2", "teil3"]) {
         window.SAHLA_DATA[lvl].sprechen[k] = mergeArr(window.SAHLA_DATA[lvl].sprechen[k], data[k]);
       }
     }
@@ -5641,7 +5636,7 @@ IconIndex=0\r
       } catch {
       }
       const token = ++playbackTokenRef.current;
-      await new Promise((r) => setTimeout(r, 60));
+      await new Promise((r) => setTimeout(r, 115));
       if (playbackTokenRef.current !== token) return;
       clearInterval(keepaliveInterval.current);
       keepaliveInterval.current = setInterval(() => {
@@ -6026,12 +6021,7 @@ IconIndex=0\r
       setCardChecked({});
       setSelectedVerMap({});
     }, [level]);
-    useEffect(() => {
-      if (!isB2 && activeTeil === "Teile 1") {
-        setActiveTeil(null);
-      }
-    }, [isB2, activeTeil, setActiveTeil]);
-    const effActiveTeil = !isB2 && activeTeil === "Teile 1" ? null : activeTeil;
+    const effActiveTeil = activeTeil;
     const horenData = window.SAHLA_DATA?.[isB2 ? "b2" : "b1"]?.horen || {};
     if (mode === "codes") {
       const codes = horenData.codes || {};
@@ -6547,15 +6537,15 @@ IconIndex=0\r
       )))));
     }
     if (!effActiveTeil) {
-      const visibleTeilNames = isB2 ? ["Teile 1", "Teile 2", "Teile 3"] : ["Teile 2", "Teile 3"];
+      const visibleTeilNames = ["Teile 1", "Teile 2", "Teile 3"];
       const teilMetaList = visibleTeilNames.map((teil) => {
         const k = teil === "Teile 1" ? "teil1" : teil === "Teile 2" ? "teil2" : "teil3";
-        const baseList = !isB2 ? (horenData[k] || []).filter(hasValidHorenAudio) : horenData[k] || [];
+        const baseList = horenData[k] || [];
         const arr = hasAccess ? baseList : baseList.slice(0, FREE_PREVIEW_LIMIT);
         const grps = groupLessonsList(arr);
         const doneCnt = grps.filter((g) => Boolean(getGroupProgress(g, progress.scores))).length;
         const catList = catalogMap[`${isB2 ? "b2" : "b1"}_horen_${k === "teil1" ? "t1" : k === "teil2" ? "t2" : "t3"}`] || [];
-        const totalCount = isB2 ? countTotalTopicGroups(grps, catList, hasAccess) : grps.length;
+        const totalCount = countTotalTopicGroups(grps, catList, hasAccess);
         return { teil, k, grps, doneCnt, totalCount };
       });
       const totalAllGroups = teilMetaList.reduce((acc, m) => acc + m.totalCount, 0);
@@ -6564,13 +6554,13 @@ IconIndex=0\r
     }
     const key = effActiveTeil === "Teile 1" ? "teil1" : effActiveTeil === "Teile 2" ? "teil2" : "teil3";
     const regId = `${isB2 ? "b2" : "b1"}_horen_${key === "teil1" ? "t1" : key === "teil2" ? "t2" : "t3"}`;
-    const rawArr = !isB2 ? (horenData[key] || []).filter(hasValidHorenAudio) : horenData[key] || [];
+    const rawArr = horenData[key] || [];
     const allowedArr = hasAccess ? rawArr : rawArr.slice(0, FREE_PREVIEW_LIMIT);
     const sectionSortKey = `horen_${level}_${key}`;
     const allGrouped = groupLessonsList(allowedArr);
     const allCatForTeil = catalogMap[regId] || [];
     const { enrichedUnlocked, lockedGroups } = attachLockedCatalogMods(allGrouped, allCatForTeil, hasAccess, level);
-    const totalTeilTopics = isB2 ? countTotalTopicGroups(enrichedUnlocked, allCatForTeil, hasAccess) : enrichedUnlocked.length;
+    const totalTeilTopics = countTotalTopicGroups(enrichedUnlocked, allCatForTeil, hasAccess);
     const completedCount = enrichedUnlocked.filter((g) => Boolean(getGroupProgress(g, progress.scores))).length;
     const q = search.toLowerCase();
     const filteredGrouped = enrichedUnlocked.filter(
@@ -7922,15 +7912,22 @@ IconIndex=0\r
   }
   function SprechenView({ level, onChangeLevel, userLang, hasAccess, catalogMap, onOpenSprechen, onUpgrade, bundleLoading, tabProp, onChangeTab }) {
     const isB2 = level === "B2";
-    const [localTab, setLocalTab] = useState("Teil 1");
+    const visibleSprechenTabs = isB2 ? ["Teil 1", "Teil 2", "Teil 3"] : ["Teil 2", "Teil 3"];
+    const [localTab, setLocalTab] = useState(isB2 ? "Teil 1" : "Teil 2");
     const tab = tabProp ?? localTab;
     const setTab = onChangeTab ?? setLocalTab;
+    useEffect(() => {
+      if (!isB2 && tab === "Teil 1") {
+        setTab("Teil 2");
+      }
+    }, [isB2, tab, setTab]);
+    const effTab = !isB2 && tab === "Teil 1" ? "Teil 2" : tab;
     const [search, setSearch] = useState("");
     const [sortMode, setSortMode] = useState("default");
     const [versionModal, setVersionModal] = useState(null);
     const progress = useProgressState();
-    const key = tab === "Teil 1" ? "teil1" : tab === "Teil 2" ? "teil2" : "teil3";
-    const regId = `${isB2 ? "b2" : "b1"}_sprechen_${tab === "Teil 1" ? "t1" : tab === "Teil 2" ? "t2" : "t3"}`;
+    const key = effTab === "Teil 1" ? "teil1" : effTab === "Teil 2" ? "teil2" : "teil3";
+    const regId = `${isB2 ? "b2" : "b1"}_sprechen_${effTab === "Teil 1" ? "t1" : effTab === "Teil 2" ? "t2" : "t3"}`;
     const allList = window.SAHLA_DATA?.[isB2 ? "b2" : "b1"]?.sprechen?.[key] || [];
     const rawList = hasAccess ? allList : allList.slice(0, FREE_PREVIEW_LIMIT);
     const sectionSortKey = `sprechen_${level}_${key}`;
@@ -7970,8 +7967,8 @@ IconIndex=0\r
       [next[idx], next[target]] = [next[target], next[idx]];
       saveCustomOrderIds(sectionSortKey, next);
     };
-    return /* @__PURE__ */ React.createElement("div", { className: "container-main" }, /* @__PURE__ */ React.createElement("div", { className: "section-top-row" }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 10 } }, /* @__PURE__ */ React.createElement("h1", { className: "de", style: { fontSize: "1.7rem", fontWeight: 900, margin: 0 } }, "Sprechen"), /* @__PURE__ */ React.createElement(ProgressCounterPill, { completed: completedCount, total: totalTeilTopics })), /* @__PURE__ */ React.createElement(LevelSwitcher, { level, onChange: onChangeLevel })), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", gap: 8, marginBottom: 14, background: "var(--card)", padding: 6, borderRadius: 14, border: "1px solid var(--line)" } }, ["Teil 1", "Teil 2", "Teil 3"].map((tb) => {
-      const active = tab === tb;
+    return /* @__PURE__ */ React.createElement("div", { className: "container-main" }, /* @__PURE__ */ React.createElement("div", { className: "section-top-row" }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 10 } }, /* @__PURE__ */ React.createElement("h1", { className: "de", style: { fontSize: "1.7rem", fontWeight: 900, margin: 0 } }, "Sprechen"), /* @__PURE__ */ React.createElement(ProgressCounterPill, { completed: completedCount, total: totalTeilTopics })), /* @__PURE__ */ React.createElement(LevelSwitcher, { level, onChange: onChangeLevel })), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", gap: 8, marginBottom: 14, background: "var(--card)", padding: 6, borderRadius: 14, border: "1px solid var(--line)" } }, visibleSprechenTabs.map((tb) => {
+      const active = effTab === tb;
       return /* @__PURE__ */ React.createElement(
         "button",
         {
@@ -8688,19 +8685,18 @@ IconIndex=0\r
         setBusyId("");
       }
     };
-    const handleSetAdminRole = async (u) => {
-      if (!isOwner) return;
-      const makeAdmin = u.role !== "admin";
+    const handleRevokeAdminRole = async (u) => {
+      if (!isOwner || !u || u.is_owner || u.role !== "admin") return;
       setBusyId(u.id);
       setErr("");
       try {
         const { data, error } = await sb.rpc("rpc_admin_action", {
           p_action: "set_admin_role",
-          p_payload: { userId: u.id, makeAdmin }
+          p_payload: { userId: u.id, makeAdmin: false }
         });
         if (error || !data?.ok) throw new Error(data?.error || "ERR");
         await loadDashboard(query);
-        showOk(makeAdmin ? `تم تفعيل صلاحية الإشراف للحساب (${u.username})` : `تم سحب صلاحية الإشراف وإغلاق جلسة (${u.username})`);
+        showOk(`تم سحب صلاحية الإشراف وإغلاق جلسة (${u.username})`);
       } catch (e) {
         setErr(translateErrorAr(e?.message));
       } finally {
@@ -8970,12 +8966,9 @@ IconIndex=0\r
         "div",
         {
           key: u.id,
-          className: "card",
+          className: "admin-user-card",
           style: {
-            padding: 13,
-            marginBottom: 0,
-            borderColor: u.is_banned ? "var(--badc)" : isOnlineNow ? "var(--okc)" : isPro ? "var(--gold-border)" : "var(--line)",
-            background: "var(--card)"
+            borderColor: u.is_banned ? "var(--badc)" : isOnlineNow ? "var(--okc)" : isPro ? "var(--gold-border)" : "var(--line)"
           }
         },
         /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", gap: 8, marginBottom: 8, flexWrap: "wrap" } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 7, flexWrap: "wrap" } }, /* @__PURE__ */ React.createElement(
@@ -9176,21 +9169,21 @@ IconIndex=0\r
           },
           /* @__PURE__ */ React.createElement(Icon.Ban, { c: u.is_banned ? "var(--okc)" : "var(--badc)", s: 12 }),
           /* @__PURE__ */ React.createElement("span", null, u.is_banned ? "فك الحظر" : "حظر الحساب")
-        ), isOwner && !u.is_owner && /* @__PURE__ */ React.createElement(
+        ), isOwner && !u.is_owner && u.role === "admin" && /* @__PURE__ */ React.createElement(
           "button",
           {
             type: "button",
             disabled: isBusy,
             onClick: () => setConfirmAction({
-              title: u.role === "admin" ? "تأكيد سحب صلاحية الإشراف" : "تأكيد الترقية إلى مشرف",
-              detail: u.role === "admin" ? `سيتم سحب صلاحية الإدارة عن ${u.username} وإغلاق جلسته فوراً.` : `سيتم منح ${u.username} صلاحيات لوحة الإدارة تحت متابعتك الكاملة.`,
-              dangerLabel: u.role === "admin" ? "نعم، اسحب الصلاحية" : "نعم، رقّه إلى مشرف",
-              onConfirm: () => handleSetAdminRole(u)
+              title: "تأكيد سحب صلاحية الإشراف",
+              detail: `سيتم سحب صلاحية الإدارة عن ${u.username} وإغلاق جلسته فوراً.`,
+              dangerLabel: "نعم، اسحب الصلاحية",
+              onConfirm: () => handleRevokeAdminRole(u)
             }),
             className: "btn-prev-bar",
-            style: { padding: "7px 11px", fontSize: "0.76rem", color: u.role === "admin" ? "var(--gold)" : "var(--okc)", borderColor: "var(--gold-border)" }
+            style: { padding: "7px 11px", fontSize: "0.76rem", color: "var(--gold)", borderColor: "var(--gold-border)" }
           },
-          u.role === "admin" ? "سحب صلاحية الإشراف" : "تعيين كمشرف"
+          "سحب صلاحية الإشراف"
         ), /* @__PURE__ */ React.createElement(
           "button",
           {
@@ -9210,51 +9203,10 @@ IconIndex=0\r
         )))
       );
     };
-    return /* @__PURE__ */ React.createElement("div", { className: "overlay", dir: "rtl", onClick: onClose }, /* @__PURE__ */ React.createElement("div", { className: "sheet", style: { maxWidth: 820, width: "96%", maxHeight: "92vh", overflowY: "auto", direction: "rtl" }, onClick: (e) => e.stopPropagation() }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 12, gap: 10, paddingBottom: 10, borderBottom: "1px solid var(--line)" } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 10 } }, /* @__PURE__ */ React.createElement("div", { style: { width: 36, height: 36, borderRadius: 10, background: "var(--gold-soft)", border: "1px solid var(--gold-border)", display: "flex", alignItems: "center", justifyContent: "center" } }, /* @__PURE__ */ React.createElement(Icon.Shield, { c: "var(--gold)", s: 19 })), /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("h2", { style: { margin: 0, fontWeight: 900, fontSize: "1.08rem", color: "var(--ink)" } }, "لوحة الإدارة السريعة"), /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.74rem", color: "var(--muted)", fontWeight: 700 } }, "الأعضاء، المتصلون الآن، الاشتراكات، والذكاء الاصطناعي"))), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 6 } }, /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => loadDashboard(query), className: "btnI", "aria-label": "تحديث", title: "تحديث مباشر" }, /* @__PURE__ */ React.createElement(Icon.Refresh, { s: 16 })), /* @__PURE__ */ React.createElement("button", { type: "button", onClick: onClose, className: "btnI", "aria-label": "إغلاق" }, /* @__PURE__ */ React.createElement(Icon.X, null)))), /* @__PURE__ */ React.createElement("div", { style: { display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(98px, 1fr))", gap: 6, marginBottom: 12 } }, [
-      { lbl: "الكل", val: stats.totalUsers || 0, c: "var(--ink)", act: () => {
-        setTab("users");
-        setStatusFilter("all");
-      }, active: tab === "users" && statusFilter === "all" },
-      { lbl: "متصلون الآن", val: stats.activeNow || 0, c: "#22c55e", act: () => {
-        setTab("users");
-        setStatusFilter("online");
-      }, active: tab === "users" && statusFilter === "online" },
-      { lbl: "مفعّلون", val: stats.paidUsers || 0, c: "var(--okc)", act: () => {
-        setTab("users");
-        setStatusFilter("paid");
-      }, active: tab === "users" && statusFilter === "paid" },
-      { lbl: "غير دافعين", val: stats.freeUsers || 0, c: "var(--muted)", act: () => {
-        setTab("users");
-        setStatusFilter("unpaid");
-      }, active: tab === "users" && statusFilter === "unpaid" },
-      { lbl: "محظورون", val: stats.bannedUsers || 0, c: "var(--badc)", act: () => {
-        setTab("users");
-        setStatusFilter("banned");
-      }, active: tab === "users" && statusFilter === "banned" },
-      { lbl: "طلبات الدفع", val: stats.pendingPayments || 0, c: "var(--gold)", act: () => setTab("payments"), active: tab === "payments" }
-    ].map((st, idx) => /* @__PURE__ */ React.createElement(
-      "button",
-      {
-        key: idx,
-        type: "button",
-        onClick: st.act,
-        className: "card",
-        style: {
-          padding: "8px 6px",
-          marginBottom: 0,
-          textAlign: "center",
-          cursor: "pointer",
-          borderRadius: 10,
-          borderColor: st.active ? "var(--gold-border)" : "var(--line)",
-          background: st.active ? "var(--surface)" : "var(--card)"
-        }
-      },
-      /* @__PURE__ */ React.createElement("div", { className: "mono", style: { fontWeight: 900, fontSize: "1.08rem", color: st.c } }, st.val),
-      /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.7rem", color: "var(--muted)", fontWeight: 800, marginTop: 1 } }, st.lbl)
-    ))), /* @__PURE__ */ React.createElement("div", { style: { display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(105px, 1fr))", gap: 6, marginBottom: 12 } }, [
-      { id: "users", label: "الأعضاء", I: Icon.Users },
-      { id: "ai", label: "الذكاء (AI)", I: Icon.Spark },
-      { id: "payments", label: `الطلبات${stats.pendingPayments ? ` (${stats.pendingPayments})` : ""}`, I: Icon.Crown },
+    return /* @__PURE__ */ React.createElement("div", { className: "overlay", dir: "rtl", onClick: onClose }, /* @__PURE__ */ React.createElement("div", { className: "admin-sheet", style: { direction: "rtl" }, onClick: (e) => e.stopPropagation() }, /* @__PURE__ */ React.createElement("div", { className: "admin-topbar" }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 11, minWidth: 0 } }, /* @__PURE__ */ React.createElement("div", { style: { width: 38, height: 38, borderRadius: 11, background: "var(--surface)", border: "1px solid var(--gold-border)", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 } }, /* @__PURE__ */ React.createElement(Icon.Shield, { c: "var(--gold)", s: 19 })), /* @__PURE__ */ React.createElement("div", { style: { minWidth: 0 } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 8, flexWrap: "wrap" } }, /* @__PURE__ */ React.createElement("h2", { style: { margin: 0, fontWeight: 900, fontSize: "1.06rem", color: "var(--ink)" } }, "وحدة تحكم الإدارة"), /* @__PURE__ */ React.createElement("span", { style: { fontSize: "0.7rem", fontWeight: 800, color: "var(--gold)", padding: "2px 8px", borderRadius: 6, background: "var(--surface)", border: "1px solid var(--gold-border)" } }, isOwner ? "المشرف الأعلى" : "مشرف مفوّض")), /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.74rem", color: "var(--muted)", fontWeight: 700, marginTop: 2 } }, "إدارة الأعضاء، الجلسات الحية، الاشتراكات، الأمان، والمساعد الذكي"))), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 7, flexShrink: 0 } }, /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => loadDashboard(query), className: "btnI", "aria-label": "تحديث", title: "تحديث البيانات" }, /* @__PURE__ */ React.createElement("span", { className: loading ? "spin" : "", style: { display: "inline-flex" } }, /* @__PURE__ */ React.createElement(Icon.Refresh, { s: 16 }))), /* @__PURE__ */ React.createElement("button", { type: "button", onClick: onClose, className: "btnI", "aria-label": "إغلاق" }, /* @__PURE__ */ React.createElement(Icon.X, { s: 16 })))), /* @__PURE__ */ React.createElement("div", { className: "admin-shell" }, /* @__PURE__ */ React.createElement("aside", { className: "admin-sidebar" }, [
+      { id: "users", label: "الأعضاء", count: users.length, I: Icon.Users },
+      { id: "ai", label: "المساعد الذكي", I: Icon.Spark },
+      { id: "payments", label: "طلبات الدفع", count: stats.pendingPayments || 0, highlightCount: (stats.pendingPayments || 0) > 0, I: Icon.Crown },
       { id: "announcements", label: "الإشعارات", I: Icon.Bell },
       { id: "security", label: "سجل الأمان", I: Icon.Shield },
       { id: "settings", label: "الإعدادات", I: Icon.Gear }
@@ -9266,25 +9218,60 @@ IconIndex=0\r
           key: tb.id,
           type: "button",
           onClick: () => setTab(tb.id),
-          className: "auth-btn",
-          style: {
-            padding: "8px 8px",
-            borderRadius: 10,
-            fontSize: "0.78rem",
-            fontWeight: 900,
-            background: active ? "var(--check-bg)" : "var(--surface)",
-            color: active ? "var(--check-ink)" : "var(--text)",
-            border: active ? "1.5px solid var(--gold-border)" : "1px solid var(--line)",
-            display: "flex",
-            alignItems: "center",
-            justifyContent: "center",
-            gap: 5
-          }
+          className: `admin-nav-btn ${active ? "active" : ""}`
         },
-        /* @__PURE__ */ React.createElement(tb.I, { c: active ? "var(--check-ink)" : "var(--gold)", s: 14 }),
-        /* @__PURE__ */ React.createElement("span", null, tb.label)
+        /* @__PURE__ */ React.createElement(tb.I, { c: active ? "var(--gold)" : "var(--muted)", s: 15 }),
+        /* @__PURE__ */ React.createElement("span", { style: { flex: 1, textAlign: "start" } }, tb.label),
+        typeof tb.count === "number" && tb.count > 0 && /* @__PURE__ */ React.createElement(
+          "span",
+          {
+            className: "mono",
+            style: {
+              fontSize: "0.7rem",
+              fontWeight: 900,
+              padding: "1px 6px",
+              borderRadius: 6,
+              background: tb.highlightCount ? "var(--gold-soft)" : "var(--surface)",
+              color: tb.highlightCount ? "var(--gold)" : "var(--muted)",
+              border: "1px solid var(--line)"
+            }
+          },
+          tb.count
+        )
       );
-    })), err && /* @__PURE__ */ React.createElement("div", { style: { padding: 11, borderRadius: 11, background: "var(--badbg)", color: "var(--badc)", fontSize: "0.84rem", fontWeight: 800, marginBottom: 12 } }, err), okMsg && /* @__PURE__ */ React.createElement("div", { style: { padding: 11, borderRadius: 11, background: "var(--okbg)", color: "var(--okc)", fontSize: "0.84rem", fontWeight: 800, marginBottom: 12 } }, okMsg), noticeDraftUser && /* @__PURE__ */ React.createElement("div", { className: "card", style: { padding: 14, marginBottom: 12, borderColor: "var(--gold-border)", background: "var(--gold-soft)" } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 8 } }, /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, fontSize: "0.92rem", color: "var(--ink)" } }, "إرسال رسالة خاصة إلى: ", noticeDraftUser.username, " (المعرّف: ", noticeDraftUser.friend_code || "---", ")"), /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => setNoticeDraftUser(null), className: "btnI", style: { width: 28, height: 28 } }, /* @__PURE__ */ React.createElement(Icon.X, { s: 14 }))), /* @__PURE__ */ React.createElement(
+    })), /* @__PURE__ */ React.createElement("main", { className: "admin-main" }, /* @__PURE__ */ React.createElement("div", { className: "admin-kpi-grid" }, [
+      { lbl: "إجمالي الأعضاء", val: stats.totalUsers || 0, c: "var(--ink)", act: () => {
+        setTab("users");
+        setStatusFilter("all");
+      }, active: tab === "users" && statusFilter === "all" },
+      { lbl: "متصلون الآن", val: stats.activeNow || 0, c: "#22c55e", dot: true, act: () => {
+        setTab("users");
+        setStatusFilter("online");
+      }, active: tab === "users" && statusFilter === "online" },
+      { lbl: "حسابات مفعّلة", val: stats.paidUsers || 0, c: "var(--okc)", act: () => {
+        setTab("users");
+        setStatusFilter("paid");
+      }, active: tab === "users" && statusFilter === "paid" },
+      { lbl: "غير دافعين", val: stats.freeUsers || 0, c: "var(--muted)", act: () => {
+        setTab("users");
+        setStatusFilter("unpaid");
+      }, active: tab === "users" && statusFilter === "unpaid" },
+      { lbl: "حسابات محظورة", val: stats.bannedUsers || 0, c: "var(--badc)", act: () => {
+        setTab("users");
+        setStatusFilter("banned");
+      }, active: tab === "users" && statusFilter === "banned" },
+      { lbl: "طلبات معلقة", val: stats.pendingPayments || 0, c: "var(--gold)", act: () => setTab("payments"), active: tab === "payments" }
+    ].map((st, idx) => /* @__PURE__ */ React.createElement(
+      "button",
+      {
+        key: idx,
+        type: "button",
+        onClick: st.act,
+        className: `admin-kpi-card ${st.active ? "active" : ""}`
+      },
+      /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", justifyContent: "space-between", width: "100%" } }, /* @__PURE__ */ React.createElement("span", { style: { fontSize: "0.7rem", color: "var(--muted)", fontWeight: 800 } }, st.lbl), st.dot && /* @__PURE__ */ React.createElement("span", { style: { width: 7, height: 7, borderRadius: "50%", background: "#22c55e", boxShadow: "0 0 6px rgba(34,197,94,0.8)" } })),
+      /* @__PURE__ */ React.createElement("div", { className: "mono", style: { fontWeight: 900, fontSize: "1.25rem", color: st.c, lineHeight: 1.2 } }, st.val)
+    ))), err && /* @__PURE__ */ React.createElement("div", { style: { padding: 11, borderRadius: 11, background: "var(--badbg)", color: "var(--badc)", fontSize: "0.84rem", fontWeight: 800, marginBottom: 12 } }, err), okMsg && /* @__PURE__ */ React.createElement("div", { style: { padding: 11, borderRadius: 11, background: "var(--okbg)", color: "var(--okc)", fontSize: "0.84rem", fontWeight: 800, marginBottom: 12 } }, okMsg), noticeDraftUser && /* @__PURE__ */ React.createElement("div", { className: "card", style: { padding: 14, marginBottom: 12, borderColor: "var(--gold-border)", background: "var(--gold-soft)" } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 8 } }, /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, fontSize: "0.92rem", color: "var(--ink)" } }, "إرسال رسالة خاصة إلى: ", noticeDraftUser.username, " (المعرّف: ", noticeDraftUser.friend_code || "---", ")"), /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => setNoticeDraftUser(null), className: "btnI", style: { width: 28, height: 28 } }, /* @__PURE__ */ React.createElement(Icon.X, { s: 14 }))), /* @__PURE__ */ React.createElement(
       "input",
       {
         value: noticeDraftTitle,
@@ -9623,7 +9610,7 @@ IconIndex=0\r
         style: { flex: 1, padding: "10px 12px", fontSize: "0.8rem", color: "var(--badc)", borderColor: "var(--badc)" }
       },
       "إغلاق جميع جلسات الأعضاء العاديين فوراً"
-    ))), isOwner && /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement("form", { onSubmit: handleSaveTrialSettings, className: "card", style: { padding: 14, marginBottom: 0 } }, /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, fontSize: "0.92rem", marginBottom: 10 } }, "ضبط مدة التجربة المجانية للحسابات الجديدة (بالأيام)"), /* @__PURE__ */ React.createElement("div", { style: { display: "grid", gridTemplateColumns: "1fr 1fr", gap: 8, marginBottom: 10 } }, /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("label", { style: { fontSize: "0.78rem", color: "var(--muted)", fontWeight: 800 } }, "أيام التجربة في فترة الانطلاق"), /* @__PURE__ */ React.createElement("input", { type: "number", min: "1", max: "90", value: promoDays, onChange: (e) => setPromoDays(e.target.value), className: "auth-input", style: { marginBottom: 0, marginTop: 4 } })), /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("label", { style: { fontSize: "0.78rem", color: "var(--muted)", fontWeight: 800 } }, "أيام التجربة الاعتيادية"), /* @__PURE__ */ React.createElement("input", { type: "number", min: "1", max: "30", value: standardDays, onChange: (e) => setStandardDays(e.target.value), className: "auth-input", style: { marginBottom: 0, marginTop: 4 } }))), /* @__PURE__ */ React.createElement("button", { type: "submit", disabled: busyId === "trial_settings", className: "gold-cta", style: { width: "100%", padding: "10px 14px", borderRadius: 11, fontSize: "0.84rem" } }, "حفظ مدة التجربة المجانية")), /* @__PURE__ */ React.createElement("form", { onSubmit: handleSavePricing, className: "card", style: { padding: 14, marginBottom: 0 } }, /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, fontSize: "0.92rem", marginBottom: 10 } }, "تعديل أسعار الباقات (بالدرهم المغربي)"), /* @__PURE__ */ React.createElement("div", { style: { display: "grid", gridTemplateColumns: "1fr 1fr", gap: 8, marginBottom: 10 } }, /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("label", { style: { fontSize: "0.78rem", color: "var(--muted)", fontWeight: 800 } }, "سعر باقة 15 يوماً"), /* @__PURE__ */ React.createElement("input", { type: "number", value: price15, onChange: (e) => setPrice15(e.target.value), className: "auth-input", style: { marginBottom: 0, marginTop: 4 } })), /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("label", { style: { fontSize: "0.78rem", color: "var(--muted)", fontWeight: 800 } }, "سعر الباقة الشهرية (30 يوماً)"), /* @__PURE__ */ React.createElement("input", { type: "number", value: price30, onChange: (e) => setPrice30(e.target.value), className: "auth-input", style: { marginBottom: 0, marginTop: 4 } }))), /* @__PURE__ */ React.createElement("button", { type: "submit", className: "auth-btn btn-check-telc" }, "حفظ الأسعار الجديدة"))))));
+    ))), isOwner && /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement("form", { onSubmit: handleSaveTrialSettings, className: "card", style: { padding: 14, marginBottom: 0 } }, /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, fontSize: "0.92rem", marginBottom: 10 } }, "ضبط مدة التجربة المجانية للحسابات الجديدة (بالأيام)"), /* @__PURE__ */ React.createElement("div", { style: { display: "grid", gridTemplateColumns: "1fr 1fr", gap: 8, marginBottom: 10 } }, /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("label", { style: { fontSize: "0.78rem", color: "var(--muted)", fontWeight: 800 } }, "أيام التجربة في فترة الانطلاق"), /* @__PURE__ */ React.createElement("input", { type: "number", min: "1", max: "90", value: promoDays, onChange: (e) => setPromoDays(e.target.value), className: "auth-input", style: { marginBottom: 0, marginTop: 4 } })), /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("label", { style: { fontSize: "0.78rem", color: "var(--muted)", fontWeight: 800 } }, "أيام التجربة الاعتيادية"), /* @__PURE__ */ React.createElement("input", { type: "number", min: "1", max: "30", value: standardDays, onChange: (e) => setStandardDays(e.target.value), className: "auth-input", style: { marginBottom: 0, marginTop: 4 } }))), /* @__PURE__ */ React.createElement("button", { type: "submit", disabled: busyId === "trial_settings", className: "gold-cta", style: { width: "100%", padding: "10px 14px", borderRadius: 11, fontSize: "0.84rem" } }, "حفظ مدة التجربة المجانية")), /* @__PURE__ */ React.createElement("form", { onSubmit: handleSavePricing, className: "card", style: { padding: 14, marginBottom: 0 } }, /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, fontSize: "0.92rem", marginBottom: 10 } }, "تعديل أسعار الباقات (بالدرهم المغربي)"), /* @__PURE__ */ React.createElement("div", { style: { display: "grid", gridTemplateColumns: "1fr 1fr", gap: 8, marginBottom: 10 } }, /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("label", { style: { fontSize: "0.78rem", color: "var(--muted)", fontWeight: 800 } }, "سعر باقة 15 يوماً"), /* @__PURE__ */ React.createElement("input", { type: "number", value: price15, onChange: (e) => setPrice15(e.target.value), className: "auth-input", style: { marginBottom: 0, marginTop: 4 } })), /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("label", { style: { fontSize: "0.78rem", color: "var(--muted)", fontWeight: 800 } }, "سعر الباقة الشهرية (30 يوماً)"), /* @__PURE__ */ React.createElement("input", { type: "number", value: price30, onChange: (e) => setPrice30(e.target.value), className: "auth-input", style: { marginBottom: 0, marginTop: 4 } }))), /* @__PURE__ */ React.createElement("button", { type: "submit", className: "auth-btn btn-check-telc" }, "حفظ الأسعار الجديدة"))))))));
   }
   function UpgradeModal({ env, userLang, pricing, billingStatus, onHuaweiPay, onPwaPay, onClose }) {
     return /* @__PURE__ */ React.createElement("div", { className: "overlay", onClick: onClose }, /* @__PURE__ */ React.createElement("div", { className: "sheet", onClick: (e) => e.stopPropagation() }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 14 } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 8 } }, /* @__PURE__ */ React.createElement(Icon.Crown, { c: "var(--gold)", s: 22 }), /* @__PURE__ */ React.createElement("h2", { style: { margin: 0, fontWeight: 900, fontSize: "1.18rem" } }, t("upgrade_gold", userLang))), /* @__PURE__ */ React.createElement("button", { type: "button", onClick: onClose, className: "btnI" }, /* @__PURE__ */ React.createElement(Icon.X, null))), /* @__PURE__ */ React.createElement("p", { style: { color: "var(--muted)", fontSize: "0.88rem", lineHeight: 1.65, marginBottom: 16 } }, t("locked_desc", userLang)), billingStatus && /* @__PURE__ */ React.createElement("div", { style: { padding: 10, borderRadius: 10, background: "var(--gold-soft)", color: "var(--gold)", border: "1px solid var(--gold-border)", fontWeight: 800, fontSize: "0.84rem", marginBottom: 12 } }, /* @__PURE__ */ React.createElement(AutoTrans, { text: billingStatus, lang: userLang })), /* @__PURE__ */ React.createElement("div", { style: { display: "grid", gridTemplateColumns: "1fr", gap: 10 } }, /* @__PURE__ */ React.createElement("div", { className: "card", style: { padding: 16, marginBottom: 0 } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 10 } }, /* @__PURE__ */ React.createElement("span", { style: { fontWeight: 900 } }, t("plan_15", userLang)), /* @__PURE__ */ React.createElement("span", { className: "mono", style: { fontWeight: 900, color: "var(--ink)" } }, pricing["15_days_mad"] || 30, " MAD")), env.isCapacitor ? /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => onHuaweiPay("15_days"), className: "gold-cta", style: { width: "100%", padding: 11, borderRadius: 11 } }, t("pay_huawei", userLang)) : /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => onPwaPay("15_days"), className: "auth-btn" }, t("pay_whatsapp", userLang))), /* @__PURE__ */ React.createElement("div", { className: "card", style: { padding: 16, marginBottom: 0, borderColor: "var(--gold-border)" } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 10 } }, /* @__PURE__ */ React.createElement("span", { style: { fontWeight: 900 } }, t("plan_30", userLang)), /* @__PURE__ */ React.createElement("span", { className: "mono", style: { fontWeight: 900, color: "var(--red)" } }, pricing.monthly_mad || 50, " MAD")), env.isCapacitor ? /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => onHuaweiPay("monthly"), className: "gold-cta", style: { width: "100%", padding: 11, borderRadius: 11 } }, t("pay_huawei", userLang)) : /* @__PURE__ */ React.createElement("div", { style: { display: "flex", gap: 8 } }, /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => onPwaPay("monthly"), className: "auth-btn gold-cta", style: { flex: 2 } }, t("pay_whatsapp", userLang)), /* @__PURE__ */ React.createElement(
@@ -9896,7 +9883,11 @@ ${issue}`;
     const [horenTeil, setHorenTeil] = useState(() => savedWs?.horenTeil ?? null);
     const [horenMode, setHorenMode] = useState(() => savedWs?.horenMode || "sentences");
     const [horenCodeTeil, setHorenCodeTeil] = useState(() => savedWs?.horenCodeTeil || "teil2");
-    const [sprechenTab, setSprechenTab] = useState(() => savedWs?.sprechenTab || "Teil 1");
+    const [sprechenTab, setSprechenTab] = useState(() => {
+      const lvl = savedWs?.level || "B1";
+      if (lvl !== "B2" && (!savedWs?.sprechenTab || savedWs.sprechenTab === "Teil 1")) return "Teil 2";
+      return savedWs?.sprechenTab || (lvl === "B2" ? "Teil 1" : "Teil 2");
+    });
     const [authSettled, setAuthSettled] = useState(false);
     const scrollRestoreRef = useRef(savedWs?.listScrollY || 0);
     const activeSecIdxRef = useRef(0);
@@ -10631,7 +10622,7 @@ ${issue}`;
               await ensureBundleLoaded(`${lvlKey}_sprechen.json`);
             }
             const sp = window.SAHLA_DATA?.[lvlKey]?.sprechen || {};
-            const keys = Array.from(new Set([item.subKey, "teil1", "teil2", "teil3"].filter(Boolean)));
+            const keys = Array.from(new Set([item.subKey, ...lvlKey === "b2" ? ["teil1", "teil2", "teil3"] : ["teil2", "teil3"]].filter(Boolean)));
             let found = null;
             let foundList = null;
             for (const sk of keys) {
@@ -10735,11 +10726,11 @@ ${issue}`;
           await ensureBundleLoaded(`${targetLvl.toLowerCase()}_sprechen.json`);
         }
         const sp = window.SAHLA_DATA?.[targetLvl.toLowerCase()]?.sprechen || {};
-        const pool = [...sp.teil1 || [], ...sp.teil2 || [], ...sp.teil3 || []];
+        const pool = [...targetLvl === "B2" ? sp.teil1 || [] : [], ...sp.teil2 || [], ...sp.teil3 || []];
         const found = pool.find((x) => String(x.id) === String(sess.lesson_id)) || {
           id: sess.lesson_id,
           level: targetLvl,
-          sub: sess.lesson_sub || "Teil 1",
+          sub: sess.lesson_sub || (targetLvl === "B2" ? "Teil 1" : "Teil 2"),
           title: sess.lesson_title || "Sprechen"
         };
         setActivePeerRoom(sess);
@@ -10845,7 +10836,7 @@ ${issue}`;
           lessonList: activeSprechen.lessonList,
           initialScrollY: activeSprechen.initialScrollY ?? 0,
           onOpenLesson: (les) => {
-            const subKey = String(les?.sub || sprechenTab || "teil1").toLowerCase().replace(/\s+/g, "");
+            const subKey = String(les?.sub || sprechenTab || (level === "B2" ? "teil1" : "teil2")).toLowerCase().replace(/\s+/g, "");
             writeWorkspaceState({ openItem: { kind: "sprechen", level: les?.level || level, subKey, lessonId: String(les?.id || ""), title: String(les?.title || ""), scrollY: 0 } });
             setActiveSprechen({ lesson: les, lessonList: activeSprechen.lessonList, initialScrollY: 0 });
           },
@@ -10966,7 +10957,7 @@ ${issue}`;
         onChangeTab: setSprechenTab,
         onOpenSprechen: (les, list) => {
           scrollRestoreRef.current = window.scrollY || 0;
-          const subKey = String(les?.sub || sprechenTab || "teil1").toLowerCase().replace(/\s+/g, "");
+          const subKey = String(les?.sub || sprechenTab || (level === "B2" ? "teil1" : "teil2")).toLowerCase().replace(/\s+/g, "");
           writeWorkspaceState({
             listScrollY: scrollRestoreRef.current,
             openItem: { kind: "sprechen", level: les?.level || level, subKey, lessonId: String(les?.id || ""), title: String(les?.title || ""), scrollY: 0 }
