@@ -9,8 +9,20 @@
   var ANDROID_APK_URL = "";
   var IOS_APPSTORE_URL = "";
   var WINDOWS_INSTALLER_URL = "";
+  var BACKEND_API_ORIGIN = "https://ais-pre-y5kcymq7uwqm2sjmjjif5n-931208185790.europe-west2.run.app";
   var FREE_PREVIEW_LIMIT = 4;
   window.__ALLOW_PRO_MERGE = false;
+  function getApiBaseUrl() {
+    try {
+      const proto = String(window.location?.protocol || "");
+      const host = String(window.location?.hostname || "").toLowerCase();
+      if ((proto === "http:" || proto === "https:") && (host === "localhost" || host === "127.0.0.1" || host.endsWith(".run.app"))) {
+        return "";
+      }
+    } catch {
+    }
+    return BACKEND_API_ORIGIN;
+  }
   var openWhatsApp = (msg) => {
     const url = "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(msg);
     const a = document.createElement("a");
@@ -214,7 +226,19 @@
       add_turn_btn: "إرسال جملة للحوار",
       admin_unlock_free: "فتح مجاني",
       admin_gen_pw: "توليد كلمة سر جديدة",
-      admin_lookup_id_ph: "بحث بالاسم أو رقم ID الفريد..."
+      admin_lookup_id_ph: "بحث بالاسم أو رقم ID الفريد...",
+      saved_friends_lbl: "الأصدقاء المحفوظون (انقر للاختيار)",
+      call_connecting: "جاري ربط المكالمة الصوتية المباشرة...",
+      call_connected: "المكالمة الصوتية متصلة مباشرة",
+      call_enable_audio: "تفعيل سماع الصوت",
+      listen_full_report: "استماع للتقرير الكامل صوتياً",
+      listen_speaker_report: "سماع تقييم",
+      stop_audio_btn: "إيقاف الصوت",
+      report_issue_title: "تبليغ عن مشكلة عبر واتساب",
+      report_issue_desc: "واجهت خطأً في درس أو الصوت أو الحساب؟ أرسل التفاصيل مباشرة لإدارة التطبيق عبر واتساب.",
+      report_issue_section_ph: "اسم الدرس أو القسم (اختياري)",
+      report_issue_ph: "اشرح المشكلة بإيجاز هنا...",
+      report_issue_btn: "إرسال البلاغ عبر واتساب الآن"
     },
     ma: {
       app_name: "Deutshflix",
@@ -394,7 +418,19 @@
       add_turn_btn: "زيد جملة فالحوار",
       admin_unlock_free: "فتح مجاني",
       admin_gen_pw: "توليد كلمة سر جديدة",
-      admin_lookup_id_ph: "قلب بالاسم أو رقم ID الفريد..."
+      admin_lookup_id_ph: "قلب بالاسم أو رقم ID الفريد...",
+      saved_friends_lbl: "الأصدقاء لي حفظتيهم (كليكي باش تواصل ديريكت)",
+      call_connecting: "جاري ربط المكالمة الصوتية المباشرة...",
+      call_connected: "المكالمة الصوتية خدامة ديريكت",
+      call_enable_audio: "شغّل سماع الصوت",
+      listen_full_report: "سمع التقرير الكامل بالأوديو",
+      listen_speaker_report: "سمع تقييم",
+      stop_audio_btn: "وقف الصوت",
+      report_issue_title: "تبليغ عن مشكلة عبر واتساب",
+      report_issue_desc: "لقيتي شي مشكل فشي درس ولا الصوت ولا الحساب؟ صيفط لينا رسالة ديريكت فـ واتساب.",
+      report_issue_section_ph: "سمية الدرس أو القسم (اختياري)",
+      report_issue_ph: "كتب المشكل لي وقع ليك هنا...",
+      report_issue_btn: "صيفط التبليغ عبر واتساب"
     },
     en: {
       app_name: "Deutshflix",
@@ -574,7 +610,19 @@
       add_turn_btn: "Add Spoken Turn",
       admin_unlock_free: "Free Unlock",
       admin_gen_pw: "Generate New Password",
-      admin_lookup_id_ph: "Search by username or numeric ID..."
+      admin_lookup_id_ph: "Search by username or numeric ID...",
+      saved_friends_lbl: "Saved Friends (tap to select)",
+      call_connecting: "Connecting live voice call...",
+      call_connected: "Live voice call connected",
+      call_enable_audio: "Enable Audio Output",
+      listen_full_report: "Listen to Full Audio Report",
+      listen_speaker_report: "Audio Feedback:",
+      stop_audio_btn: "Stop Audio",
+      report_issue_title: "Report a Problem via WhatsApp",
+      report_issue_desc: "Found an issue with a lesson, audio, or your account? Send details straight to support on WhatsApp.",
+      report_issue_section_ph: "Lesson or section (optional)",
+      report_issue_ph: "Describe the problem briefly here...",
+      report_issue_btn: "Send Report via WhatsApp"
     },
     fr: {
       app_name: "Deutshflix",
@@ -754,7 +802,19 @@
       add_turn_btn: "Ajouter une réplique",
       admin_unlock_free: "Ouvrir gratuit",
       admin_gen_pw: "Générer nouveau mot de passe",
-      admin_lookup_id_ph: "Chercher par nom ou ID..."
+      admin_lookup_id_ph: "Chercher par nom ou ID...",
+      saved_friends_lbl: "Amis enregistrés (clic rapide)",
+      call_connecting: "Connexion audio en cours...",
+      call_connected: "Appel vocal connecté en direct",
+      call_enable_audio: "Activer le son",
+      listen_full_report: "Écouter le rapport complet",
+      listen_speaker_report: "Écouter avis de",
+      stop_audio_btn: "Arrêter audio",
+      report_issue_title: "Signaler un problème sur WhatsApp",
+      report_issue_desc: "Un souci avec une leçon, l’audio ou votre compte ? Envoyez un signalement direct sur WhatsApp.",
+      report_issue_section_ph: "Leçon ou section (optionnel)",
+      report_issue_ph: "Décrivez le problème ici...",
+      report_issue_btn: "Envoyer le signalement WhatsApp"
     },
     de: {
       app_name: "Deutshflix",
@@ -934,7 +994,19 @@
       add_turn_btn: "Gesprächsbeitrag senden",
       admin_unlock_free: "Kostenlos freischalten",
       admin_gen_pw: "Neues Passwort erzeugen",
-      admin_lookup_id_ph: "Nach Name oder ID suchen..."
+      admin_lookup_id_ph: "Nach Name oder ID suchen...",
+      saved_friends_lbl: "Gespeicherte Freunde (Schnellwahl)",
+      call_connecting: "Sprachanruf wird verbunden...",
+      call_connected: "Live-Sprachanruf verbunden",
+      call_enable_audio: "Ton aktivieren",
+      listen_full_report: "Gesamtbewertung anhören",
+      listen_speaker_report: "Audio-Feedback für",
+      stop_audio_btn: "Audio stoppen",
+      report_issue_title: "Problem per WhatsApp melden",
+      report_issue_desc: "Fehler bei einer Lektion, Audio oder Konto gefunden? Direkt per WhatsApp melden.",
+      report_issue_section_ph: "Lektion oder Bereich (optional)",
+      report_issue_ph: "Problem hier kurz beschreiben...",
+      report_issue_btn: "Problem per WhatsApp senden"
     },
     fa: {
       lesen: "خواندن",
@@ -2164,7 +2236,7 @@
           const { data: sessData } = await sb.auth.getSession();
           const authTok = sessData?.session?.access_token;
           if (authTok) {
-            const res = await fetch("/api/explain-mistakes", {
+            const res = await fetch(`${getApiBaseUrl()}/api/explain-mistakes`, {
               method: "POST",
               headers: {
                 "Content-Type": "application/json",
@@ -2556,7 +2628,10 @@ IconIndex=0\r
         }
       }
       if (src[lv].horen) {
-        for (const k of ["teil1", "teil2", "teil3"]) {
+        if (lv === "b1") {
+          src[lv].horen.teil1 = [];
+        }
+        for (const k of lv === "b1" ? ["teil2", "teil3"] : ["teil1", "teil2", "teil3"]) {
           if (Array.isArray(src[lv].horen[k])) {
             const cleaned = lv === "b1" ? src[lv].horen[k].filter(hasValidHorenAudio) : src[lv].horen[k];
             src[lv].horen[k] = cap(cleaned);
@@ -2729,7 +2804,8 @@ IconIndex=0\r
       const lvl = bundlePath.startsWith("b1") ? "b1" : "b2";
       window.SAHLA_DATA[lvl] = window.SAHLA_DATA[lvl] || {};
       window.SAHLA_DATA[lvl].horen = window.SAHLA_DATA[lvl].horen || {};
-      for (const k of ["teil1", "teil2", "teil3"]) {
+      if (lvl === "b1") window.SAHLA_DATA[lvl].horen.teil1 = [];
+      for (const k of lvl === "b1" ? ["teil2", "teil3"] : ["teil1", "teil2", "teil3"]) {
         const mergedList = mergeArr(window.SAHLA_DATA[lvl].horen[k], data[k]);
         window.SAHLA_DATA[lvl].horen[k] = lvl === "b1" ? mergedList.filter(hasValidHorenAudio) : mergedList;
       }
@@ -3778,1682 +3854,6 @@ IconIndex=0\r
       sentenceFeedback,
       recommendedPhrases: buildRecommendedPhrases(lesson, "sprechen", lower)
     };
-  }
-  var SfxEngine = /* @__PURE__ */ (() => {
-    let ctx = null;
-    let activeAmbience = null;
-    const getCtx = () => {
-      try {
-        const AC = window.AudioContext || window.webkitAudioContext;
-        if (!AC) return null;
-        if (!ctx) ctx = new AC();
-        if (ctx.state === "suspended") ctx.resume().catch(() => {
-        });
-        return ctx;
-      } catch {
-        return null;
-      }
-    };
-    const tone = (ac, freq, startOffset, dur, type = "sine", gainVal = 0.14) => {
-      const t0 = ac.currentTime + startOffset;
-      const osc = ac.createOscillator();
-      const g = ac.createGain();
-      osc.type = type;
-      osc.frequency.setValueAtTime(freq, t0);
-      g.gain.setValueAtTime(1e-4, t0);
-      g.gain.exponentialRampToValueAtTime(Math.max(2e-4, gainVal), t0 + 0.018);
-      g.gain.exponentialRampToValueAtTime(1e-4, t0 + Math.max(0.04, dur));
-      osc.connect(g);
-      g.connect(ac.destination);
-      osc.start(t0);
-      osc.stop(t0 + dur + 0.04);
-    };
-    const noiseBurst = (ac, startOffset, dur, filterFreq = 900, gainVal = 0.03) => {
-      const sampleRate = ac.sampleRate || 44100;
-      const len = Math.max(256, Math.floor(sampleRate * dur));
-      const buf = ac.createBuffer(1, len, sampleRate);
-      const data = buf.getChannelData(0);
-      for (let i = 0; i < len; i++) data[i] = Math.random() * 2 - 1;
-      const src = ac.createBufferSource();
-      src.buffer = buf;
-      const filter = ac.createBiquadFilter();
-      filter.type = "bandpass";
-      filter.frequency.value = filterFreq;
-      filter.Q.value = 1.4;
-      const g = ac.createGain();
-      const t0 = ac.currentTime + startOffset;
-      g.gain.setValueAtTime(1e-4, t0);
-      g.gain.exponentialRampToValueAtTime(gainVal, t0 + 0.02);
-      g.gain.exponentialRampToValueAtTime(1e-4, t0 + dur);
-      src.connect(filter);
-      filter.connect(g);
-      g.connect(ac.destination);
-      src.start(t0);
-      src.stop(t0 + dur + 0.03);
-    };
-    const stopAmbience = () => {
-      if (!activeAmbience) return;
-      try {
-        const { src, gain, ac } = activeAmbience;
-        const now = ac.currentTime;
-        gain.gain.cancelScheduledValues(now);
-        gain.gain.setTargetAtTime(1e-4, now, 0.08);
-        setTimeout(() => {
-          try {
-            src.stop();
-          } catch {
-          }
-          try {
-            src.disconnect();
-          } catch {
-          }
-          try {
-            gain.disconnect();
-          } catch {
-          }
-        }, 220);
-      } catch {
-      }
-      activeAmbience = null;
-    };
-    const startAmbience = (kind) => {
-      stopAmbience();
-      if (!kind) return;
-      const ac = getCtx();
-      if (!ac) return;
-      try {
-        const sampleRate = ac.sampleRate || 44100;
-        const len = sampleRate * 2;
-        const buf = ac.createBuffer(1, len, sampleRate);
-        const data = buf.getChannelData(0);
-        let b0 = 0;
-        let b1 = 0;
-        for (let i = 0; i < len; i++) {
-          const white = Math.random() * 2 - 1;
-          b0 = 0.996 * b0 + white * 0.04;
-          b1 = 0.96 * b1 + white * 0.09;
-          data[i] = (b0 + b1) * 0.45;
-        }
-        const src = ac.createBufferSource();
-        src.buffer = buf;
-        src.loop = true;
-        const filter = ac.createBiquadFilter();
-        const gain = ac.createGain();
-        if (kind === "station") {
-          filter.type = "lowpass";
-          filter.frequency.value = 540;
-          gain.gain.setValueAtTime(0.016, ac.currentTime);
-        } else if (kind === "phone") {
-          filter.type = "bandpass";
-          filter.frequency.value = 1180;
-          filter.Q.value = 2;
-          gain.gain.setValueAtTime(0.01, ac.currentTime);
-        } else if (kind === "traffic") {
-          filter.type = "lowpass";
-          filter.frequency.value = 420;
-          gain.gain.setValueAtTime(0.014, ac.currentTime);
-        } else {
-          filter.type = "bandpass";
-          filter.frequency.value = 920;
-          filter.Q.value = 0.9;
-          gain.gain.setValueAtTime(9e-3, ac.currentTime);
-        }
-        src.connect(filter);
-        filter.connect(gain);
-        gain.connect(ac.destination);
-        src.start();
-        activeAmbience = { src, gain, ac };
-      } catch {
-      }
-    };
-    const play = (name) => {
-      const ac = getCtx();
-      if (!ac || !name) return Promise.resolve();
-      let ms = 420;
-      try {
-        switch (name) {
-          case "phone_beep":
-            tone(ac, 425, 0, 0.16, "sine", 0.14);
-            tone(ac, 440, 0, 0.16, "sine", 0.09);
-            noiseBurst(ac, 0.19, 0.05, 1600, 0.045);
-            tone(ac, 950, 0.27, 0.34, "sine", 0.19);
-            ms = 660;
-            break;
-          case "phone_end":
-            noiseBurst(ac, 0, 0.04, 1400, 0.04);
-            tone(ac, 425, 0.04, 0.16, "sine", 0.13);
-            tone(ac, 425, 0.25, 0.16, "sine", 0.13);
-            tone(ac, 425, 0.46, 0.16, "sine", 0.11);
-            ms = 660;
-            break;
-          case "dtmf_1":
-            tone(ac, 697, 0, 0.14, "sine", 0.12);
-            tone(ac, 1209, 0, 0.14, "sine", 0.12);
-            ms = 170;
-            break;
-          case "dtmf_2":
-            tone(ac, 697, 0, 0.14, "sine", 0.12);
-            tone(ac, 1336, 0, 0.14, "sine", 0.12);
-            ms = 170;
-            break;
-          case "train_chime":
-            tone(ac, 523.25, 0, 0.34, "triangle", 0.18);
-            tone(ac, 1046.5, 0, 0.22, "sine", 0.06);
-            tone(ac, 659.25, 0.22, 0.34, "triangle", 0.18);
-            tone(ac, 1318.5, 0.22, 0.22, "sine", 0.06);
-            tone(ac, 783.99, 0.44, 0.54, "triangle", 0.2);
-            tone(ac, 1567.98, 0.44, 0.34, "sine", 0.06);
-            noiseBurst(ac, 0.5, 0.35, 620, 0.028);
-            ms = 980;
-            break;
-          case "airport_chime":
-            tone(ac, 587.33, 0, 0.3, "sine", 0.16);
-            tone(ac, 1174.66, 0, 0.18, "sine", 0.05);
-            tone(ac, 739.99, 0.22, 0.3, "sine", 0.16);
-            tone(ac, 880, 0.44, 0.54, "sine", 0.18);
-            tone(ac, 1760, 0.44, 0.32, "sine", 0.06);
-            ms = 960;
-            break;
-          case "store_chime":
-            tone(ac, 659.25, 0, 0.26, "sine", 0.16);
-            tone(ac, 1318.5, 0, 0.16, "sine", 0.05);
-            tone(ac, 523.25, 0.24, 0.44, "sine", 0.16);
-            ms = 700;
-            break;
-          case "hotel_bell":
-            tone(ac, 1318.5, 0, 0.65, "sine", 0.16);
-            tone(ac, 2637, 0, 0.38, "sine", 0.06);
-            tone(ac, 3951, 0, 0.22, "sine", 0.03);
-            ms = 640;
-            break;
-          case "radio_tune":
-            noiseBurst(ac, 0, 0.16, 1850, 0.055);
-            tone(ac, 740, 0.14, 0.1, "sine", 0.12);
-            noiseBurst(ac, 0.23, 0.12, 1350, 0.04);
-            tone(ac, 987.77, 0.34, 0.18, "triangle", 0.15);
-            ms = 550;
-            break;
-          case "radio_news":
-            noiseBurst(ac, 0, 0.11, 1750, 0.045);
-            tone(ac, 440, 0.08, 0.13, "triangle", 0.16);
-            tone(ac, 554.37, 0.21, 0.13, "triangle", 0.16);
-            tone(ac, 659.25, 0.34, 0.16, "triangle", 0.17);
-            tone(ac, 880, 0.5, 0.34, "sine", 0.18);
-            ms = 860;
-            break;
-          case "traffic_radio":
-            noiseBurst(ac, 0, 0.1, 1700, 0.04);
-            tone(ac, 2350, 0.1, 0.16, "sine", 0.12);
-            tone(ac, 2350, 0.3, 0.16, "sine", 0.12);
-            tone(ac, 587.33, 0.5, 0.14, "triangle", 0.15);
-            tone(ac, 880, 0.64, 0.28, "sine", 0.17);
-            ms = 940;
-            break;
-          case "theater_chime":
-            noiseBurst(ac, 0, 0.1, 1600, 0.035);
-            tone(ac, 523.25, 0.06, 0.28, "triangle", 0.16);
-            tone(ac, 659.25, 0.24, 0.28, "triangle", 0.16);
-            tone(ac, 783.99, 0.42, 0.32, "triangle", 0.16);
-            tone(ac, 1046.5, 0.6, 0.45, "sine", 0.18);
-            ms = 1040;
-            break;
-          case "radio_outro":
-            tone(ac, 880, 0, 0.14, "sine", 0.13);
-            tone(ac, 659.25, 0.14, 0.16, "sine", 0.13);
-            tone(ac, 440, 0.3, 0.28, "triangle", 0.13);
-            noiseBurst(ac, 0.56, 0.09, 1500, 0.03);
-            ms = 680;
-            break;
-          case "ad_jingle":
-            tone(ac, 523.25, 0, 0.15, "triangle", 0.16);
-            tone(ac, 659.25, 0.14, 0.15, "triangle", 0.16);
-            tone(ac, 783.99, 0.28, 0.15, "triangle", 0.16);
-            tone(ac, 1046.5, 0.42, 0.36, "sine", 0.18);
-            ms = 800;
-            break;
-          case "item_bell":
-            tone(ac, 880, 0, 0.24, "sine", 0.13);
-            tone(ac, 1760, 0, 0.14, "sine", 0.045);
-            ms = 340;
-            break;
-          default:
-            tone(ac, 660, 0, 0.22, "sine", 0.11);
-            ms = 260;
-        }
-      } catch {
-        ms = 200;
-      }
-      return new Promise((res) => setTimeout(res, ms));
-    };
-    return { play, unlock: getCtx, startAmbience, stopAmbience };
-  })();
-  function inferSegmentContext(segment, prevSegment) {
-    const prevTxt = String(prevSegment?.text || "").toLowerCase();
-    const curTxt = String(segment?.text || "").toLowerCase();
-    const txt = `${prevTxt} ${curTxt}`;
-    let role = segment?.voice || "";
-    if (!role) {
-      const p = Number(segment?.pitch);
-      if (!Number.isNaN(p) && p >= 1.07) role = "female";
-      else if (!Number.isNaN(p) && p > 0 && p <= 0.93) role = "male";
-      else role = "narrator";
-    }
-    if (role !== "narrator" && /\b(kind|mädchen|junge|schüler|schülerin|tochter|sohn|10 jahre|11 jahre|12 jahre|kleine)\b/i.test(txt)) {
-      role = "child";
-    }
-    let sfxStart = segment?.sfxStart || "";
-    let sfxEnd = segment?.sfxEnd || "";
-    if (!sfxStart) {
-      const isMetaRepeat = /sie hören den text noch einmal|ende des|ende von teil/i.test(curTxt);
-      if (!isMetaRepeat) {
-        if (/\b(telefon|anruf|mailbox|ansage|nachricht auf|sie rufen|hinterlassen sie|hotline|kundenservice|apparat|rückruf|störungsdienst|anrufbeantworter)\b/i.test(curTxt)) {
-          sfxStart = "phone_beep";
-        } else if (/\b(verkehrsdurchsage|verkehrsfunk|verkehrsmeldungen|autobahn|stau|rückreiseverkehr)\b/i.test(txt) && role !== "narrator") {
-          sfxStart = "traffic_radio";
-        } else if (/\b(theater|aufführung|bühne|schauspiel|oper)\b/i.test(txt) && role !== "narrator") {
-          sfxStart = "theater_chime";
-        } else if (/\b(bahnhof|hauptbahnhof|zug|gleis|abfahrt|ankunft|s-bahn|u-bahn|intercity|regionalbahn|endstation|db)\b/i.test(txt) && role !== "narrator") {
-          sfxStart = "train_chime";
-        } else if (/\b(flughafen|abflug|flugnummer|gate|boarding|passagiere|fluggesellschaft)\b/i.test(txt) && role !== "narrator") {
-          sfxStart = "airport_chime";
-        } else if (/\b(supermarkt|kaufhaus|sonderangebot|kasse|geschäft|filiale|rabatt|einkaufszentrum|flohmarkt)\b/i.test(curTxt) && role !== "narrator") {
-          sfxStart = "store_chime";
-        } else if (/\b(hotel|rezeption|zimmerreservierung|empfang|praxis|arzttermin)\b/i.test(curTxt) && role !== "narrator") {
-          sfxStart = "hotel_bell";
-        } else if (/\b(die nachrichten|radio|wetterbericht|sendung|studio|herzlich willkommen zu unserer|aufruf)\b/i.test(curTxt)) {
-          sfxStart = "radio_news";
-        } else if (/\b(werbung|angebot der woche|jetzt neu|gewinnspiel)\b/i.test(curTxt) && role !== "narrator") {
-          sfxStart = "ad_jingle";
-        } else if (/^\s*nummer\s+\d+/i.test(curTxt)) {
-          sfxStart = "item_bell";
-        }
-      }
-    }
-    if (!sfxEnd) {
-      if (/\b(auf wiederhören|vielen dank für ihren anruf|wir kontaktieren sie so bald wie möglich)\b/i.test(curTxt)) {
-        sfxEnd = "phone_end";
-      } else if (role === "narrator" && /\b(im radio|radio|verkehrsdurchsage)\b/i.test(curTxt)) {
-        sfxEnd = "radio_tune";
-      }
-    }
-    let ambience = segment?.ambience || "";
-    if (!ambience && role !== "narrator") {
-      if (sfxStart === "phone_beep" || /\b(telefon|anruf|mailbox|anschluss|störungsdienst|anrufbeantworter)\b/i.test(txt)) {
-        ambience = "phone";
-      } else if (sfxStart === "traffic_radio" || /\b(verkehrsdurchsage|autobahn|stau)\b/i.test(txt)) {
-        ambience = "traffic";
-      } else if (sfxStart === "train_chime" || sfxStart === "airport_chime" || sfxStart === "store_chime") {
-        ambience = "station";
-      } else if (sfxStart === "radio_news" || sfxStart === "theater_chime" || /\b(radio|sendung|interview|moderator|wetterbericht)\b/i.test(txt)) {
-        ambience = "radio";
-      }
-    }
-    return { role, sfxStart, sfxEnd, ambience };
-  }
-  function splitGermanChunks(text, maxLen = 225) {
-    const clean = String(text || "").replace(/\s+/g, " ").trim();
-    if (!clean) return [];
-    if (clean.length <= maxLen) return [clean];
-    const isSentenceEnd = (w) => {
-      if (!/[.!?]$/.test(w)) return false;
-      if (/^\d+\.$/.test(w)) return false;
-      if (/^(dr|prof|nr|ca|vgl|bzw|usw|etc|str|hr|fr|st|mio|mrd|tel|fax)\.?$/i.test(w)) return false;
-      return true;
-    };
-    const words = clean.split(" ");
-    const sentences = [];
-    let sBuf = [];
-    for (let i = 0; i < words.length; i++) {
-      const w = words[i];
-      sBuf.push(w);
-      if (isSentenceEnd(w) || i === words.length - 1) {
-        sentences.push(sBuf.join(" "));
-        sBuf = [];
-      }
-    }
-    const chunks = [];
-    let pack = "";
-    const flushPack = () => {
-      if (pack) {
-        chunks.push(pack);
-        pack = "";
-      }
-    };
-    for (const sent of sentences) {
-      if (sent.length <= maxLen) {
-        if (!pack) {
-          pack = sent;
-        } else if (pack.length + 1 + sent.length <= maxLen) {
-          pack += " " + sent;
-        } else {
-          flushPack();
-          pack = sent;
-        }
-        continue;
-      }
-      flushPack();
-      const sWords = sent.split(" ");
-      let cur = "";
-      let lastClauseEndIdx = -1;
-      let curWords = [];
-      for (let i = 0; i < sWords.length; i++) {
-        const w = sWords[i];
-        const next = cur ? cur + " " + w : w;
-        if (next.length <= maxLen) {
-          cur = next;
-          curWords.push(w);
-          if (/[,;:]$/.test(w)) lastClauseEndIdx = curWords.length - 1;
-        } else {
-          if (lastClauseEndIdx >= 0 && lastClauseEndIdx < curWords.length - 1) {
-            chunks.push(curWords.slice(0, lastClauseEndIdx + 1).join(" "));
-            const leftover = curWords.slice(lastClauseEndIdx + 1);
-            curWords = [...leftover, w];
-            cur = curWords.join(" ");
-            lastClauseEndIdx = /[,;:]$/.test(w) ? curWords.length - 1 : -1;
-          } else {
-            if (cur) chunks.push(cur);
-            curWords = [w];
-            cur = w;
-            lastClauseEndIdx = /[,;:]$/.test(w) ? 0 : -1;
-          }
-        }
-      }
-      if (cur) chunks.push(cur);
-    }
-    flushPack();
-    return chunks;
-  }
-  function pickGermanVoice(role) {
-    if (!window.speechSynthesis) return null;
-    const voices = window.speechSynthesis.getVoices() || [];
-    const deVoices = voices.filter((v) => /^de([-_]|$)/i.test(v.lang));
-    if (deVoices.length === 0) return null;
-    const isFemaleName = (n) => /hedda|katja|petra|anna|amelie|marlene|vicki|clara|female|woman|frau|gisela|anja|leonie/i.test(n);
-    const isMaleName = (n) => /stefan|conrad|killian|markus|hans|daniel|yannick|male|man|mann|klaus|florian|christoph/i.test(n);
-    if (role === "female" || role === "child") {
-      const f = deVoices.find((v) => isFemaleName(v.name));
-      if (f) return f;
-    } else if (role === "male") {
-      const m = deVoices.find((v) => isMaleName(v.name));
-      if (m) return m;
-    }
-    return deVoices[0];
-  }
-  var HOREN_CHUNK_MAX_LEN = 95;
-  function computeAudioTimeline(segments, passCount = 1) {
-    if (!Array.isArray(segments) || segments.length === 0) return { totalSec: 0, entries: [], segs: [] };
-    const passes = passCount >= 2 ? 2 : 1;
-    let cursor = 0;
-    const entries = [];
-    const segs = [];
-    for (let p = 0; p < passes; p++) {
-      if (p > 0) {
-        cursor += 1.4;
-      }
-      for (let i = 0; i < segments.length; i++) {
-        const seg = segments[i];
-        if (!seg?.text || seg.text === "Audio nicht verfügbar") {
-          if (p === 0) segs.push({ segIdx: i, startSec: cursor, chunkStarts: [], endSec: cursor, skipped: true });
-          continue;
-        }
-        const ctx = inferSegmentContext(seg, segments[i - 1]);
-        const sfxStartDur = ctx.sfxStart ? 0.95 : 0;
-        const sfxEndDur = ctx.sfxEnd ? 0.78 : 0;
-        const baseRate = Number(seg.rate) || 0.98;
-        const chunks = splitGermanChunks(seg.text, HOREN_CHUNK_MAX_LEN);
-        const segStart = cursor;
-        cursor += sfxStartDur;
-        const chunkStarts = [];
-        for (let c = 0; c < chunks.length; c++) {
-          const ch = chunks[c];
-          const chunkStartSec = cursor;
-          chunkStarts.push(chunkStartSec);
-          const words = ch.trim().split(/\s+/).filter(Boolean).length;
-          const punctCount = (ch.match(/[.!?]/g) || []).length;
-          const commaCount = (ch.match(/[,;:]/g) || []).length;
-          const digitGroups = (ch.match(/\d+/g) || []).length;
-          const speechSec = Math.max(
-            1.35,
-            words / (1.55 * Math.max(0.75, baseRate)) + 0.34 + punctCount * 0.36 + commaCount * 0.16 + digitGroups * 0.35
-          );
-          const chunkEndSec = chunkStartSec + speechSec;
-          cursor = chunkEndSec;
-          entries.push({
-            passIdx: p,
-            segIdx: i,
-            chunkIdx: c,
-            text: ch,
-            role: ctx.role,
-            pitch: seg.pitch,
-            rate: seg.rate,
-            sfxStart: c === 0 ? ctx.sfxStart : "",
-            sfxEnd: c === chunks.length - 1 ? ctx.sfxEnd : "",
-            ambience: ctx.ambience,
-            isFirstChunkInSeg: c === 0,
-            isLastChunkInSeg: c === chunks.length - 1,
-            chunkStartSec,
-            chunkEndSec
-          });
-        }
-        cursor += sfxEndDur + (i < segments.length - 1 ? 0.42 : 0.2);
-        if (p === 0) segs.push({ segIdx: i, startSec: segStart, chunkStarts, endSec: cursor, skipped: false });
-      }
-    }
-    return { totalSec: Math.max(1, Math.round(cursor)), entries, segs };
-  }
-  function findEntryIndexAtSecond(timeline, targetSec) {
-    const entries = timeline?.entries || [];
-    if (entries.length === 0) return 0;
-    const t2 = Math.max(0, Number(targetSec) || 0);
-    for (let i = 0; i < entries.length; i++) {
-      if (t2 < entries[i].chunkEndSec - 0.05) return i;
-    }
-    return entries.length - 1;
-  }
-  function formatMMSS(sec) {
-    const s = Math.max(0, Math.round(sec || 0));
-    return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
-  }
-  var CodeSvg = {
-    CheckCircle: ({ c = "currentColor", s = 20 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2.2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("circle", { cx: "12", cy: "12", r: "10" }), /* @__PURE__ */ React.createElement("path", { d: "m9 12 2 2 4-4" })),
-    AlertCircle: ({ c = "currentColor", s = 20 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2.2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("circle", { cx: "12", cy: "12", r: "10" }), /* @__PURE__ */ React.createElement("line", { x1: "12", x2: "12", y1: "8", y2: "12" }), /* @__PURE__ */ React.createElement("line", { x1: "12", x2: "12.01", y1: "16", y2: "16" })),
-    XCircle: ({ c = "currentColor", s = 17 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2.2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("circle", { cx: "12", cy: "12", r: "10" }), /* @__PURE__ */ React.createElement("path", { d: "m15 9-6 6" }), /* @__PURE__ */ React.createElement("path", { d: "m9 9 6 6" })),
-    RotateCcw: ({ c = "currentColor", s = 17 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2.2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("path", { d: "M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" }), /* @__PURE__ */ React.createElement("path", { d: "M3 3v5h5" })),
-    List: ({ c = "currentColor", s = 17 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2.2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("path", { d: "M3 12h.01" }), /* @__PURE__ */ React.createElement("path", { d: "M3 18h.01" }), /* @__PURE__ */ React.createElement("path", { d: "M3 6h.01" }), /* @__PURE__ */ React.createElement("path", { d: "M8 12h13" }), /* @__PURE__ */ React.createElement("path", { d: "M8 18h13" }), /* @__PURE__ */ React.createElement("path", { d: "M8 6h13" })),
-    Trophy: ({ c = "currentColor", s = 17 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2.2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("path", { d: "M10 14.66v1.626a2 2 0 0 1-.976 1.696A5 5 0 0 0 7 21.978" }), /* @__PURE__ */ React.createElement("path", { d: "M14 14.66v1.626a2 2 0 0 0 .976 1.696A5 5 0 0 1 17 21.978" }), /* @__PURE__ */ React.createElement("path", { d: "M18 9h1.5a1 1 0 0 0 0-5H18" }), /* @__PURE__ */ React.createElement("path", { d: "M4 22h16" }), /* @__PURE__ */ React.createElement("path", { d: "M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z" }), /* @__PURE__ */ React.createElement("path", { d: "M6 9H4.5a1 1 0 0 1 0-5H6" }))
-  };
-  var HorenCard = React.memo(function HorenCard2({ exam, examList, userLang, showTranslation, isB2, hasAccess, onUpgrade, versionsCount, grpHasMod, scoreRec, onOpenVersions, customControls }) {
-    const [ans, setAns] = useState({});
-    const [done, setDone] = useState(false);
-    const [isPlaying, setIsPlaying] = useState(false);
-    const [showStory, setShowStory] = useState(false);
-    const [audioTime, setAudioTime] = useState(0);
-    const [speakerLabel, setSpeakerLabel] = useState("");
-    const [passCount, setPassCount] = useState(1);
-    const playbackTokenRef = useRef(0);
-    const audioInterval = useRef(null);
-    const keepaliveInterval = useRef(null);
-    const seekCommitTimer = useRef(null);
-    const isPlayingRef = useRef(false);
-    const entryIdxRef = useRef(0);
-    const elapsedRef = useRef(0);
-    const lastTickMsRef = useRef(0);
-    const modActive = isModifiedVersion(exam, examList);
-    const diffInfo = useMemo(() => getModifiedItemDiffSet(exam, examList), [exam, examList]);
-    const pts = 5;
-    const total = (exam.items?.length || 0) * pts;
-    const score = (exam.items || []).filter((it) => ans[it.n] === it.c).length * pts;
-    const themeColor = isB2 ? "var(--b2)" : "var(--primary)";
-    const btnInk = themeInk(isB2);
-    const timeline = useMemo(() => computeAudioTimeline(exam.audio || [], passCount), [exam.audio, passCount]);
-    const estimatedTotalSec = timeline.totalSec;
-    const timelineRef = useRef(timeline);
-    timelineRef.current = timeline;
-    const totalSecRef = useRef(estimatedTotalSec);
-    totalSecRef.current = estimatedTotalSec;
-    const persistCurrentPosition = useCallback(() => {
-      if (!exam?.id) return;
-      const curSec = Math.max(0, Number(elapsedRef.current || 0));
-      const maxSec = Math.max(1, totalSecRef.current || 1);
-      if (curSec > 0 && curSec < Math.max(1, maxSec - 0.5)) {
-        writeHorenBookmark(exam.id, {
-          segIdx: entryIdxRef.current || 0,
-          chunkIdx: passCount,
-          elapsedSec: curSec,
-          totalSec: maxSec
-        });
-      }
-    }, [exam?.id, passCount]);
-    const stopPlayback = useCallback((opts = {}) => {
-      const { resetPosition = false, saveBookmark = true } = opts;
-      playbackTokenRef.current += 1;
-      clearInterval(audioInterval.current);
-      clearInterval(keepaliveInterval.current);
-      clearTimeout(seekCommitTimer.current);
-      SfxEngine.stopAmbience();
-      try {
-        if (window.speechSynthesis) window.speechSynthesis.cancel();
-      } catch {
-      }
-      isPlayingRef.current = false;
-      setIsPlaying(false);
-      setSpeakerLabel("");
-      if (resetPosition) {
-        entryIdxRef.current = 0;
-        elapsedRef.current = 0;
-        setAudioTime(0);
-        if (exam?.id) clearHorenBookmark(exam.id);
-      } else if (saveBookmark) {
-        persistCurrentPosition();
-      }
-    }, [exam?.id, persistCurrentPosition]);
-    const stopPlaybackRef = useRef(stopPlayback);
-    stopPlaybackRef.current = stopPlayback;
-    const persistPosRef = useRef(persistCurrentPosition);
-    persistPosRef.current = persistCurrentPosition;
-    useEffect(() => {
-      setAns({});
-      setDone(false);
-      setShowStory(false);
-      const saved = readHorenBookmark(exam.id);
-      const savedPass = saved?.chunkIdx === 2 ? 2 : 1;
-      setPassCount(savedPass);
-      const tl = computeAudioTimeline(exam.audio || [], savedPass);
-      const maxSec = Math.max(1, tl.totalSec || totalSecRef.current || 1);
-      if (saved && saved.elapsedSec > 0 && saved.elapsedSec < Math.max(1, maxSec - 0.5)) {
-        const clamped = Math.min(maxSec, Number(saved.elapsedSec));
-        elapsedRef.current = clamped;
-        entryIdxRef.current = findEntryIndexAtSecond(tl, clamped);
-        setAudioTime(Math.round(clamped));
-      } else {
-        entryIdxRef.current = 0;
-        elapsedRef.current = 0;
-        setAudioTime(0);
-      }
-      try {
-        if (window.speechSynthesis) window.speechSynthesis.getVoices();
-      } catch {
-      }
-      return () => {
-        stopPlaybackRef.current({ resetPosition: false, saveBookmark: true });
-      };
-    }, [exam.id]);
-    useEffect(() => {
-      const onPauseOthers = (e) => {
-        if (e?.detail?.exceptId !== exam.id && isPlayingRef.current) {
-          stopPlaybackRef.current({ resetPosition: false, saveBookmark: true });
-        }
-      };
-      const onVisChange = () => {
-        if (document.visibilityState === "hidden") {
-          persistPosRef.current();
-          if (isPlayingRef.current) {
-            stopPlaybackRef.current({ resetPosition: false, saveBookmark: true });
-          }
-        }
-      };
-      const onPageHide = () => {
-        persistPosRef.current();
-        if (isPlayingRef.current) {
-          stopPlaybackRef.current({ resetPosition: false, saveBookmark: true });
-        }
-      };
-      window.addEventListener("tz-horen-pause-others", onPauseOthers);
-      document.addEventListener("visibilitychange", onVisChange);
-      window.addEventListener("pagehide", onPageHide);
-      return () => {
-        window.removeEventListener("tz-horen-pause-others", onPauseOthers);
-        document.removeEventListener("visibilitychange", onVisChange);
-        window.removeEventListener("pagehide", onPageHide);
-      };
-    }, [exam.id]);
-    const startClockLoop = useCallback(() => {
-      clearInterval(audioInterval.current);
-      lastTickMsRef.current = Date.now();
-      audioInterval.current = setInterval(() => {
-        if (!isPlayingRef.current) return;
-        const now = Date.now();
-        const dt = Math.min(1, Math.max(0.05, (now - lastTickMsRef.current) / 1e3));
-        lastTickMsRef.current = now;
-        const tl = timelineRef.current;
-        const entries = tl.entries || [];
-        const curEntry = entries[entryIdxRef.current];
-        const maxForEntry = curEntry ? Math.max(curEntry.chunkStartSec, curEntry.chunkEndSec - 0.15) : tl.totalSec || 1;
-        const next = Math.min(tl.totalSec || 1, Math.min(maxForEntry, elapsedRef.current + dt));
-        if (next > elapsedRef.current) {
-          elapsedRef.current = next;
-          const rounded = Math.round(next);
-          setAudioTime((prev) => prev === rounded ? prev : rounded);
-          if (rounded % 4 === 0) persistPosRef.current();
-        }
-      }, 250);
-    }, []);
-    const playTimelineFrom = async (tl, startEntryIdx, preserveElapsedOnFirstEntry = true) => {
-      const entries = tl?.entries || [];
-      if (!window.speechSynthesis || entries.length === 0) {
-        stopPlaybackRef.current({ resetPosition: false, saveBookmark: true });
-        return;
-      }
-      SfxEngine.unlock();
-      try {
-        window.speechSynthesis.cancel();
-      } catch {
-      }
-      const token = ++playbackTokenRef.current;
-      await new Promise((r) => setTimeout(r, 60));
-      if (playbackTokenRef.current !== token) return;
-      clearInterval(keepaliveInterval.current);
-      keepaliveInterval.current = setInterval(() => {
-        if (playbackTokenRef.current !== token) return;
-        try {
-          if (window.speechSynthesis.speaking && window.speechSynthesis.paused) {
-            window.speechSynthesis.resume();
-          }
-        } catch {
-        }
-      }, 2500);
-      const speakChunk = (chunkText, role, basePitch, baseRate) => new Promise((resolve) => {
-        if (playbackTokenRef.current !== token) return resolve();
-        const u = new SpeechSynthesisUtterance(chunkText);
-        u.lang = "de-DE";
-        const voice = pickGermanVoice(role);
-        if (voice) u.voice = voice;
-        let effectiveRate = Number(baseRate) || 1;
-        if (role === "child") {
-          u.pitch = 1.28;
-          effectiveRate = Math.min(1.12, (Number(baseRate) || 1.02) + 0.03);
-          u.rate = effectiveRate;
-        } else if (role === "female") {
-          u.pitch = basePitch && basePitch > 1.04 ? basePitch : 1.13;
-          effectiveRate = Number(baseRate) || 1.01;
-          u.rate = effectiveRate;
-        } else if (role === "male") {
-          u.pitch = basePitch && basePitch < 0.96 ? basePitch : 0.87;
-          effectiveRate = Number(baseRate) || 0.98;
-          u.rate = effectiveRate;
-        } else {
-          u.pitch = Number(basePitch) || 1;
-          effectiveRate = Number(baseRate) || 1;
-          u.rate = effectiveRate;
-        }
-        let settled = false;
-        const finish = () => {
-          if (settled) return;
-          settled = true;
-          clearTimeout(watchdog);
-          resolve();
-        };
-        const estMs = Math.max(9500, Math.round(chunkText.length / (3.6 * Math.max(0.65, effectiveRate)) * 1e3) + 8500);
-        const watchdog = setTimeout(finish, estMs);
-        u.onend = finish;
-        u.onerror = finish;
-        try {
-          window.speechSynthesis.speak(u);
-        } catch {
-          finish();
-        }
-      });
-      const safeStartIdx = Math.max(0, Math.min(entries.length - 1, startEntryIdx));
-      let lastAmbience = null;
-      for (let idx = safeStartIdx; idx < entries.length; idx++) {
-        if (playbackTokenRef.current !== token) return;
-        const entry = entries[idx];
-        entryIdxRef.current = idx;
-        const shouldSyncToStart = !(preserveElapsedOnFirstEntry && idx === safeStartIdx) || elapsedRef.current < entry.chunkStartSec;
-        if (shouldSyncToStart && elapsedRef.current < entry.chunkStartSec) {
-          elapsedRef.current = entry.chunkStartSec;
-          setAudioTime(Math.round(entry.chunkStartSec));
-        }
-        persistPosRef.current();
-        setSpeakerLabel(
-          entry.role === "female" ? "Sprecherin" : entry.role === "male" ? "Sprecher" : entry.role === "child" ? "Kind / Jugend" : "Ansager"
-        );
-        if (entry.sfxStart && (idx === safeStartIdx ? elapsedRef.current <= entry.chunkStartSec + 0.8 : true)) {
-          SfxEngine.stopAmbience();
-          lastAmbience = null;
-          await SfxEngine.play(entry.sfxStart);
-          if (playbackTokenRef.current !== token) return;
-        }
-        if (entry.ambience !== lastAmbience) {
-          if (entry.ambience) SfxEngine.startAmbience(entry.ambience);
-          else SfxEngine.stopAmbience();
-          lastAmbience = entry.ambience;
-        }
-        await speakChunk(entry.text, entry.role, entry.pitch, entry.rate);
-        if (playbackTokenRef.current !== token) return;
-        if (elapsedRef.current < entry.chunkEndSec) {
-          elapsedRef.current = Math.min(tl.totalSec || entry.chunkEndSec, entry.chunkEndSec);
-          setAudioTime(Math.round(elapsedRef.current));
-        }
-        if (/(?:drücken|wählen)\s+sie[^.!?]*\b1\b|ziffer\s*1\b/i.test(entry.text)) {
-          await SfxEngine.play("dtmf_1");
-        } else if (/(?:drücken|wählen)\s+sie[^.!?]*\b2\b|ziffer\s*2\b/i.test(entry.text)) {
-          await SfxEngine.play("dtmf_2");
-        }
-        if (entry.sfxEnd) {
-          SfxEngine.stopAmbience();
-          lastAmbience = null;
-          await SfxEngine.play(entry.sfxEnd);
-          if (playbackTokenRef.current !== token) return;
-        }
-        if (entry.isLastChunkInSeg && idx < entries.length - 1) {
-          await new Promise((r) => setTimeout(r, 120));
-        }
-      }
-      if (playbackTokenRef.current === token) {
-        stopPlaybackRef.current({ resetPosition: true, saveBookmark: false });
-      }
-    };
-    const toggleAudio = () => {
-      if (isPlaying) {
-        stopPlayback({ resetPosition: false, saveBookmark: true });
-        return;
-      }
-      window.dispatchEvent(new CustomEvent("tz-horen-pause-others", { detail: { exceptId: exam.id } }));
-      const tl = timelineRef.current;
-      const maxSec = Math.max(1, tl.totalSec || 1);
-      const shouldRestart = elapsedRef.current >= Math.max(1, maxSec - 0.5);
-      if (shouldRestart) {
-        entryIdxRef.current = 0;
-        elapsedRef.current = 0;
-        setAudioTime(0);
-      } else {
-        entryIdxRef.current = findEntryIndexAtSecond(tl, elapsedRef.current);
-      }
-      isPlayingRef.current = true;
-      setIsPlaying(true);
-      startClockLoop();
-      playTimelineFrom(tl, entryIdxRef.current, true);
-    };
-    const seekToSecond = (targetSec) => {
-      const tl = timelineRef.current;
-      const maxSec = Math.max(1, tl.totalSec || 1);
-      const clamped = Math.max(0, Math.min(maxSec, Number(targetSec) || 0));
-      const nextIdx = findEntryIndexAtSecond(tl, clamped);
-      elapsedRef.current = clamped;
-      entryIdxRef.current = nextIdx;
-      setAudioTime(Math.round(clamped));
-      if (clamped === 0 && exam?.id) {
-        clearHorenBookmark(exam.id);
-      } else {
-        persistPosRef.current();
-      }
-      if (isPlayingRef.current) {
-        playbackTokenRef.current += 1;
-        try {
-          if (window.speechSynthesis) window.speechSynthesis.cancel();
-        } catch {
-        }
-        clearTimeout(seekCommitTimer.current);
-        seekCommitTimer.current = setTimeout(() => {
-          if (!isPlayingRef.current) return;
-          startClockLoop();
-          playTimelineFrom(timelineRef.current, entryIdxRef.current, true);
-        }, 95);
-      }
-    };
-    const handleTogglePassMode = () => {
-      const nextPass = passCount === 1 ? 2 : 1;
-      const wasPlaying = isPlayingRef.current;
-      if (wasPlaying) {
-        stopPlayback({ resetPosition: false, saveBookmark: true });
-      }
-      setPassCount(nextPass);
-      const newTl = computeAudioTimeline(exam.audio || [], nextPass);
-      const clamped = Math.min(newTl.totalSec || 1, elapsedRef.current);
-      elapsedRef.current = clamped;
-      entryIdxRef.current = findEntryIndexAtSecond(newTl, clamped);
-      setAudioTime(Math.round(clamped));
-      if (clamped > 0 && exam?.id) {
-        writeHorenBookmark(exam.id, {
-          segIdx: entryIdxRef.current,
-          chunkIdx: nextPass,
-          elapsedSec: clamped,
-          totalSec: newTl.totalSec || 1
-        });
-      }
-    };
-    const pickHoren = (n, c) => {
-      if (!done) setAns((prev) => ({ ...prev, [n]: prev[n] === c ? void 0 : c }));
-    };
-    const hasAudio = Array.isArray(exam.audio) && exam.audio.some((a) => a.text && a.text !== "Audio nicht verfügbar");
-    const storyText = exam.story || exam.items?.[0]?.story;
-    const pct = estimatedTotalSec > 0 ? Math.min(100, Math.max(0, audioTime / estimatedTotalSec * 100)) : 0;
-    const activeTrackFill = !isPlaying && audioTime > 0 ? "var(--gold)" : themeColor;
-    const horenVoiceItems = useMemo(() => {
-      if (!done) return [];
-      return (exam.items || []).map((it) => {
-        const picked = ans[it.n] || "";
-        const kws = Array.isArray(it.keywords) && it.keywords.length > 0 ? it.keywords : getSahlaOptionKeywords(it.de || "");
-        return {
-          n: it.n,
-          de: it.de || "",
-          picked,
-          correct: it.c,
-          isCorrect: picked === it.c,
-          explain: it.explain || it.exp || storyText || "",
-          keywords: kws
-        };
-      });
-    }, [done, exam.items, ans, storyText]);
-    return /* @__PURE__ */ React.createElement("div", { className: "card", style: { padding: 18 } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 12, gap: 8 } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 8, minWidth: 0, flex: 1 } }, /* @__PURE__ */ React.createElement("h3", { className: "de", style: { fontSize: "1.08rem", fontWeight: 900, margin: 0, minWidth: 0, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" } }, /* @__PURE__ */ React.createElement(LessonTitle, { title: exam.title, lang: userLang })), (modActive || grpHasMod) && /* @__PURE__ */ React.createElement(ModifiedBadge, { userLang, compact: true }), versionsCount > 1 && onOpenVersions && /* @__PURE__ */ React.createElement(
-      "button",
-      {
-        type: "button",
-        onClick: onOpenVersions,
-        className: "badge-mods",
-        style: { cursor: "pointer", flexShrink: 0 }
-      },
-      /* @__PURE__ */ React.createElement(Icon.Layers, { c: "var(--okc)", s: 12 }),
-      /* @__PURE__ */ React.createElement("span", null, versionsCount, " ", t("mods_short", userLang))
-    )), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 6, flexShrink: 0 } }, scoreRec && /* @__PURE__ */ React.createElement(ScoreBadge, { rec: scoreRec }), customControls, /* @__PURE__ */ React.createElement("span", { style: { fontSize: "0.78rem", fontWeight: 800, color: "var(--muted)" } }, exam.sub))), !hasAudio ? /* @__PURE__ */ React.createElement("div", { style: { background: "var(--surface)", padding: 12, borderRadius: 14, marginBottom: 16, color: "var(--muted)", fontWeight: 700, fontSize: "0.88rem" } }, t("no_audio", userLang)) : /* @__PURE__ */ React.createElement("div", { style: { background: "var(--surface)", padding: 12, borderRadius: 16, marginBottom: 16, border: `1px solid ${!isPlaying && audioTime > 0 ? "var(--gold-border)" : "var(--line)"}` } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 10 } }, /* @__PURE__ */ React.createElement(
-      "button",
-      {
-        type: "button",
-        onClick: toggleAudio,
-        "aria-label": isPlaying ? "Pause" : "Play",
-        style: { width: 46, height: 46, borderRadius: "50%", flexShrink: 0, background: isPlaying ? "var(--badc)" : themeColor, color: isPlaying ? "#FFFFFF" : btnInk, display: "flex", alignItems: "center", justifyContent: "center", border: "none", cursor: "pointer" }
-      },
-      isPlaying ? /* @__PURE__ */ React.createElement(Icon.Pause, { c: "#FFFFFF" }) : /* @__PURE__ */ React.createElement(Icon.Play, { c: btnInk })
-    ), /* @__PURE__ */ React.createElement("div", { style: { flex: 1, minWidth: 0 } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", fontWeight: 800, color: "var(--muted)", fontSize: "0.82rem", marginBottom: 6, gap: 6 } }, /* @__PURE__ */ React.createElement("span", { dir: "ltr", className: "mono", style: { color: !isPlaying && audioTime > 0 ? "var(--gold)" : "var(--ink)", fontWeight: 900 } }, formatMMSS(audioTime), " / ", formatMMSS(estimatedTotalSec)), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 6, minWidth: 0 } }, modActive && (diffInfo.audioChanged || !diffInfo.hasPairedBase && diffInfo.itemKeys.size === 0) && /* @__PURE__ */ React.createElement(ModifiedBadge, { userLang, labelKey: "item_modified_lbl", compact: true }), /* @__PURE__ */ React.createElement("span", { className: "de", style: { color: isPlaying ? themeColor : !isPlaying && audioTime > 0 ? "var(--gold)" : "var(--muted)", overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap", fontSize: "0.78rem" } }, speakerLabel || (!isPlaying && audioTime > 0 ? `${t("audio_saved_pos", userLang)} ${formatMMSS(audioTime)}` : "DE Audio")))), /* @__PURE__ */ React.createElement(
-      "input",
-      {
-        type: "range",
-        className: "horen-range",
-        dir: "ltr",
-        min: 0,
-        max: Math.max(1, estimatedTotalSec),
-        step: 1,
-        value: Math.min(Math.max(1, estimatedTotalSec), Math.round(audioTime)),
-        onChange: (e) => seekToSecond(Number(e.target.value)),
-        "aria-label": "Audio Seekbar",
-        style: {
-          "--horen-thumb": activeTrackFill,
-          background: `linear-gradient(to right, ${activeTrackFill} ${pct}%, var(--line) ${pct}%)`
-        }
-      }
-    ))), /* @__PURE__ */ React.createElement("div", { dir: "ltr", style: { display: "flex", justifyContent: "space-between", alignItems: "center", gap: 6, marginTop: 9, flexWrap: "wrap" } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 5 } }, /* @__PURE__ */ React.createElement(
-      "button",
-      {
-        type: "button",
-        onClick: () => seekToSecond(elapsedRef.current - 10),
-        className: "btn-prev-bar mono",
-        style: { padding: "4px 9px", fontSize: "0.74rem", borderRadius: 8 }
-      },
-      "-10s"
-    ), /* @__PURE__ */ React.createElement(
-      "button",
-      {
-        type: "button",
-        onClick: () => seekToSecond(elapsedRef.current + 10),
-        className: "btn-prev-bar mono",
-        style: { padding: "4px 9px", fontSize: "0.74rem", borderRadius: 8 }
-      },
-      "+10s"
-    ), /* @__PURE__ */ React.createElement(
-      "button",
-      {
-        type: "button",
-        onClick: handleTogglePassMode,
-        className: "btn-prev-bar mono",
-        style: {
-          padding: "4px 9px",
-          fontSize: "0.74rem",
-          borderRadius: 8,
-          background: passCount === 2 ? "var(--gold-soft)" : "var(--card)",
-          color: passCount === 2 ? "var(--gold)" : "var(--muted)",
-          borderColor: passCount === 2 ? "var(--gold-border)" : "var(--line)"
-        },
-        title: "Telc Replay"
-      },
-      "×",
-      passCount
-    )), audioTime > 0 && /* @__PURE__ */ React.createElement(
-      "button",
-      {
-        type: "button",
-        onClick: () => stopPlayback({ resetPosition: true, saveBookmark: false }),
-        className: "btn-prev-bar",
-        style: { padding: "4px 9px", fontSize: "0.74rem", borderRadius: 8, display: "inline-flex", alignItems: "center", gap: 4 }
-      },
-      /* @__PURE__ */ React.createElement(Icon.RotateCcw, { c: "var(--text)", s: 13 }),
-      /* @__PURE__ */ React.createElement("span", null, t("audio_restart_btn", userLang))
-    ))), /* @__PURE__ */ React.createElement("div", { style: { border: "1px solid var(--line)", borderRadius: 14, overflow: "hidden", marginBottom: 16 } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", background: "var(--surface)", borderBottom: "1px solid var(--line)", fontWeight: 900, color: "var(--muted)", fontSize: "0.78rem", padding: "8px 0" } }, /* @__PURE__ */ React.createElement("div", { style: { width: 58, flexShrink: 0, textAlign: "center", lineHeight: 1.15 } }, /* @__PURE__ */ React.createElement("div", { className: "mono", style: { fontSize: "0.84rem", color: "var(--ink)" } }, "R"), /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.65rem", fontWeight: 800, color: "var(--okc)", marginTop: 2 } }, t("horen_r_lbl", userLang))), /* @__PURE__ */ React.createElement("div", { style: { width: 58, flexShrink: 0, textAlign: "center", lineHeight: 1.15 } }, /* @__PURE__ */ React.createElement("div", { className: "mono", style: { fontSize: "0.84rem", color: "var(--ink)" } }, "F"), /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.65rem", fontWeight: 800, color: "var(--badc)", marginTop: 2 } }, t("horen_f_lbl", userLang))), /* @__PURE__ */ React.createElement("div", { style: { flex: 1, minWidth: 0, paddingInline: 12 } }, t("horen_stmt_lbl", userLang))), (exam.items || []).map((it) => {
-      const isR = ans[it.n] === "R";
-      const isF = ans[it.n] === "F";
-      const isCorrect = ans[it.n] === it.c;
-      const itemChanged = modActive && (diffInfo.itemKeys.has(String(it.n)) || !diffInfo.hasPairedBase && diffInfo.itemKeys.size === 0);
-      let rCls = "rf-circle";
-      let fCls = "rf-circle";
-      if (done) {
-        if (it.c === "R") rCls += " good";
-        else if (isR) rCls += " bad";
-        else rCls += " faded";
-        if (it.c === "F") fCls += " good";
-        else if (isF) fCls += " bad";
-        else fCls += " faded";
-      } else {
-        if (isR) rCls += " sel";
-        if (isF) fCls += " sel";
-      }
-      return /* @__PURE__ */ React.createElement("div", { key: it.n, style: { display: "flex", alignItems: "center", borderBottom: "1px solid var(--line)", padding: "10px 0", background: done ? isCorrect ? "var(--okbg)" : "var(--badbg)" : isR || isF ? "var(--sel-bg)" : "var(--card)" } }, /* @__PURE__ */ React.createElement("div", { style: { width: 58, flexShrink: 0, display: "flex", justifyContent: "center" } }, /* @__PURE__ */ React.createElement("div", { className: rCls, onClick: () => pickHoren(it.n, "R") })), /* @__PURE__ */ React.createElement("div", { style: { width: 58, flexShrink: 0, display: "flex", justifyContent: "center" } }, /* @__PURE__ */ React.createElement("div", { className: fCls, onClick: () => pickHoren(it.n, "F") })), /* @__PURE__ */ React.createElement("div", { style: { flex: 1, minWidth: 0, fontSize: "0.92rem", lineHeight: 1.6, paddingInline: 12, color: !done && (isR || isF) ? "var(--sel-ink)" : "var(--text)" } }, itemChanged && /* @__PURE__ */ React.createElement("div", { style: { marginBottom: 4 } }, /* @__PURE__ */ React.createElement(ModifiedBadge, { userLang, labelKey: "item_modified_lbl", compact: true })), /* @__PURE__ */ React.createElement("span", { className: "mono", style: { opacity: 0.65, fontWeight: 800, marginInlineEnd: 6 } }, it.n, "."), /* @__PURE__ */ React.createElement("span", { className: "de" }, renderHighlightedText(it.de, Array.isArray(it.keywords) && it.keywords.length > 0 ? it.keywords : getSahlaOptionKeywords(it.de || ""), done)), showTranslation && /* @__PURE__ */ React.createElement("div", { className: "t2-ar", style: { marginTop: 6 } }, /* @__PURE__ */ React.createElement(SmartTrans, { obj: it, lang: userLang }))));
-    })), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", gap: 10 } }, /* @__PURE__ */ React.createElement(
-      "button",
-      {
-        onClick: () => setShowStory(!showStory),
-        style: { display: "flex", alignItems: "center", gap: 6, background: "var(--surface)", border: "1px solid var(--line)", padding: "8px 12px", borderRadius: 10, fontWeight: 800, color: "var(--text)", cursor: "pointer", fontSize: "0.84rem" }
-      },
-      /* @__PURE__ */ React.createElement(Icon.Eye, { c: "var(--text)", s: 16 }),
-      /* @__PURE__ */ React.createElement("span", null, t("story_memo", userLang))
-    ), !done ? /* @__PURE__ */ React.createElement(
-      "button",
-      {
-        onClick: () => {
-          setDone(true);
-          if (exam.id) {
-            saveLessonProgress(exam.id, {
-              score,
-              max: total,
-              passed: total > 0 && score / total >= 0.6,
-              title: stripVariantTitle(exam.title),
-              level: exam.level || (isB2 ? "B2" : "B1"),
-              section: exam.sub || "Hören"
-            });
-          }
-        },
-        className: "btn-check-telc",
-        style: { padding: "9px 18px", borderRadius: 10 }
-      },
-      /* @__PURE__ */ React.createElement("span", { className: "de" }, "Prüfen")
-    ) : /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 10 } }, /* @__PURE__ */ React.createElement("span", { className: "mono", style: { fontWeight: 900, color: total > 0 && score / total >= 0.6 ? "var(--okc)" : "var(--badc)" } }, score, " / ", total), /* @__PURE__ */ React.createElement("button", { onClick: () => {
-      setDone(false);
-      setAns({});
-    }, style: { background: "var(--surface)", border: "1px solid var(--line)", padding: "7px 12px", borderRadius: 8, fontWeight: 800, cursor: "pointer", color: "var(--text)" } }, t("reset_btn", userLang)))), done && /* @__PURE__ */ React.createElement(
-      VoiceExplanationPlayer,
-      {
-        compact: true,
-        lessonTitle: stripVariantTitle(exam.title),
-        level: exam.level || (isB2 ? "B2" : "B1"),
-        sectionType: exam.sub || "Hören",
-        userLang,
-        score,
-        max: total,
-        items: horenVoiceItems
-      }
-    ), showStory && /* @__PURE__ */ React.createElement("div", { className: "t2-ar", style: { marginTop: 12 } }, storyText ? /* @__PURE__ */ React.createElement(AutoTrans, { text: storyText, lang: userLang }) : /* @__PURE__ */ React.createElement(AutoTrans, { text: "لا توجد قصة مساعدة لهذا الدرس حالياً.", lang: userLang })));
-  });
-  function normalizeCodeNums(sol) {
-    if (!Array.isArray(sol)) return [];
-    return Array.from(new Set(sol.map((n) => Number(n)).filter((n) => !Number.isNaN(n)))).sort((a, b) => a - b);
-  }
-  function isCodeCardCorrect(pickedArr, solArr) {
-    const a = normalizeCodeNums(pickedArr);
-    const b = normalizeCodeNums(solArr);
-    if (b.length === 0 || a.length !== b.length) return false;
-    return a.every((v, idx) => v === b[idx]);
-  }
-  function HorenView({ level, onChangeLevel, userLang, hasAccess, catalogMap, onUpgrade, bundleLoading, activeTeilProp, onChangeTeil, modeProp, onChangeMode, codeTeilProp, onChangeCodeTeil }) {
-    const isB2 = level === "B2";
-    const themeColor = isB2 ? "var(--b2)" : "var(--primary)";
-    const btnInk = themeInk(isB2);
-    const softBg = themeSoft(isB2);
-    const [localMode, setLocalMode] = useState("sentences");
-    const [localActiveTeil, setLocalActiveTeil] = useState(null);
-    const [localCodeTeil, setLocalCodeTeil] = useState("teil2");
-    const mode = modeProp ?? localMode;
-    const setMode = onChangeMode ?? setLocalMode;
-    const activeTeil = activeTeilProp !== void 0 ? activeTeilProp : localActiveTeil;
-    const setActiveTeil = onChangeTeil ?? setLocalActiveTeil;
-    const codeTeil = codeTeilProp ?? localCodeTeil;
-    const setCodeTeil = onChangeCodeTeil ?? setLocalCodeTeil;
-    const [showTrans, setShowTrans] = useState(false);
-    const [search, setSearch] = useState("");
-    const [sortMode, setSortMode] = useState("default");
-    const [visibleCount, setVisibleCount] = useState(12);
-    const [versionModal, setVersionModal] = useState(null);
-    const [selectedVerMap, setSelectedVerMap] = useState({});
-    const [selectedCodes, setSelectedCodes] = useState({});
-    const [codesChecked, setCodesChecked] = useState({ teil1: false, teil2: false, teil3: false });
-    const [cardChecked, setCardChecked] = useState({});
-    const progress = useProgressState();
-    useEffect(() => {
-      setVisibleCount(12);
-    }, [activeTeil, level, search]);
-    useEffect(() => {
-      setSelectedCodes({});
-      setCodesChecked({ teil1: false, teil2: false, teil3: false });
-      setCardChecked({});
-      setSelectedVerMap({});
-    }, [level]);
-    const horenData = window.SAHLA_DATA?.[isB2 ? "b2" : "b1"]?.horen || {};
-    if (mode === "codes") {
-      const codes = horenData.codes || {};
-      const rawT1 = isB2 && Array.isArray(codes.teil1?.items) ? codes.teil1.items : [];
-      const rawT2 = Array.isArray(codes.teil2) ? codes.teil2 : [];
-      const rawT3 = Array.isArray(codes.teil3?.items) ? codes.teil3.items : [];
-      const visibleCodeTabs = [
-        (isB2 || rawT1.length > 0) && { id: "teil1", label: "Teil 1" },
-        { id: "teil2", label: "Teil 2" },
-        (isB2 || rawT3.length > 0) && { id: "teil3", label: "Teil 3" }
-      ].filter(Boolean);
-      const activeTabValid = visibleCodeTabs.some((tb) => tb.id === codeTeil);
-      const effCodeTeil = activeTabValid ? codeTeil : visibleCodeTabs[0]?.id || "teil2";
-      const t1Codes = hasAccess ? rawT1 : rawT1.slice(0, FREE_PREVIEW_LIMIT);
-      const t2Codes = hasAccess ? rawT2 : rawT2.slice(0, FREE_PREVIEW_LIMIT);
-      const t3Codes = hasAccess ? rawT3 : rawT3.slice(0, FREE_PREVIEW_LIMIT);
-      const t2Cat = !hasAccess ? catalogMap[`${isB2 ? "b2" : "b1"}_horen_codes_t2`] || [] : [];
-      const t3Cat = !hasAccess && isB2 ? catalogMap[`${isB2 ? "b2" : "b1"}_horen_codes_t3`] || [] : [];
-      const partOrder = visibleCodeTabs.map((x) => x.id);
-      const partIdx = Math.max(0, partOrder.indexOf(effCodeTeil));
-      const nextCodeTeil = partOrder[(partIdx + 1) % partOrder.length] || "teil2";
-      const prevCodeTeil = partOrder[(partIdx + partOrder.length - 1) % partOrder.length] || "teil2";
-      const activeItems = effCodeTeil === "teil1" ? t1Codes : effCodeTeil === "teil2" ? t2Codes : t3Codes;
-      const activeCat = effCodeTeil === "teil2" ? t2Cat : effCodeTeil === "teil3" ? t3Cat : [];
-      const activeWarn = effCodeTeil === "teil1" ? codes.teil1 : effCodeTeil === "teil3" ? codes.teil3 : null;
-      const isChecked = Boolean(codesChecked[effCodeTeil]);
-      const maxBtn = useMemoMaxDigit(activeItems, codeTeil === "teil2" ? 10 : 5);
-      const numButtons = [];
-      for (let n = 1; n <= maxBtn; n++) numButtons.push(n);
-      const getCardKey = (c, idx) => `${level}_${codeTeil}_${c.id || idx}`;
-      const toggleDigit = (cardKey, num) => {
-        if (isChecked || cardChecked[cardKey]) return;
-        setSelectedCodes((prev) => {
-          const cur = Array.isArray(prev[cardKey]) ? prev[cardKey] : [];
-          const exists = cur.includes(num);
-          const next = exists ? cur.filter((x) => x !== num) : [...cur, num];
-          return { ...prev, [cardKey]: next };
-        });
-      };
-      const handleCheckSingleCard = (cardKey) => {
-        const nextMap = { ...cardChecked, [cardKey]: true };
-        setCardChecked(nextMap);
-        const checkedNow = activeItems.filter((c, idx) => Boolean(isChecked || nextMap[getCardKey(c, idx)])).length;
-        const correctNow = activeItems.filter((c, idx) => {
-          const ck = getCardKey(c, idx);
-          return Boolean(isChecked || nextMap[ck]) && isCodeCardCorrect(selectedCodes[ck], c.solution);
-        }).length;
-        if (activeItems.length > 0) {
-          saveLessonProgress(`horen_codes_${level}_${codeTeil}`, {
-            score: correctNow,
-            completedCards: checkedNow,
-            max: activeItems.length,
-            passed: checkedNow > 0 && correctNow / Math.max(1, checkedNow) >= 0.6,
-            title: `Hören ${level} ${codeTeil.toUpperCase()} (${t("codes_tag", userLang)})`,
-            level,
-            section: "Hören Codes"
-          });
-        }
-      };
-      const handleRetrySingleCard = (cardKey) => {
-        setSelectedCodes((prev) => {
-          const copy = { ...prev };
-          delete copy[cardKey];
-          return copy;
-        });
-        setCardChecked((prev) => {
-          const copy = { ...prev };
-          delete copy[cardKey];
-          return copy;
-        });
-        if (codesChecked[codeTeil]) {
-          setCodesChecked((prev) => ({ ...prev, [codeTeil]: false }));
-        }
-      };
-      const handleCheckCodes = () => {
-        setCardChecked((prev) => {
-          const copy = { ...prev };
-          activeItems.forEach((c, idx) => {
-            copy[getCardKey(c, idx)] = true;
-          });
-          return copy;
-        });
-        setCodesChecked((prev) => ({ ...prev, [codeTeil]: true }));
-        const nextCorrect = activeItems.filter((c, idx) => {
-          const ck = getCardKey(c, idx);
-          return isCodeCardCorrect(selectedCodes[ck], c.solution);
-        }).length;
-        if (activeItems.length > 0) {
-          saveLessonProgress(`horen_codes_${level}_${codeTeil}`, {
-            score: nextCorrect,
-            completedCards: activeItems.length,
-            max: activeItems.length,
-            passed: nextCorrect / activeItems.length >= 0.6,
-            title: `Hören ${level} ${codeTeil.toUpperCase()} (${t("codes_tag", userLang)})`,
-            level,
-            section: "Hören Codes"
-          });
-        }
-        window.scrollTo({ top: 0, behavior: "smooth" });
-      };
-      const handleRetryCodes = () => {
-        setSelectedCodes((prev) => {
-          const copy = { ...prev };
-          activeItems.forEach((c, idx) => {
-            delete copy[getCardKey(c, idx)];
-          });
-          return copy;
-        });
-        setCardChecked((prev) => {
-          const copy = { ...prev };
-          activeItems.forEach((c, idx) => {
-            delete copy[getCardKey(c, idx)];
-          });
-          return copy;
-        });
-        setCodesChecked((prev) => ({ ...prev, [codeTeil]: false }));
-        window.scrollTo({ top: 0, behavior: "smooth" });
-      };
-      const handleSwitchCodeTeil = (nextPart) => {
-        setCodeTeil(nextPart);
-        window.scrollTo({ top: 0, behavior: "smooth" });
-      };
-      const totalCards = activeItems.length;
-      const checkedCardCount = activeItems.filter((c, idx) => isChecked || Boolean(cardChecked[getCardKey(c, idx)])).length;
-      const anyCardChecked = checkedCardCount > 0;
-      const allCardsChecked = totalCards > 0 && checkedCardCount === totalCards;
-      const correctCount = activeItems.filter((c, idx) => {
-        const ck = getCardKey(c, idx);
-        return (isChecked || cardChecked[ck]) && isCodeCardCorrect(selectedCodes[ck], c.solution);
-      }).length;
-      const scoreRatio = totalCards > 0 ? correctCount / totalCards : 0;
-      const resultStatusKey = scoreRatio === 1 ? "codes_perfect" : scoreRatio >= 0.6 ? "codes_good_job" : "codes_needs_practice";
-      const dirAttr = isRtlLang(userLang) ? "rtl" : "ltr";
-      const totalCodesInTeil = hasAccess ? activeItems.length : activeItems.length + activeCat.length;
-      const checkedInActiveTeil = activeItems.filter((c, idx) => {
-        const ck = getCardKey(c, idx);
-        return Boolean(isChecked || cardChecked[ck]);
-      }).length;
-      const savedCodesRec = progress.scores?.[`horen_codes_${level}_${codeTeil}`];
-      const doneCodesDisplay = checkedInActiveTeil > 0 ? checkedInActiveTeil : savedCodesRec ? savedCodesRec.completedCards ?? savedCodesRec.score ?? 0 : 0;
-      return /* @__PURE__ */ React.createElement("div", { className: "container-main", style: { paddingBottom: activeItems.length > 0 ? 116 : 90 } }, /* @__PURE__ */ React.createElement("div", { className: "section-top-row" }, /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 10 } }, /* @__PURE__ */ React.createElement("h1", { className: "de", style: { margin: 0, fontSize: "1.55rem", fontWeight: 900 } }, "Hören ", level, " · ", t("codes_tab", userLang)), /* @__PURE__ */ React.createElement(ProgressCounterPill, { completed: doneCodesDisplay, total: totalCodesInTeil })), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 8, marginTop: 4, fontSize: "0.8rem", fontWeight: 800, color: "var(--muted)" } }, /* @__PURE__ */ React.createElement("span", { className: "de", style: { padding: "2px 8px", borderRadius: 6, background: softBg, color: themeColor } }, level), /* @__PURE__ */ React.createElement("span", null, "•"), /* @__PURE__ */ React.createElement("span", null, codeTeil === "teil1" ? "Teil 1" : codeTeil === "teil2" ? "Teil 2" : "Teil 3", " - ", t("codes_tag", userLang)))), /* @__PURE__ */ React.createElement(LevelSwitcher, { level, onChange: onChangeLevel })), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", gap: 8, marginBottom: 14, background: "var(--card)", padding: 6, borderRadius: 14, border: "1px solid var(--line)" } }, /* @__PURE__ */ React.createElement(
-        "button",
-        {
-          onClick: () => setMode("sentences"),
-          style: { flex: 1, padding: 11, borderRadius: 10, border: "none", fontWeight: 800, cursor: "pointer", background: "transparent", color: "var(--muted)" }
-        },
-        t("sentences_tab", userLang)
-      ), /* @__PURE__ */ React.createElement(
-        "button",
-        {
-          onClick: () => setMode("codes"),
-          style: { flex: 1, padding: 11, borderRadius: 10, border: "none", fontWeight: 900, cursor: "pointer", background: themeColor, color: btnInk }
-        },
-        t("codes_tab", userLang)
-      )), visibleCodeTabs.length > 1 && /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "center", marginBottom: 18 } }, /* @__PURE__ */ React.createElement("div", { style: { display: "grid", gridTemplateColumns: `repeat(${visibleCodeTabs.length}, minmax(92px, 1fr))`, gap: 6, background: "var(--surface)", padding: 5, borderRadius: 999, border: "1px solid var(--line)", width: "100%", maxWidth: 420 } }, visibleCodeTabs.map((tb) => {
-        const active = effCodeTeil === tb.id;
-        const partDone = Boolean(codesChecked[tb.id]);
-        return /* @__PURE__ */ React.createElement(
-          "button",
-          {
-            key: tb.id,
-            type: "button",
-            onClick: () => handleSwitchCodeTeil(tb.id),
-            style: {
-              borderRadius: 999,
-              border: active ? `1px solid ${themeColor}` : "1px solid transparent",
-              background: active ? "var(--card)" : "transparent",
-              color: active ? "var(--ink)" : "var(--muted)",
-              padding: "8px 10px",
-              cursor: "pointer",
-              display: "flex",
-              flexDirection: "column",
-              alignItems: "center",
-              justifyContent: "center",
-              gap: 2,
-              boxShadow: active ? "var(--shadow-sm)" : "none",
-              transition: "all 0.2s"
-            }
-          },
-          /* @__PURE__ */ React.createElement("span", { className: "de", style: { fontSize: "0.58rem", letterSpacing: 1.2, textTransform: "uppercase", opacity: 0.55, fontWeight: 800 } }, "Hören"),
-          /* @__PURE__ */ React.createElement("span", { className: "de", style: { fontSize: "0.88rem", fontWeight: 900, display: "inline-flex", alignItems: "center", gap: 4 } }, /* @__PURE__ */ React.createElement("span", null, tb.label), partDone && /* @__PURE__ */ React.createElement(CodeSvg.CheckCircle, { c: "var(--okc)", s: 12 })),
-          /* @__PURE__ */ React.createElement("span", { style: { fontSize: "0.68rem", opacity: 0.7, fontWeight: 700 } }, t("codes_tag", userLang))
-        );
-      }))), activeWarn?.message && isB2 && /* @__PURE__ */ React.createElement("div", { className: "card", style: { padding: 16, borderColor: "var(--gold-border)", background: "var(--gold-soft)", marginBottom: 16 } }, /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, color: "var(--gold)", marginBottom: 6, fontSize: "0.96rem" } }, effCodeTeil === "teil1" ? "Teil 1" : "Teil 3", activeWarn.badge ? /* @__PURE__ */ React.createElement(React.Fragment, null, " · ", /* @__PURE__ */ React.createElement(AutoTrans, { text: activeWarn.badge, lang: userLang })) : null), /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.9rem", lineHeight: 1.7 } }, /* @__PURE__ */ React.createElement(AutoTrans, { text: activeWarn.message, lang: userLang }))), (isChecked || allCardsChecked) && totalCards > 0 && /* @__PURE__ */ React.createElement(
-        "div",
-        {
-          className: "card",
-          style: {
-            padding: 20,
-            marginBottom: 20,
-            borderTop: `4px solid ${scoreRatio >= 0.6 ? "var(--okc)" : themeColor}`,
-            boxShadow: "var(--shadow-md)",
-            display: "flex",
-            flexWrap: "wrap",
-            alignItems: "center",
-            justifyContent: "space-between",
-            gap: 16
-          }
-        },
-        /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 16 } }, /* @__PURE__ */ React.createElement("div", { style: { width: 58, height: 58, borderRadius: "50%", background: "var(--surface)", border: "1px solid var(--line)", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 } }, /* @__PURE__ */ React.createElement(Icon.Headphones, { c: scoreRatio >= 0.6 ? "var(--okc)" : themeColor, s: 28 })), /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("div", { dir: "ltr", className: "mono", style: { fontSize: "2rem", fontWeight: 900, lineHeight: 1.05, color: "var(--ink)" } }, correctCount, " ", /* @__PURE__ */ React.createElement("span", { style: { fontSize: "1.15rem", color: "var(--muted)", fontWeight: 600 } }, "/ ", totalCards)), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 6, marginTop: 6, fontSize: "0.84rem", fontWeight: 800, color: scoreRatio >= 0.6 ? "var(--okc)" : "var(--muted)", textTransform: "uppercase", letterSpacing: 0.4 } }, scoreRatio >= 0.6 ? /* @__PURE__ */ React.createElement(CodeSvg.CheckCircle, { c: "var(--okc)", s: 16 }) : /* @__PURE__ */ React.createElement(CodeSvg.AlertCircle, { c: "var(--muted)", s: 16 }), /* @__PURE__ */ React.createElement("span", { className: "de" }, t(resultStatusKey, userLang))))),
-        /* @__PURE__ */ React.createElement("div", { dir: dirAttr, style: { display: "flex", flexWrap: "wrap", gap: 8, alignItems: "center" } }, /* @__PURE__ */ React.createElement(
-          "button",
-          {
-            type: "button",
-            onClick: () => handleSwitchCodeTeil(nextCodeTeil),
-            style: { background: themeColor, color: btnInk, border: "none", borderRadius: 12, padding: "11px 18px", fontWeight: 900, fontSize: "0.88rem", cursor: "pointer", display: "inline-flex", alignItems: "center", gap: 6 }
-          },
-          /* @__PURE__ */ React.createElement("span", null, t("codes_next_part", userLang)),
-          /* @__PURE__ */ React.createElement(Icon.Right, { c: btnInk, s: 16 })
-        ), /* @__PURE__ */ React.createElement(
-          "button",
-          {
-            type: "button",
-            onClick: handleRetryCodes,
-            style: { background: "var(--surface)", color: "var(--text)", border: "1px solid var(--line)", borderRadius: 12, padding: "11px 14px", fontWeight: 800, fontSize: "0.86rem", cursor: "pointer", display: "inline-flex", alignItems: "center", gap: 6 }
-          },
-          /* @__PURE__ */ React.createElement(CodeSvg.RotateCcw, { c: "var(--text)", s: 16 }),
-          /* @__PURE__ */ React.createElement("span", null, t("codes_retry", userLang))
-        ), /* @__PURE__ */ React.createElement(
-          "button",
-          {
-            type: "button",
-            onClick: () => {
-              setMode("sentences");
-              setActiveTeil(null);
-            },
-            style: { background: "var(--surface)", color: "var(--text)", border: "1px solid var(--line)", borderRadius: 12, padding: "11px 14px", fontWeight: 800, fontSize: "0.86rem", cursor: "pointer", display: "inline-flex", alignItems: "center", gap: 6 }
-          },
-          /* @__PURE__ */ React.createElement(CodeSvg.List, { c: "var(--text)", s: 16 }),
-          /* @__PURE__ */ React.createElement("span", null, t("codes_back_list", userLang))
-        )),
-        /* @__PURE__ */ React.createElement("div", { style: { width: "100%" } }, /* @__PURE__ */ React.createElement(
-          VoiceExplanationPlayer,
-          {
-            compact: true,
-            lessonTitle: `Hören ${level} ${codeTeil.toUpperCase()} Codes`,
-            level,
-            sectionType: "Hören Codes",
-            userLang,
-            score: correctCount,
-            max: totalCards,
-            items: activeItems.map((c, idx) => {
-              const ck = getCardKey(c, idx);
-              const p = Array.isArray(selectedCodes[ck]) ? selectedCodes[ck] : [];
-              const s = normalizeCodeNums(c.solution);
-              return {
-                n: idx + 1,
-                de: c.title || "",
-                picked: p.join(", "),
-                correct: s.join(", "),
-                isCorrect: isCodeCardCorrect(p, s),
-                explain: c.story || "",
-                keywords: getSahlaOptionKeywords(c.title || "")
-              };
-            })
-          }
-        ))
-      ), activeItems.length > 0 && /* @__PURE__ */ React.createElement("div", { style: { display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(310px, 1fr))", gap: 14, marginBottom: 16 } }, activeItems.map((c, idx) => {
-        const cardKey = getCardKey(c, idx);
-        const picked = Array.isArray(selectedCodes[cardKey]) ? selectedCodes[cardKey] : [];
-        const solNums = normalizeCodeNums(c.solution);
-        const isCardChecked = isChecked || Boolean(cardChecked[cardKey]);
-        const isRight = isCardChecked && isCodeCardCorrect(picked, solNums);
-        return /* @__PURE__ */ React.createElement(
-          "div",
-          {
-            key: c.id || idx,
-            className: "card",
-            style: {
-              marginBottom: 0,
-              padding: 20,
-              borderRadius: 20,
-              borderColor: isCardChecked ? isRight ? "var(--okc)" : "var(--badc)" : "var(--line)"
-            }
-          },
-          /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "flex-start", gap: 10, marginBottom: 16 } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 12, minWidth: 0 } }, /* @__PURE__ */ React.createElement(
-            "span",
-            {
-              className: "mono",
-              style: {
-                width: 32,
-                height: 32,
-                borderRadius: 9,
-                background: themeColor,
-                color: btnInk,
-                fontWeight: 900,
-                fontSize: "0.88rem",
-                display: "flex",
-                alignItems: "center",
-                justifyContent: "center",
-                flexShrink: 0
-              }
-            },
-            idx + 1
-          ), /* @__PURE__ */ React.createElement("h3", { className: "de", style: { margin: 0, fontWeight: 900, fontSize: "1.05rem", lineHeight: 1.35, color: "var(--ink)" } }, /* @__PURE__ */ React.createElement(LessonTitle, { title: c.title, lang: userLang }))), isCardChecked && /* @__PURE__ */ React.createElement("div", { style: { flexShrink: 0, marginTop: 2 } }, isRight ? /* @__PURE__ */ React.createElement(CodeSvg.CheckCircle, { c: "var(--okc)", s: 22 }) : /* @__PURE__ */ React.createElement(CodeSvg.AlertCircle, { c: "var(--badc)", s: 22 }))),
-          /* @__PURE__ */ React.createElement("div", { dir: "ltr", style: { display: "flex", flexWrap: "wrap", gap: 10, marginBottom: 14 } }, numButtons.map((num) => {
-            const isSel = picked.includes(num);
-            const inSol = solNums.includes(num);
-            let bg = "var(--surface)";
-            let fg = "var(--muted)";
-            let brd = "2px solid transparent";
-            let opacity = 1;
-            if (!isCardChecked) {
-              if (isSel) {
-                bg = "var(--gold-btn-bg)";
-                fg = "var(--gold-btn-ink)";
-                brd = "2px solid var(--gold)";
-              }
-            } else {
-              if (isSel && inSol) {
-                bg = "var(--okbg)";
-                fg = "var(--okc)";
-                brd = "2px solid var(--okc)";
-              } else if (isSel && !inSol) {
-                bg = "var(--badbg)";
-                fg = "var(--badc)";
-                brd = "2px solid var(--badc)";
-              } else if (!isSel && inSol) {
-                bg = "var(--surface)";
-                fg = "var(--okc)";
-                brd = "2px dashed var(--okc)";
-              } else {
-                opacity = 0.45;
-              }
-            }
-            return /* @__PURE__ */ React.createElement(
-              "button",
-              {
-                key: num,
-                type: "button",
-                disabled: isCardChecked,
-                onClick: () => toggleDigit(cardKey, num),
-                className: "mono",
-                style: {
-                  width: 42,
-                  height: 42,
-                  borderRadius: "50%",
-                  border: brd,
-                  background: bg,
-                  color: fg,
-                  opacity,
-                  fontWeight: 900,
-                  fontSize: "0.94rem",
-                  display: "flex",
-                  alignItems: "center",
-                  justifyContent: "center",
-                  cursor: isCardChecked ? "default" : "pointer",
-                  transition: "all 0.16s ease"
-                }
-              },
-              num
-            );
-          })),
-          /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "flex-end", alignItems: "center", gap: 8, marginBottom: isCardChecked ? 14 : 0 } }, !isCardChecked ? /* @__PURE__ */ React.createElement(
-            "button",
-            {
-              type: "button",
-              onClick: () => handleCheckSingleCard(cardKey),
-              className: "btn-check-telc",
-              style: {
-                borderRadius: 10,
-                padding: "7px 14px",
-                fontSize: "0.82rem",
-                display: "inline-flex",
-                alignItems: "center",
-                gap: 6
-              }
-            },
-            /* @__PURE__ */ React.createElement(CodeSvg.CheckCircle, { c: "var(--check-ink)", s: 15 }),
-            /* @__PURE__ */ React.createElement("span", { className: "de" }, "Prüfen")
-          ) : /* @__PURE__ */ React.createElement(
-            "button",
-            {
-              type: "button",
-              onClick: () => handleRetrySingleCard(cardKey),
-              style: {
-                background: "var(--surface)",
-                color: "var(--text)",
-                border: "1px solid var(--line)",
-                borderRadius: 10,
-                padding: "6px 12px",
-                fontWeight: 800,
-                fontSize: "0.78rem",
-                cursor: "pointer",
-                display: "inline-flex",
-                alignItems: "center",
-                gap: 5
-              }
-            },
-            /* @__PURE__ */ React.createElement(CodeSvg.RotateCcw, { c: "var(--text)", s: 14 }),
-            /* @__PURE__ */ React.createElement("span", null, t("codes_retry", userLang))
-          )),
-          isCardChecked && /* @__PURE__ */ React.createElement("div", { style: { display: "flex", flexDirection: "column", gap: 10 } }, /* @__PURE__ */ React.createElement(
-            "div",
-            {
-              style: {
-                display: "flex",
-                alignItems: "center",
-                justifyContent: "space-between",
-                flexWrap: "wrap",
-                gap: 8,
-                padding: "10px 12px",
-                borderRadius: 12,
-                background: isRight ? "var(--okbg)" : "var(--badbg)",
-                border: `1px solid ${isRight ? "var(--okc)" : "var(--badc)"}`
-              }
-            },
-            /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 10 } }, /* @__PURE__ */ React.createElement(
-              "span",
-              {
-                dir: "ltr",
-                className: "mono",
-                style: {
-                  background: "#111116",
-                  color: "#FFFFFF",
-                  padding: "4px 10px",
-                  borderRadius: 8,
-                  fontSize: "0.84rem",
-                  fontWeight: 900
-                }
-              },
-              solNums.join(", ")
-            ), /* @__PURE__ */ React.createElement("span", { style: { fontSize: "0.84rem", fontWeight: 800, color: "var(--muted)" } }, t("codes_solution_lbl", userLang))),
-            /* @__PURE__ */ React.createElement(
-              "div",
-              {
-                dir: dirAttr,
-                style: {
-                  display: "inline-flex",
-                  alignItems: "center",
-                  gap: 6,
-                  fontWeight: 900,
-                  fontSize: "0.84rem",
-                  color: isRight ? "var(--okc)" : "var(--badc)"
-                }
-              },
-              isRight ? /* @__PURE__ */ React.createElement(CodeSvg.CheckCircle, { c: "var(--okc)", s: 16 }) : /* @__PURE__ */ React.createElement(CodeSvg.XCircle, { c: "var(--badc)", s: 16 }),
-              /* @__PURE__ */ React.createElement("span", null, isRight ? t("codes_correct_ans", userLang) : t("codes_wrong_ans", userLang))
-            )
-          ), c.story && /* @__PURE__ */ React.createElement(
-            "div",
-            {
-              dir: dirAttr,
-              style: {
-                background: "#18181B",
-                color: "#F4F4F6",
-                borderRadius: 14,
-                padding: "12px 14px",
-                borderInlineStart: "4px solid #FDE047",
-                fontSize: "0.88rem",
-                lineHeight: 1.65
-              }
-            },
-            /* @__PURE__ */ React.createElement("span", { style: { color: "#FDE047", fontWeight: 900, marginInlineEnd: 8 } }, t("codes_story_lbl", userLang)),
-            /* @__PURE__ */ React.createElement("span", { style: { fontWeight: 600 } }, /* @__PURE__ */ React.createElement(AutoTrans, { text: c.story, lang: userLang }))
-          ))
-        );
-      })), !hasAccess && activeCat.length > 0 && /* @__PURE__ */ React.createElement("div", { style: { marginTop: 12 } }, activeCat[0]?.is_teaser && /* @__PURE__ */ React.createElement(TeaserLockCard, { catalogItem: activeCat[0], userLang, onUpgrade }), /* @__PURE__ */ React.createElement("div", { className: "card", onClick: onUpgrade, style: { padding: 14, textAlign: "center", color: "var(--muted)", fontWeight: 800, cursor: "pointer" } }, "+ ", activeCat.length, " ", t("pro_badge", userLang))), activeItems.length > 0 && /* @__PURE__ */ React.createElement("div", { className: "bottom-bar" }, /* @__PURE__ */ React.createElement("div", { className: "bottom-bar-inner", style: { justifyContent: "space-between" } }, !(isChecked || allCardsChecked) ? /* @__PURE__ */ React.createElement(
-        "button",
-        {
-          type: "button",
-          onClick: handleCheckCodes,
-          className: "btn-correct-bar",
-          style: { maxWidth: 260 }
-        },
-        /* @__PURE__ */ React.createElement(CodeSvg.CheckCircle, { c: "var(--check-ink)", s: 18 }),
-        /* @__PURE__ */ React.createElement("span", { className: "de" }, "Prüfen")
-      ) : /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 10 } }, /* @__PURE__ */ React.createElement(
-        "div",
-        {
-          style: {
-            display: "inline-flex",
-            alignItems: "center",
-            gap: 10,
-            padding: "6px 14px",
-            borderRadius: 999,
-            background: "var(--surface)",
-            border: "1px solid var(--line)"
-          }
-        },
-        /* @__PURE__ */ React.createElement(CodeSvg.Trophy, { c: "var(--gold)", s: 18 }),
-        /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontSize: "0.62rem", fontWeight: 800, color: "var(--muted)", textTransform: "uppercase", lineHeight: 1 } }, t("codes_result_lbl", userLang)), /* @__PURE__ */ React.createElement("div", { dir: "ltr", className: "mono", style: { fontSize: "0.98rem", fontWeight: 900, lineHeight: 1.15 } }, correctCount, " ", /* @__PURE__ */ React.createElement("span", { style: { color: "var(--muted)", fontWeight: 600 } }, "/ ", totalCards)))
-      )), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 8 } }, anyCardChecked && /* @__PURE__ */ React.createElement(
-        "button",
-        {
-          type: "button",
-          onClick: handleRetryCodes,
-          className: "btn-prev-bar",
-          style: { padding: "10px 12px" }
-        },
-        /* @__PURE__ */ React.createElement(CodeSvg.RotateCcw, { c: "var(--text)", s: 16 }),
-        /* @__PURE__ */ React.createElement("span", null, t("codes_retry", userLang))
-      ), /* @__PURE__ */ React.createElement(
-        "button",
-        {
-          type: "button",
-          onClick: () => handleSwitchCodeTeil(prevCodeTeil),
-          className: "btn-prev-bar",
-          "aria-label": "Previous Teil",
-          style: { padding: "10px 12px" }
-        },
-        /* @__PURE__ */ React.createElement(Icon.Left, { c: "var(--text)", s: 16 })
-      ), /* @__PURE__ */ React.createElement(
-        "button",
-        {
-          type: "button",
-          onClick: () => handleSwitchCodeTeil(nextCodeTeil),
-          className: "btn-prev-bar",
-          style: { background: themeColor, color: btnInk, borderColor: themeColor, padding: "10px 16px" }
-        },
-        /* @__PURE__ */ React.createElement("span", null, t("next_btn_short", userLang)),
-        /* @__PURE__ */ React.createElement(Icon.Right, { c: btnInk, s: 16 })
-      )))));
-    }
-    if (!activeTeil) {
-      const teilMetaList = ["Teile 1", "Teile 2", "Teile 3"].map((teil) => {
-        const k = teil === "Teile 1" ? "teil1" : teil === "Teile 2" ? "teil2" : "teil3";
-        const baseList = !isB2 ? (horenData[k] || []).filter(hasValidHorenAudio) : horenData[k] || [];
-        const arr = hasAccess ? baseList : baseList.slice(0, FREE_PREVIEW_LIMIT);
-        const grps = groupLessonsList(arr);
-        const doneCnt = grps.filter((g) => Boolean(getGroupProgress(g, progress.scores))).length;
-        const catList = catalogMap[`${isB2 ? "b2" : "b1"}_horen_${k === "teil1" ? "t1" : k === "teil2" ? "t2" : "t3"}`] || [];
-        const totalCount = isB2 ? countTotalTopicGroups(grps, catList, hasAccess) : grps.length;
-        return { teil, k, grps, doneCnt, totalCount };
-      });
-      const totalAllGroups = teilMetaList.reduce((acc, m) => acc + m.totalCount, 0);
-      const totalAllDone = teilMetaList.reduce((acc, m) => acc + m.doneCnt, 0);
-      return /* @__PURE__ */ React.createElement("div", { className: "container-main" }, /* @__PURE__ */ React.createElement("div", { className: "section-top-row" }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 10 } }, /* @__PURE__ */ React.createElement("h1", { className: "de", style: { fontSize: "1.7rem", fontWeight: 900, margin: 0 } }, "Hören"), /* @__PURE__ */ React.createElement(ProgressCounterPill, { completed: totalAllDone, total: totalAllGroups })), /* @__PURE__ */ React.createElement(LevelSwitcher, { level, onChange: onChangeLevel })), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", gap: 8, marginBottom: 18, background: "var(--card)", padding: 6, borderRadius: 14, border: "1px solid var(--line)" } }, /* @__PURE__ */ React.createElement("button", { onClick: () => setMode("sentences"), style: { flex: 1, padding: 11, borderRadius: 10, border: "none", fontWeight: 900, cursor: "pointer", background: "var(--ink)", color: "var(--card)" } }, t("sentences_tab", userLang)), /* @__PURE__ */ React.createElement("button", { onClick: () => setMode("codes"), style: { flex: 1, padding: 11, borderRadius: 10, border: "none", fontWeight: 800, cursor: "pointer", background: "transparent", color: "var(--muted)" } }, t("codes_tab", userLang))), teilMetaList.map((tm) => /* @__PURE__ */ React.createElement("div", { key: tm.teil, className: "card", style: { padding: 18, cursor: "pointer" }, onClick: () => setActiveTeil(tm.teil) }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center" } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 14 } }, /* @__PURE__ */ React.createElement("div", { style: { width: 46, height: 46, borderRadius: 14, background: "var(--surface)", border: "1px solid var(--line)", display: "flex", alignItems: "center", justifyContent: "center" } }, /* @__PURE__ */ React.createElement(Icon.Headphones, { c: "var(--ink)" })), /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontWeight: 900, fontSize: "1.15rem" } }, tm.teil), /* @__PURE__ */ React.createElement("div", { className: "mono", style: { color: "var(--muted)", fontSize: "0.8rem", fontWeight: 700 } }, tm.totalCount, " · ", level))), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 8 } }, /* @__PURE__ */ React.createElement(ProgressCounterPill, { completed: tm.doneCnt, total: tm.totalCount }), /* @__PURE__ */ React.createElement(Icon.Right, { c: "var(--muted)" }))))));
-    }
-    const key = activeTeil === "Teile 1" ? "teil1" : activeTeil === "Teile 2" ? "teil2" : "teil3";
-    const regId = `${isB2 ? "b2" : "b1"}_horen_${key === "teil1" ? "t1" : key === "teil2" ? "t2" : "t3"}`;
-    const rawArr = !isB2 ? (horenData[key] || []).filter(hasValidHorenAudio) : horenData[key] || [];
-    const allowedArr = hasAccess ? rawArr : rawArr.slice(0, FREE_PREVIEW_LIMIT);
-    const sectionSortKey = `horen_${level}_${key}`;
-    const allGrouped = groupLessonsList(allowedArr);
-    const allCatForTeil = catalogMap[regId] || [];
-    const { enrichedUnlocked, lockedGroups } = attachLockedCatalogMods(allGrouped, allCatForTeil, hasAccess, level);
-    const totalTeilTopics = isB2 ? countTotalTopicGroups(enrichedUnlocked, allCatForTeil, hasAccess) : enrichedUnlocked.length;
-    const completedCount = enrichedUnlocked.filter((g) => Boolean(getGroupProgress(g, progress.scores))).length;
-    const q = search.toLowerCase();
-    const filteredGrouped = enrichedUnlocked.filter(
-      (g) => !q || g.displayTitle.toLowerCase().includes(q) || g.versions.some((v) => String(v.title || "").toLowerCase().includes(q))
-    );
-    const examsGrouped = sortGroupedLessons(filteredGrouped, sortMode, progress.scores, sectionSortKey);
-    const filteredLockedGroups = !hasAccess ? lockedGroups.filter(
-      (g) => !q || g.displayTitle.toLowerCase().includes(q) || g.versions.some((v) => String(v.title || "").toLowerCase().includes(q))
-    ) : [];
-    const firstLockedCat = filteredLockedGroups[0]?.versions?.[0];
-    const hideFirstLockedAfterTeaser = Boolean(firstLockedCat?.is_teaser && filteredLockedGroups[0]?.versions?.length === 1);
-    const moveCustomGroup = (baseKey, dir) => {
-      const curKeys = examsGrouped.map((g) => g.baseKey);
-      const idx = curKeys.indexOf(baseKey);
-      const target = idx + dir;
-      if (idx < 0 || target < 0 || target >= curKeys.length) return;
-      const next = [...curKeys];
-      [next[idx], next[target]] = [next[target], next[idx]];
-      saveCustomOrderIds(sectionSortKey, next);
-    };
-    return /* @__PURE__ */ React.createElement("div", { className: "container-main" }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", justifyContent: "space-between", gap: 10, marginBottom: 14 } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 10, minWidth: 0, flex: 1 } }, /* @__PURE__ */ React.createElement("button", { onClick: () => setActiveTeil(null), className: "btnI" }, /* @__PURE__ */ React.createElement(Icon.Left, null)), /* @__PURE__ */ React.createElement("h2", { className: "de", style: { margin: 0, fontWeight: 900, fontSize: "1.15rem", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" } }, activeTeil, " · ", level), /* @__PURE__ */ React.createElement(ProgressCounterPill, { completed: completedCount, total: totalTeilTopics })), /* @__PURE__ */ React.createElement("button", { onClick: () => setShowTrans(!showTrans), className: `btnI ${showTrans ? "active" : ""}` }, /* @__PURE__ */ React.createElement(Icon.Translate, { c: "var(--text)", s: 16 }), /* @__PURE__ */ React.createElement("span", null, t("translate_btn", userLang)))), /* @__PURE__ */ React.createElement(
-      "input",
-      {
-        type: "text",
-        className: "auth-input",
-        placeholder: t("search_ph", userLang),
-        value: search,
-        onChange: (e) => setSearch(e.target.value)
-      }
-    ), /* @__PURE__ */ React.createElement(SortDropdown, { sortMode, onChange: setSortMode, userLang }), bundleLoading && /* @__PURE__ */ React.createElement("div", { className: "card", style: { padding: 14, textAlign: "center", color: "var(--muted)" } }, t("loading_lessons", userLang)), examsGrouped.slice(0, visibleCount).map((grp) => {
-      const activeVer = selectedVerMap[grp.baseKey] || grp.versions[0];
-      const grpScore = getGroupProgress(grp, progress.scores);
-      const totalVerCount = grp.versions.length + (grp.lockedVersions?.length || 0);
-      const allGrpVers = [...grp.versions, ...grp.lockedVersions || []];
-      const grpHasMod = allGrpVers.some((v, idx) => isModifiedVersion(v, allGrpVers.slice(0, idx + 1)));
-      const customCtrl = sortMode === "custom" ? /* @__PURE__ */ React.createElement("div", { style: { display: "inline-flex", gap: 3 } }, /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => moveCustomGroup(grp.baseKey, -1), className: "btnI", style: { width: 26, height: 26 } }, /* @__PURE__ */ React.createElement(Icon.ArrowUp, { s: 12 })), /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => moveCustomGroup(grp.baseKey, 1), className: "btnI", style: { width: 26, height: 26 } }, /* @__PURE__ */ React.createElement(Icon.ArrowDown, { s: 12 }))) : null;
-      return /* @__PURE__ */ React.createElement(
-        HorenCard,
-        {
-          key: activeVer.id || grp.baseKey,
-          exam: activeVer,
-          examList: allowedArr,
-          userLang,
-          showTranslation: showTrans,
-          isB2,
-          hasAccess,
-          onUpgrade,
-          versionsCount: totalVerCount,
-          grpHasMod,
-          scoreRec: grpScore,
-          customControls: customCtrl,
-          onOpenVersions: () => setVersionModal(grp)
-        }
-      );
-    }), examsGrouped.length > visibleCount && /* @__PURE__ */ React.createElement(
-      "button",
-      {
-        type: "button",
-        onClick: () => setVisibleCount((c) => c + 12),
-        className: "auth-btn secondary",
-        style: { marginBottom: 14 }
-      },
-      /* @__PURE__ */ React.createElement(AutoTrans, { text: `عرض المزيد (${examsGrouped.length - visibleCount})`, lang: userLang })
-    ), !hasAccess && filteredLockedGroups.length > 0 && /* @__PURE__ */ React.createElement(React.Fragment, null, firstLockedCat?.is_teaser && /* @__PURE__ */ React.createElement(TeaserLockCard, { catalogItem: firstLockedCat, userLang, onUpgrade }), filteredLockedGroups.slice(hideFirstLockedAfterTeaser ? 1 : 0).map((grp, idx) => {
-      const firstVer = grp.versions[0] || {};
-      const verCount = grp.versions.length;
-      const lockedHasMod = grp.versions.some((v, vIdx) => isModifiedVersion(v, grp.versions.slice(0, vIdx + 1)));
-      return /* @__PURE__ */ React.createElement(
-        "div",
-        {
-          key: grp.baseKey || firstVer.id || idx,
-          className: "card",
-          onClick: () => {
-            if (verCount > 1) setVersionModal(grp);
-            else onUpgrade();
-          },
-          style: { padding: 16, cursor: "pointer", display: "flex", justifyContent: "space-between", alignItems: "center", gap: 10 }
-        },
-        /* @__PURE__ */ React.createElement("div", { style: { minWidth: 0, flex: 1 } }, /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontWeight: 800, whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" } }, /* @__PURE__ */ React.createElement(LessonTitle, { title: grp.displayTitle, lang: userLang })), /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.78rem", color: "var(--muted)" } }, firstVer.lesson_order ? `#${firstVer.lesson_order} · ` : "", t("pro_badge", userLang))),
-        /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 8, flexShrink: 0 } }, lockedHasMod && /* @__PURE__ */ React.createElement(ModifiedBadge, { userLang, compact: true }), verCount > 1 && /* @__PURE__ */ React.createElement("span", { className: "badge-mods" }, /* @__PURE__ */ React.createElement(Icon.Layers, { c: "var(--okc)", s: 12 }), /* @__PURE__ */ React.createElement("span", null, verCount, " ", t("mods_short", userLang))), /* @__PURE__ */ React.createElement(Icon.Lock, { c: "var(--gold)" }))
-      );
-    })), /* @__PURE__ */ React.createElement(
-      VersionsModal,
-      {
-        group: versionModal,
-        userLang,
-        progressMap: progress.scores,
-        onSelect: (v) => {
-          if (versionModal?.baseKey) {
-            setSelectedVerMap((prev) => ({ ...prev, [versionModal.baseKey]: v }));
-          }
-          setVersionModal(null);
-        },
-        onUpgrade,
-        onClose: () => setVersionModal(null)
-      }
-    ));
-  }
-  function useMemoMaxDigit(items, fallback) {
-    let max = fallback;
-    if (Array.isArray(items)) {
-      for (const c of items) {
-        if (Array.isArray(c?.solution)) {
-          for (const n of c.solution) {
-            const val = Number(n);
-            if (!Number.isNaN(val) && val > max) max = val;
-          }
-        }
-      }
-    }
-    return max;
   }
   function ExamScoreRing({ score, max = 100, color }) {
     const r = 36;
@@ -6600,6 +5000,1689 @@ IconIndex=0\r
       }
     ));
   }
+  var SfxEngine = /* @__PURE__ */ (() => {
+    let ctx = null;
+    let activeAmbience = null;
+    const getCtx = () => {
+      try {
+        const AC = window.AudioContext || window.webkitAudioContext;
+        if (!AC) return null;
+        if (!ctx) ctx = new AC();
+        if (ctx.state === "suspended") ctx.resume().catch(() => {
+        });
+        return ctx;
+      } catch {
+        return null;
+      }
+    };
+    const tone = (ac, freq, startOffset, dur, type = "sine", gainVal = 0.14) => {
+      const t0 = ac.currentTime + startOffset;
+      const osc = ac.createOscillator();
+      const g = ac.createGain();
+      osc.type = type;
+      osc.frequency.setValueAtTime(freq, t0);
+      g.gain.setValueAtTime(1e-4, t0);
+      g.gain.exponentialRampToValueAtTime(Math.max(2e-4, gainVal), t0 + 0.018);
+      g.gain.exponentialRampToValueAtTime(1e-4, t0 + Math.max(0.04, dur));
+      osc.connect(g);
+      g.connect(ac.destination);
+      osc.start(t0);
+      osc.stop(t0 + dur + 0.04);
+    };
+    const noiseBurst = (ac, startOffset, dur, filterFreq = 900, gainVal = 0.03) => {
+      const sampleRate = ac.sampleRate || 44100;
+      const len = Math.max(256, Math.floor(sampleRate * dur));
+      const buf = ac.createBuffer(1, len, sampleRate);
+      const data = buf.getChannelData(0);
+      for (let i = 0; i < len; i++) data[i] = Math.random() * 2 - 1;
+      const src = ac.createBufferSource();
+      src.buffer = buf;
+      const filter = ac.createBiquadFilter();
+      filter.type = "bandpass";
+      filter.frequency.value = filterFreq;
+      filter.Q.value = 1.4;
+      const g = ac.createGain();
+      const t0 = ac.currentTime + startOffset;
+      g.gain.setValueAtTime(1e-4, t0);
+      g.gain.exponentialRampToValueAtTime(gainVal, t0 + 0.02);
+      g.gain.exponentialRampToValueAtTime(1e-4, t0 + dur);
+      src.connect(filter);
+      filter.connect(g);
+      g.connect(ac.destination);
+      src.start(t0);
+      src.stop(t0 + dur + 0.03);
+    };
+    const stopAmbience = () => {
+      if (!activeAmbience) return;
+      try {
+        const { src, gain, ac } = activeAmbience;
+        const now = ac.currentTime;
+        gain.gain.cancelScheduledValues(now);
+        gain.gain.setTargetAtTime(1e-4, now, 0.08);
+        setTimeout(() => {
+          try {
+            src.stop();
+          } catch {
+          }
+          try {
+            src.disconnect();
+          } catch {
+          }
+          try {
+            gain.disconnect();
+          } catch {
+          }
+        }, 220);
+      } catch {
+      }
+      activeAmbience = null;
+    };
+    const startAmbience = (kind) => {
+      stopAmbience();
+      if (!kind) return;
+      const ac = getCtx();
+      if (!ac) return;
+      try {
+        const sampleRate = ac.sampleRate || 44100;
+        const len = sampleRate * 2;
+        const buf = ac.createBuffer(1, len, sampleRate);
+        const data = buf.getChannelData(0);
+        let b0 = 0;
+        let b1 = 0;
+        for (let i = 0; i < len; i++) {
+          const white = Math.random() * 2 - 1;
+          b0 = 0.996 * b0 + white * 0.04;
+          b1 = 0.96 * b1 + white * 0.09;
+          data[i] = (b0 + b1) * 0.45;
+        }
+        const src = ac.createBufferSource();
+        src.buffer = buf;
+        src.loop = true;
+        const filter = ac.createBiquadFilter();
+        const gain = ac.createGain();
+        if (kind === "station") {
+          filter.type = "lowpass";
+          filter.frequency.value = 540;
+          gain.gain.setValueAtTime(0.016, ac.currentTime);
+        } else if (kind === "phone") {
+          filter.type = "bandpass";
+          filter.frequency.value = 1180;
+          filter.Q.value = 2;
+          gain.gain.setValueAtTime(0.01, ac.currentTime);
+        } else if (kind === "traffic") {
+          filter.type = "lowpass";
+          filter.frequency.value = 420;
+          gain.gain.setValueAtTime(0.014, ac.currentTime);
+        } else {
+          filter.type = "bandpass";
+          filter.frequency.value = 920;
+          filter.Q.value = 0.9;
+          gain.gain.setValueAtTime(9e-3, ac.currentTime);
+        }
+        src.connect(filter);
+        filter.connect(gain);
+        gain.connect(ac.destination);
+        src.start();
+        activeAmbience = { src, gain, ac };
+      } catch {
+      }
+    };
+    const play = (name) => {
+      const ac = getCtx();
+      if (!ac || !name) return Promise.resolve();
+      let ms = 420;
+      try {
+        switch (name) {
+          case "phone_beep":
+            tone(ac, 425, 0, 0.16, "sine", 0.14);
+            tone(ac, 440, 0, 0.16, "sine", 0.09);
+            noiseBurst(ac, 0.19, 0.05, 1600, 0.045);
+            tone(ac, 950, 0.27, 0.34, "sine", 0.19);
+            ms = 660;
+            break;
+          case "phone_end":
+            noiseBurst(ac, 0, 0.04, 1400, 0.04);
+            tone(ac, 425, 0.04, 0.16, "sine", 0.13);
+            tone(ac, 425, 0.25, 0.16, "sine", 0.13);
+            tone(ac, 425, 0.46, 0.16, "sine", 0.11);
+            ms = 660;
+            break;
+          case "dtmf_1":
+            tone(ac, 697, 0, 0.14, "sine", 0.12);
+            tone(ac, 1209, 0, 0.14, "sine", 0.12);
+            ms = 170;
+            break;
+          case "dtmf_2":
+            tone(ac, 697, 0, 0.14, "sine", 0.12);
+            tone(ac, 1336, 0, 0.14, "sine", 0.12);
+            ms = 170;
+            break;
+          case "train_chime":
+            tone(ac, 523.25, 0, 0.34, "triangle", 0.18);
+            tone(ac, 1046.5, 0, 0.22, "sine", 0.06);
+            tone(ac, 659.25, 0.22, 0.34, "triangle", 0.18);
+            tone(ac, 1318.5, 0.22, 0.22, "sine", 0.06);
+            tone(ac, 783.99, 0.44, 0.54, "triangle", 0.2);
+            tone(ac, 1567.98, 0.44, 0.34, "sine", 0.06);
+            noiseBurst(ac, 0.5, 0.35, 620, 0.028);
+            ms = 980;
+            break;
+          case "airport_chime":
+            tone(ac, 587.33, 0, 0.3, "sine", 0.16);
+            tone(ac, 1174.66, 0, 0.18, "sine", 0.05);
+            tone(ac, 739.99, 0.22, 0.3, "sine", 0.16);
+            tone(ac, 880, 0.44, 0.54, "sine", 0.18);
+            tone(ac, 1760, 0.44, 0.32, "sine", 0.06);
+            ms = 960;
+            break;
+          case "store_chime":
+            tone(ac, 659.25, 0, 0.26, "sine", 0.16);
+            tone(ac, 1318.5, 0, 0.16, "sine", 0.05);
+            tone(ac, 523.25, 0.24, 0.44, "sine", 0.16);
+            ms = 700;
+            break;
+          case "hotel_bell":
+            tone(ac, 1318.5, 0, 0.65, "sine", 0.16);
+            tone(ac, 2637, 0, 0.38, "sine", 0.06);
+            tone(ac, 3951, 0, 0.22, "sine", 0.03);
+            ms = 640;
+            break;
+          case "radio_tune":
+            noiseBurst(ac, 0, 0.16, 1850, 0.055);
+            tone(ac, 740, 0.14, 0.1, "sine", 0.12);
+            noiseBurst(ac, 0.23, 0.12, 1350, 0.04);
+            tone(ac, 987.77, 0.34, 0.18, "triangle", 0.15);
+            ms = 550;
+            break;
+          case "radio_news":
+            noiseBurst(ac, 0, 0.11, 1750, 0.045);
+            tone(ac, 440, 0.08, 0.13, "triangle", 0.16);
+            tone(ac, 554.37, 0.21, 0.13, "triangle", 0.16);
+            tone(ac, 659.25, 0.34, 0.16, "triangle", 0.17);
+            tone(ac, 880, 0.5, 0.34, "sine", 0.18);
+            ms = 860;
+            break;
+          case "traffic_radio":
+            noiseBurst(ac, 0, 0.1, 1700, 0.04);
+            tone(ac, 2350, 0.1, 0.16, "sine", 0.12);
+            tone(ac, 2350, 0.3, 0.16, "sine", 0.12);
+            tone(ac, 587.33, 0.5, 0.14, "triangle", 0.15);
+            tone(ac, 880, 0.64, 0.28, "sine", 0.17);
+            ms = 940;
+            break;
+          case "theater_chime":
+            noiseBurst(ac, 0, 0.1, 1600, 0.035);
+            tone(ac, 523.25, 0.06, 0.28, "triangle", 0.16);
+            tone(ac, 659.25, 0.24, 0.28, "triangle", 0.16);
+            tone(ac, 783.99, 0.42, 0.32, "triangle", 0.16);
+            tone(ac, 1046.5, 0.6, 0.45, "sine", 0.18);
+            ms = 1040;
+            break;
+          case "radio_outro":
+            tone(ac, 880, 0, 0.14, "sine", 0.13);
+            tone(ac, 659.25, 0.14, 0.16, "sine", 0.13);
+            tone(ac, 440, 0.3, 0.28, "triangle", 0.13);
+            noiseBurst(ac, 0.56, 0.09, 1500, 0.03);
+            ms = 680;
+            break;
+          case "ad_jingle":
+            tone(ac, 523.25, 0, 0.15, "triangle", 0.16);
+            tone(ac, 659.25, 0.14, 0.15, "triangle", 0.16);
+            tone(ac, 783.99, 0.28, 0.15, "triangle", 0.16);
+            tone(ac, 1046.5, 0.42, 0.36, "sine", 0.18);
+            ms = 800;
+            break;
+          case "item_bell":
+            tone(ac, 880, 0, 0.24, "sine", 0.13);
+            tone(ac, 1760, 0, 0.14, "sine", 0.045);
+            ms = 340;
+            break;
+          default:
+            tone(ac, 660, 0, 0.22, "sine", 0.11);
+            ms = 260;
+        }
+      } catch {
+        ms = 200;
+      }
+      return new Promise((res) => setTimeout(res, ms));
+    };
+    return { play, unlock: getCtx, startAmbience, stopAmbience };
+  })();
+  function inferSegmentContext(segment, prevSegment) {
+    const prevTxt = String(prevSegment?.text || "").toLowerCase();
+    const curTxt = String(segment?.text || "").toLowerCase();
+    const txt = `${prevTxt} ${curTxt}`;
+    let role = segment?.voice || "";
+    if (!role) {
+      const p = Number(segment?.pitch);
+      if (!Number.isNaN(p) && p >= 1.07) role = "female";
+      else if (!Number.isNaN(p) && p > 0 && p <= 0.93) role = "male";
+      else role = "narrator";
+    }
+    if (role !== "narrator" && /\b(kind|mädchen|junge|schüler|schülerin|tochter|sohn|10 jahre|11 jahre|12 jahre|kleine)\b/i.test(txt)) {
+      role = "child";
+    }
+    let sfxStart = segment?.sfxStart || "";
+    let sfxEnd = segment?.sfxEnd || "";
+    if (!sfxStart) {
+      const isMetaRepeat = /sie hören den text noch einmal|ende des|ende von teil/i.test(curTxt);
+      if (!isMetaRepeat) {
+        if (/\b(telefon|anruf|mailbox|ansage|nachricht auf|sie rufen|hinterlassen sie|hotline|kundenservice|apparat|rückruf|störungsdienst|anrufbeantworter)\b/i.test(curTxt)) {
+          sfxStart = "phone_beep";
+        } else if (/\b(verkehrsdurchsage|verkehrsfunk|verkehrsmeldungen|autobahn|stau|rückreiseverkehr)\b/i.test(txt) && role !== "narrator") {
+          sfxStart = "traffic_radio";
+        } else if (/\b(theater|aufführung|bühne|schauspiel|oper)\b/i.test(txt) && role !== "narrator") {
+          sfxStart = "theater_chime";
+        } else if (/\b(bahnhof|hauptbahnhof|zug|gleis|abfahrt|ankunft|s-bahn|u-bahn|intercity|regionalbahn|endstation|db)\b/i.test(txt) && role !== "narrator") {
+          sfxStart = "train_chime";
+        } else if (/\b(flughafen|abflug|flugnummer|gate|boarding|passagiere|fluggesellschaft)\b/i.test(txt) && role !== "narrator") {
+          sfxStart = "airport_chime";
+        } else if (/\b(supermarkt|kaufhaus|sonderangebot|kasse|geschäft|filiale|rabatt|einkaufszentrum|flohmarkt)\b/i.test(curTxt) && role !== "narrator") {
+          sfxStart = "store_chime";
+        } else if (/\b(hotel|rezeption|zimmerreservierung|empfang|praxis|arzttermin)\b/i.test(curTxt) && role !== "narrator") {
+          sfxStart = "hotel_bell";
+        } else if (/\b(die nachrichten|radio|wetterbericht|sendung|studio|herzlich willkommen zu unserer|aufruf)\b/i.test(curTxt)) {
+          sfxStart = "radio_news";
+        } else if (/\b(werbung|angebot der woche|jetzt neu|gewinnspiel)\b/i.test(curTxt) && role !== "narrator") {
+          sfxStart = "ad_jingle";
+        } else if (/^\s*nummer\s+\d+/i.test(curTxt)) {
+          sfxStart = "item_bell";
+        }
+      }
+    }
+    if (!sfxEnd) {
+      if (/\b(auf wiederhören|vielen dank für ihren anruf|wir kontaktieren sie so bald wie möglich)\b/i.test(curTxt)) {
+        sfxEnd = "phone_end";
+      } else if (role === "narrator" && /\b(im radio|radio|verkehrsdurchsage)\b/i.test(curTxt)) {
+        sfxEnd = "radio_tune";
+      }
+    }
+    let ambience = segment?.ambience || "";
+    if (!ambience && role !== "narrator") {
+      if (sfxStart === "phone_beep" || /\b(telefon|anruf|mailbox|anschluss|störungsdienst|anrufbeantworter)\b/i.test(txt)) {
+        ambience = "phone";
+      } else if (sfxStart === "traffic_radio" || /\b(verkehrsdurchsage|autobahn|stau)\b/i.test(txt)) {
+        ambience = "traffic";
+      } else if (sfxStart === "train_chime" || sfxStart === "airport_chime" || sfxStart === "store_chime") {
+        ambience = "station";
+      } else if (sfxStart === "radio_news" || sfxStart === "theater_chime" || /\b(radio|sendung|interview|moderator|wetterbericht)\b/i.test(txt)) {
+        ambience = "radio";
+      }
+    }
+    return { role, sfxStart, sfxEnd, ambience };
+  }
+  function splitGermanChunks(text, maxLen = 225) {
+    const clean = String(text || "").replace(/\s+/g, " ").trim();
+    if (!clean) return [];
+    if (clean.length <= maxLen) return [clean];
+    const isSentenceEnd = (w) => {
+      if (!/[.!?]$/.test(w)) return false;
+      if (/^\d+\.$/.test(w)) return false;
+      if (/^(dr|prof|nr|ca|vgl|bzw|usw|etc|str|hr|fr|st|mio|mrd|tel|fax)\.?$/i.test(w)) return false;
+      return true;
+    };
+    const words = clean.split(" ");
+    const sentences = [];
+    let sBuf = [];
+    for (let i = 0; i < words.length; i++) {
+      const w = words[i];
+      sBuf.push(w);
+      if (isSentenceEnd(w) || i === words.length - 1) {
+        sentences.push(sBuf.join(" "));
+        sBuf = [];
+      }
+    }
+    const chunks = [];
+    let pack = "";
+    const flushPack = () => {
+      if (pack) {
+        chunks.push(pack);
+        pack = "";
+      }
+    };
+    for (const sent of sentences) {
+      if (sent.length <= maxLen) {
+        if (!pack) {
+          pack = sent;
+        } else if (pack.length + 1 + sent.length <= maxLen) {
+          pack += " " + sent;
+        } else {
+          flushPack();
+          pack = sent;
+        }
+        continue;
+      }
+      flushPack();
+      const sWords = sent.split(" ");
+      let cur = "";
+      let lastClauseEndIdx = -1;
+      let curWords = [];
+      for (let i = 0; i < sWords.length; i++) {
+        const w = sWords[i];
+        const next = cur ? cur + " " + w : w;
+        if (next.length <= maxLen) {
+          cur = next;
+          curWords.push(w);
+          if (/[,;:]$/.test(w)) lastClauseEndIdx = curWords.length - 1;
+        } else {
+          if (lastClauseEndIdx >= 0 && lastClauseEndIdx < curWords.length - 1) {
+            chunks.push(curWords.slice(0, lastClauseEndIdx + 1).join(" "));
+            const leftover = curWords.slice(lastClauseEndIdx + 1);
+            curWords = [...leftover, w];
+            cur = curWords.join(" ");
+            lastClauseEndIdx = /[,;:]$/.test(w) ? curWords.length - 1 : -1;
+          } else {
+            if (cur) chunks.push(cur);
+            curWords = [w];
+            cur = w;
+            lastClauseEndIdx = /[,;:]$/.test(w) ? 0 : -1;
+          }
+        }
+      }
+      if (cur) chunks.push(cur);
+    }
+    flushPack();
+    return chunks;
+  }
+  function pickGermanVoice(role) {
+    if (!window.speechSynthesis) return null;
+    const voices = window.speechSynthesis.getVoices() || [];
+    const deVoices = voices.filter((v) => /^de([-_]|$)/i.test(v.lang));
+    if (deVoices.length === 0) return null;
+    const isFemaleName = (n) => /hedda|katja|petra|anna|amelie|marlene|vicki|clara|female|woman|frau|gisela|anja|leonie/i.test(n);
+    const isMaleName = (n) => /stefan|conrad|killian|markus|hans|daniel|yannick|male|man|mann|klaus|florian|christoph/i.test(n);
+    if (role === "female" || role === "child") {
+      const f = deVoices.find((v) => isFemaleName(v.name));
+      if (f) return f;
+    } else if (role === "male") {
+      const m = deVoices.find((v) => isMaleName(v.name));
+      if (m) return m;
+    }
+    return deVoices[0];
+  }
+  var HOREN_CHUNK_MAX_LEN = 95;
+  function computeAudioTimeline(segments, passCount = 1) {
+    if (!Array.isArray(segments) || segments.length === 0) return { totalSec: 0, entries: [], segs: [] };
+    const passes = passCount >= 2 ? 2 : 1;
+    let cursor = 0;
+    const entries = [];
+    const segs = [];
+    for (let p = 0; p < passes; p++) {
+      if (p > 0) {
+        cursor += 1.4;
+      }
+      for (let i = 0; i < segments.length; i++) {
+        const seg = segments[i];
+        if (!seg?.text || seg.text === "Audio nicht verfügbar") {
+          if (p === 0) segs.push({ segIdx: i, startSec: cursor, chunkStarts: [], endSec: cursor, skipped: true });
+          continue;
+        }
+        const ctx = inferSegmentContext(seg, segments[i - 1]);
+        const sfxStartDur = ctx.sfxStart ? 0.95 : 0;
+        const sfxEndDur = ctx.sfxEnd ? 0.78 : 0;
+        const baseRate = Number(seg.rate) || 0.98;
+        const chunks = splitGermanChunks(seg.text, HOREN_CHUNK_MAX_LEN);
+        const segStart = cursor;
+        cursor += sfxStartDur;
+        const chunkStarts = [];
+        for (let c = 0; c < chunks.length; c++) {
+          const ch = chunks[c];
+          const chunkStartSec = cursor;
+          chunkStarts.push(chunkStartSec);
+          const words = ch.trim().split(/\s+/).filter(Boolean).length;
+          const punctCount = (ch.match(/[.!?]/g) || []).length;
+          const commaCount = (ch.match(/[,;:]/g) || []).length;
+          const digitGroups = (ch.match(/\d+/g) || []).length;
+          const speechSec = Math.max(
+            1.35,
+            words / (1.55 * Math.max(0.75, baseRate)) + 0.34 + punctCount * 0.36 + commaCount * 0.16 + digitGroups * 0.35
+          );
+          const chunkEndSec = chunkStartSec + speechSec;
+          cursor = chunkEndSec;
+          entries.push({
+            passIdx: p,
+            segIdx: i,
+            chunkIdx: c,
+            text: ch,
+            role: ctx.role,
+            pitch: seg.pitch,
+            rate: seg.rate,
+            sfxStart: c === 0 ? ctx.sfxStart : "",
+            sfxEnd: c === chunks.length - 1 ? ctx.sfxEnd : "",
+            ambience: ctx.ambience,
+            isFirstChunkInSeg: c === 0,
+            isLastChunkInSeg: c === chunks.length - 1,
+            chunkStartSec,
+            chunkEndSec
+          });
+        }
+        cursor += sfxEndDur + (i < segments.length - 1 ? 0.42 : 0.2);
+        if (p === 0) segs.push({ segIdx: i, startSec: segStart, chunkStarts, endSec: cursor, skipped: false });
+      }
+    }
+    return { totalSec: Math.max(1, Math.round(cursor)), entries, segs };
+  }
+  function findEntryIndexAtSecond(timeline, targetSec) {
+    const entries = timeline?.entries || [];
+    if (entries.length === 0) return 0;
+    const t2 = Math.max(0, Number(targetSec) || 0);
+    for (let i = 0; i < entries.length; i++) {
+      if (t2 < entries[i].chunkEndSec - 0.05) return i;
+    }
+    return entries.length - 1;
+  }
+  function formatMMSS(sec) {
+    const s = Math.max(0, Math.round(sec || 0));
+    return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
+  }
+  var CodeSvg = {
+    CheckCircle: ({ c = "currentColor", s = 20 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2.2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("circle", { cx: "12", cy: "12", r: "10" }), /* @__PURE__ */ React.createElement("path", { d: "m9 12 2 2 4-4" })),
+    AlertCircle: ({ c = "currentColor", s = 20 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2.2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("circle", { cx: "12", cy: "12", r: "10" }), /* @__PURE__ */ React.createElement("line", { x1: "12", x2: "12", y1: "8", y2: "12" }), /* @__PURE__ */ React.createElement("line", { x1: "12", x2: "12.01", y1: "16", y2: "16" })),
+    XCircle: ({ c = "currentColor", s = 17 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2.2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("circle", { cx: "12", cy: "12", r: "10" }), /* @__PURE__ */ React.createElement("path", { d: "m15 9-6 6" }), /* @__PURE__ */ React.createElement("path", { d: "m9 9 6 6" })),
+    RotateCcw: ({ c = "currentColor", s = 17 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2.2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("path", { d: "M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" }), /* @__PURE__ */ React.createElement("path", { d: "M3 3v5h5" })),
+    List: ({ c = "currentColor", s = 17 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2.2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("path", { d: "M3 12h.01" }), /* @__PURE__ */ React.createElement("path", { d: "M3 18h.01" }), /* @__PURE__ */ React.createElement("path", { d: "M3 6h.01" }), /* @__PURE__ */ React.createElement("path", { d: "M8 12h13" }), /* @__PURE__ */ React.createElement("path", { d: "M8 18h13" }), /* @__PURE__ */ React.createElement("path", { d: "M8 6h13" })),
+    Trophy: ({ c = "currentColor", s = 17 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2.2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("path", { d: "M10 14.66v1.626a2 2 0 0 1-.976 1.696A5 5 0 0 0 7 21.978" }), /* @__PURE__ */ React.createElement("path", { d: "M14 14.66v1.626a2 2 0 0 0 .976 1.696A5 5 0 0 1 17 21.978" }), /* @__PURE__ */ React.createElement("path", { d: "M18 9h1.5a1 1 0 0 0 0-5H18" }), /* @__PURE__ */ React.createElement("path", { d: "M4 22h16" }), /* @__PURE__ */ React.createElement("path", { d: "M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z" }), /* @__PURE__ */ React.createElement("path", { d: "M6 9H4.5a1 1 0 0 1 0-5H6" }))
+  };
+  var HorenCard = React.memo(function HorenCard2({ exam, examList, userLang, showTranslation, isB2, hasAccess, onUpgrade, versionsCount, grpHasMod, scoreRec, onOpenVersions, customControls }) {
+    const [ans, setAns] = useState({});
+    const [done, setDone] = useState(false);
+    const [isPlaying, setIsPlaying] = useState(false);
+    const [showStory, setShowStory] = useState(false);
+    const [audioTime, setAudioTime] = useState(0);
+    const [speakerLabel, setSpeakerLabel] = useState("");
+    const [passCount, setPassCount] = useState(1);
+    const playbackTokenRef = useRef(0);
+    const audioInterval = useRef(null);
+    const keepaliveInterval = useRef(null);
+    const seekCommitTimer = useRef(null);
+    const isPlayingRef = useRef(false);
+    const entryIdxRef = useRef(0);
+    const elapsedRef = useRef(0);
+    const lastTickMsRef = useRef(0);
+    const modActive = isModifiedVersion(exam, examList);
+    const diffInfo = useMemo(() => getModifiedItemDiffSet(exam, examList), [exam, examList]);
+    const pts = 5;
+    const total = (exam.items?.length || 0) * pts;
+    const score = (exam.items || []).filter((it) => ans[it.n] === it.c).length * pts;
+    const themeColor = isB2 ? "var(--b2)" : "var(--primary)";
+    const btnInk = themeInk(isB2);
+    const timeline = useMemo(() => computeAudioTimeline(exam.audio || [], passCount), [exam.audio, passCount]);
+    const estimatedTotalSec = timeline.totalSec;
+    const timelineRef = useRef(timeline);
+    timelineRef.current = timeline;
+    const totalSecRef = useRef(estimatedTotalSec);
+    totalSecRef.current = estimatedTotalSec;
+    const persistCurrentPosition = useCallback(() => {
+      if (!exam?.id) return;
+      const curSec = Math.max(0, Number(elapsedRef.current || 0));
+      const maxSec = Math.max(1, totalSecRef.current || 1);
+      if (curSec > 0 && curSec < Math.max(1, maxSec - 0.5)) {
+        writeHorenBookmark(exam.id, {
+          segIdx: entryIdxRef.current || 0,
+          chunkIdx: passCount,
+          elapsedSec: curSec,
+          totalSec: maxSec
+        });
+      }
+    }, [exam?.id, passCount]);
+    const stopPlayback = useCallback((opts = {}) => {
+      const { resetPosition = false, saveBookmark = true } = opts;
+      playbackTokenRef.current += 1;
+      clearInterval(audioInterval.current);
+      clearInterval(keepaliveInterval.current);
+      clearTimeout(seekCommitTimer.current);
+      SfxEngine.stopAmbience();
+      try {
+        if (window.speechSynthesis) window.speechSynthesis.cancel();
+      } catch {
+      }
+      isPlayingRef.current = false;
+      setIsPlaying(false);
+      setSpeakerLabel("");
+      if (resetPosition) {
+        entryIdxRef.current = 0;
+        elapsedRef.current = 0;
+        setAudioTime(0);
+        if (exam?.id) clearHorenBookmark(exam.id);
+      } else if (saveBookmark) {
+        persistCurrentPosition();
+      }
+    }, [exam?.id, persistCurrentPosition]);
+    const stopPlaybackRef = useRef(stopPlayback);
+    stopPlaybackRef.current = stopPlayback;
+    const persistPosRef = useRef(persistCurrentPosition);
+    persistPosRef.current = persistCurrentPosition;
+    useEffect(() => {
+      setAns({});
+      setDone(false);
+      setShowStory(false);
+      const saved = readHorenBookmark(exam.id);
+      const savedPass = saved?.chunkIdx === 2 ? 2 : 1;
+      setPassCount(savedPass);
+      const tl = computeAudioTimeline(exam.audio || [], savedPass);
+      const maxSec = Math.max(1, tl.totalSec || totalSecRef.current || 1);
+      if (saved && saved.elapsedSec > 0 && saved.elapsedSec < Math.max(1, maxSec - 0.5)) {
+        const clamped = Math.min(maxSec, Number(saved.elapsedSec));
+        elapsedRef.current = clamped;
+        entryIdxRef.current = findEntryIndexAtSecond(tl, clamped);
+        setAudioTime(Math.round(clamped));
+      } else {
+        entryIdxRef.current = 0;
+        elapsedRef.current = 0;
+        setAudioTime(0);
+      }
+      try {
+        if (window.speechSynthesis) window.speechSynthesis.getVoices();
+      } catch {
+      }
+      return () => {
+        stopPlaybackRef.current({ resetPosition: false, saveBookmark: true });
+      };
+    }, [exam.id]);
+    useEffect(() => {
+      const onPauseOthers = (e) => {
+        if (e?.detail?.exceptId !== exam.id && isPlayingRef.current) {
+          stopPlaybackRef.current({ resetPosition: false, saveBookmark: true });
+        }
+      };
+      const onVisChange = () => {
+        if (document.visibilityState === "hidden") {
+          persistPosRef.current();
+          if (isPlayingRef.current) {
+            stopPlaybackRef.current({ resetPosition: false, saveBookmark: true });
+          }
+        }
+      };
+      const onPageHide = () => {
+        persistPosRef.current();
+        if (isPlayingRef.current) {
+          stopPlaybackRef.current({ resetPosition: false, saveBookmark: true });
+        }
+      };
+      window.addEventListener("tz-horen-pause-others", onPauseOthers);
+      document.addEventListener("visibilitychange", onVisChange);
+      window.addEventListener("pagehide", onPageHide);
+      return () => {
+        window.removeEventListener("tz-horen-pause-others", onPauseOthers);
+        document.removeEventListener("visibilitychange", onVisChange);
+        window.removeEventListener("pagehide", onPageHide);
+      };
+    }, [exam.id]);
+    const startClockLoop = useCallback(() => {
+      clearInterval(audioInterval.current);
+      lastTickMsRef.current = Date.now();
+      audioInterval.current = setInterval(() => {
+        if (!isPlayingRef.current) return;
+        const now = Date.now();
+        const dt = Math.min(1, Math.max(0.05, (now - lastTickMsRef.current) / 1e3));
+        lastTickMsRef.current = now;
+        const tl = timelineRef.current;
+        const entries = tl.entries || [];
+        const curEntry = entries[entryIdxRef.current];
+        const maxForEntry = curEntry ? Math.max(curEntry.chunkStartSec, curEntry.chunkEndSec - 0.15) : tl.totalSec || 1;
+        const next = Math.min(tl.totalSec || 1, Math.min(maxForEntry, elapsedRef.current + dt));
+        if (next > elapsedRef.current) {
+          elapsedRef.current = next;
+          const rounded = Math.round(next);
+          setAudioTime((prev) => prev === rounded ? prev : rounded);
+          if (rounded % 4 === 0) persistPosRef.current();
+        }
+      }, 250);
+    }, []);
+    const playTimelineFrom = async (tl, startEntryIdx, preserveElapsedOnFirstEntry = true) => {
+      const entries = tl?.entries || [];
+      if (!window.speechSynthesis || entries.length === 0) {
+        stopPlaybackRef.current({ resetPosition: false, saveBookmark: true });
+        return;
+      }
+      SfxEngine.unlock();
+      try {
+        window.speechSynthesis.cancel();
+      } catch {
+      }
+      const token = ++playbackTokenRef.current;
+      await new Promise((r) => setTimeout(r, 60));
+      if (playbackTokenRef.current !== token) return;
+      clearInterval(keepaliveInterval.current);
+      keepaliveInterval.current = setInterval(() => {
+        if (playbackTokenRef.current !== token) return;
+        try {
+          if (window.speechSynthesis.speaking && window.speechSynthesis.paused) {
+            window.speechSynthesis.resume();
+          }
+        } catch {
+        }
+      }, 2500);
+      const speakChunk = (chunkText, role, basePitch, baseRate) => new Promise((resolve) => {
+        if (playbackTokenRef.current !== token) return resolve();
+        const u = new SpeechSynthesisUtterance(chunkText);
+        u.lang = "de-DE";
+        const voice = pickGermanVoice(role);
+        if (voice) u.voice = voice;
+        let effectiveRate = Number(baseRate) || 1;
+        if (role === "child") {
+          u.pitch = 1.28;
+          effectiveRate = Math.min(1.12, (Number(baseRate) || 1.02) + 0.03);
+          u.rate = effectiveRate;
+        } else if (role === "female") {
+          u.pitch = basePitch && basePitch > 1.04 ? basePitch : 1.13;
+          effectiveRate = Number(baseRate) || 1.01;
+          u.rate = effectiveRate;
+        } else if (role === "male") {
+          u.pitch = basePitch && basePitch < 0.96 ? basePitch : 0.87;
+          effectiveRate = Number(baseRate) || 0.98;
+          u.rate = effectiveRate;
+        } else {
+          u.pitch = Number(basePitch) || 1;
+          effectiveRate = Number(baseRate) || 1;
+          u.rate = effectiveRate;
+        }
+        let settled = false;
+        const finish = () => {
+          if (settled) return;
+          settled = true;
+          clearTimeout(watchdog);
+          resolve();
+        };
+        const estMs = Math.max(9500, Math.round(chunkText.length / (3.6 * Math.max(0.65, effectiveRate)) * 1e3) + 8500);
+        const watchdog = setTimeout(finish, estMs);
+        u.onend = finish;
+        u.onerror = finish;
+        try {
+          window.speechSynthesis.speak(u);
+        } catch {
+          finish();
+        }
+      });
+      const safeStartIdx = Math.max(0, Math.min(entries.length - 1, startEntryIdx));
+      let lastAmbience = null;
+      for (let idx = safeStartIdx; idx < entries.length; idx++) {
+        if (playbackTokenRef.current !== token) return;
+        const entry = entries[idx];
+        entryIdxRef.current = idx;
+        const shouldSyncToStart = !(preserveElapsedOnFirstEntry && idx === safeStartIdx) || elapsedRef.current < entry.chunkStartSec;
+        if (shouldSyncToStart && elapsedRef.current < entry.chunkStartSec) {
+          elapsedRef.current = entry.chunkStartSec;
+          setAudioTime(Math.round(entry.chunkStartSec));
+        }
+        persistPosRef.current();
+        setSpeakerLabel(
+          entry.role === "female" ? "Sprecherin" : entry.role === "male" ? "Sprecher" : entry.role === "child" ? "Kind / Jugend" : "Ansager"
+        );
+        if (entry.sfxStart && (idx === safeStartIdx ? elapsedRef.current <= entry.chunkStartSec + 0.8 : true)) {
+          SfxEngine.stopAmbience();
+          lastAmbience = null;
+          await SfxEngine.play(entry.sfxStart);
+          if (playbackTokenRef.current !== token) return;
+        }
+        if (entry.ambience !== lastAmbience) {
+          if (entry.ambience) SfxEngine.startAmbience(entry.ambience);
+          else SfxEngine.stopAmbience();
+          lastAmbience = entry.ambience;
+        }
+        await speakChunk(entry.text, entry.role, entry.pitch, entry.rate);
+        if (playbackTokenRef.current !== token) return;
+        if (elapsedRef.current < entry.chunkEndSec) {
+          elapsedRef.current = Math.min(tl.totalSec || entry.chunkEndSec, entry.chunkEndSec);
+          setAudioTime(Math.round(elapsedRef.current));
+        }
+        if (/(?:drücken|wählen)\s+sie[^.!?]*\b1\b|ziffer\s*1\b/i.test(entry.text)) {
+          await SfxEngine.play("dtmf_1");
+        } else if (/(?:drücken|wählen)\s+sie[^.!?]*\b2\b|ziffer\s*2\b/i.test(entry.text)) {
+          await SfxEngine.play("dtmf_2");
+        }
+        if (entry.sfxEnd) {
+          SfxEngine.stopAmbience();
+          lastAmbience = null;
+          await SfxEngine.play(entry.sfxEnd);
+          if (playbackTokenRef.current !== token) return;
+        }
+        if (entry.isLastChunkInSeg && idx < entries.length - 1) {
+          await new Promise((r) => setTimeout(r, 120));
+        }
+      }
+      if (playbackTokenRef.current === token) {
+        stopPlaybackRef.current({ resetPosition: true, saveBookmark: false });
+      }
+    };
+    const toggleAudio = () => {
+      if (isPlaying) {
+        stopPlayback({ resetPosition: false, saveBookmark: true });
+        return;
+      }
+      window.dispatchEvent(new CustomEvent("tz-horen-pause-others", { detail: { exceptId: exam.id } }));
+      const tl = timelineRef.current;
+      const maxSec = Math.max(1, tl.totalSec || 1);
+      const shouldRestart = elapsedRef.current >= Math.max(1, maxSec - 0.5);
+      if (shouldRestart) {
+        entryIdxRef.current = 0;
+        elapsedRef.current = 0;
+        setAudioTime(0);
+      } else {
+        entryIdxRef.current = findEntryIndexAtSecond(tl, elapsedRef.current);
+      }
+      isPlayingRef.current = true;
+      setIsPlaying(true);
+      startClockLoop();
+      playTimelineFrom(tl, entryIdxRef.current, true);
+    };
+    const seekToSecond = (targetSec) => {
+      const tl = timelineRef.current;
+      const maxSec = Math.max(1, tl.totalSec || 1);
+      const clamped = Math.max(0, Math.min(maxSec, Number(targetSec) || 0));
+      const nextIdx = findEntryIndexAtSecond(tl, clamped);
+      elapsedRef.current = clamped;
+      entryIdxRef.current = nextIdx;
+      setAudioTime(Math.round(clamped));
+      if (clamped === 0 && exam?.id) {
+        clearHorenBookmark(exam.id);
+      } else {
+        persistPosRef.current();
+      }
+      if (isPlayingRef.current) {
+        playbackTokenRef.current += 1;
+        try {
+          if (window.speechSynthesis) window.speechSynthesis.cancel();
+        } catch {
+        }
+        clearTimeout(seekCommitTimer.current);
+        seekCommitTimer.current = setTimeout(() => {
+          if (!isPlayingRef.current) return;
+          startClockLoop();
+          playTimelineFrom(timelineRef.current, entryIdxRef.current, true);
+        }, 95);
+      }
+    };
+    const handleTogglePassMode = () => {
+      const nextPass = passCount === 1 ? 2 : 1;
+      const wasPlaying = isPlayingRef.current;
+      if (wasPlaying) {
+        stopPlayback({ resetPosition: false, saveBookmark: true });
+      }
+      setPassCount(nextPass);
+      const newTl = computeAudioTimeline(exam.audio || [], nextPass);
+      const clamped = Math.min(newTl.totalSec || 1, elapsedRef.current);
+      elapsedRef.current = clamped;
+      entryIdxRef.current = findEntryIndexAtSecond(newTl, clamped);
+      setAudioTime(Math.round(clamped));
+      if (clamped > 0 && exam?.id) {
+        writeHorenBookmark(exam.id, {
+          segIdx: entryIdxRef.current,
+          chunkIdx: nextPass,
+          elapsedSec: clamped,
+          totalSec: newTl.totalSec || 1
+        });
+      }
+    };
+    const pickHoren = (n, c) => {
+      if (!done) setAns((prev) => ({ ...prev, [n]: prev[n] === c ? void 0 : c }));
+    };
+    const hasAudio = Array.isArray(exam.audio) && exam.audio.some((a) => a.text && a.text !== "Audio nicht verfügbar");
+    const storyText = exam.story || exam.items?.[0]?.story;
+    const pct = estimatedTotalSec > 0 ? Math.min(100, Math.max(0, audioTime / estimatedTotalSec * 100)) : 0;
+    const activeTrackFill = !isPlaying && audioTime > 0 ? "var(--gold)" : themeColor;
+    const horenVoiceItems = useMemo(() => {
+      if (!done) return [];
+      return (exam.items || []).map((it) => {
+        const picked = ans[it.n] || "";
+        const kws = Array.isArray(it.keywords) && it.keywords.length > 0 ? it.keywords : getSahlaOptionKeywords(it.de || "");
+        return {
+          n: it.n,
+          de: it.de || "",
+          picked,
+          correct: it.c,
+          isCorrect: picked === it.c,
+          explain: it.explain || it.exp || storyText || "",
+          keywords: kws
+        };
+      });
+    }, [done, exam.items, ans, storyText]);
+    return /* @__PURE__ */ React.createElement("div", { className: "card", style: { padding: 18 } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 12, gap: 8 } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 8, minWidth: 0, flex: 1 } }, /* @__PURE__ */ React.createElement("h3", { className: "de", style: { fontSize: "1.08rem", fontWeight: 900, margin: 0, minWidth: 0, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" } }, /* @__PURE__ */ React.createElement(LessonTitle, { title: exam.title, lang: userLang })), (modActive || grpHasMod) && /* @__PURE__ */ React.createElement(ModifiedBadge, { userLang, compact: true }), versionsCount > 1 && onOpenVersions && /* @__PURE__ */ React.createElement(
+      "button",
+      {
+        type: "button",
+        onClick: onOpenVersions,
+        className: "badge-mods",
+        style: { cursor: "pointer", flexShrink: 0 }
+      },
+      /* @__PURE__ */ React.createElement(Icon.Layers, { c: "var(--okc)", s: 12 }),
+      /* @__PURE__ */ React.createElement("span", null, versionsCount, " ", t("mods_short", userLang))
+    )), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 6, flexShrink: 0 } }, scoreRec && /* @__PURE__ */ React.createElement(ScoreBadge, { rec: scoreRec }), customControls, /* @__PURE__ */ React.createElement("span", { style: { fontSize: "0.78rem", fontWeight: 800, color: "var(--muted)" } }, exam.sub))), !hasAudio ? /* @__PURE__ */ React.createElement("div", { style: { background: "var(--surface)", padding: 12, borderRadius: 14, marginBottom: 16, color: "var(--muted)", fontWeight: 700, fontSize: "0.88rem" } }, t("no_audio", userLang)) : /* @__PURE__ */ React.createElement("div", { style: { background: "var(--surface)", padding: 12, borderRadius: 16, marginBottom: 16, border: `1px solid ${!isPlaying && audioTime > 0 ? "var(--gold-border)" : "var(--line)"}` } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 10 } }, /* @__PURE__ */ React.createElement(
+      "button",
+      {
+        type: "button",
+        onClick: toggleAudio,
+        "aria-label": isPlaying ? "Pause" : "Play",
+        style: { width: 46, height: 46, borderRadius: "50%", flexShrink: 0, background: isPlaying ? "var(--badc)" : themeColor, color: isPlaying ? "#FFFFFF" : btnInk, display: "flex", alignItems: "center", justifyContent: "center", border: "none", cursor: "pointer" }
+      },
+      isPlaying ? /* @__PURE__ */ React.createElement(Icon.Pause, { c: "#FFFFFF" }) : /* @__PURE__ */ React.createElement(Icon.Play, { c: btnInk })
+    ), /* @__PURE__ */ React.createElement("div", { style: { flex: 1, minWidth: 0 } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", fontWeight: 800, color: "var(--muted)", fontSize: "0.82rem", marginBottom: 6, gap: 6 } }, /* @__PURE__ */ React.createElement("span", { dir: "ltr", className: "mono", style: { color: !isPlaying && audioTime > 0 ? "var(--gold)" : "var(--ink)", fontWeight: 900 } }, formatMMSS(audioTime), " / ", formatMMSS(estimatedTotalSec)), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 6, minWidth: 0 } }, modActive && (diffInfo.audioChanged || !diffInfo.hasPairedBase && diffInfo.itemKeys.size === 0) && /* @__PURE__ */ React.createElement(ModifiedBadge, { userLang, labelKey: "item_modified_lbl", compact: true }), /* @__PURE__ */ React.createElement("span", { className: "de", style: { color: isPlaying ? themeColor : !isPlaying && audioTime > 0 ? "var(--gold)" : "var(--muted)", overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap", fontSize: "0.78rem" } }, speakerLabel || (!isPlaying && audioTime > 0 ? `${t("audio_saved_pos", userLang)} ${formatMMSS(audioTime)}` : "DE Audio")))), /* @__PURE__ */ React.createElement(
+      "input",
+      {
+        type: "range",
+        className: "horen-range",
+        dir: "ltr",
+        min: 0,
+        max: Math.max(1, estimatedTotalSec),
+        step: 1,
+        value: Math.min(Math.max(1, estimatedTotalSec), Math.round(audioTime)),
+        onChange: (e) => seekToSecond(Number(e.target.value)),
+        "aria-label": "Audio Seekbar",
+        style: {
+          "--horen-thumb": activeTrackFill,
+          background: `linear-gradient(to right, ${activeTrackFill} ${pct}%, var(--line) ${pct}%)`
+        }
+      }
+    ))), /* @__PURE__ */ React.createElement("div", { dir: "ltr", style: { display: "flex", justifyContent: "space-between", alignItems: "center", gap: 6, marginTop: 9, flexWrap: "wrap" } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 5 } }, /* @__PURE__ */ React.createElement(
+      "button",
+      {
+        type: "button",
+        onClick: () => seekToSecond(elapsedRef.current - 10),
+        className: "btn-prev-bar mono",
+        style: { padding: "4px 9px", fontSize: "0.74rem", borderRadius: 8 }
+      },
+      "-10s"
+    ), /* @__PURE__ */ React.createElement(
+      "button",
+      {
+        type: "button",
+        onClick: () => seekToSecond(elapsedRef.current + 10),
+        className: "btn-prev-bar mono",
+        style: { padding: "4px 9px", fontSize: "0.74rem", borderRadius: 8 }
+      },
+      "+10s"
+    ), /* @__PURE__ */ React.createElement(
+      "button",
+      {
+        type: "button",
+        onClick: handleTogglePassMode,
+        className: "btn-prev-bar mono",
+        style: {
+          padding: "4px 9px",
+          fontSize: "0.74rem",
+          borderRadius: 8,
+          background: passCount === 2 ? "var(--gold-soft)" : "var(--card)",
+          color: passCount === 2 ? "var(--gold)" : "var(--muted)",
+          borderColor: passCount === 2 ? "var(--gold-border)" : "var(--line)"
+        },
+        title: "Telc Replay"
+      },
+      "×",
+      passCount
+    )), audioTime > 0 && /* @__PURE__ */ React.createElement(
+      "button",
+      {
+        type: "button",
+        onClick: () => stopPlayback({ resetPosition: true, saveBookmark: false }),
+        className: "btn-prev-bar",
+        style: { padding: "4px 9px", fontSize: "0.74rem", borderRadius: 8, display: "inline-flex", alignItems: "center", gap: 4 }
+      },
+      /* @__PURE__ */ React.createElement(Icon.RotateCcw, { c: "var(--text)", s: 13 }),
+      /* @__PURE__ */ React.createElement("span", null, t("audio_restart_btn", userLang))
+    ))), /* @__PURE__ */ React.createElement("div", { style: { border: "1px solid var(--line)", borderRadius: 14, overflow: "hidden", marginBottom: 16 } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", background: "var(--surface)", borderBottom: "1px solid var(--line)", fontWeight: 900, color: "var(--muted)", fontSize: "0.78rem", padding: "8px 0" } }, /* @__PURE__ */ React.createElement("div", { style: { width: 58, flexShrink: 0, textAlign: "center", lineHeight: 1.15 } }, /* @__PURE__ */ React.createElement("div", { className: "mono", style: { fontSize: "0.84rem", color: "var(--ink)" } }, "R"), /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.65rem", fontWeight: 800, color: "var(--okc)", marginTop: 2 } }, t("horen_r_lbl", userLang))), /* @__PURE__ */ React.createElement("div", { style: { width: 58, flexShrink: 0, textAlign: "center", lineHeight: 1.15 } }, /* @__PURE__ */ React.createElement("div", { className: "mono", style: { fontSize: "0.84rem", color: "var(--ink)" } }, "F"), /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.65rem", fontWeight: 800, color: "var(--badc)", marginTop: 2 } }, t("horen_f_lbl", userLang))), /* @__PURE__ */ React.createElement("div", { style: { flex: 1, minWidth: 0, paddingInline: 12 } }, t("horen_stmt_lbl", userLang))), (exam.items || []).map((it) => {
+      const isR = ans[it.n] === "R";
+      const isF = ans[it.n] === "F";
+      const isCorrect = ans[it.n] === it.c;
+      const itemChanged = modActive && (diffInfo.itemKeys.has(String(it.n)) || !diffInfo.hasPairedBase && diffInfo.itemKeys.size === 0);
+      let rCls = "rf-circle";
+      let fCls = "rf-circle";
+      if (done) {
+        if (it.c === "R") rCls += " good";
+        else if (isR) rCls += " bad";
+        else rCls += " faded";
+        if (it.c === "F") fCls += " good";
+        else if (isF) fCls += " bad";
+        else fCls += " faded";
+      } else {
+        if (isR) rCls += " sel";
+        if (isF) fCls += " sel";
+      }
+      return /* @__PURE__ */ React.createElement("div", { key: it.n, style: { display: "flex", alignItems: "center", borderBottom: "1px solid var(--line)", padding: "10px 0", background: done ? isCorrect ? "var(--okbg)" : "var(--badbg)" : isR || isF ? "var(--sel-bg)" : "var(--card)" } }, /* @__PURE__ */ React.createElement("div", { style: { width: 58, flexShrink: 0, display: "flex", justifyContent: "center" } }, /* @__PURE__ */ React.createElement("div", { className: rCls, onClick: () => pickHoren(it.n, "R") })), /* @__PURE__ */ React.createElement("div", { style: { width: 58, flexShrink: 0, display: "flex", justifyContent: "center" } }, /* @__PURE__ */ React.createElement("div", { className: fCls, onClick: () => pickHoren(it.n, "F") })), /* @__PURE__ */ React.createElement("div", { style: { flex: 1, minWidth: 0, fontSize: "0.92rem", lineHeight: 1.6, paddingInline: 12, color: !done && (isR || isF) ? "var(--sel-ink)" : "var(--text)" } }, itemChanged && /* @__PURE__ */ React.createElement("div", { style: { marginBottom: 4 } }, /* @__PURE__ */ React.createElement(ModifiedBadge, { userLang, labelKey: "item_modified_lbl", compact: true })), /* @__PURE__ */ React.createElement("span", { className: "mono", style: { opacity: 0.65, fontWeight: 800, marginInlineEnd: 6 } }, it.n, "."), /* @__PURE__ */ React.createElement("span", { className: "de" }, renderHighlightedText(it.de, Array.isArray(it.keywords) && it.keywords.length > 0 ? it.keywords : getSahlaOptionKeywords(it.de || ""), done)), showTranslation && /* @__PURE__ */ React.createElement("div", { className: "t2-ar", style: { marginTop: 6 } }, /* @__PURE__ */ React.createElement(SmartTrans, { obj: it, lang: userLang }))));
+    })), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", gap: 10 } }, /* @__PURE__ */ React.createElement(
+      "button",
+      {
+        onClick: () => setShowStory(!showStory),
+        style: { display: "flex", alignItems: "center", gap: 6, background: "var(--surface)", border: "1px solid var(--line)", padding: "8px 12px", borderRadius: 10, fontWeight: 800, color: "var(--text)", cursor: "pointer", fontSize: "0.84rem" }
+      },
+      /* @__PURE__ */ React.createElement(Icon.Eye, { c: "var(--text)", s: 16 }),
+      /* @__PURE__ */ React.createElement("span", null, t("story_memo", userLang))
+    ), !done ? /* @__PURE__ */ React.createElement(
+      "button",
+      {
+        onClick: () => {
+          setDone(true);
+          if (exam.id) {
+            saveLessonProgress(exam.id, {
+              score,
+              max: total,
+              passed: total > 0 && score / total >= 0.6,
+              title: stripVariantTitle(exam.title),
+              level: exam.level || (isB2 ? "B2" : "B1"),
+              section: exam.sub || "Hören"
+            });
+          }
+        },
+        className: "btn-check-telc",
+        style: { padding: "9px 18px", borderRadius: 10 }
+      },
+      /* @__PURE__ */ React.createElement("span", { className: "de" }, "Prüfen")
+    ) : /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 10 } }, /* @__PURE__ */ React.createElement("span", { className: "mono", style: { fontWeight: 900, color: total > 0 && score / total >= 0.6 ? "var(--okc)" : "var(--badc)" } }, score, " / ", total), /* @__PURE__ */ React.createElement("button", { onClick: () => {
+      setDone(false);
+      setAns({});
+    }, style: { background: "var(--surface)", border: "1px solid var(--line)", padding: "7px 12px", borderRadius: 8, fontWeight: 800, cursor: "pointer", color: "var(--text)" } }, t("reset_btn", userLang)))), done && /* @__PURE__ */ React.createElement(
+      VoiceExplanationPlayer,
+      {
+        compact: true,
+        lessonTitle: stripVariantTitle(exam.title),
+        level: exam.level || (isB2 ? "B2" : "B1"),
+        sectionType: exam.sub || "Hören",
+        userLang,
+        score,
+        max: total,
+        items: horenVoiceItems
+      }
+    ), showStory && /* @__PURE__ */ React.createElement("div", { className: "t2-ar", style: { marginTop: 12 } }, storyText ? /* @__PURE__ */ React.createElement(AutoTrans, { text: storyText, lang: userLang }) : /* @__PURE__ */ React.createElement(AutoTrans, { text: "لا توجد قصة مساعدة لهذا الدرس حالياً.", lang: userLang })));
+  });
+  function normalizeCodeNums(sol) {
+    if (!Array.isArray(sol)) return [];
+    return Array.from(new Set(sol.map((n) => Number(n)).filter((n) => !Number.isNaN(n)))).sort((a, b) => a - b);
+  }
+  function isCodeCardCorrect(pickedArr, solArr) {
+    const a = normalizeCodeNums(pickedArr);
+    const b = normalizeCodeNums(solArr);
+    if (b.length === 0 || a.length !== b.length) return false;
+    return a.every((v, idx) => v === b[idx]);
+  }
+  function HorenView({ level, onChangeLevel, userLang, hasAccess, catalogMap, onUpgrade, bundleLoading, activeTeilProp, onChangeTeil, modeProp, onChangeMode, codeTeilProp, onChangeCodeTeil }) {
+    const isB2 = level === "B2";
+    const themeColor = isB2 ? "var(--b2)" : "var(--primary)";
+    const btnInk = themeInk(isB2);
+    const softBg = themeSoft(isB2);
+    const [localMode, setLocalMode] = useState("sentences");
+    const [localActiveTeil, setLocalActiveTeil] = useState(null);
+    const [localCodeTeil, setLocalCodeTeil] = useState("teil2");
+    const mode = modeProp ?? localMode;
+    const setMode = onChangeMode ?? setLocalMode;
+    const activeTeil = activeTeilProp !== void 0 ? activeTeilProp : localActiveTeil;
+    const setActiveTeil = onChangeTeil ?? setLocalActiveTeil;
+    const codeTeil = codeTeilProp ?? localCodeTeil;
+    const setCodeTeil = onChangeCodeTeil ?? setLocalCodeTeil;
+    const [showTrans, setShowTrans] = useState(false);
+    const [search, setSearch] = useState("");
+    const [sortMode, setSortMode] = useState("default");
+    const [visibleCount, setVisibleCount] = useState(12);
+    const [versionModal, setVersionModal] = useState(null);
+    const [selectedVerMap, setSelectedVerMap] = useState({});
+    const [selectedCodes, setSelectedCodes] = useState({});
+    const [codesChecked, setCodesChecked] = useState({ teil1: false, teil2: false, teil3: false });
+    const [cardChecked, setCardChecked] = useState({});
+    const progress = useProgressState();
+    useEffect(() => {
+      setVisibleCount(12);
+    }, [activeTeil, level, search]);
+    useEffect(() => {
+      setSelectedCodes({});
+      setCodesChecked({ teil1: false, teil2: false, teil3: false });
+      setCardChecked({});
+      setSelectedVerMap({});
+    }, [level]);
+    useEffect(() => {
+      if (!isB2 && activeTeil === "Teile 1") {
+        setActiveTeil(null);
+      }
+    }, [isB2, activeTeil, setActiveTeil]);
+    const effActiveTeil = !isB2 && activeTeil === "Teile 1" ? null : activeTeil;
+    const horenData = window.SAHLA_DATA?.[isB2 ? "b2" : "b1"]?.horen || {};
+    if (mode === "codes") {
+      const codes = horenData.codes || {};
+      const rawT1 = isB2 && Array.isArray(codes.teil1?.items) ? codes.teil1.items : [];
+      const rawT2 = Array.isArray(codes.teil2) ? codes.teil2 : [];
+      const rawT3 = Array.isArray(codes.teil3?.items) ? codes.teil3.items : [];
+      const visibleCodeTabs = [
+        (isB2 || rawT1.length > 0) && { id: "teil1", label: "Teil 1" },
+        { id: "teil2", label: "Teil 2" },
+        (isB2 || rawT3.length > 0) && { id: "teil3", label: "Teil 3" }
+      ].filter(Boolean);
+      const activeTabValid = visibleCodeTabs.some((tb) => tb.id === codeTeil);
+      const effCodeTeil = activeTabValid ? codeTeil : visibleCodeTabs[0]?.id || "teil2";
+      const t1Codes = hasAccess ? rawT1 : rawT1.slice(0, FREE_PREVIEW_LIMIT);
+      const t2Codes = hasAccess ? rawT2 : rawT2.slice(0, FREE_PREVIEW_LIMIT);
+      const t3Codes = hasAccess ? rawT3 : rawT3.slice(0, FREE_PREVIEW_LIMIT);
+      const t2Cat = !hasAccess ? catalogMap[`${isB2 ? "b2" : "b1"}_horen_codes_t2`] || [] : [];
+      const t3Cat = !hasAccess && isB2 ? catalogMap[`${isB2 ? "b2" : "b1"}_horen_codes_t3`] || [] : [];
+      const partOrder = visibleCodeTabs.map((x) => x.id);
+      const partIdx = Math.max(0, partOrder.indexOf(effCodeTeil));
+      const nextCodeTeil = partOrder[(partIdx + 1) % partOrder.length] || "teil2";
+      const prevCodeTeil = partOrder[(partIdx + partOrder.length - 1) % partOrder.length] || "teil2";
+      const activeItems = effCodeTeil === "teil1" ? t1Codes : effCodeTeil === "teil2" ? t2Codes : t3Codes;
+      const activeCat = effCodeTeil === "teil2" ? t2Cat : effCodeTeil === "teil3" ? t3Cat : [];
+      const activeWarn = effCodeTeil === "teil1" ? codes.teil1 : effCodeTeil === "teil3" ? codes.teil3 : null;
+      const isChecked = Boolean(codesChecked[effCodeTeil]);
+      const maxBtn = useMemoMaxDigit(activeItems, codeTeil === "teil2" ? 10 : 5);
+      const numButtons = [];
+      for (let n = 1; n <= maxBtn; n++) numButtons.push(n);
+      const getCardKey = (c, idx) => `${level}_${codeTeil}_${c.id || idx}`;
+      const toggleDigit = (cardKey, num) => {
+        if (isChecked || cardChecked[cardKey]) return;
+        setSelectedCodes((prev) => {
+          const cur = Array.isArray(prev[cardKey]) ? prev[cardKey] : [];
+          const exists = cur.includes(num);
+          const next = exists ? cur.filter((x) => x !== num) : [...cur, num];
+          return { ...prev, [cardKey]: next };
+        });
+      };
+      const handleCheckSingleCard = (cardKey) => {
+        const nextMap = { ...cardChecked, [cardKey]: true };
+        setCardChecked(nextMap);
+        const checkedNow = activeItems.filter((c, idx) => Boolean(isChecked || nextMap[getCardKey(c, idx)])).length;
+        const correctNow = activeItems.filter((c, idx) => {
+          const ck = getCardKey(c, idx);
+          return Boolean(isChecked || nextMap[ck]) && isCodeCardCorrect(selectedCodes[ck], c.solution);
+        }).length;
+        if (activeItems.length > 0) {
+          saveLessonProgress(`horen_codes_${level}_${codeTeil}`, {
+            score: correctNow,
+            completedCards: checkedNow,
+            max: activeItems.length,
+            passed: checkedNow > 0 && correctNow / Math.max(1, checkedNow) >= 0.6,
+            title: `Hören ${level} ${codeTeil.toUpperCase()} (${t("codes_tag", userLang)})`,
+            level,
+            section: "Hören Codes"
+          });
+        }
+      };
+      const handleRetrySingleCard = (cardKey) => {
+        setSelectedCodes((prev) => {
+          const copy = { ...prev };
+          delete copy[cardKey];
+          return copy;
+        });
+        setCardChecked((prev) => {
+          const copy = { ...prev };
+          delete copy[cardKey];
+          return copy;
+        });
+        if (codesChecked[codeTeil]) {
+          setCodesChecked((prev) => ({ ...prev, [codeTeil]: false }));
+        }
+      };
+      const handleCheckCodes = () => {
+        setCardChecked((prev) => {
+          const copy = { ...prev };
+          activeItems.forEach((c, idx) => {
+            copy[getCardKey(c, idx)] = true;
+          });
+          return copy;
+        });
+        setCodesChecked((prev) => ({ ...prev, [codeTeil]: true }));
+        const nextCorrect = activeItems.filter((c, idx) => {
+          const ck = getCardKey(c, idx);
+          return isCodeCardCorrect(selectedCodes[ck], c.solution);
+        }).length;
+        if (activeItems.length > 0) {
+          saveLessonProgress(`horen_codes_${level}_${codeTeil}`, {
+            score: nextCorrect,
+            completedCards: activeItems.length,
+            max: activeItems.length,
+            passed: nextCorrect / activeItems.length >= 0.6,
+            title: `Hören ${level} ${codeTeil.toUpperCase()} (${t("codes_tag", userLang)})`,
+            level,
+            section: "Hören Codes"
+          });
+        }
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      };
+      const handleRetryCodes = () => {
+        setSelectedCodes((prev) => {
+          const copy = { ...prev };
+          activeItems.forEach((c, idx) => {
+            delete copy[getCardKey(c, idx)];
+          });
+          return copy;
+        });
+        setCardChecked((prev) => {
+          const copy = { ...prev };
+          activeItems.forEach((c, idx) => {
+            delete copy[getCardKey(c, idx)];
+          });
+          return copy;
+        });
+        setCodesChecked((prev) => ({ ...prev, [codeTeil]: false }));
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      };
+      const handleSwitchCodeTeil = (nextPart) => {
+        setCodeTeil(nextPart);
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      };
+      const totalCards = activeItems.length;
+      const checkedCardCount = activeItems.filter((c, idx) => isChecked || Boolean(cardChecked[getCardKey(c, idx)])).length;
+      const anyCardChecked = checkedCardCount > 0;
+      const allCardsChecked = totalCards > 0 && checkedCardCount === totalCards;
+      const correctCount = activeItems.filter((c, idx) => {
+        const ck = getCardKey(c, idx);
+        return (isChecked || cardChecked[ck]) && isCodeCardCorrect(selectedCodes[ck], c.solution);
+      }).length;
+      const scoreRatio = totalCards > 0 ? correctCount / totalCards : 0;
+      const resultStatusKey = scoreRatio === 1 ? "codes_perfect" : scoreRatio >= 0.6 ? "codes_good_job" : "codes_needs_practice";
+      const dirAttr = isRtlLang(userLang) ? "rtl" : "ltr";
+      const totalCodesInTeil = hasAccess ? activeItems.length : activeItems.length + activeCat.length;
+      const checkedInActiveTeil = activeItems.filter((c, idx) => {
+        const ck = getCardKey(c, idx);
+        return Boolean(isChecked || cardChecked[ck]);
+      }).length;
+      const savedCodesRec = progress.scores?.[`horen_codes_${level}_${codeTeil}`];
+      const doneCodesDisplay = checkedInActiveTeil > 0 ? checkedInActiveTeil : savedCodesRec ? savedCodesRec.completedCards ?? savedCodesRec.score ?? 0 : 0;
+      return /* @__PURE__ */ React.createElement("div", { className: "container-main", style: { paddingBottom: activeItems.length > 0 ? 116 : 90 } }, /* @__PURE__ */ React.createElement("div", { className: "section-top-row" }, /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 10 } }, /* @__PURE__ */ React.createElement("h1", { className: "de", style: { margin: 0, fontSize: "1.55rem", fontWeight: 900 } }, "Hören ", level, " · ", t("codes_tab", userLang)), /* @__PURE__ */ React.createElement(ProgressCounterPill, { completed: doneCodesDisplay, total: totalCodesInTeil })), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 8, marginTop: 4, fontSize: "0.8rem", fontWeight: 800, color: "var(--muted)" } }, /* @__PURE__ */ React.createElement("span", { className: "de", style: { padding: "2px 8px", borderRadius: 6, background: softBg, color: themeColor } }, level), /* @__PURE__ */ React.createElement("span", null, "•"), /* @__PURE__ */ React.createElement("span", null, codeTeil === "teil1" ? "Teil 1" : codeTeil === "teil2" ? "Teil 2" : "Teil 3", " - ", t("codes_tag", userLang)))), /* @__PURE__ */ React.createElement(LevelSwitcher, { level, onChange: onChangeLevel })), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", gap: 8, marginBottom: 14, background: "var(--card)", padding: 6, borderRadius: 14, border: "1px solid var(--line)" } }, /* @__PURE__ */ React.createElement(
+        "button",
+        {
+          onClick: () => setMode("sentences"),
+          style: { flex: 1, padding: 11, borderRadius: 10, border: "none", fontWeight: 800, cursor: "pointer", background: "transparent", color: "var(--muted)" }
+        },
+        t("sentences_tab", userLang)
+      ), /* @__PURE__ */ React.createElement(
+        "button",
+        {
+          onClick: () => setMode("codes"),
+          style: { flex: 1, padding: 11, borderRadius: 10, border: "none", fontWeight: 900, cursor: "pointer", background: themeColor, color: btnInk }
+        },
+        t("codes_tab", userLang)
+      )), visibleCodeTabs.length > 1 && /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "center", marginBottom: 18 } }, /* @__PURE__ */ React.createElement("div", { style: { display: "grid", gridTemplateColumns: `repeat(${visibleCodeTabs.length}, minmax(92px, 1fr))`, gap: 6, background: "var(--surface)", padding: 5, borderRadius: 999, border: "1px solid var(--line)", width: "100%", maxWidth: 420 } }, visibleCodeTabs.map((tb) => {
+        const active = effCodeTeil === tb.id;
+        const partDone = Boolean(codesChecked[tb.id]);
+        return /* @__PURE__ */ React.createElement(
+          "button",
+          {
+            key: tb.id,
+            type: "button",
+            onClick: () => handleSwitchCodeTeil(tb.id),
+            style: {
+              borderRadius: 999,
+              border: active ? `1px solid ${themeColor}` : "1px solid transparent",
+              background: active ? "var(--card)" : "transparent",
+              color: active ? "var(--ink)" : "var(--muted)",
+              padding: "8px 10px",
+              cursor: "pointer",
+              display: "flex",
+              flexDirection: "column",
+              alignItems: "center",
+              justifyContent: "center",
+              gap: 2,
+              boxShadow: active ? "var(--shadow-sm)" : "none",
+              transition: "all 0.2s"
+            }
+          },
+          /* @__PURE__ */ React.createElement("span", { className: "de", style: { fontSize: "0.58rem", letterSpacing: 1.2, textTransform: "uppercase", opacity: 0.55, fontWeight: 800 } }, "Hören"),
+          /* @__PURE__ */ React.createElement("span", { className: "de", style: { fontSize: "0.88rem", fontWeight: 900, display: "inline-flex", alignItems: "center", gap: 4 } }, /* @__PURE__ */ React.createElement("span", null, tb.label), partDone && /* @__PURE__ */ React.createElement(CodeSvg.CheckCircle, { c: "var(--okc)", s: 12 })),
+          /* @__PURE__ */ React.createElement("span", { style: { fontSize: "0.68rem", opacity: 0.7, fontWeight: 700 } }, t("codes_tag", userLang))
+        );
+      }))), activeWarn?.message && isB2 && /* @__PURE__ */ React.createElement("div", { className: "card", style: { padding: 16, borderColor: "var(--gold-border)", background: "var(--gold-soft)", marginBottom: 16 } }, /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, color: "var(--gold)", marginBottom: 6, fontSize: "0.96rem" } }, effCodeTeil === "teil1" ? "Teil 1" : "Teil 3", activeWarn.badge ? /* @__PURE__ */ React.createElement(React.Fragment, null, " · ", /* @__PURE__ */ React.createElement(AutoTrans, { text: activeWarn.badge, lang: userLang })) : null), /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.9rem", lineHeight: 1.7 } }, /* @__PURE__ */ React.createElement(AutoTrans, { text: activeWarn.message, lang: userLang }))), (isChecked || allCardsChecked) && totalCards > 0 && /* @__PURE__ */ React.createElement(
+        "div",
+        {
+          className: "card",
+          style: {
+            padding: 20,
+            marginBottom: 20,
+            borderTop: `4px solid ${scoreRatio >= 0.6 ? "var(--okc)" : themeColor}`,
+            boxShadow: "var(--shadow-md)",
+            display: "flex",
+            flexWrap: "wrap",
+            alignItems: "center",
+            justifyContent: "space-between",
+            gap: 16
+          }
+        },
+        /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 16 } }, /* @__PURE__ */ React.createElement("div", { style: { width: 58, height: 58, borderRadius: "50%", background: "var(--surface)", border: "1px solid var(--line)", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 } }, /* @__PURE__ */ React.createElement(Icon.Headphones, { c: scoreRatio >= 0.6 ? "var(--okc)" : themeColor, s: 28 })), /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("div", { dir: "ltr", className: "mono", style: { fontSize: "2rem", fontWeight: 900, lineHeight: 1.05, color: "var(--ink)" } }, correctCount, " ", /* @__PURE__ */ React.createElement("span", { style: { fontSize: "1.15rem", color: "var(--muted)", fontWeight: 600 } }, "/ ", totalCards)), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 6, marginTop: 6, fontSize: "0.84rem", fontWeight: 800, color: scoreRatio >= 0.6 ? "var(--okc)" : "var(--muted)", textTransform: "uppercase", letterSpacing: 0.4 } }, scoreRatio >= 0.6 ? /* @__PURE__ */ React.createElement(CodeSvg.CheckCircle, { c: "var(--okc)", s: 16 }) : /* @__PURE__ */ React.createElement(CodeSvg.AlertCircle, { c: "var(--muted)", s: 16 }), /* @__PURE__ */ React.createElement("span", { className: "de" }, t(resultStatusKey, userLang))))),
+        /* @__PURE__ */ React.createElement("div", { dir: dirAttr, style: { display: "flex", flexWrap: "wrap", gap: 8, alignItems: "center" } }, /* @__PURE__ */ React.createElement(
+          "button",
+          {
+            type: "button",
+            onClick: () => handleSwitchCodeTeil(nextCodeTeil),
+            style: { background: themeColor, color: btnInk, border: "none", borderRadius: 12, padding: "11px 18px", fontWeight: 900, fontSize: "0.88rem", cursor: "pointer", display: "inline-flex", alignItems: "center", gap: 6 }
+          },
+          /* @__PURE__ */ React.createElement("span", null, t("codes_next_part", userLang)),
+          /* @__PURE__ */ React.createElement(Icon.Right, { c: btnInk, s: 16 })
+        ), /* @__PURE__ */ React.createElement(
+          "button",
+          {
+            type: "button",
+            onClick: handleRetryCodes,
+            style: { background: "var(--surface)", color: "var(--text)", border: "1px solid var(--line)", borderRadius: 12, padding: "11px 14px", fontWeight: 800, fontSize: "0.86rem", cursor: "pointer", display: "inline-flex", alignItems: "center", gap: 6 }
+          },
+          /* @__PURE__ */ React.createElement(CodeSvg.RotateCcw, { c: "var(--text)", s: 16 }),
+          /* @__PURE__ */ React.createElement("span", null, t("codes_retry", userLang))
+        ), /* @__PURE__ */ React.createElement(
+          "button",
+          {
+            type: "button",
+            onClick: () => {
+              setMode("sentences");
+              setActiveTeil(null);
+            },
+            style: { background: "var(--surface)", color: "var(--text)", border: "1px solid var(--line)", borderRadius: 12, padding: "11px 14px", fontWeight: 800, fontSize: "0.86rem", cursor: "pointer", display: "inline-flex", alignItems: "center", gap: 6 }
+          },
+          /* @__PURE__ */ React.createElement(CodeSvg.List, { c: "var(--text)", s: 16 }),
+          /* @__PURE__ */ React.createElement("span", null, t("codes_back_list", userLang))
+        )),
+        /* @__PURE__ */ React.createElement("div", { style: { width: "100%" } }, /* @__PURE__ */ React.createElement(
+          VoiceExplanationPlayer,
+          {
+            compact: true,
+            lessonTitle: `Hören ${level} ${codeTeil.toUpperCase()} Codes`,
+            level,
+            sectionType: "Hören Codes",
+            userLang,
+            score: correctCount,
+            max: totalCards,
+            items: activeItems.map((c, idx) => {
+              const ck = getCardKey(c, idx);
+              const p = Array.isArray(selectedCodes[ck]) ? selectedCodes[ck] : [];
+              const s = normalizeCodeNums(c.solution);
+              return {
+                n: idx + 1,
+                de: c.title || "",
+                picked: p.join(", "),
+                correct: s.join(", "),
+                isCorrect: isCodeCardCorrect(p, s),
+                explain: c.story || "",
+                keywords: getSahlaOptionKeywords(c.title || "")
+              };
+            })
+          }
+        ))
+      ), activeItems.length > 0 && /* @__PURE__ */ React.createElement("div", { style: { display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(310px, 1fr))", gap: 14, marginBottom: 16 } }, activeItems.map((c, idx) => {
+        const cardKey = getCardKey(c, idx);
+        const picked = Array.isArray(selectedCodes[cardKey]) ? selectedCodes[cardKey] : [];
+        const solNums = normalizeCodeNums(c.solution);
+        const isCardChecked = isChecked || Boolean(cardChecked[cardKey]);
+        const isRight = isCardChecked && isCodeCardCorrect(picked, solNums);
+        return /* @__PURE__ */ React.createElement(
+          "div",
+          {
+            key: c.id || idx,
+            className: "card",
+            style: {
+              marginBottom: 0,
+              padding: 20,
+              borderRadius: 20,
+              borderColor: isCardChecked ? isRight ? "var(--okc)" : "var(--badc)" : "var(--line)"
+            }
+          },
+          /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "flex-start", gap: 10, marginBottom: 16 } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 12, minWidth: 0 } }, /* @__PURE__ */ React.createElement(
+            "span",
+            {
+              className: "mono",
+              style: {
+                width: 32,
+                height: 32,
+                borderRadius: 9,
+                background: themeColor,
+                color: btnInk,
+                fontWeight: 900,
+                fontSize: "0.88rem",
+                display: "flex",
+                alignItems: "center",
+                justifyContent: "center",
+                flexShrink: 0
+              }
+            },
+            idx + 1
+          ), /* @__PURE__ */ React.createElement("h3", { className: "de", style: { margin: 0, fontWeight: 900, fontSize: "1.05rem", lineHeight: 1.35, color: "var(--ink)" } }, /* @__PURE__ */ React.createElement(LessonTitle, { title: c.title, lang: userLang }))), isCardChecked && /* @__PURE__ */ React.createElement("div", { style: { flexShrink: 0, marginTop: 2 } }, isRight ? /* @__PURE__ */ React.createElement(CodeSvg.CheckCircle, { c: "var(--okc)", s: 22 }) : /* @__PURE__ */ React.createElement(CodeSvg.AlertCircle, { c: "var(--badc)", s: 22 }))),
+          /* @__PURE__ */ React.createElement("div", { dir: "ltr", style: { display: "flex", flexWrap: "wrap", gap: 10, marginBottom: 14 } }, numButtons.map((num) => {
+            const isSel = picked.includes(num);
+            const inSol = solNums.includes(num);
+            let bg = "var(--surface)";
+            let fg = "var(--muted)";
+            let brd = "2px solid transparent";
+            let opacity = 1;
+            if (!isCardChecked) {
+              if (isSel) {
+                bg = "var(--gold-btn-bg)";
+                fg = "var(--gold-btn-ink)";
+                brd = "2px solid var(--gold)";
+              }
+            } else {
+              if (isSel && inSol) {
+                bg = "var(--okbg)";
+                fg = "var(--okc)";
+                brd = "2px solid var(--okc)";
+              } else if (isSel && !inSol) {
+                bg = "var(--badbg)";
+                fg = "var(--badc)";
+                brd = "2px solid var(--badc)";
+              } else if (!isSel && inSol) {
+                bg = "var(--surface)";
+                fg = "var(--okc)";
+                brd = "2px dashed var(--okc)";
+              } else {
+                opacity = 0.45;
+              }
+            }
+            return /* @__PURE__ */ React.createElement(
+              "button",
+              {
+                key: num,
+                type: "button",
+                disabled: isCardChecked,
+                onClick: () => toggleDigit(cardKey, num),
+                className: "mono",
+                style: {
+                  width: 42,
+                  height: 42,
+                  borderRadius: "50%",
+                  border: brd,
+                  background: bg,
+                  color: fg,
+                  opacity,
+                  fontWeight: 900,
+                  fontSize: "0.94rem",
+                  display: "flex",
+                  alignItems: "center",
+                  justifyContent: "center",
+                  cursor: isCardChecked ? "default" : "pointer",
+                  transition: "all 0.16s ease"
+                }
+              },
+              num
+            );
+          })),
+          /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "flex-end", alignItems: "center", gap: 8, marginBottom: isCardChecked ? 14 : 0 } }, !isCardChecked ? /* @__PURE__ */ React.createElement(
+            "button",
+            {
+              type: "button",
+              onClick: () => handleCheckSingleCard(cardKey),
+              className: "btn-check-telc",
+              style: {
+                borderRadius: 10,
+                padding: "7px 14px",
+                fontSize: "0.82rem",
+                display: "inline-flex",
+                alignItems: "center",
+                gap: 6
+              }
+            },
+            /* @__PURE__ */ React.createElement(CodeSvg.CheckCircle, { c: "var(--check-ink)", s: 15 }),
+            /* @__PURE__ */ React.createElement("span", { className: "de" }, "Prüfen")
+          ) : /* @__PURE__ */ React.createElement(
+            "button",
+            {
+              type: "button",
+              onClick: () => handleRetrySingleCard(cardKey),
+              style: {
+                background: "var(--surface)",
+                color: "var(--text)",
+                border: "1px solid var(--line)",
+                borderRadius: 10,
+                padding: "6px 12px",
+                fontWeight: 800,
+                fontSize: "0.78rem",
+                cursor: "pointer",
+                display: "inline-flex",
+                alignItems: "center",
+                gap: 5
+              }
+            },
+            /* @__PURE__ */ React.createElement(CodeSvg.RotateCcw, { c: "var(--text)", s: 14 }),
+            /* @__PURE__ */ React.createElement("span", null, t("codes_retry", userLang))
+          )),
+          isCardChecked && /* @__PURE__ */ React.createElement("div", { style: { display: "flex", flexDirection: "column", gap: 10 } }, /* @__PURE__ */ React.createElement(
+            "div",
+            {
+              style: {
+                display: "flex",
+                alignItems: "center",
+                justifyContent: "space-between",
+                flexWrap: "wrap",
+                gap: 8,
+                padding: "10px 12px",
+                borderRadius: 12,
+                background: isRight ? "var(--okbg)" : "var(--badbg)",
+                border: `1px solid ${isRight ? "var(--okc)" : "var(--badc)"}`
+              }
+            },
+            /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 10 } }, /* @__PURE__ */ React.createElement(
+              "span",
+              {
+                dir: "ltr",
+                className: "mono",
+                style: {
+                  background: "#111116",
+                  color: "#FFFFFF",
+                  padding: "4px 10px",
+                  borderRadius: 8,
+                  fontSize: "0.84rem",
+                  fontWeight: 900
+                }
+              },
+              solNums.join(", ")
+            ), /* @__PURE__ */ React.createElement("span", { style: { fontSize: "0.84rem", fontWeight: 800, color: "var(--muted)" } }, t("codes_solution_lbl", userLang))),
+            /* @__PURE__ */ React.createElement(
+              "div",
+              {
+                dir: dirAttr,
+                style: {
+                  display: "inline-flex",
+                  alignItems: "center",
+                  gap: 6,
+                  fontWeight: 900,
+                  fontSize: "0.84rem",
+                  color: isRight ? "var(--okc)" : "var(--badc)"
+                }
+              },
+              isRight ? /* @__PURE__ */ React.createElement(CodeSvg.CheckCircle, { c: "var(--okc)", s: 16 }) : /* @__PURE__ */ React.createElement(CodeSvg.XCircle, { c: "var(--badc)", s: 16 }),
+              /* @__PURE__ */ React.createElement("span", null, isRight ? t("codes_correct_ans", userLang) : t("codes_wrong_ans", userLang))
+            )
+          ), c.story && /* @__PURE__ */ React.createElement(
+            "div",
+            {
+              dir: dirAttr,
+              style: {
+                background: "#18181B",
+                color: "#F4F4F6",
+                borderRadius: 14,
+                padding: "12px 14px",
+                borderInlineStart: "4px solid #FDE047",
+                fontSize: "0.88rem",
+                lineHeight: 1.65
+              }
+            },
+            /* @__PURE__ */ React.createElement("span", { style: { color: "#FDE047", fontWeight: 900, marginInlineEnd: 8 } }, t("codes_story_lbl", userLang)),
+            /* @__PURE__ */ React.createElement("span", { style: { fontWeight: 600 } }, /* @__PURE__ */ React.createElement(AutoTrans, { text: c.story, lang: userLang }))
+          ))
+        );
+      })), !hasAccess && activeCat.length > 0 && /* @__PURE__ */ React.createElement("div", { style: { marginTop: 12 } }, activeCat[0]?.is_teaser && /* @__PURE__ */ React.createElement(TeaserLockCard, { catalogItem: activeCat[0], userLang, onUpgrade }), /* @__PURE__ */ React.createElement("div", { className: "card", onClick: onUpgrade, style: { padding: 14, textAlign: "center", color: "var(--muted)", fontWeight: 800, cursor: "pointer" } }, "+ ", activeCat.length, " ", t("pro_badge", userLang))), activeItems.length > 0 && /* @__PURE__ */ React.createElement("div", { className: "bottom-bar" }, /* @__PURE__ */ React.createElement("div", { className: "bottom-bar-inner", style: { justifyContent: "space-between" } }, !(isChecked || allCardsChecked) ? /* @__PURE__ */ React.createElement(
+        "button",
+        {
+          type: "button",
+          onClick: handleCheckCodes,
+          className: "btn-correct-bar",
+          style: { maxWidth: 260 }
+        },
+        /* @__PURE__ */ React.createElement(CodeSvg.CheckCircle, { c: "var(--check-ink)", s: 18 }),
+        /* @__PURE__ */ React.createElement("span", { className: "de" }, "Prüfen")
+      ) : /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 10 } }, /* @__PURE__ */ React.createElement(
+        "div",
+        {
+          style: {
+            display: "inline-flex",
+            alignItems: "center",
+            gap: 10,
+            padding: "6px 14px",
+            borderRadius: 999,
+            background: "var(--surface)",
+            border: "1px solid var(--line)"
+          }
+        },
+        /* @__PURE__ */ React.createElement(CodeSvg.Trophy, { c: "var(--gold)", s: 18 }),
+        /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontSize: "0.62rem", fontWeight: 800, color: "var(--muted)", textTransform: "uppercase", lineHeight: 1 } }, t("codes_result_lbl", userLang)), /* @__PURE__ */ React.createElement("div", { dir: "ltr", className: "mono", style: { fontSize: "0.98rem", fontWeight: 900, lineHeight: 1.15 } }, correctCount, " ", /* @__PURE__ */ React.createElement("span", { style: { color: "var(--muted)", fontWeight: 600 } }, "/ ", totalCards)))
+      )), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 8 } }, anyCardChecked && /* @__PURE__ */ React.createElement(
+        "button",
+        {
+          type: "button",
+          onClick: handleRetryCodes,
+          className: "btn-prev-bar",
+          style: { padding: "10px 12px" }
+        },
+        /* @__PURE__ */ React.createElement(CodeSvg.RotateCcw, { c: "var(--text)", s: 16 }),
+        /* @__PURE__ */ React.createElement("span", null, t("codes_retry", userLang))
+      ), /* @__PURE__ */ React.createElement(
+        "button",
+        {
+          type: "button",
+          onClick: () => handleSwitchCodeTeil(prevCodeTeil),
+          className: "btn-prev-bar",
+          "aria-label": "Previous Teil",
+          style: { padding: "10px 12px" }
+        },
+        /* @__PURE__ */ React.createElement(Icon.Left, { c: "var(--text)", s: 16 })
+      ), /* @__PURE__ */ React.createElement(
+        "button",
+        {
+          type: "button",
+          onClick: () => handleSwitchCodeTeil(nextCodeTeil),
+          className: "btn-prev-bar",
+          style: { background: themeColor, color: btnInk, borderColor: themeColor, padding: "10px 16px" }
+        },
+        /* @__PURE__ */ React.createElement("span", null, t("next_btn_short", userLang)),
+        /* @__PURE__ */ React.createElement(Icon.Right, { c: btnInk, s: 16 })
+      )))));
+    }
+    if (!effActiveTeil) {
+      const visibleTeilNames = isB2 ? ["Teile 1", "Teile 2", "Teile 3"] : ["Teile 2", "Teile 3"];
+      const teilMetaList = visibleTeilNames.map((teil) => {
+        const k = teil === "Teile 1" ? "teil1" : teil === "Teile 2" ? "teil2" : "teil3";
+        const baseList = !isB2 ? (horenData[k] || []).filter(hasValidHorenAudio) : horenData[k] || [];
+        const arr = hasAccess ? baseList : baseList.slice(0, FREE_PREVIEW_LIMIT);
+        const grps = groupLessonsList(arr);
+        const doneCnt = grps.filter((g) => Boolean(getGroupProgress(g, progress.scores))).length;
+        const catList = catalogMap[`${isB2 ? "b2" : "b1"}_horen_${k === "teil1" ? "t1" : k === "teil2" ? "t2" : "t3"}`] || [];
+        const totalCount = isB2 ? countTotalTopicGroups(grps, catList, hasAccess) : grps.length;
+        return { teil, k, grps, doneCnt, totalCount };
+      });
+      const totalAllGroups = teilMetaList.reduce((acc, m) => acc + m.totalCount, 0);
+      const totalAllDone = teilMetaList.reduce((acc, m) => acc + m.doneCnt, 0);
+      return /* @__PURE__ */ React.createElement("div", { className: "container-main" }, /* @__PURE__ */ React.createElement("div", { className: "section-top-row" }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 10 } }, /* @__PURE__ */ React.createElement("h1", { className: "de", style: { fontSize: "1.7rem", fontWeight: 900, margin: 0 } }, "Hören"), /* @__PURE__ */ React.createElement(ProgressCounterPill, { completed: totalAllDone, total: totalAllGroups })), /* @__PURE__ */ React.createElement(LevelSwitcher, { level, onChange: onChangeLevel })), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", gap: 8, marginBottom: 18, background: "var(--card)", padding: 6, borderRadius: 14, border: "1px solid var(--line)" } }, /* @__PURE__ */ React.createElement("button", { onClick: () => setMode("sentences"), style: { flex: 1, padding: 11, borderRadius: 10, border: "none", fontWeight: 900, cursor: "pointer", background: "var(--ink)", color: "var(--card)" } }, t("sentences_tab", userLang)), /* @__PURE__ */ React.createElement("button", { onClick: () => setMode("codes"), style: { flex: 1, padding: 11, borderRadius: 10, border: "none", fontWeight: 800, cursor: "pointer", background: "transparent", color: "var(--muted)" } }, t("codes_tab", userLang))), teilMetaList.map((tm) => /* @__PURE__ */ React.createElement("div", { key: tm.teil, className: "card", style: { padding: 18, cursor: "pointer" }, onClick: () => setActiveTeil(tm.teil) }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center" } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 14 } }, /* @__PURE__ */ React.createElement("div", { style: { width: 46, height: 46, borderRadius: 14, background: "var(--surface)", border: "1px solid var(--line)", display: "flex", alignItems: "center", justifyContent: "center" } }, /* @__PURE__ */ React.createElement(Icon.Headphones, { c: "var(--ink)" })), /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontWeight: 900, fontSize: "1.15rem" } }, tm.teil), /* @__PURE__ */ React.createElement("div", { className: "mono", style: { color: "var(--muted)", fontSize: "0.8rem", fontWeight: 700 } }, tm.totalCount, " · ", level))), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 8 } }, /* @__PURE__ */ React.createElement(ProgressCounterPill, { completed: tm.doneCnt, total: tm.totalCount }), /* @__PURE__ */ React.createElement(Icon.Right, { c: "var(--muted)" }))))));
+    }
+    const key = effActiveTeil === "Teile 1" ? "teil1" : effActiveTeil === "Teile 2" ? "teil2" : "teil3";
+    const regId = `${isB2 ? "b2" : "b1"}_horen_${key === "teil1" ? "t1" : key === "teil2" ? "t2" : "t3"}`;
+    const rawArr = !isB2 ? (horenData[key] || []).filter(hasValidHorenAudio) : horenData[key] || [];
+    const allowedArr = hasAccess ? rawArr : rawArr.slice(0, FREE_PREVIEW_LIMIT);
+    const sectionSortKey = `horen_${level}_${key}`;
+    const allGrouped = groupLessonsList(allowedArr);
+    const allCatForTeil = catalogMap[regId] || [];
+    const { enrichedUnlocked, lockedGroups } = attachLockedCatalogMods(allGrouped, allCatForTeil, hasAccess, level);
+    const totalTeilTopics = isB2 ? countTotalTopicGroups(enrichedUnlocked, allCatForTeil, hasAccess) : enrichedUnlocked.length;
+    const completedCount = enrichedUnlocked.filter((g) => Boolean(getGroupProgress(g, progress.scores))).length;
+    const q = search.toLowerCase();
+    const filteredGrouped = enrichedUnlocked.filter(
+      (g) => !q || g.displayTitle.toLowerCase().includes(q) || g.versions.some((v) => String(v.title || "").toLowerCase().includes(q))
+    );
+    const examsGrouped = sortGroupedLessons(filteredGrouped, sortMode, progress.scores, sectionSortKey);
+    const filteredLockedGroups = !hasAccess ? lockedGroups.filter(
+      (g) => !q || g.displayTitle.toLowerCase().includes(q) || g.versions.some((v) => String(v.title || "").toLowerCase().includes(q))
+    ) : [];
+    const firstLockedCat = filteredLockedGroups[0]?.versions?.[0];
+    const hideFirstLockedAfterTeaser = Boolean(firstLockedCat?.is_teaser && filteredLockedGroups[0]?.versions?.length === 1);
+    const moveCustomGroup = (baseKey, dir) => {
+      const curKeys = examsGrouped.map((g) => g.baseKey);
+      const idx = curKeys.indexOf(baseKey);
+      const target = idx + dir;
+      if (idx < 0 || target < 0 || target >= curKeys.length) return;
+      const next = [...curKeys];
+      [next[idx], next[target]] = [next[target], next[idx]];
+      saveCustomOrderIds(sectionSortKey, next);
+    };
+    return /* @__PURE__ */ React.createElement("div", { className: "container-main" }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", justifyContent: "space-between", gap: 10, marginBottom: 14 } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 10, minWidth: 0, flex: 1 } }, /* @__PURE__ */ React.createElement("button", { onClick: () => setActiveTeil(null), className: "btnI" }, /* @__PURE__ */ React.createElement(Icon.Left, null)), /* @__PURE__ */ React.createElement("h2", { className: "de", style: { margin: 0, fontWeight: 900, fontSize: "1.15rem", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" } }, effActiveTeil, " · ", level), /* @__PURE__ */ React.createElement(ProgressCounterPill, { completed: completedCount, total: totalTeilTopics })), /* @__PURE__ */ React.createElement("button", { onClick: () => setShowTrans(!showTrans), className: `btnI ${showTrans ? "active" : ""}` }, /* @__PURE__ */ React.createElement(Icon.Translate, { c: "var(--text)", s: 16 }), /* @__PURE__ */ React.createElement("span", null, t("translate_btn", userLang)))), /* @__PURE__ */ React.createElement(
+      "input",
+      {
+        type: "text",
+        className: "auth-input",
+        placeholder: t("search_ph", userLang),
+        value: search,
+        onChange: (e) => setSearch(e.target.value)
+      }
+    ), /* @__PURE__ */ React.createElement(SortDropdown, { sortMode, onChange: setSortMode, userLang }), bundleLoading && /* @__PURE__ */ React.createElement("div", { className: "card", style: { padding: 14, textAlign: "center", color: "var(--muted)" } }, t("loading_lessons", userLang)), examsGrouped.slice(0, visibleCount).map((grp) => {
+      const activeVer = selectedVerMap[grp.baseKey] || grp.versions[0];
+      const grpScore = getGroupProgress(grp, progress.scores);
+      const totalVerCount = grp.versions.length + (grp.lockedVersions?.length || 0);
+      const allGrpVers = [...grp.versions, ...grp.lockedVersions || []];
+      const grpHasMod = allGrpVers.some((v, idx) => isModifiedVersion(v, allGrpVers.slice(0, idx + 1)));
+      const customCtrl = sortMode === "custom" ? /* @__PURE__ */ React.createElement("div", { style: { display: "inline-flex", gap: 3 } }, /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => moveCustomGroup(grp.baseKey, -1), className: "btnI", style: { width: 26, height: 26 } }, /* @__PURE__ */ React.createElement(Icon.ArrowUp, { s: 12 })), /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => moveCustomGroup(grp.baseKey, 1), className: "btnI", style: { width: 26, height: 26 } }, /* @__PURE__ */ React.createElement(Icon.ArrowDown, { s: 12 }))) : null;
+      return /* @__PURE__ */ React.createElement(
+        HorenCard,
+        {
+          key: activeVer.id || grp.baseKey,
+          exam: activeVer,
+          examList: allowedArr,
+          userLang,
+          showTranslation: showTrans,
+          isB2,
+          hasAccess,
+          onUpgrade,
+          versionsCount: totalVerCount,
+          grpHasMod,
+          scoreRec: grpScore,
+          customControls: customCtrl,
+          onOpenVersions: () => setVersionModal(grp)
+        }
+      );
+    }), examsGrouped.length > visibleCount && /* @__PURE__ */ React.createElement(
+      "button",
+      {
+        type: "button",
+        onClick: () => setVisibleCount((c) => c + 12),
+        className: "auth-btn secondary",
+        style: { marginBottom: 14 }
+      },
+      /* @__PURE__ */ React.createElement(AutoTrans, { text: `عرض المزيد (${examsGrouped.length - visibleCount})`, lang: userLang })
+    ), !hasAccess && filteredLockedGroups.length > 0 && /* @__PURE__ */ React.createElement(React.Fragment, null, firstLockedCat?.is_teaser && /* @__PURE__ */ React.createElement(TeaserLockCard, { catalogItem: firstLockedCat, userLang, onUpgrade }), filteredLockedGroups.slice(hideFirstLockedAfterTeaser ? 1 : 0).map((grp, idx) => {
+      const firstVer = grp.versions[0] || {};
+      const verCount = grp.versions.length;
+      const lockedHasMod = grp.versions.some((v, vIdx) => isModifiedVersion(v, grp.versions.slice(0, vIdx + 1)));
+      return /* @__PURE__ */ React.createElement(
+        "div",
+        {
+          key: grp.baseKey || firstVer.id || idx,
+          className: "card",
+          onClick: () => {
+            if (verCount > 1) setVersionModal(grp);
+            else onUpgrade();
+          },
+          style: { padding: 16, cursor: "pointer", display: "flex", justifyContent: "space-between", alignItems: "center", gap: 10 }
+        },
+        /* @__PURE__ */ React.createElement("div", { style: { minWidth: 0, flex: 1 } }, /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontWeight: 800, whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" } }, /* @__PURE__ */ React.createElement(LessonTitle, { title: grp.displayTitle, lang: userLang })), /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.78rem", color: "var(--muted)" } }, firstVer.lesson_order ? `#${firstVer.lesson_order} · ` : "", t("pro_badge", userLang))),
+        /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 8, flexShrink: 0 } }, lockedHasMod && /* @__PURE__ */ React.createElement(ModifiedBadge, { userLang, compact: true }), verCount > 1 && /* @__PURE__ */ React.createElement("span", { className: "badge-mods" }, /* @__PURE__ */ React.createElement(Icon.Layers, { c: "var(--okc)", s: 12 }), /* @__PURE__ */ React.createElement("span", null, verCount, " ", t("mods_short", userLang))), /* @__PURE__ */ React.createElement(Icon.Lock, { c: "var(--gold)" }))
+      );
+    })), /* @__PURE__ */ React.createElement(
+      VersionsModal,
+      {
+        group: versionModal,
+        userLang,
+        progressMap: progress.scores,
+        onSelect: (v) => {
+          if (versionModal?.baseKey) {
+            setSelectedVerMap((prev) => ({ ...prev, [versionModal.baseKey]: v }));
+          }
+          setVersionModal(null);
+        },
+        onUpgrade,
+        onClose: () => setVersionModal(null)
+      }
+    ));
+  }
+  function useMemoMaxDigit(items, fallback) {
+    let max = fallback;
+    if (Array.isArray(items)) {
+      for (const c of items) {
+        if (Array.isArray(c?.solution)) {
+          for (const n of c.solution) {
+            const val = Number(n);
+            if (!Number.isNaN(val) && val > max) max = val;
+          }
+        }
+      }
+    }
+    return max;
+  }
   function UmlautToolbar({ textareaRef, value, onChange }) {
     const chars = ["ä", "ö", "ü", "ß", "Ä", "Ö", "Ü"];
     const insertChar = (ch) => {
@@ -6903,27 +6986,70 @@ IconIndex=0\r
       }
     ));
   }
+  var SAVED_FRIENDS_KEY = "tz_saved_friends_v1";
+  function readSavedFriends() {
+    try {
+      const raw = localStorage.getItem(SAVED_FRIENDS_KEY);
+      const arr = raw ? JSON.parse(raw) : [];
+      return Array.isArray(arr) ? arr.filter((x) => x && x.friendCode) : [];
+    } catch {
+      return [];
+    }
+  }
+  function saveFriendEntry(friendCode, username) {
+    const cleanCode = String(friendCode || "").replace(/[^0-9A-Za-z]/g, "").trim();
+    if (!cleanCode) return readSavedFriends();
+    const prev = readSavedFriends().filter((x) => x.friendCode !== cleanCode);
+    const next = [{ friendCode: cleanCode, username: String(username || "").trim(), addedAt: Date.now() }, ...prev].slice(0, 12);
+    try {
+      localStorage.setItem(SAVED_FRIENDS_KEY, JSON.stringify(next));
+    } catch {
+    }
+    return next;
+  }
+  function removeSavedFriendEntry(friendCode) {
+    const next = readSavedFriends().filter((x) => x.friendCode !== friendCode);
+    try {
+      localStorage.setItem(SAVED_FRIENDS_KEY, JSON.stringify(next));
+    } catch {
+    }
+    return next;
+  }
   function PeerSprechenPanel({ lesson, user, profile, initialPeerRoom, userLang, isB2, themeColor, btnInk }) {
     const [expanded, setExpanded] = useState(() => Boolean(initialPeerRoom?.room_code));
-    const [friendIdInput, setFriendIdInput] = useState("");
+    const [savedFriends, setSavedFriends] = useState(() => readSavedFriends());
+    const [friendIdInput, setFriendIdInput] = useState(() => {
+      const saved = readSavedFriends();
+      return saved[0]?.friendCode || "";
+    });
     const [room, setRoom] = useState(() => initialPeerRoom || null);
     const [statusMsg, setStatusMsg] = useState("");
     const [errMsg, setErrMsg] = useState("");
     const [busy, setBusy] = useState(false);
     const [copiedId, setCopiedId] = useState(false);
     const [callActive, setCallActive] = useState(false);
+    const [peerConnected, setPeerConnected] = useState(false);
+    const [audioBlocked, setAudioBlocked] = useState(false);
     const [micMuted, setMicMuted] = useState(false);
+    const [micLevel, setMicLevel] = useState(0);
     const [sttActive, setSttActive] = useState(false);
     const [interimText, setInterimText] = useState("");
     const [turnDraft, setTurnDraft] = useState("");
     const [transcript, setTranscript] = useState([]);
     const [grading, setGrading] = useState(false);
     const [aiReport, setAiReport] = useState(() => initialPeerRoom?.ai_report || null);
+    const [playingAudioKey, setPlayingAudioKey] = useState(null);
+    const [audioBusyKey, setAudioBusyKey] = useState(null);
     const channelRef = useRef(null);
     const pcRef = useRef(null);
     const localStreamRef = useRef(null);
     const remoteAudioRef = useRef(null);
     const sttRef = useRef(null);
+    const iceQueueRef = useRef([]);
+    const audioCtxRef = useRef(null);
+    const levelIntervalRef = useRef(null);
+    const reportAudioRef = useRef(null);
+    const reportBlobUrlRef = useRef(null);
     const myRole = room && profile?.id ? room.host_user_id === profile.id ? "A" : "B" : "A";
     const myName = profile?.username || user?.username || (myRole === "A" ? "Partner A" : "Partner B");
     useEffect(() => {
@@ -6931,9 +7057,50 @@ IconIndex=0\r
         setRoom(initialPeerRoom);
         setExpanded(true);
         if (initialPeerRoom.ai_report) setAiReport(initialPeerRoom.ai_report);
+        if (profile?.id) {
+          const otherCode = initialPeerRoom.host_user_id === profile.id ? initialPeerRoom.guest_friend_code : initialPeerRoom.host_friend_code;
+          const otherName = initialPeerRoom.host_user_id === profile.id ? initialPeerRoom.guest_username : initialPeerRoom.host_username;
+          if (otherCode) setSavedFriends(saveFriendEntry(otherCode, otherName));
+        }
       }
-    }, [initialPeerRoom]);
+    }, [initialPeerRoom, profile?.id]);
+    const stopReportAudio = useCallback(() => {
+      try {
+        if (reportAudioRef.current) {
+          reportAudioRef.current.pause();
+          reportAudioRef.current.src = "";
+          reportAudioRef.current = null;
+        }
+      } catch {
+      }
+      try {
+        if (reportBlobUrlRef.current) {
+          URL.revokeObjectURL(reportBlobUrlRef.current);
+          reportBlobUrlRef.current = null;
+        }
+      } catch {
+      }
+      try {
+        if (window.speechSynthesis) window.speechSynthesis.cancel();
+      } catch {
+      }
+      setPlayingAudioKey(null);
+      setAudioBusyKey(null);
+    }, []);
     const stopCallAndStreams = useCallback(() => {
+      if (levelIntervalRef.current) {
+        clearInterval(levelIntervalRef.current);
+        levelIntervalRef.current = null;
+      }
+      try {
+        if (audioCtxRef.current) {
+          audioCtxRef.current.close().catch(() => {
+          });
+          audioCtxRef.current = null;
+        }
+      } catch {
+      }
+      setMicLevel(0);
       try {
         if (sttRef.current) {
           sttRef.current.onend = null;
@@ -6957,11 +7124,15 @@ IconIndex=0\r
         }
       } catch {
       }
+      iceQueueRef.current = [];
       setCallActive(false);
+      setPeerConnected(false);
+      setAudioBlocked(false);
       setMicMuted(false);
     }, []);
     useEffect(() => {
       return () => {
+        stopReportAudio();
         stopCallAndStreams();
         if (channelRef.current) {
           try {
@@ -6971,7 +7142,7 @@ IconIndex=0\r
           channelRef.current = null;
         }
       };
-    }, [stopCallAndStreams]);
+    }, [stopCallAndStreams, stopReportAudio]);
     useEffect(() => {
       if (!room?.id || room.status !== "pending") return;
       let alive = true;
@@ -6989,7 +7160,7 @@ IconIndex=0\r
         } catch {
         }
       };
-      const pid = setInterval(poll, 3500);
+      const pid = setInterval(poll, 3e3);
       return () => {
         alive = false;
         clearInterval(pid);
@@ -6999,16 +7170,55 @@ IconIndex=0\r
       if (!room?.room_code || !profile?.id || room.status !== "active") return;
       const roomCode = room.room_code;
       const isHost = room.host_user_id === profile.id;
+      let alive = true;
+      let offeredOnce = false;
       const chan = sb.channel(`peer_room_${roomCode}`, { config: { broadcast: { self: false } } });
       channelRef.current = chan;
       let readyResolve;
       const mediaReady = new Promise((res) => {
         readyResolve = res;
       });
+      const flushIceQueue = async (pc) => {
+        if (!pc.remoteDescription || iceQueueRef.current.length === 0) return;
+        const queued = [...iceQueueRef.current];
+        iceQueueRef.current = [];
+        for (const cand of queued) {
+          try {
+            await pc.addIceCandidate(new RTCIceCandidate(cand));
+          } catch {
+          }
+        }
+      };
+      const attachMicMeter = (stream) => {
+        try {
+          const AC = window.AudioContext || window.webkitAudioContext;
+          if (!AC) return;
+          const ctx = new AC();
+          audioCtxRef.current = ctx;
+          const src = ctx.createMediaStreamSource(stream);
+          const analyser = ctx.createAnalyser();
+          analyser.fftSize = 128;
+          src.connect(analyser);
+          const buf = new Uint8Array(analyser.frequencyBinCount);
+          levelIntervalRef.current = setInterval(() => {
+            if (!alive) return;
+            analyser.getByteFrequencyData(buf);
+            let sum = 0;
+            for (let i = 0; i < buf.length; i++) sum += buf[i];
+            const avg = sum / Math.max(1, buf.length);
+            setMicLevel(Math.min(100, Math.round(avg * 1.9)));
+          }, 120);
+        } catch {
+        }
+      };
       const createPeer = () => {
         if (pcRef.current) return pcRef.current;
         const pc = new RTCPeerConnection({
-          iceServers: [{ urls: "stun:stun.l.google.com:19302" }, { urls: "stun:stun1.l.google.com:19302" }]
+          iceServers: [
+            { urls: "stun:stun.l.google.com:19302" },
+            { urls: "stun:stun1.l.google.com:19302" },
+            { urls: "stun:stun2.l.google.com:19302" }
+          ]
         });
         pc.onicecandidate = (ev) => {
           if (ev.candidate && channelRef.current) {
@@ -7022,6 +7232,18 @@ IconIndex=0\r
         pc.ontrack = (ev) => {
           if (remoteAudioRef.current && ev.streams?.[0]) {
             remoteAudioRef.current.srcObject = ev.streams[0];
+            const playPromise = remoteAudioRef.current.play();
+            if (playPromise && typeof playPromise.catch === "function") {
+              playPromise.then(() => setAudioBlocked(false)).catch(() => setAudioBlocked(true));
+            }
+          }
+        };
+        pc.oniceconnectionstatechange = () => {
+          const st = pc.iceConnectionState;
+          if (st === "connected" || st === "completed") {
+            setPeerConnected(true);
+          } else if (st === "disconnected" || st === "failed" || st === "closed") {
+            setPeerConnected(false);
           }
         };
         if (localStreamRef.current) {
@@ -7033,36 +7255,63 @@ IconIndex=0\r
       const initMediaAndSignal = async () => {
         try {
           if (navigator.mediaDevices?.getUserMedia) {
-            const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+            const stream = await navigator.mediaDevices.getUserMedia({
+              audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true }
+            });
+            if (!alive) {
+              stream.getTracks().forEach((tr) => tr.stop());
+              readyResolve();
+              return;
+            }
             localStreamRef.current = stream;
             setCallActive(true);
+            attachMicMeter(stream);
           }
         } catch {
-          setStatusMsg(isRtlLang(userLang) ? "تنبيه: تم منع الميكروفون، يمكنك استعمال المحادثة المكتوبة أو السماح بالمايك." : "Mic blocked: you can enable microphone or type turns below.");
+          if (alive) {
+            setStatusMsg(isRtlLang(userLang) ? "تنبيه: يرجى السماح بصلاحية الميكروفون للمكالمة الصوتية، أو استخدم الإرسال المكتوب أسفله." : "Please allow microphone access for voice call or type turns below.");
+          }
         } finally {
           readyResolve();
         }
-        const pc = createPeer();
-        if (isHost) {
-          try {
-            const offer = await pc.createOffer();
-            await pc.setLocalDescription(offer);
-            chan.send({
-              type: "broadcast",
-              event: "signal",
-              payload: { kind: "offer", sdp: offer, from: profile.id }
-            });
-          } catch {
-          }
-        }
+        if (!alive) return;
+        createPeer();
+        chan.send({
+          type: "broadcast",
+          event: "signal",
+          payload: { kind: "ready", from: profile.id }
+        });
       };
+      const readyPingInterval = setInterval(() => {
+        if (!alive || !channelRef.current) return;
+        const pc = pcRef.current;
+        if (pc && (pc.iceConnectionState === "connected" || pc.iceConnectionState === "completed")) return;
+        channelRef.current.send({
+          type: "broadcast",
+          event: "signal",
+          payload: { kind: "ready", from: profile.id }
+        });
+      }, 2200);
       chan.on("broadcast", { event: "signal" }, async ({ payload }) => {
         if (!payload || payload.from === profile.id) return;
         await mediaReady;
+        if (!alive) return;
         const pc = createPeer();
         try {
-          if (payload.kind === "offer" && payload.sdp) {
+          if (payload.kind === "ready" && isHost) {
+            if (pc.signalingState === "stable" && (!offeredOnce || !pc.remoteDescription)) {
+              offeredOnce = true;
+              const offer = await pc.createOffer();
+              await pc.setLocalDescription(offer);
+              chan.send({
+                type: "broadcast",
+                event: "signal",
+                payload: { kind: "offer", sdp: offer, from: profile.id }
+              });
+            }
+          } else if (payload.kind === "offer" && payload.sdp) {
             await pc.setRemoteDescription(new RTCSessionDescription(payload.sdp));
+            await flushIceQueue(pc);
             const answer = await pc.createAnswer();
             await pc.setLocalDescription(answer);
             chan.send({
@@ -7071,10 +7320,15 @@ IconIndex=0\r
               payload: { kind: "answer", sdp: answer, from: profile.id }
             });
           } else if (payload.kind === "answer" && payload.sdp) {
-            await pc.setRemoteDescription(new RTCSessionDescription(payload.sdp));
+            if (pc.signalingState !== "stable") {
+              await pc.setRemoteDescription(new RTCSessionDescription(payload.sdp));
+              await flushIceQueue(pc);
+            }
           } else if (payload.kind === "ice" && payload.candidate) {
             if (pc.remoteDescription) {
               await pc.addIceCandidate(new RTCIceCandidate(payload.candidate));
+            } else {
+              iceQueueRef.current.push(payload.candidate);
             }
           }
         } catch {
@@ -7096,6 +7350,8 @@ IconIndex=0\r
         }
       });
       return () => {
+        alive = false;
+        clearInterval(readyPingInterval);
         stopCallAndStreams();
         try {
           sb.removeChannel(chan);
@@ -7117,6 +7373,7 @@ IconIndex=0\r
       e.preventDefault();
       const cleanCode = friendIdInput.replace(/[^0-9A-Za-z]/g, "").trim();
       if (!cleanCode) return;
+      setSavedFriends(saveFriendEntry(cleanCode, ""));
       setBusy(true);
       setErrMsg("");
       setStatusMsg("");
@@ -7138,6 +7395,7 @@ IconIndex=0\r
           );
           return;
         }
+        setSavedFriends(saveFriendEntry(cleanCode, data.session.guest_username || ""));
         setRoom(data.session);
         setTranscript([]);
         setAiReport(null);
@@ -7169,6 +7427,12 @@ IconIndex=0\r
         tr.enabled = !nextMuted;
       });
       setMicMuted(nextMuted);
+    };
+    const unlockRemoteAudio = () => {
+      if (!remoteAudioRef.current) return;
+      remoteAudioRef.current.muted = false;
+      remoteAudioRef.current.play().then(() => setAudioBlocked(false)).catch(() => {
+      });
     };
     const toggleGermanSpeechCapture = () => {
       const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
@@ -7236,7 +7500,7 @@ IconIndex=0\r
         if (!token) {
           throw new Error(isRtlLang(userLang) ? "يرجى تسجيل الدخول لاستخدام التقييم الذكي." : "Sign-in required for AI evaluation.");
         }
-        const res = await fetch("/api/evaluate-peer-exam", {
+        const res = await fetch(`${getApiBaseUrl()}/api/evaluate-peer-exam`, {
           method: "POST",
           headers: {
             "Content-Type": "application/json",
@@ -7257,7 +7521,7 @@ IconIndex=0\r
         } catch {
         }
         if (!res.ok || !json?.ok || !json?.report) {
-          const errHint = json?.error || (res.status === 404 ? isRtlLang(userLang) ? "خادم التصحيح الذكي متاح فقط عبر رابط الخادم النشط (/api/evaluate-peer-exam)." : "AI evaluator endpoint (/api/evaluate-peer-exam) requires active server backend." : `HTTP ${res.status}`);
+          const errHint = json?.error || `HTTP ${res.status}`;
           throw new Error(errHint);
         }
         setAiReport(json.report);
@@ -7277,7 +7541,66 @@ IconIndex=0\r
         setGrading(false);
       }
     };
+    const playReportAudio = async (key, text, voiceName = "Kore") => {
+      if (playingAudioKey === key || audioBusyKey === key) {
+        stopReportAudio();
+        return;
+      }
+      stopReportAudio();
+      const cleanText = String(text || "").trim();
+      if (!cleanText) return;
+      setAudioBusyKey(key);
+      try {
+        const { data: sessData } = await sb.auth.getSession();
+        const token = sessData?.session?.access_token;
+        if (token) {
+          const res = await fetch(`${getApiBaseUrl()}/api/tts`, {
+            method: "POST",
+            headers: {
+              "Content-Type": "application/json",
+              Authorization: `Bearer ${token}`
+            },
+            body: JSON.stringify({ text: cleanText, voiceName })
+          });
+          if (res.ok) {
+            const json = await res.json();
+            if (json?.ok && json.base64Audio) {
+              const bin = atob(json.base64Audio);
+              const bytes = new Uint8Array(bin.length);
+              for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+              const blob = new Blob([bytes], { type: json.mimeType || "audio/wav" });
+              const url = URL.createObjectURL(blob);
+              reportBlobUrlRef.current = url;
+              const audio = new Audio(url);
+              reportAudioRef.current = audio;
+              setAudioBusyKey(null);
+              setPlayingAudioKey(key);
+              audio.onended = () => stopReportAudio();
+              audio.onerror = () => stopReportAudio();
+              await audio.play();
+              return;
+            }
+          }
+        }
+      } catch {
+      }
+      setAudioBusyKey(null);
+      if (window.speechSynthesis) {
+        setPlayingAudioKey(key);
+        const u = new SpeechSynthesisUtterance(cleanText);
+        u.lang = getSpeechLangTag(userLang);
+        u.rate = 0.98;
+        u.onend = () => setPlayingAudioKey(null);
+        u.onerror = () => setPlayingAudioKey(null);
+        try {
+          window.speechSynthesis.speak(u);
+        } catch {
+          setPlayingAudioKey(null);
+        }
+      }
+    };
     const endPeerSession = async () => {
+      stopReportAudio();
       stopCallAndStreams();
       if (channelRef.current) {
         try {
@@ -7297,6 +7620,23 @@ IconIndex=0\r
       setRoom(null);
       setStatusMsg("");
     };
+    const buildFallbackSpeakerSpeech = (sp) => {
+      if (!sp) return "";
+      if (sp.audioFeedback) return sp.audioFeedback;
+      const m = Array.isArray(sp.mistakes) ? sp.mistakes.join(". ") : "";
+      const corr = Array.isArray(sp.correctedSentences) ? sp.correctedSentences.join(". ") : "";
+      return `${sp.name}: ${sp.score} / ${sp.max || 25}. ${m}. ${corr}`;
+    };
+    const buildFallbackFullSpeech = () => {
+      if (!aiReport) return "";
+      if (aiReport.fullAudioSummary) return aiReport.fullAudioSummary;
+      return [
+        `${aiReport.overallScore} / ${aiReport.maxScore || 75}.`,
+        aiReport.overallSummary || "",
+        buildFallbackSpeakerSpeech(aiReport.speakerA),
+        buildFallbackSpeakerSpeech(aiReport.speakerB)
+      ].filter(Boolean).join(" ");
+    };
     return /* @__PURE__ */ React.createElement("div", { className: "card no-print", style: { padding: 16, borderColor: "var(--sel-border)", marginBottom: 14 } }, /* @__PURE__ */ React.createElement(
       "div",
       {
@@ -7305,7 +7645,7 @@ IconIndex=0\r
       },
       /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 9, minWidth: 0 } }, /* @__PURE__ */ React.createElement("div", { style: { width: 34, height: 34, borderRadius: 10, background: themeSoft(isB2), display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 } }, /* @__PURE__ */ React.createElement(Icon.Users, { c: themeColor, s: 18 })), /* @__PURE__ */ React.createElement("div", { style: { minWidth: 0 } }, /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, fontSize: "0.94rem", color: "var(--ink)" } }, t("friend_exam_title", userLang)), profile?.friend_code && /* @__PURE__ */ React.createElement("div", { className: "mono", style: { fontSize: "0.74rem", color: "var(--muted)", fontWeight: 800 } }, "ID: ", profile.friend_code))),
       /* @__PURE__ */ React.createElement(Icon.ChevronDown, { c: "var(--muted)", s: 17 })
-    ), expanded && /* @__PURE__ */ React.createElement("div", { style: { marginTop: 12, paddingTop: 12, borderTop: "1px solid var(--line)" } }, !user || user.isGuest || !profile?.friend_code ? /* @__PURE__ */ React.createElement("div", { style: { padding: 12, borderRadius: 12, background: "var(--surface)", border: "1px solid var(--line)", fontSize: "0.84rem", color: "var(--muted)", fontWeight: 700 } }, isRtlLang(userLang) ? "سجل الدخول لحسابك باش يبان رقم الـ ID الخاص بك وتقدر تدعو صديقك لامتحان المحادثة المباشر." : "Sign in to get your numeric Friend ID and invite a friend for a live speaking exam.") : /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", gap: 8, padding: "8px 11px", borderRadius: 10, background: "var(--surface)", border: "1px solid var(--line)", marginBottom: 10 } }, /* @__PURE__ */ React.createElement("span", { style: { fontSize: "0.8rem", fontWeight: 800, color: "var(--muted)" } }, t("your_friend_id", userLang)), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 8 } }, /* @__PURE__ */ React.createElement("span", { dir: "ltr", className: "mono", style: { fontWeight: 900, fontSize: "0.95rem", color: "var(--ink)" } }, profile.friend_code), /* @__PURE__ */ React.createElement("button", { type: "button", onClick: copyMyFriendCode, className: "btnI", style: { height: 28, padding: "0 8px", fontSize: "0.74rem" } }, /* @__PURE__ */ React.createElement(Icon.Copy, { s: 13 }), /* @__PURE__ */ React.createElement("span", null, copiedId ? t("copied_btn", userLang) : t("copy_btn", userLang))))), (!room || room.status === "declined" || room.status === "finished") && /* @__PURE__ */ React.createElement("form", { onSubmit: handleInviteFriend, style: { display: "flex", gap: 6, marginBottom: 8 } }, /* @__PURE__ */ React.createElement(
+    ), expanded && /* @__PURE__ */ React.createElement("div", { style: { marginTop: 12, paddingTop: 12, borderTop: "1px solid var(--line)" } }, !user || user.isGuest || !profile?.friend_code ? /* @__PURE__ */ React.createElement("div", { style: { padding: 12, borderRadius: 12, background: "var(--surface)", border: "1px solid var(--line)", fontSize: "0.84rem", color: "var(--muted)", fontWeight: 700 } }, isRtlLang(userLang) ? "سجل الدخول لحسابك باش يبان رقم الـ ID الخاص بك وتقدر تدعو صديقك لامتحان المحادثة المباشر." : "Sign in to get your numeric Friend ID and invite a friend for a live speaking exam.") : /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", gap: 8, padding: "8px 11px", borderRadius: 10, background: "var(--surface)", border: "1px solid var(--line)", marginBottom: 10 } }, /* @__PURE__ */ React.createElement("span", { style: { fontSize: "0.8rem", fontWeight: 800, color: "var(--muted)" } }, t("your_friend_id", userLang)), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 8 } }, /* @__PURE__ */ React.createElement("span", { dir: "ltr", className: "mono", style: { fontWeight: 900, fontSize: "0.95rem", color: "var(--ink)" } }, profile.friend_code), /* @__PURE__ */ React.createElement("button", { type: "button", onClick: copyMyFriendCode, className: "btnI", style: { height: 28, padding: "0 8px", fontSize: "0.74rem" } }, /* @__PURE__ */ React.createElement(Icon.Copy, { s: 13 }), /* @__PURE__ */ React.createElement("span", null, copiedId ? t("copied_btn", userLang) : t("copy_btn", userLang))))), (!room || room.status === "declined" || room.status === "finished") && /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement("form", { onSubmit: handleInviteFriend, style: { display: "flex", gap: 6, marginBottom: 8 } }, /* @__PURE__ */ React.createElement(
       "input",
       {
         type: "text",
@@ -7317,7 +7657,46 @@ IconIndex=0\r
         className: "auth-input",
         style: { marginBottom: 0, flex: 1, padding: "9px 11px", fontSize: "0.86rem" }
       }
-    ), /* @__PURE__ */ React.createElement("button", { type: "submit", disabled: busy || !friendIdInput.trim(), className: "auth-btn btn-check-telc", style: { width: "auto", padding: "9px 12px", fontSize: "0.8rem" } }, /* @__PURE__ */ React.createElement(Icon.PhoneCall, { c: "var(--check-ink)", s: 15 }), /* @__PURE__ */ React.createElement("span", null, busy ? "..." : t("invite_friend_btn", userLang)))), room && room.status === "pending" && /* @__PURE__ */ React.createElement("div", { style: { padding: 12, borderRadius: 12, background: "var(--sel-bg)", border: "1px solid var(--sel-border)", marginBottom: 10, display: "flex", justifyContent: "space-between", alignItems: "center", gap: 8 } }, /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.84rem", fontWeight: 800, color: "var(--ink)" } }, isRtlLang(userLang) ? `في انتظار قبول ${room.guest_username} (#${room.guest_friend_code})...` : `Waiting for ${room.guest_username} (#${room.guest_friend_code})...`), /* @__PURE__ */ React.createElement("button", { type: "button", onClick: endPeerSession, className: "btn-prev-bar", style: { padding: "5px 10px", fontSize: "0.76rem" } }, t("end_session_btn", userLang))), room && room.status === "active" && /* @__PURE__ */ React.createElement("div", { style: { display: "flex", flexDirection: "column", gap: 10 } }, /* @__PURE__ */ React.createElement("audio", { ref: remoteAudioRef, autoPlay: true, playsInline: true }), /* @__PURE__ */ React.createElement("div", { style: { padding: 10, borderRadius: 12, background: "var(--okbg)", border: "1px solid var(--line)", display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: 8 } }, /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.82rem", fontWeight: 900, color: "var(--okc)" } }, room.host_username, " (A) & ", room.guest_username, " (B)"), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", gap: 6, flexWrap: "wrap" } }, callActive && /* @__PURE__ */ React.createElement("button", { type: "button", onClick: toggleMicMute, className: "btnI", style: { height: 32, fontSize: "0.75rem" } }, micMuted ? /* @__PURE__ */ React.createElement(Icon.MicOff, { c: "var(--badc)", s: 14 }) : /* @__PURE__ */ React.createElement(Icon.Mic, { c: "var(--okc)", s: 14 }), /* @__PURE__ */ React.createElement("span", null, micMuted ? t("mic_off", userLang) : t("mic_on", userLang))), /* @__PURE__ */ React.createElement(
+    ), /* @__PURE__ */ React.createElement("button", { type: "submit", disabled: busy || !friendIdInput.trim(), className: "auth-btn btn-check-telc", style: { width: "auto", padding: "9px 12px", fontSize: "0.8rem" } }, /* @__PURE__ */ React.createElement(Icon.PhoneCall, { c: "var(--check-ink)", s: 15 }), /* @__PURE__ */ React.createElement("span", null, busy ? "..." : t("invite_friend_btn", userLang)))), savedFriends.length > 0 && /* @__PURE__ */ React.createElement("div", { style: { marginBottom: 8 } }, /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.74rem", fontWeight: 800, color: "var(--muted)", marginBottom: 5 } }, t("saved_friends_lbl", userLang)), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", flexWrap: "wrap", gap: 6 } }, savedFriends.map((sf) => {
+      const isSel = friendIdInput.replace(/[^0-9A-Za-z]/g, "").trim() === sf.friendCode;
+      return /* @__PURE__ */ React.createElement(
+        "div",
+        {
+          key: sf.friendCode,
+          style: {
+            display: "inline-flex",
+            alignItems: "center",
+            gap: 5,
+            padding: "4px 9px",
+            borderRadius: 8,
+            background: isSel ? "var(--sel-bg)" : "var(--surface)",
+            border: `1px solid ${isSel ? "var(--sel-border)" : "var(--line)"}`,
+            fontSize: "0.76rem",
+            fontWeight: 800
+          }
+        },
+        /* @__PURE__ */ React.createElement(
+          "button",
+          {
+            type: "button",
+            onClick: () => setFriendIdInput(sf.friendCode),
+            style: { background: "none", border: "none", color: "var(--ink)", fontWeight: 900, cursor: "pointer", padding: 0, display: "inline-flex", alignItems: "center", gap: 5 }
+          },
+          /* @__PURE__ */ React.createElement("span", { dir: "ltr", className: "mono" }, sf.friendCode),
+          sf.username && /* @__PURE__ */ React.createElement("span", { style: { color: "var(--muted)", fontWeight: 700 } }, "(", sf.username, ")")
+        ),
+        /* @__PURE__ */ React.createElement(
+          "button",
+          {
+            type: "button",
+            onClick: () => setSavedFriends(removeSavedFriendEntry(sf.friendCode)),
+            style: { background: "none", border: "none", color: "var(--muted)", cursor: "pointer", padding: 0, display: "inline-flex" },
+            "aria-label": "Remove saved friend"
+          },
+          /* @__PURE__ */ React.createElement(Icon.X, { s: 12, c: "var(--muted)" })
+        )
+      );
+    })))), room && room.status === "pending" && /* @__PURE__ */ React.createElement("div", { style: { padding: 12, borderRadius: 12, background: "var(--sel-bg)", border: "1px solid var(--sel-border)", marginBottom: 10, display: "flex", justifyContent: "space-between", alignItems: "center", gap: 8 } }, /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.84rem", fontWeight: 800, color: "var(--ink)" } }, isRtlLang(userLang) ? `في انتظار قبول ${room.guest_username} (#${room.guest_friend_code})...` : `Waiting for ${room.guest_username} (#${room.guest_friend_code})...`), /* @__PURE__ */ React.createElement("button", { type: "button", onClick: endPeerSession, className: "btn-prev-bar", style: { padding: "5px 10px", fontSize: "0.76rem" } }, t("end_session_btn", userLang))), room && room.status === "active" && /* @__PURE__ */ React.createElement("div", { style: { display: "flex", flexDirection: "column", gap: 10 } }, /* @__PURE__ */ React.createElement("audio", { ref: remoteAudioRef, autoPlay: true, playsInline: true }), /* @__PURE__ */ React.createElement("div", { style: { padding: 11, borderRadius: 12, background: peerConnected ? "var(--okbg)" : "var(--surface)", border: `1.5px solid ${peerConnected ? "var(--okc)" : "var(--gold-border)"}`, display: "flex", flexDirection: "column", gap: 8 } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: 8 } }, /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.84rem", fontWeight: 900, color: peerConnected ? "var(--okc)" : "var(--gold)" } }, room.host_username, " (A) & ", room.guest_username, " (B)"), /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.74rem", fontWeight: 800, color: peerConnected ? "var(--okc)" : "var(--muted)", marginTop: 2 } }, peerConnected ? t("call_connected", userLang) : t("call_connecting", userLang))), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", gap: 6, flexWrap: "wrap" } }, audioBlocked && /* @__PURE__ */ React.createElement("button", { type: "button", onClick: unlockRemoteAudio, className: "gold-cta", style: { padding: "5px 10px", borderRadius: 8, fontSize: "0.75rem", display: "inline-flex", alignItems: "center", gap: 4 } }, /* @__PURE__ */ React.createElement(Icon.Volume, { c: "var(--gold-btn-ink)", s: 14 }), /* @__PURE__ */ React.createElement("span", null, t("call_enable_audio", userLang))), callActive && /* @__PURE__ */ React.createElement("button", { type: "button", onClick: toggleMicMute, className: "btnI", style: { height: 32, fontSize: "0.75rem" } }, micMuted ? /* @__PURE__ */ React.createElement(Icon.MicOff, { c: "var(--badc)", s: 14 }) : /* @__PURE__ */ React.createElement(Icon.Mic, { c: "var(--okc)", s: 14 }), /* @__PURE__ */ React.createElement("span", null, micMuted ? t("mic_off", userLang) : t("mic_on", userLang))), /* @__PURE__ */ React.createElement(
       "button",
       {
         type: "button",
@@ -7327,7 +7706,7 @@ IconIndex=0\r
       },
       /* @__PURE__ */ React.createElement(Icon.Mic, { c: sttActive ? "var(--okc)" : "var(--text)", s: 14 }),
       /* @__PURE__ */ React.createElement("span", null, sttActive ? "DE Live REC" : "DE Dictation")
-    ), /* @__PURE__ */ React.createElement("button", { type: "button", onClick: endPeerSession, className: "btn-prev-bar", style: { padding: "5px 9px", fontSize: "0.75rem", color: "var(--badc)" } }, t("end_session_btn", userLang))))), statusMsg && /* @__PURE__ */ React.createElement("div", { style: { padding: 8, borderRadius: 9, background: "var(--surface)", color: "var(--muted)", fontSize: "0.8rem", fontWeight: 700, marginTop: 6 } }, statusMsg), errMsg && /* @__PURE__ */ React.createElement("div", { style: { padding: 8, borderRadius: 9, background: "var(--badbg)", color: "var(--badc)", fontSize: "0.8rem", fontWeight: 800, marginTop: 6 } }, errMsg), (room?.status === "active" || transcript.length > 0) && /* @__PURE__ */ React.createElement("div", { style: { marginTop: 10 } }, /* @__PURE__ */ React.createElement("div", { style: { maxHeight: 170, overflowY: "auto", padding: 10, borderRadius: 12, background: "var(--surface)", border: "1px solid var(--line)", marginBottom: 8 } }, transcript.length === 0 ? /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.8rem", color: "var(--muted)" } }, isRtlLang(userLang) ? "ابدؤوا الحوار بالألمانية حول موضوع الدرس..." : "Start your German dialogue on this lesson topic...") : transcript.map((item) => /* @__PURE__ */ React.createElement("div", { key: item.id, className: "de", style: { fontSize: "0.84rem", padding: "5px 0", borderBottom: "1px solid var(--line)" } }, /* @__PURE__ */ React.createElement("strong", { style: { color: item.speakerRole === "A" ? themeColor : "var(--gold)" } }, "[", item.speakerRole, "] ", item.speakerName, ":"), " ", /* @__PURE__ */ React.createElement("span", null, item.text))), interimText && /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontSize: "0.8rem", color: "var(--muted)", fontStyle: "italic", marginTop: 4 } }, "... ", interimText)), /* @__PURE__ */ React.createElement(
+    ), /* @__PURE__ */ React.createElement("button", { type: "button", onClick: endPeerSession, className: "btn-prev-bar", style: { padding: "5px 9px", fontSize: "0.75rem", color: "var(--badc)" } }, t("end_session_btn", userLang)))), callActive && !micMuted && /* @__PURE__ */ React.createElement("div", { style: { height: 5, borderRadius: 4, background: "var(--line)", overflow: "hidden" } }, /* @__PURE__ */ React.createElement("div", { style: { height: "100%", width: `${micLevel}%`, background: "var(--okc)", transition: "width 0.1s linear" } })))), statusMsg && /* @__PURE__ */ React.createElement("div", { style: { padding: 8, borderRadius: 9, background: "var(--surface)", color: "var(--muted)", fontSize: "0.8rem", fontWeight: 700, marginTop: 6 } }, statusMsg), errMsg && /* @__PURE__ */ React.createElement("div", { style: { padding: 8, borderRadius: 9, background: "var(--badbg)", color: "var(--badc)", fontSize: "0.8rem", fontWeight: 800, marginTop: 6 } }, errMsg), (room?.status === "active" || transcript.length > 0) && /* @__PURE__ */ React.createElement("div", { style: { marginTop: 10 } }, /* @__PURE__ */ React.createElement("div", { style: { maxHeight: 170, overflowY: "auto", padding: 10, borderRadius: 12, background: "var(--surface)", border: "1px solid var(--line)", marginBottom: 8 } }, transcript.length === 0 ? /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.8rem", color: "var(--muted)" } }, isRtlLang(userLang) ? "ابدؤوا الحوار بالألمانية حول موضوع الدرس..." : "Start your German dialogue on this lesson topic...") : transcript.map((item) => /* @__PURE__ */ React.createElement("div", { key: item.id, className: "de", style: { fontSize: "0.84rem", padding: "5px 0", borderBottom: "1px solid var(--line)" } }, /* @__PURE__ */ React.createElement("strong", { style: { color: item.speakerRole === "A" ? themeColor : "var(--gold)" } }, "[", item.speakerRole, "] ", item.speakerName, ":"), " ", /* @__PURE__ */ React.createElement("span", null, item.text))), interimText && /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontSize: "0.8rem", color: "var(--muted)", fontStyle: "italic", marginTop: 4 } }, "... ", interimText)), /* @__PURE__ */ React.createElement(
       "form",
       {
         onSubmit: (e) => {
@@ -7361,7 +7740,47 @@ IconIndex=0\r
       },
       /* @__PURE__ */ React.createElement(Icon.Spark, { c: "var(--check-ink)", s: 16 }),
       /* @__PURE__ */ React.createElement("span", null, grading ? t("analyzing_txt", userLang) : t("ai_grade_peer_btn", userLang))
-    )), aiReport && /* @__PURE__ */ React.createElement("div", { style: { marginTop: 12, padding: 14, borderRadius: 12, background: "var(--surface)", border: "1px solid var(--line)" } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 8 } }, /* @__PURE__ */ React.createElement("span", { style: { fontWeight: 900, fontSize: "0.96rem", color: aiReport.passed ? "var(--okc)" : "var(--gold)" } }, aiReport.overallScore, " / ", aiReport.maxScore || 75, " · ", aiReport.passed ? t("correct", userLang) : t("codes_needs_practice", userLang))), aiReport.overallSummary && /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.84rem", lineHeight: 1.6, marginBottom: 8 } }, aiReport.overallSummary), aiReport.topicAdherenceNote && /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.8rem", color: "var(--muted)", marginBottom: 10 } }, aiReport.topicAdherenceNote), [aiReport.speakerA, aiReport.speakerB].filter(Boolean).map((sp, i) => /* @__PURE__ */ React.createElement("div", { key: i, style: { padding: 10, borderRadius: 10, background: "var(--card)", border: "1px solid var(--line)", marginTop: 8 } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 6 } }, /* @__PURE__ */ React.createElement("strong", { className: "de" }, sp.name), /* @__PURE__ */ React.createElement("span", { className: "mono", style: { fontWeight: 900, color: themeColor } }, sp.score, " / ", sp.max || 25)), Array.isArray(sp.mistakes) && sp.mistakes.length > 0 && /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.8rem", color: "var(--badc)", marginBottom: 4 } }, sp.mistakes.map((m, j) => /* @__PURE__ */ React.createElement("div", { key: j }, "• ", m))), Array.isArray(sp.correctedSentences) && sp.correctedSentences.length > 0 && /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontSize: "0.82rem", color: "var(--okc)", marginBottom: 4 } }, sp.correctedSentences.map((c, j) => /* @__PURE__ */ React.createElement("div", { key: j }, "→ ", c))), Array.isArray(sp.missingPoints) && sp.missingPoints.length > 0 && /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.78rem", color: "var(--muted)" } }, sp.missingPoints.map((mp, j) => /* @__PURE__ */ React.createElement("div", { key: j }, "- ", mp)))))))));
+    )), aiReport && /* @__PURE__ */ React.createElement("div", { style: { marginTop: 12, padding: 14, borderRadius: 12, background: "var(--surface)", border: "1px solid var(--line)" } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: 8, marginBottom: 8 } }, /* @__PURE__ */ React.createElement("span", { style: { fontWeight: 900, fontSize: "0.96rem", color: aiReport.passed ? "var(--okc)" : "var(--gold)" } }, aiReport.overallScore, " / ", aiReport.maxScore || 75, " · ", aiReport.passed ? t("correct", userLang) : t("codes_needs_practice", userLang)), /* @__PURE__ */ React.createElement(
+      "button",
+      {
+        type: "button",
+        onClick: () => playReportAudio("full", buildFallbackFullSpeech(), "Kore"),
+        className: "btn-prev-bar",
+        style: {
+          padding: "6px 11px",
+          fontSize: "0.76rem",
+          background: playingAudioKey === "full" ? "var(--badc)" : "var(--ink)",
+          color: playingAudioKey === "full" ? "#FFFFFF" : "var(--card)",
+          display: "inline-flex",
+          alignItems: "center",
+          gap: 6
+        }
+      },
+      playingAudioKey === "full" ? /* @__PURE__ */ React.createElement(Icon.Pause, { c: "#FFFFFF", s: 14 }) : /* @__PURE__ */ React.createElement(Icon.Volume, { c: "var(--card)", s: 15 }),
+      /* @__PURE__ */ React.createElement("span", null, audioBusyKey === "full" ? "..." : playingAudioKey === "full" ? t("stop_audio_btn", userLang) : t("listen_full_report", userLang))
+    )), aiReport.overallSummary && /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.84rem", lineHeight: 1.6, marginBottom: 8 } }, aiReport.overallSummary), aiReport.topicAdherenceNote && /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.8rem", color: "var(--muted)", marginBottom: 10 } }, aiReport.topicAdherenceNote), [
+      { key: "A", sp: aiReport.speakerA, voice: "Kore" },
+      { key: "B", sp: aiReport.speakerB, voice: "Charon" }
+    ].filter((x) => Boolean(x.sp)).map(({ key: spKey, sp, voice }) => /* @__PURE__ */ React.createElement("div", { key: spKey, style: { padding: 11, borderRadius: 10, background: "var(--card)", border: "1px solid var(--line)", marginTop: 8 } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: 6, marginBottom: 6 } }, /* @__PURE__ */ React.createElement("strong", { className: "de" }, sp.name), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 8 } }, /* @__PURE__ */ React.createElement(
+      "button",
+      {
+        type: "button",
+        onClick: () => playReportAudio(spKey, buildFallbackSpeakerSpeech(sp), voice),
+        className: "btn-prev-bar",
+        style: {
+          padding: "4px 9px",
+          fontSize: "0.74rem",
+          background: playingAudioKey === spKey ? "var(--badc)" : "var(--surface)",
+          color: playingAudioKey === spKey ? "#FFFFFF" : "var(--ink)",
+          borderColor: playingAudioKey === spKey ? "var(--badc)" : "var(--gold-border)",
+          display: "inline-flex",
+          alignItems: "center",
+          gap: 5
+        }
+      },
+      playingAudioKey === spKey ? /* @__PURE__ */ React.createElement(Icon.Pause, { c: "#FFFFFF", s: 12 }) : /* @__PURE__ */ React.createElement(Icon.Volume, { c: "var(--gold)", s: 13 }),
+      /* @__PURE__ */ React.createElement("span", null, audioBusyKey === spKey ? "..." : playingAudioKey === spKey ? t("stop_audio_btn", userLang) : `${t("listen_speaker_report", userLang)} ${sp.name}`)
+    ), /* @__PURE__ */ React.createElement("span", { className: "mono", style: { fontWeight: 900, color: themeColor } }, sp.score, " / ", sp.max || 25))), sp.audioFeedback && /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.82rem", color: "var(--text)", lineHeight: 1.6, marginBottom: 6, padding: 8, borderRadius: 8, background: "var(--surface)" } }, sp.audioFeedback), Array.isArray(sp.mistakes) && sp.mistakes.length > 0 && /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.8rem", color: "var(--badc)", marginBottom: 4 } }, sp.mistakes.map((m, j) => /* @__PURE__ */ React.createElement("div", { key: j }, "• ", m))), Array.isArray(sp.correctedSentences) && sp.correctedSentences.length > 0 && /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontSize: "0.82rem", color: "var(--okc)", marginBottom: 4 } }, sp.correctedSentences.map((c, j) => /* @__PURE__ */ React.createElement("div", { key: j }, "→ ", c))), Array.isArray(sp.missingPoints) && sp.missingPoints.length > 0 && /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.78rem", color: "var(--muted)" } }, sp.missingPoints.map((mp, j) => /* @__PURE__ */ React.createElement("div", { key: j }, "- ", mp)))))))));
   }
   function SprechenDetail({ lesson, onBack, userLang, lessonList, onOpenLesson, dark, onToggleDark, user, profile, initialPeerRoom, initialScrollY = 0 }) {
     const [showTrans, setShowTrans] = useState(false);
@@ -8006,8 +8425,22 @@ IconIndex=0\r
     const [aiBusy, setAiBusy] = useState(false);
     const [aiError, setAiError] = useState("");
     const [aiResponse, setAiResponse] = useState(null);
+    const [showQuickPwBox, setShowQuickPwBox] = useState(false);
     const toggleDrawer = (uid, key) => {
       setOpenDrawers((prev) => ({ ...prev, [uid]: prev[uid] === key ? null : key }));
+    };
+    const formatLastSeenAr = (ts) => {
+      if (!ts) return "";
+      const ms = Date.now() - new Date(ts).getTime();
+      if (!Number.isFinite(ms) || ms < 0) return "";
+      const mins = Math.floor(ms / 6e4);
+      if (mins < 2) return "منذ لحظات";
+      if (mins < 60) return `منذ ${mins} د`;
+      const hrs = Math.floor(mins / 60);
+      if (hrs < 24) return `منذ ${hrs} س`;
+      const days = Math.floor(hrs / 24);
+      if (days <= 30) return `منذ ${days} ي`;
+      return String(ts).slice(0, 10);
     };
     const showOk = (m) => {
       setOkMsg(m);
@@ -8386,20 +8819,49 @@ IconIndex=0\r
       setAiResponse(null);
       try {
         const { data: sessData } = await sb.auth.getSession();
-        const token = sessData?.session?.access_token;
+        let token = sessData?.session?.access_token;
+        if (!token) {
+          const { data: refData } = await sb.auth.refreshSession();
+          token = refData?.session?.access_token;
+        }
         if (!token) throw new Error("انتهت جلسة المصادقة، يرجى إعادة تسجيل الدخول");
-        const res = await fetch("/api/admin-ai", {
+        const compactUsers = (users || []).map((u) => ({
+          id: u.id,
+          username: u.username,
+          friend_code: u.friend_code,
+          role: u.role,
+          is_paid: u.is_paid,
+          plan_type: u.plan_type,
+          paid_until: u.paid_until,
+          is_banned: u.is_banned,
+          has_active_session: u.has_active_session,
+          device_count: u.device_count,
+          created_at: u.created_at
+        }));
+        const apiUrl = `${getApiBaseUrl()}/api/admin-ai`;
+        const callAi = (tk) => fetch(apiUrl, {
           method: "POST",
           headers: {
             "Content-Type": "application/json",
-            Authorization: `Bearer ${token}`
+            Authorization: `Bearer ${tk}`
           },
           body: JSON.stringify({
             instruction: promptTxt,
-            usersSummary: users,
+            usersSummary: compactUsers,
             stats
           })
         });
+        let res = await callAi(token);
+        if (res.status === 401 || res.status === 403) {
+          try {
+            const { data: refData } = await sb.auth.refreshSession();
+            const refreshedToken = refData?.session?.access_token;
+            if (refreshedToken) {
+              res = await callAi(refreshedToken);
+            }
+          } catch {
+          }
+        }
         const rawText = await res.text();
         let json = null;
         try {
@@ -8407,14 +8869,16 @@ IconIndex=0\r
         } catch {
         }
         if (!res.ok || !json?.ok) {
-          if (res.status === 404) {
-            throw new Error("خدمة المساعد الذكي تتطلب تشغيل الخادم الداعم للذكاء الاصطناعي. يمكنك في المقابل البحث وتنفيذ كل الأوامر مباشرة من تبويب الأعضاء والحسابات.");
-          }
           throw new Error(json?.error || `تعذر الاتصال بالمساعد الذكي (رمز ${res.status})`);
         }
         setAiResponse(json.result);
       } catch (ex) {
-        setAiError(translateErrorAr(ex?.message));
+        const rawMsg = String(ex?.message || "");
+        if (/Failed to fetch|NetworkError|Load failed/i.test(rawMsg)) {
+          setAiError("تعذر الوصول إلى خادم الذكاء الاصطناعي حالياً، تحقق من الاتصال بالإنترنت ثم أعد المحاولة.");
+        } else {
+          setAiError(translateErrorAr(rawMsg));
+        }
       } finally {
         setAiBusy(false);
       }
@@ -8500,42 +8964,71 @@ IconIndex=0\r
       const activeDrawer = openDrawers[u.id] || null;
       const isProtectedTarget = Boolean(u.is_owner || u.is_self || !isOwner && u.role === "admin");
       const adminRoleBadge = isOwner ? u.is_owner ? "المشرف الأعلى" : "مشرف مفوّض" : "حساب مشرف";
+      const isOnlineNow = Boolean(u.has_active_session);
+      const lastSeenLabel = !isOnlineNow ? formatLastSeenAr(u.last_seen_at) : "";
       return /* @__PURE__ */ React.createElement(
         "div",
         {
           key: u.id,
           className: "card",
           style: {
-            padding: 14,
+            padding: 13,
             marginBottom: 0,
-            borderColor: u.is_banned ? "var(--badc)" : isPro ? "var(--gold-border)" : "var(--line)",
+            borderColor: u.is_banned ? "var(--badc)" : isOnlineNow ? "var(--okc)" : isPro ? "var(--gold-border)" : "var(--line)",
             background: "var(--card)"
           }
         },
-        /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "flex-start", gap: 10, marginBottom: 8, flexWrap: "wrap" } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 8, flexWrap: "wrap" } }, /* @__PURE__ */ React.createElement("span", { style: { fontWeight: 900, fontSize: "1rem", color: "var(--ink)" } }, u.username), /* @__PURE__ */ React.createElement("span", { className: "mono", style: { fontSize: "0.74rem", padding: "2px 8px", borderRadius: 7, background: "var(--surface)", border: "1px solid var(--line)", fontWeight: 900, color: "var(--text)" } }, "المعرّف: ", u.friend_code || "---"), u.role === "admin" && /* @__PURE__ */ React.createElement("span", { style: { fontSize: "0.72rem", padding: "2px 8px", borderRadius: 7, background: "var(--sel-bg)", color: "var(--sel-ink)", border: "1px solid var(--sel-border)", fontWeight: 900 } }, adminRoleBadge)), /* @__PURE__ */ React.createElement(
+        /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", gap: 8, marginBottom: 8, flexWrap: "wrap" } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 7, flexWrap: "wrap" } }, /* @__PURE__ */ React.createElement(
+          "span",
+          {
+            title: isOnlineNow ? "متصل الآن" : "غير متصل",
+            style: {
+              width: 9,
+              height: 9,
+              borderRadius: "50%",
+              display: "inline-block",
+              flexShrink: 0,
+              background: isOnlineNow ? "#22c55e" : "var(--muted)",
+              boxShadow: isOnlineNow ? "0 0 8px rgba(34,197,94,0.75)" : "none"
+            }
+          }
+        ), /* @__PURE__ */ React.createElement("span", { style: { fontWeight: 900, fontSize: "0.98rem", color: "var(--ink)" } }, u.username), /* @__PURE__ */ React.createElement("span", { className: "mono", style: { fontSize: "0.74rem", padding: "2px 7px", borderRadius: 6, background: "var(--surface)", border: "1px solid var(--line)", fontWeight: 900, color: "var(--text)" } }, "ID: ", u.friend_code || "---"), u.role === "admin" && /* @__PURE__ */ React.createElement("span", { style: { fontSize: "0.7rem", padding: "2px 7px", borderRadius: 6, background: "var(--sel-bg)", color: "var(--sel-ink)", border: "1px solid var(--sel-border)", fontWeight: 900 } }, adminRoleBadge)), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 6, flexWrap: "wrap" } }, /* @__PURE__ */ React.createElement(
           "span",
           {
             style: {
-              fontSize: "0.75rem",
+              fontSize: "0.72rem",
               fontWeight: 900,
-              padding: "3px 9px",
-              borderRadius: 8,
+              padding: "2px 8px",
+              borderRadius: 6,
+              background: isOnlineNow ? "var(--okbg)" : "var(--surface)",
+              color: isOnlineNow ? "var(--okc)" : "var(--muted)",
+              border: `1px solid ${isOnlineNow ? "var(--okc)" : "var(--line)"}`
+            }
+          },
+          isOnlineNow ? "متصل الآن" : lastSeenLabel ? `خارج (${lastSeenLabel})` : "غير متصل"
+        ), /* @__PURE__ */ React.createElement(
+          "span",
+          {
+            style: {
+              fontSize: "0.72rem",
+              fontWeight: 900,
+              padding: "2px 8px",
+              borderRadius: 6,
               background: u.is_banned ? "var(--badbg)" : isPro ? "var(--okbg)" : "var(--surface)",
               color: u.is_banned ? "var(--badc)" : isPro ? "var(--okc)" : "var(--muted)",
               border: "1px solid var(--line)"
             }
           },
-          u.is_banned ? "حساب محظور وموقوف" : isFreeGrant ? `منحة مجانية (${translatePlanAr(u.plan_type)})` : isPro ? `دافع ومفعّل (${translatePlanAr(u.plan_type)})` : "غير دافع (مجاني)"
-        )),
-        /* @__PURE__ */ React.createElement("div", { style: { display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(145px, 1fr))", gap: 6, padding: 9, borderRadius: 10, background: "var(--surface)", fontSize: "0.76rem", color: "var(--muted)", marginBottom: 10 } }, /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("strong", { style: { color: "var(--text)" } }, "تاريخ التسجيل:"), " ", /* @__PURE__ */ React.createElement("span", { dir: "ltr", className: "mono" }, regDate)), /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("strong", { style: { color: "var(--text)" } }, "الصلاحية حتى:"), " ", /* @__PURE__ */ React.createElement("span", { dir: "ltr", className: "mono" }, expDate)), /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("strong", { style: { color: "var(--text)" } }, "الأجهزة (", u.device_count || 0, "):"), " ", platTxt), /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("strong", { style: { color: "var(--text)" } }, "الحالة:"), " ", /* @__PURE__ */ React.createElement("span", { style: { fontWeight: 900, color: u.has_active_session ? "var(--okc)" : "var(--muted)" } }, u.has_active_session ? "متصل الآن" : "غير متصل"))),
-        /* @__PURE__ */ React.createElement("div", { style: { display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(110px, 1fr))", gap: 6 } }, [
-          { k: "plan", label: "الاشتراك والمدة", I: Icon.Crown },
-          { k: "password", label: "كلمة السر", I: Icon.Key },
-          { k: "notice", label: "إشعار خاص", I: Icon.Send },
-          { k: "security", label: "الأمان والحساب", I: Icon.Shield }
+          u.is_banned ? "محظور" : isFreeGrant ? `منحة (${translatePlanAr(u.plan_type)})` : isPro ? `مفعّل (${translatePlanAr(u.plan_type)})` : "مجاني"
+        ))),
+        /* @__PURE__ */ React.createElement("div", { style: { display: "flex", flexWrap: "wrap", gap: "6px 14px", padding: "7px 10px", borderRadius: 8, background: "var(--surface)", fontSize: "0.74rem", color: "var(--muted)", marginBottom: 9 } }, /* @__PURE__ */ React.createElement("span", null, "التسجيل: ", /* @__PURE__ */ React.createElement("span", { dir: "ltr", className: "mono", style: { color: "var(--text)" } }, regDate.slice(0, 10))), /* @__PURE__ */ React.createElement("span", null, "الصلاحية: ", /* @__PURE__ */ React.createElement("span", { dir: "ltr", className: "mono", style: { color: "var(--text)" } }, expDate)), /* @__PURE__ */ React.createElement("span", null, "الأجهزة (", u.device_count || 0, "): ", /* @__PURE__ */ React.createElement("span", { style: { color: "var(--text)" } }, platTxt))),
+        /* @__PURE__ */ React.createElement("div", { style: { display: "grid", gridTemplateColumns: "repeat(4, minmax(0, 1fr))", gap: 6 } }, [
+          { k: "plan", label: "الاشتراك" },
+          { k: "password", label: "كلمة السر" },
+          { k: "notice", label: "رسالة" },
+          { k: "security", label: "الأمان" }
         ].map((btn) => {
           const isOpen = activeDrawer === btn.k;
-          const BIcon = btn.I;
           return /* @__PURE__ */ React.createElement(
             "button",
             {
@@ -8544,19 +9037,16 @@ IconIndex=0\r
               onClick: () => toggleDrawer(u.id, btn.k),
               className: "btn-prev-bar",
               style: {
-                padding: "8px 8px",
-                fontSize: "0.76rem",
-                display: "flex",
-                alignItems: "center",
-                justifyContent: "center",
-                gap: 5,
+                padding: "7px 6px",
+                borderRadius: 9,
+                fontSize: "0.75rem",
+                fontWeight: 800,
                 background: isOpen ? "var(--check-bg)" : "var(--surface)",
                 color: isOpen ? "var(--check-ink)" : "var(--text)",
                 borderColor: isOpen ? "var(--gold-border)" : "var(--line)"
               }
             },
-            /* @__PURE__ */ React.createElement(BIcon, { c: isOpen ? "var(--check-ink)" : "var(--gold)", s: 14 }),
-            /* @__PURE__ */ React.createElement("span", null, btn.label)
+            btn.label
           );
         })),
         activeDrawer === "plan" && /* @__PURE__ */ React.createElement("div", { style: { marginTop: 10, padding: 11, borderRadius: 10, background: "var(--surface)", border: "1px solid var(--line)" } }, /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.75rem", fontWeight: 900, color: "var(--muted)", marginBottom: 6 } }, "منح اشتراك مجاني سريع أو تمديد المدة:"), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", flexWrap: "wrap", gap: 5, marginBottom: 9 } }, /* @__PURE__ */ React.createElement("button", { type: "button", disabled: isBusy, onClick: () => handleSetPlan(u.id, 1, true), className: "btn-prev-bar", style: { padding: "6px 9px", fontSize: "0.74rem" } }, "+ 1 يوم مجاناً"), /* @__PURE__ */ React.createElement("button", { type: "button", disabled: isBusy, onClick: () => handleSetPlan(u.id, 7, true), className: "btn-prev-bar", style: { padding: "6px 9px", fontSize: "0.74rem" } }, "+ 7 أيام مجاناً"), /* @__PURE__ */ React.createElement("button", { type: "button", disabled: isBusy, onClick: () => handleSetPlan(u.id, 15, true), className: "btn-prev-bar", style: { padding: "6px 9px", fontSize: "0.74rem" } }, "+ 15 يوماً مجاناً"), /* @__PURE__ */ React.createElement("button", { type: "button", disabled: isBusy, onClick: () => handleSetPlan(u.id, 30, true), className: "gold-cta", style: { padding: "6px 10px", borderRadius: 8, fontSize: "0.74rem" } }, "+ 30 يوماً مجاناً"), /* @__PURE__ */ React.createElement("button", { type: "button", disabled: isBusy, onClick: () => handleSetPlan(u.id, 90, true), className: "gold-cta", style: { padding: "6px 10px", borderRadius: 8, fontSize: "0.74rem" } }, "+ 90 يوماً مجاناً"), /* @__PURE__ */ React.createElement("button", { type: "button", disabled: isBusy, onClick: () => handleSetPlan(u.id, 3650, true), className: "btn-prev-bar", style: { padding: "6px 9px", fontSize: "0.74rem" } }, "مدى الحياة مجاناً")), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", flexWrap: "wrap", gap: 5, alignItems: "center" } }, /* @__PURE__ */ React.createElement(
@@ -8720,20 +9210,54 @@ IconIndex=0\r
         )))
       );
     };
-    return /* @__PURE__ */ React.createElement("div", { className: "overlay", dir: "rtl", onClick: onClose }, /* @__PURE__ */ React.createElement("div", { className: "sheet", style: { maxWidth: 820, width: "96%", maxHeight: "92vh", overflowY: "auto", direction: "rtl" }, onClick: (e) => e.stopPropagation() }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 14, gap: 10, paddingBottom: 12, borderBottom: "1px solid var(--line)" } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 10 } }, /* @__PURE__ */ React.createElement("div", { style: { width: 40, height: 40, borderRadius: 12, background: "var(--gold-soft)", border: "1px solid var(--gold-border)", display: "flex", alignItems: "center", justifyContent: "center" } }, /* @__PURE__ */ React.createElement(Icon.Shield, { c: "var(--gold)", s: 22 })), /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("h2", { style: { margin: 0, fontWeight: 900, fontSize: "1.15rem", color: "var(--ink)" } }, "مركز القيادة والإدارة الشامل"), /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.76rem", color: "var(--muted)", fontWeight: 700 } }, "تحكم كامل في الأعضاء والاشتراكات والأمان والمساعد الذكي"))), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 6 } }, /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => loadDashboard(query), className: "btnI", "aria-label": "تحديث", title: "تحديث البيانات" }, /* @__PURE__ */ React.createElement(Icon.Refresh, { s: 16 })), /* @__PURE__ */ React.createElement("button", { type: "button", onClick: onClose, className: "btnI", "aria-label": "إغلاق" }, /* @__PURE__ */ React.createElement(Icon.X, null)))), /* @__PURE__ */ React.createElement("div", { style: { display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(115px, 1fr))", gap: 8, marginBottom: 14 } }, [
-      { lbl: "إجمالي الحسابات", val: stats.totalUsers || 0, c: "var(--ink)", I: Icon.Users },
-      { lbl: "مفعّلون ودافعون", val: stats.paidUsers || 0, c: "var(--okc)", I: Icon.UserCheck },
-      { lbl: "غير دافعين", val: stats.freeUsers || 0, c: "var(--muted)", I: Icon.UserX },
-      { lbl: "حسابات محظورة", val: stats.bannedUsers || 0, c: "var(--badc)", I: Icon.Ban },
-      { lbl: "متصلون الآن", val: stats.activeNow || 0, c: "var(--gold)", I: Icon.Spark },
-      { lbl: "طلبات معلقة", val: stats.pendingPayments || 0, c: "var(--gold)", I: Icon.Clock }
-    ].map((st, idx) => /* @__PURE__ */ React.createElement("div", { key: idx, className: "card", style: { padding: 10, marginBottom: 0, textAlign: "center" } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "center", marginBottom: 4 } }, /* @__PURE__ */ React.createElement(st.I, { c: st.c, s: 16 })), /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.72rem", color: "var(--muted)", fontWeight: 800 } }, st.lbl), /* @__PURE__ */ React.createElement("div", { className: "mono", style: { fontWeight: 900, fontSize: "1.12rem", color: st.c } }, st.val)))), /* @__PURE__ */ React.createElement("div", { style: { display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(115px, 1fr))", gap: 6, marginBottom: 14 } }, [
-      { id: "users", label: "الأعضاء والحسابات", I: Icon.Users },
-      { id: "ai", label: "المساعد الذكي للقاعدة", I: Icon.Spark },
-      { id: "payments", label: `الطلبات المالية (${stats.pendingPayments || 0})`, I: Icon.Crown },
-      { id: "announcements", label: "الإشعارات والرسائل", I: Icon.Bell },
+    return /* @__PURE__ */ React.createElement("div", { className: "overlay", dir: "rtl", onClick: onClose }, /* @__PURE__ */ React.createElement("div", { className: "sheet", style: { maxWidth: 820, width: "96%", maxHeight: "92vh", overflowY: "auto", direction: "rtl" }, onClick: (e) => e.stopPropagation() }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 12, gap: 10, paddingBottom: 10, borderBottom: "1px solid var(--line)" } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 10 } }, /* @__PURE__ */ React.createElement("div", { style: { width: 36, height: 36, borderRadius: 10, background: "var(--gold-soft)", border: "1px solid var(--gold-border)", display: "flex", alignItems: "center", justifyContent: "center" } }, /* @__PURE__ */ React.createElement(Icon.Shield, { c: "var(--gold)", s: 19 })), /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("h2", { style: { margin: 0, fontWeight: 900, fontSize: "1.08rem", color: "var(--ink)" } }, "لوحة الإدارة السريعة"), /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.74rem", color: "var(--muted)", fontWeight: 700 } }, "الأعضاء، المتصلون الآن، الاشتراكات، والذكاء الاصطناعي"))), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 6 } }, /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => loadDashboard(query), className: "btnI", "aria-label": "تحديث", title: "تحديث مباشر" }, /* @__PURE__ */ React.createElement(Icon.Refresh, { s: 16 })), /* @__PURE__ */ React.createElement("button", { type: "button", onClick: onClose, className: "btnI", "aria-label": "إغلاق" }, /* @__PURE__ */ React.createElement(Icon.X, null)))), /* @__PURE__ */ React.createElement("div", { style: { display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(98px, 1fr))", gap: 6, marginBottom: 12 } }, [
+      { lbl: "الكل", val: stats.totalUsers || 0, c: "var(--ink)", act: () => {
+        setTab("users");
+        setStatusFilter("all");
+      }, active: tab === "users" && statusFilter === "all" },
+      { lbl: "متصلون الآن", val: stats.activeNow || 0, c: "#22c55e", act: () => {
+        setTab("users");
+        setStatusFilter("online");
+      }, active: tab === "users" && statusFilter === "online" },
+      { lbl: "مفعّلون", val: stats.paidUsers || 0, c: "var(--okc)", act: () => {
+        setTab("users");
+        setStatusFilter("paid");
+      }, active: tab === "users" && statusFilter === "paid" },
+      { lbl: "غير دافعين", val: stats.freeUsers || 0, c: "var(--muted)", act: () => {
+        setTab("users");
+        setStatusFilter("unpaid");
+      }, active: tab === "users" && statusFilter === "unpaid" },
+      { lbl: "محظورون", val: stats.bannedUsers || 0, c: "var(--badc)", act: () => {
+        setTab("users");
+        setStatusFilter("banned");
+      }, active: tab === "users" && statusFilter === "banned" },
+      { lbl: "طلبات الدفع", val: stats.pendingPayments || 0, c: "var(--gold)", act: () => setTab("payments"), active: tab === "payments" }
+    ].map((st, idx) => /* @__PURE__ */ React.createElement(
+      "button",
+      {
+        key: idx,
+        type: "button",
+        onClick: st.act,
+        className: "card",
+        style: {
+          padding: "8px 6px",
+          marginBottom: 0,
+          textAlign: "center",
+          cursor: "pointer",
+          borderRadius: 10,
+          borderColor: st.active ? "var(--gold-border)" : "var(--line)",
+          background: st.active ? "var(--surface)" : "var(--card)"
+        }
+      },
+      /* @__PURE__ */ React.createElement("div", { className: "mono", style: { fontWeight: 900, fontSize: "1.08rem", color: st.c } }, st.val),
+      /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.7rem", color: "var(--muted)", fontWeight: 800, marginTop: 1 } }, st.lbl)
+    ))), /* @__PURE__ */ React.createElement("div", { style: { display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(105px, 1fr))", gap: 6, marginBottom: 12 } }, [
+      { id: "users", label: "الأعضاء", I: Icon.Users },
+      { id: "ai", label: "الذكاء (AI)", I: Icon.Spark },
+      { id: "payments", label: `الطلبات${stats.pendingPayments ? ` (${stats.pendingPayments})` : ""}`, I: Icon.Crown },
+      { id: "announcements", label: "الإشعارات", I: Icon.Bell },
       { id: "security", label: "سجل الأمان", I: Icon.Shield },
-      { id: "settings", label: "الأسعار والصيانة", I: Icon.Gear }
+      { id: "settings", label: "الإعدادات", I: Icon.Gear }
     ].map((tb) => {
       const active = tab === tb.id;
       return /* @__PURE__ */ React.createElement(
@@ -8744,18 +9268,20 @@ IconIndex=0\r
           onClick: () => setTab(tb.id),
           className: "auth-btn",
           style: {
-            padding: "9px 8px",
+            padding: "8px 8px",
+            borderRadius: 10,
             fontSize: "0.78rem",
+            fontWeight: 900,
             background: active ? "var(--check-bg)" : "var(--surface)",
             color: active ? "var(--check-ink)" : "var(--text)",
             border: active ? "1.5px solid var(--gold-border)" : "1px solid var(--line)",
             display: "flex",
             alignItems: "center",
             justifyContent: "center",
-            gap: 6
+            gap: 5
           }
         },
-        /* @__PURE__ */ React.createElement(tb.I, { c: active ? "var(--check-ink)" : "var(--gold)", s: 15 }),
+        /* @__PURE__ */ React.createElement(tb.I, { c: active ? "var(--check-ink)" : "var(--gold)", s: 14 }),
         /* @__PURE__ */ React.createElement("span", null, tb.label)
       );
     })), err && /* @__PURE__ */ React.createElement("div", { style: { padding: 11, borderRadius: 11, background: "var(--badbg)", color: "var(--badc)", fontSize: "0.84rem", fontWeight: 800, marginBottom: 12 } }, err), okMsg && /* @__PURE__ */ React.createElement("div", { style: { padding: 11, borderRadius: 11, background: "var(--okbg)", color: "var(--okc)", fontSize: "0.84rem", fontWeight: 800, marginBottom: 12 } }, okMsg), noticeDraftUser && /* @__PURE__ */ React.createElement("div", { className: "card", style: { padding: 14, marginBottom: 12, borderColor: "var(--gold-border)", background: "var(--gold-soft)" } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 8 } }, /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, fontSize: "0.92rem", color: "var(--ink)" } }, "إرسال رسالة خاصة إلى: ", noticeDraftUser.username, " (المعرّف: ", noticeDraftUser.friend_code || "---", ")"), /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => setNoticeDraftUser(null), className: "btnI", style: { width: 28, height: 28 } }, /* @__PURE__ */ React.createElement(Icon.X, { s: 14 }))), /* @__PURE__ */ React.createElement(
@@ -8826,12 +9352,27 @@ IconIndex=0\r
       },
       /* @__PURE__ */ React.createElement(Icon.Copy, { s: 13 }),
       /* @__PURE__ */ React.createElement("span", null, pwCopied ? "تم النسخ" : "نسخ كلمة السر")
-    )), loading ? /* @__PURE__ */ React.createElement("div", { style: { textAlign: "center", padding: 28, color: "var(--muted)", fontWeight: 800 } }, "جاري تحميل البيانات...") : tab === "users" ? /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", flexWrap: "wrap", gap: 6, marginBottom: 10 } }, [
+    )), loading ? /* @__PURE__ */ React.createElement("div", { style: { textAlign: "center", padding: 28, color: "var(--muted)", fontWeight: 800 } }, "جاري تحميل البيانات...") : tab === "users" ? /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement("form", { onSubmit: (e) => {
+      e.preventDefault();
+      loadDashboard(query);
+    }, style: { display: "flex", gap: 6, marginBottom: 8 } }, /* @__PURE__ */ React.createElement("div", { style: { position: "relative", flex: 1 } }, /* @__PURE__ */ React.createElement(
+      "input",
+      {
+        value: query,
+        onChange: (e) => setQuery(e.target.value),
+        placeholder: "ابحث بالاسم أو رقم ID الفريد...",
+        className: "auth-input",
+        style: { marginBottom: 0, width: "100%", padding: "10px 36px 10px 12px", fontSize: "0.88rem" }
+      }
+    ), /* @__PURE__ */ React.createElement("span", { style: { position: "absolute", right: 11, top: "50%", transform: "translateY(-50%)", pointerEvents: "none", opacity: 0.65 } }, /* @__PURE__ */ React.createElement(Icon.Search, { c: "var(--muted)", s: 16 }))), /* @__PURE__ */ React.createElement("button", { type: "submit", className: "auth-btn btn-check-telc", style: { width: "auto", padding: "8px 14px", borderRadius: 10 } }, "بحث"), query && /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => {
+      setQuery("");
+      loadDashboard("");
+    }, className: "btn-prev-bar", style: { padding: "8px 11px", fontSize: "0.78rem", borderRadius: 10 } }, "مسح")), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: 6, marginBottom: 10 } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", flexWrap: "wrap", gap: 5 } }, [
       { id: "all", label: `الكل (${users.length})` },
-      { id: "paid", label: "دافع ومفعّل" },
-      { id: "free_grant", label: "منحة مجانية" },
-      { id: "unpaid", label: "غير دافع / مجاني" },
-      { id: "online", label: "متصل الآن" },
+      { id: "online", label: `متصل الآن (${stats.activeNow || 0})` },
+      { id: "paid", label: "مفعّل" },
+      { id: "free_grant", label: "منحة" },
+      { id: "unpaid", label: "مجاني" },
       { id: "banned", label: "محظور" }
     ].map((flt) => /* @__PURE__ */ React.createElement(
       "button",
@@ -8841,30 +9382,26 @@ IconIndex=0\r
         onClick: () => setStatusFilter(flt.id),
         className: "btn-prev-bar",
         style: {
-          padding: "6px 11px",
-          fontSize: "0.76rem",
+          padding: "5px 10px",
+          borderRadius: 8,
+          fontSize: "0.74rem",
           background: statusFilter === flt.id ? "var(--check-bg)" : "var(--surface)",
           color: statusFilter === flt.id ? "var(--check-ink)" : "var(--text)",
           borderColor: statusFilter === flt.id ? "var(--gold-border)" : "var(--line)"
         }
       },
       flt.label
-    ))), /* @__PURE__ */ React.createElement("form", { onSubmit: (e) => {
-      e.preventDefault();
-      loadDashboard(query);
-    }, style: { display: "flex", gap: 6, marginBottom: 12 } }, /* @__PURE__ */ React.createElement(
-      "input",
+    ))), /* @__PURE__ */ React.createElement(
+      "button",
       {
-        value: query,
-        onChange: (e) => setQuery(e.target.value),
-        placeholder: "ابحث بالاسم أو المعرّف الرقمي المكون من 8 أرقام...",
-        className: "auth-input",
-        style: { marginBottom: 0, flex: 1, padding: "9px 12px" }
-      }
-    ), /* @__PURE__ */ React.createElement("button", { type: "submit", className: "auth-btn btn-check-telc", style: { width: "auto", padding: "8px 16px", display: "inline-flex", alignItems: "center", gap: 5 } }, /* @__PURE__ */ React.createElement(Icon.Search, { c: "var(--check-ink)", s: 15 }), /* @__PURE__ */ React.createElement("span", null, "بحث")), query && /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => {
-      setQuery("");
-      loadDashboard("");
-    }, className: "btn-prev-bar", style: { padding: "8px 12px", fontSize: "0.78rem" } }, "مسح")), /* @__PURE__ */ React.createElement(
+        type: "button",
+        onClick: () => setShowQuickPwBox((v) => !v),
+        className: "btn-prev-bar",
+        style: { padding: "5px 10px", borderRadius: 8, fontSize: "0.74rem", display: "inline-flex", alignItems: "center", gap: 4 }
+      },
+      /* @__PURE__ */ React.createElement(Icon.Key, { c: "var(--gold)", s: 13 }),
+      /* @__PURE__ */ React.createElement("span", null, showQuickPwBox ? "إخفاء أداة كلمة السر" : "توليد كلمة سر بـ ID")
+    )), showQuickPwBox && /* @__PURE__ */ React.createElement(
       "form",
       {
         onSubmit: (e) => {
@@ -8873,10 +9410,9 @@ IconIndex=0\r
           handleResetPassword({ friendCode: resetLookup.trim(), passwordOverride: customPw.trim() });
         },
         className: "card",
-        style: { padding: 13, marginBottom: 12, background: "var(--surface)" }
+        style: { padding: 12, marginBottom: 10, background: "var(--surface)" }
       },
-      /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, fontSize: "0.86rem", marginBottom: 4, display: "flex", alignItems: "center", gap: 6 } }, /* @__PURE__ */ React.createElement(Icon.Key, { c: "var(--gold)", s: 15 }), /* @__PURE__ */ React.createElement("span", null, "توليد كلمة سر جديدة فورية بالمعرّف الرقمي أو الاسم")),
-      /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.76rem", color: "var(--muted)", marginBottom: 8 } }, "يتم استبدال كلمة السر مباشرة دون عرض كلمة السر القديمة، وإغلاق الجلسة السابقة للعضو."),
+      /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, fontSize: "0.84rem", marginBottom: 6 } }, "توليد كلمة سر جديدة فورية بالمعرّف الرقمي أو الاسم:"),
       /* @__PURE__ */ React.createElement("div", { style: { display: "grid", gridTemplateColumns: "1fr 1fr", gap: 6, marginBottom: 8 } }, /* @__PURE__ */ React.createElement(
         "input",
         {
@@ -8891,17 +9427,17 @@ IconIndex=0\r
         {
           value: customPw,
           onChange: (e) => setCustomPw(e.target.value),
-          placeholder: "كلمة سر مخصصة أو اتركه للتوليد التلقائي",
+          placeholder: "كلمة سر مخصصة (اختياري)",
           className: "auth-input",
           style: { marginBottom: 0, padding: "8px 10px", fontSize: "0.8rem" }
         }
       )),
-      /* @__PURE__ */ React.createElement("button", { type: "submit", disabled: busyId === "pw_gen" || !resetLookup.trim(), className: "gold-cta", style: { width: "100%", padding: "9px 12px", borderRadius: 10, fontSize: "0.82rem" } }, busyId === "pw_gen" ? "جاري التوليد..." : "توليد كلمة سر جديدة الآن")
-    ), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", flexDirection: "column", gap: 10 } }, filteredUsers.length === 0 ? /* @__PURE__ */ React.createElement("div", { className: "card", style: { padding: 20, textAlign: "center", color: "var(--muted)" } }, "لا توجد حسابات مطابقة لهذا البحث أو التصفية.") : filteredUsers.map(renderUserCard))) : tab === "ai" ? /* @__PURE__ */ React.createElement("div", { style: { display: "flex", flexDirection: "column", gap: 12 } }, /* @__PURE__ */ React.createElement("div", { className: "card", style: { padding: 14, marginBottom: 0, background: "var(--surface)", borderColor: "var(--gold-border)" } }, /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, fontSize: "0.96rem", color: "var(--ink)", marginBottom: 6, display: "flex", alignItems: "center", gap: 7 } }, /* @__PURE__ */ React.createElement(Icon.Spark, { c: "var(--gold)", s: 18 }), /* @__PURE__ */ React.createElement("span", null, "المساعد الذكي الداخلي للبحث وإدارة قاعدة البيانات")), /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.8rem", color: "var(--muted)", lineHeight: 1.65, marginBottom: 10 } }, "اسأله بالعربية أو الدارجة عن أي مستخدم (حتى لو كتبت الاسم بالعربية مثل يحيى أو محمد) أو اطلب منه تفعيل اشتراك، إغلاق حساب، توليد كلمة سر، إرسال إشعار، أو تنظيف القاعدة."), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", flexWrap: "wrap", gap: 6, marginBottom: 10 } }, [
+      /* @__PURE__ */ React.createElement("button", { type: "submit", disabled: busyId === "pw_gen" || !resetLookup.trim(), className: "gold-cta", style: { width: "100%", padding: "8px 12px", borderRadius: 9, fontSize: "0.8rem" } }, busyId === "pw_gen" ? "جاري التوليد..." : "توليد كلمة سر جديدة الآن")
+    ), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", flexDirection: "column", gap: 9 } }, filteredUsers.length === 0 ? /* @__PURE__ */ React.createElement("div", { className: "card", style: { padding: 20, textAlign: "center", color: "var(--muted)" } }, "لا توجد حسابات مطابقة لهذا البحث أو التصفية.") : filteredUsers.map(renderUserCard))) : tab === "ai" ? /* @__PURE__ */ React.createElement("div", { style: { display: "flex", flexDirection: "column", gap: 12 } }, /* @__PURE__ */ React.createElement("div", { className: "card", style: { padding: 14, marginBottom: 0, background: "var(--surface)", borderColor: "var(--gold-border)" } }, /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, fontSize: "0.96rem", color: "var(--ink)", marginBottom: 6, display: "flex", alignItems: "center", gap: 7 } }, /* @__PURE__ */ React.createElement(Icon.Spark, { c: "var(--gold)", s: 18 }), /* @__PURE__ */ React.createElement("span", null, "المساعد الذكي لإدارة الأعضاء والقاعدة")), /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.8rem", color: "var(--muted)", lineHeight: 1.65, marginBottom: 10 } }, "اكتب أي طلب بالعربية أو الدارجة (بحث بالاسم أو ID، تفعيل مجاني، حظر، إشعار خاص، أو إحصائيات)."), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", flexWrap: "wrap", gap: 6, marginBottom: 10 } }, [
+      "اعرض المتصلين الآن في التطبيق",
       "اعرض لي جميع الحسابات غير الدافعة والمجانية",
-      "أعطني ملخصاً عن المسجلين والمدفوعين والمتصلين الآن",
-      "نظّف جميع الاشتراكات المنتهية صلاحيتها",
-      "ابحث عن أحدث 5 حسابات تم تسجيلها"
+      "أعطني ملخصاً عن المسجلين والمدفوعين",
+      "نظّف جميع الاشتراكات المنتهية صلاحيتها"
     ].map((qTxt, idx) => /* @__PURE__ */ React.createElement(
       "button",
       {
@@ -8909,7 +9445,7 @@ IconIndex=0\r
         type: "button",
         onClick: () => runAdminAiCommand(qTxt),
         className: "btn-prev-bar",
-        style: { padding: "6px 10px", fontSize: "0.74rem" }
+        style: { padding: "6px 10px", fontSize: "0.74rem", borderRadius: 8 }
       },
       qTxt
     ))), /* @__PURE__ */ React.createElement("form", { onSubmit: (e) => {
@@ -8920,11 +9456,11 @@ IconIndex=0\r
       {
         value: aiInput,
         onChange: (e) => setAiInput(e.target.value),
-        placeholder: "مثال: امنح يحيى ثلاثين يوماً مجاناً، أو ابحث عن المستخدم...",
+        placeholder: "مثال: امنح يحيى 30 يوماً مجاناً، أو ابحث عن ID...",
         className: "auth-input",
         style: { marginBottom: 0, flex: 1, padding: "10px 12px" }
       }
-    ), /* @__PURE__ */ React.createElement("button", { type: "submit", disabled: aiBusy || !aiInput.trim(), className: "gold-cta", style: { padding: "10px 18px", borderRadius: 11, fontSize: "0.84rem" } }, aiBusy ? "جاري التحليل..." : "تنفيذ"))), aiError && /* @__PURE__ */ React.createElement("div", { style: { padding: 12, borderRadius: 11, background: "var(--badbg)", color: "var(--badc)", fontSize: "0.84rem", fontWeight: 800, lineHeight: 1.6 } }, aiError), aiResponse && /* @__PURE__ */ React.createElement("div", { style: { display: "flex", flexDirection: "column", gap: 10 } }, /* @__PURE__ */ React.createElement("div", { className: "card", style: { padding: 14, marginBottom: 0, borderColor: "var(--gold-border)" } }, /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, fontSize: "0.86rem", color: "var(--gold)", marginBottom: 6 } }, "جواب المساعد الذكي:"), /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.9rem", lineHeight: 1.75, color: "var(--text)" } }, aiResponse.replyArabic)), aiResponse.proposedAction && aiResponse.proposedAction.actionType !== "NONE" && aiResponse.proposedAction.actionType !== "FILTER_USERS" && /* @__PURE__ */ React.createElement("div", { className: "card", style: { padding: 14, marginBottom: 0, borderColor: "var(--okc)", background: "var(--okbg)" } }, /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, fontSize: "0.9rem", color: "var(--okc)", marginBottom: 6 } }, "أمر قاعدة البيانات الجاهز للتنفيذ:"), /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.86rem", color: "var(--text)", lineHeight: 1.65, marginBottom: 10 } }, aiResponse.proposedAction.confirmationArabic), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", gap: 8 } }, /* @__PURE__ */ React.createElement(
+    ), /* @__PURE__ */ React.createElement("button", { type: "submit", disabled: aiBusy || !aiInput.trim(), className: "gold-cta", style: { padding: "10px 18px", borderRadius: 11, fontSize: "0.84rem" } }, aiBusy ? "جاري التحليل..." : "تنفيذ"))), aiError && /* @__PURE__ */ React.createElement("div", { style: { padding: 12, borderRadius: 11, background: "var(--badbg)", color: "var(--badc)", fontSize: "0.84rem", fontWeight: 800, lineHeight: 1.6, display: "flex", justifyContent: "space-between", alignItems: "center", gap: 8, flexWrap: "wrap" } }, /* @__PURE__ */ React.createElement("span", null, aiError), aiInput.trim() && /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => runAdminAiCommand(), className: "btn-prev-bar", style: { padding: "5px 10px", fontSize: "0.76rem" } }, "إعادة المحاولة")), aiResponse && /* @__PURE__ */ React.createElement("div", { style: { display: "flex", flexDirection: "column", gap: 10 } }, /* @__PURE__ */ React.createElement("div", { className: "card", style: { padding: 14, marginBottom: 0, borderColor: "var(--gold-border)" } }, /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, fontSize: "0.86rem", color: "var(--gold)", marginBottom: 6 } }, "جواب المساعد الذكي:"), /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.9rem", lineHeight: 1.75, color: "var(--text)" } }, aiResponse.replyArabic)), aiResponse.proposedAction && aiResponse.proposedAction.actionType !== "NONE" && aiResponse.proposedAction.actionType !== "FILTER_USERS" && /* @__PURE__ */ React.createElement("div", { className: "card", style: { padding: 14, marginBottom: 0, borderColor: "var(--okc)", background: "var(--okbg)" } }, /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, fontSize: "0.9rem", color: "var(--okc)", marginBottom: 6 } }, "أمر قاعدة البيانات الجاهز للتنفيذ:"), /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.86rem", color: "var(--text)", lineHeight: 1.65, marginBottom: 10 } }, aiResponse.proposedAction.confirmationArabic), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", gap: 8 } }, /* @__PURE__ */ React.createElement(
       "button",
       {
         type: "button",
@@ -9107,6 +9643,28 @@ IconIndex=0\r
     const progress = useProgressState();
     const [remEnabled, setRemEnabled] = useState(() => progress.remindersEnabled !== false);
     const [remStatus, setRemStatus] = useState("");
+    const [reportSection, setReportSection] = useState("");
+    const [reportText, setReportText] = useState("");
+    const [reportNotice, setReportNotice] = useState("");
+    const handleSendWhatsAppReport = (e) => {
+      e.preventDefault();
+      const issue = reportText.trim();
+      if (!issue) return;
+      const uname = profile?.username || user?.username || "زائر";
+      const uidCode = profile?.friend_code ? ` (ID: ${profile.friend_code})` : "";
+      const secLine = reportSection.trim() ? `
+القسم/الدرس: ${reportSection.trim()}` : "";
+      const msg = `تبليغ عن مشكلة في تطبيق Deutshflix
+المستخدم: ${uname}${uidCode}
+المستوى: ${level || "B1"}${secLine}
+تفاصيل المشكلة:
+${issue}`;
+      openWhatsApp(msg);
+      setReportText("");
+      setReportSection("");
+      setReportNotice("تم فتح واتساب لإرسال البلاغ للإدارة بنجاح.");
+      setTimeout(() => setReportNotice(""), 3500);
+    };
     useEffect(() => {
       setRemEnabled(progress.remindersEnabled !== false);
     }, [progress.remindersEnabled]);
@@ -9273,7 +9831,34 @@ IconIndex=0\r
       },
       /* @__PURE__ */ React.createElement("span", { className: "letter", style: { width: 24, height: 24, fontSize: "0.68rem", borderColor: userLang === l.c ? "var(--primary)" : "var(--line)", color: userLang === l.c ? "var(--ink)" : "var(--muted)" } }, l.code),
       /* @__PURE__ */ React.createElement("span", { style: { fontSize: "0.82rem" } }, l.n)
-    ))), user && /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => {
+    ))), /* @__PURE__ */ React.createElement("form", { onSubmit: handleSendWhatsAppReport, className: "card", style: { padding: 13, marginBottom: 14, borderColor: "var(--gold-border)" } }, /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, fontSize: "0.88rem", color: "var(--ink)", marginBottom: 4, display: "flex", alignItems: "center", gap: 6 } }, /* @__PURE__ */ React.createElement(Icon.PhoneCall, { c: "var(--okc)", s: 15 }), /* @__PURE__ */ React.createElement("span", null, t("report_issue_title", userLang))), /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.76rem", color: "var(--muted)", lineHeight: 1.55, marginBottom: 9 } }, t("report_issue_desc", userLang)), /* @__PURE__ */ React.createElement(
+      "input",
+      {
+        value: reportSection,
+        onChange: (e) => setReportSection(e.target.value),
+        placeholder: t("report_issue_section_ph", userLang),
+        className: "auth-input",
+        style: { marginBottom: 8, padding: "8px 10px", fontSize: "0.8rem" }
+      }
+    ), /* @__PURE__ */ React.createElement(
+      "textarea",
+      {
+        value: reportText,
+        onChange: (e) => setReportText(e.target.value),
+        placeholder: t("report_issue_ph", userLang),
+        style: { width: "100%", minHeight: 68, padding: 10, borderRadius: 10, border: "1px solid var(--line)", background: "var(--surface)", color: "var(--text)", fontSize: "0.82rem", marginBottom: 8 }
+      }
+    ), /* @__PURE__ */ React.createElement(
+      "button",
+      {
+        type: "submit",
+        disabled: !reportText.trim(),
+        className: "auth-btn btn-check-telc",
+        style: { padding: "9px 12px", fontSize: "0.8rem", borderRadius: 10, display: "flex", alignItems: "center", justifyContent: "center", gap: 6 }
+      },
+      /* @__PURE__ */ React.createElement(Icon.Send, { c: "var(--check-ink)", s: 14 }),
+      /* @__PURE__ */ React.createElement("span", null, t("report_issue_btn", userLang))
+    ), reportNotice && /* @__PURE__ */ React.createElement("div", { style: { marginTop: 7, fontSize: "0.75rem", fontWeight: 800, color: "var(--okc)", textAlign: "center" } }, reportNotice)), user && /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => {
       onClose();
       onLogout();
     }, className: "auth-btn secondary", style: { color: "var(--badc)", borderColor: "var(--badc)" } }, /* @__PURE__ */ React.createElement(Icon.LogOut, { c: "var(--badc)", s: 17 }), /* @__PURE__ */ React.createElement("span", null, t("logout", userLang)))));
@@ -9420,6 +10005,20 @@ IconIndex=0\r
       setUpgradeModal(false);
     }, []);
     const forceLogout = useCallback((msg, hardWipe = false) => {
+      const prevSid = sessionId || (() => {
+        try {
+          return localStorage.getItem("tz_session_id") || "";
+        } catch {
+          return "";
+        }
+      })();
+      if (prevSid) {
+        try {
+          sb.rpc("rpc_heartbeat", { p_session_id: prevSid, p_online: false }).catch(() => {
+          });
+        } catch {
+        }
+      }
       try {
         localStorage.removeItem("tz_session_id");
         localStorage.removeItem("tz_catalog_cache_v2");
@@ -9448,7 +10047,7 @@ IconIndex=0\r
       sb.auth.signOut().catch(() => {
       });
       if (msg) setKickedMessage(msg);
-    }, [purgeProStateToFreeOnly]);
+    }, [purgeProStateToFreeOnly, sessionId]);
     const startServerSession = useCallback(async (authUser) => {
       purgeProStateToFreeOnly();
       const fp = await getDeviceFingerprint(env.isCapacitor);
@@ -9650,16 +10249,64 @@ IconIndex=0\r
           }
         }
       ).subscribe();
-      const pollId = setInterval(verifySession, 12e3);
-      const onFocus = () => verifySession();
-      const onVisibility = () => {
-        if (document.visibilityState === "visible") verifySession();
+      let latestToken = "";
+      sb.auth.getSession().then(({ data }) => {
+        if (data?.session?.access_token) latestToken = data.session.access_token;
+      }).catch(() => {
+      });
+      const sendHeartbeat = (onlineFlag = true) => {
+        try {
+          if (!onlineFlag) {
+            if (!latestToken) return;
+            fetch(`${SUPABASE_URL}/rest/v1/rpc/rpc_heartbeat`, {
+              method: "POST",
+              keepalive: true,
+              headers: {
+                "Content-Type": "application/json",
+                apikey: SUPABASE_KEY,
+                Authorization: `Bearer ${latestToken}`
+              },
+              body: JSON.stringify({ p_session_id: sessionId, p_online: false })
+            }).catch(() => {
+            });
+            return;
+          }
+          if (document.visibilityState === "hidden") return;
+          sb.auth.getSession().then(({ data }) => {
+            if (data?.session?.access_token) latestToken = data.session.access_token;
+          }).catch(() => {
+          });
+          sb.rpc("rpc_heartbeat", { p_session_id: sessionId, p_online: true }).catch(() => {
+          });
+        } catch {
+        }
       };
+      sendHeartbeat(true);
+      const hbId = setInterval(() => sendHeartbeat(true), 2e4);
+      const pollId = setInterval(verifySession, 12e3);
+      const onFocus = () => {
+        verifySession();
+        sendHeartbeat(true);
+      };
+      const onVisibility = () => {
+        if (document.visibilityState === "visible") {
+          verifySession();
+          sendHeartbeat(true);
+        } else if (document.visibilityState === "hidden") {
+          sendHeartbeat(false);
+        }
+      };
+      const onPageHide = () => sendHeartbeat(false);
       window.addEventListener("focus", onFocus);
+      window.addEventListener("pagehide", onPageHide);
+      window.addEventListener("beforeunload", onPageHide);
       document.addEventListener("visibilitychange", onVisibility);
       return () => {
+        clearInterval(hbId);
         clearInterval(pollId);
         window.removeEventListener("focus", onFocus);
+        window.removeEventListener("pagehide", onPageHide);
+        window.removeEventListener("beforeunload", onPageHide);
         document.removeEventListener("visibilitychange", onVisibility);
         sb.removeChannel(channel);
       };
