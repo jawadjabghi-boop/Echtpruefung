@@ -910,6 +910,145 @@
     @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
     .spin { animation: spin 0.9s linear infinite; }
 
+    /* === Modern SaaS Admin Console === */
+    .admin-sheet {
+      width: 100%;
+      max-width: 1040px;
+      height: 92vh;
+      max-height: 92vh;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      box-shadow: var(--shadow-md);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    .admin-topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 14px 18px;
+      background: var(--card);
+      border-bottom: 1px solid var(--line);
+      flex-shrink: 0;
+    }
+    .admin-shell {
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      min-height: 0;
+      overflow: hidden;
+    }
+    .admin-sidebar {
+      display: flex;
+      gap: 6px;
+      padding: 10px 14px;
+      border-bottom: 1px solid var(--line);
+      background: var(--surface);
+      overflow-x: auto;
+      flex-shrink: 0;
+    }
+    .admin-nav-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 8px 12px;
+      border-radius: 10px;
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--muted);
+      font-weight: 800;
+      font-size: 0.8rem;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background 0.15s, color 0.15s, border-color 0.15s;
+    }
+    .admin-nav-btn:hover {
+      background: var(--card);
+      color: var(--ink);
+    }
+    .admin-nav-btn.active {
+      background: var(--card);
+      color: var(--ink);
+      border-color: var(--gold-border);
+      box-shadow: var(--shadow-sm);
+    }
+    .admin-main {
+      flex: 1;
+      min-width: 0;
+      overflow-y: auto;
+      padding: 14px 16px 22px;
+      background: var(--paper);
+    }
+    .admin-kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .admin-kpi-card {
+      text-align: start;
+      padding: 11px 13px;
+      border-radius: 13px;
+      border: 1px solid var(--line);
+      background: var(--card);
+      cursor: pointer;
+      transition: border-color 0.15s, transform 0.12s;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+    .admin-kpi-card:hover {
+      border-color: var(--gold-border);
+    }
+    .admin-kpi-card.active {
+      border-color: var(--gold-border);
+      background: var(--surface);
+      box-shadow: inset 0 0 0 1px var(--gold-border);
+    }
+    .admin-user-card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 15px;
+      padding: 14px;
+      transition: border-color 0.15s;
+    }
+    .admin-panel-card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 16px;
+    }
+    @media (min-width: 640px) {
+      .admin-kpi-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+    @media (min-width: 860px) {
+      .admin-shell {
+        flex-direction: row;
+      }
+      .admin-sidebar {
+        width: 215px;
+        flex-direction: column;
+        border-bottom: none;
+        border-inline-end: 1px solid var(--line);
+        padding: 14px 12px;
+        overflow-y: auto;
+        overflow-x: hidden;
+      }
+      .admin-nav-btn {
+        width: 100%;
+        justify-content: flex-start;
+        padding: 10px 12px;
+      }
+      .admin-kpi-grid {
+        grid-template-columns: repeat(6, minmax(0, 1fr));
+      }
+    }
+
     @media print {
       .no-print { display: none !important; }
       body { background: #FFFFFF; color: #000000; }
