@@ -2424,7 +2424,7 @@
   // node_modules/libphonenumber-js/examples.mobile.json.js
   var examples_mobile_json_default = { "AC": "40123", "AD": "312345", "AE": "501234567", "AF": "701234567", "AG": "2684641234", "AI": "2642351234", "AL": "672123456", "AM": "77123456", "AO": "923123456", "AR": "91123456789", "AS": "6847331234", "AT": "664123456", "AU": "412345678", "AW": "5601234", "AX": "412345678", "AZ": "401234567", "BA": "61123456", "BB": "2462501234", "BD": "1812345678", "BE": "450001234", "BF": "70123456", "BG": "43012345", "BH": "36001234", "BI": "79561234", "BJ": "0195123456", "BL": "690001234", "BM": "4413701234", "BN": "7123456", "BO": "71234567", "BQ": "3181234", "BR": "11961234567", "BS": "2423591234", "BT": "17123456", "BW": "71123456", "BY": "294911911", "BZ": "6221234", "CA": "5062345678", "CC": "412345678", "CD": "991234567", "CF": "70012345", "CG": "061234567", "CH": "781234567", "CI": "0123456789", "CK": "71234", "CL": "221234567", "CM": "671234567", "CN": "13123456789", "CO": "3211234567", "CR": "83123456", "CU": "51234567", "CV": "9911234", "CW": "95181234", "CX": "412345678", "CY": "96123456", "CZ": "601123456", "DE": "15123456789", "DJ": "77831001", "DK": "34412345", "DM": "7672251234", "DO": "8092345678", "DZ": "551234567", "EC": "991234567", "EE": "51234567", "EG": "1001234567", "EH": "650123456", "ER": "7123456", "ES": "612345678", "ET": "911234567", "FI": "412345678", "FJ": "7012345", "FK": "51234", "FM": "3501234", "FO": "211234", "FR": "612345678", "GA": "06031234", "GB": "7400123456", "GD": "4734031234", "GE": "555123456", "GF": "694201234", "GG": "7781123456", "GH": "231234567", "GI": "57123456", "GL": "221234", "GM": "3012345", "GN": "601123456", "GP": "690001234", "GQ": "222123456", "GR": "6912345678", "GT": "51234567", "GU": "6713001234", "GW": "955012345", "GY": "6091234", "HK": "51234567", "HN": "91234567", "HR": "921234567", "HT": "34101234", "HU": "201234567", "ID": "812345678", "IE": "850123456", "IL": "502345678", "IM": "7924123456", "IN": "8123456789", "IO": "3801234", "IQ": "7912345678", "IR": "9123456789", "IS": "6111234", "IT": "3123456789", "JE": "7797712345", "JM": "8762101234", "JO": "790123456", "JP": "9012345678", "KE": "712123456", "KG": "700123456", "KH": "91234567", "KI": "72001234", "KM": "3212345", "KN": "8697652917", "KP": "1921234567", "KR": "1020000000", "KW": "50012345", "KY": "3453231234", "KZ": "7710009998", "LA": "2023123456", "LB": "71123456", "LC": "7582845678", "LI": "660234567", "LK": "712345678", "LR": "770123456", "LS": "50123456", "LT": "61234567", "LU": "628123456", "LV": "21234567", "LY": "912345678", "MA": "650123456", "MC": "612345678", "MD": "62112345", "ME": "60123456", "MF": "690001234", "MG": "321234567", "MH": "2351234", "MK": "72345678", "ML": "65012345", "MM": "92123456", "MN": "88123456", "MO": "66123456", "MP": "6702345678", "MQ": "696201234", "MR": "22123456", "MS": "6644923456", "MT": "96961234", "MU": "52512345", "MV": "7712345", "MW": "991234567", "MX": "2221234567", "MY": "123456789", "MZ": "821234567", "NA": "811234567", "NC": "751234", "NE": "93123456", "NF": "381234", "NG": "8021234567", "NI": "81234567", "NL": "612345678", "NO": "40612345", "NP": "9841234567", "NR": "5551234", "NU": "8884012", "NZ": "211234567", "OM": "92123456", "PA": "61234567", "PE": "912345678", "PF": "87123456", "PG": "70123456", "PH": "9051234567", "PK": "3012345678", "PL": "512345678", "PM": "551234", "PR": "7872345678", "PS": "599123456", "PT": "912345678", "PW": "6201234", "PY": "961456789", "QA": "33123456", "RE": "692123456", "RO": "712034567", "RS": "601234567", "RU": "9123456789", "RW": "720123456", "SA": "512345678", "SB": "7421234", "SC": "2510123", "SD": "911231234", "SE": "701234567", "SG": "81234567", "SH": "51234", "SI": "31234567", "SJ": "41234567", "SK": "912123456", "SL": "25123456", "SM": "66661212", "SN": "701234567", "SO": "71123456", "SR": "7412345", "SS": "977123456", "ST": "9812345", "SV": "70123456", "SX": "7215205678", "SY": "944567890", "SZ": "76123456", "TA": "8999", "TC": "6492311234", "TD": "63012345", "TG": "90112345", "TH": "812345678", "TJ": "917123456", "TK": "7290", "TL": "77212345", "TM": "66123456", "TN": "20123456", "TO": "7715123", "TR": "5012345678", "TT": "8682911234", "TV": "901234", "TW": "912345678", "TZ": "621234567", "UA": "501234567", "UG": "712345678", "US": "2015550123", "UY": "94231234", "UZ": "912345678", "VA": "3123456789", "VC": "7844301234", "VE": "4121234567", "VG": "2843001234", "VI": "3406421234", "VN": "912345678", "VU": "5912345", "WF": "821234", "WS": "7212345", "XK": "43201234", "YE": "712345678", "YT": "639012345", "ZA": "711234567", "ZM": "955123456", "ZW": "712345678" };
 
-  // .deutshflix_entry.jsx
+  // public/export/app/__tmp_entry.jsx
   var { useState, useEffect, useRef, useMemo, useCallback } = React;
   var SUPABASE_URL = "https://ldatleskngsvoxwbiqtd.supabase.co";
   var SUPABASE_KEY = "sb_publishable_6UXiEWOS8YkGZTiT2jQRlA_K7HgONtL";
@@ -2720,8 +2720,8 @@
       app_sub: "\u0627\u0644\u062A\u062D\u0636\u064A\u0631 \u0627\u0644\u0634\u0627\u0645\u0644 \u0644\u0627\u0645\u062A\u062D\u0627\u0646\u0627\u062A \u0627\u0644\u0644\u063A\u0629 \u0627\u0644\u0623\u0644\u0645\u0627\u0646\u064A\u0629 B1 \u0648 B2",
       choose_lang: "\u0627\u062E\u062A\u0631 \u0644\u063A\u0629 \u0627\u0644\u0648\u0627\u062C\u0647\u0629",
       welcome: "\u0645\u0631\u062D\u0628\u0627\u064B \u0628\u0643",
-      auth_sub: "\u0633\u062C\u0644 \u0627\u0644\u062F\u062E\u0648\u0644 \u0623\u0648 \u0623\u0646\u0634\u0626 \u062D\u0633\u0627\u0628\u0627\u064B \u0641\u0631\u064A\u062F\u0627\u064B \u0644\u0644\u0645\u062A\u0627\u0628\u0639\u0629",
-      username_ph: "\u0627\u0633\u0645 \u0627\u0644\u0645\u0633\u062A\u062E\u062F\u0645 (\u062D\u0631\u0648\u0641 \u0648\u0623\u0631\u0642\u0627\u0645 \u0625\u0646\u062C\u0644\u064A\u0632\u064A\u0629)",
+      auth_sub: "\u0633\u062C\u0651\u0644 \u0627\u0644\u062F\u062E\u0648\u0644 \u0623\u0648 \u0623\u0646\u0634\u0626 \u062D\u0633\u0627\u0628\u0627\u064B \u0628\u0628\u0631\u064A\u062F\u0643 \u0627\u0644\u0625\u0644\u0643\u062A\u0631\u0648\u0646\u064A \u0627\u0644\u062D\u0642\u064A\u0642\u064A \u0644\u0644\u0645\u062A\u0627\u0628\u0639\u0629",
+      username_ph: "\u0627\u0644\u0628\u0631\u064A\u062F \u0627\u0644\u0625\u0644\u0643\u062A\u0631\u0648\u0646\u064A (name@example.com)",
       pass_ph: "\u0643\u0644\u0645\u0629 \u0627\u0644\u0645\u0631\u0648\u0631 (6 \u0623\u062D\u0631\u0641 \u0639\u0644\u0649 \u0627\u0644\u0623\u0642\u0644)",
       login_btn: "\u062A\u0633\u062C\u064A\u0644 \u0627\u0644\u062F\u062E\u0648\u0644",
       signup_btn: "\u0625\u0646\u0634\u0627\u0621 \u062D\u0633\u0627\u0628 \u062C\u062F\u064A\u062F",
@@ -2824,8 +2824,10 @@
       pay_whatsapp: "\u062A\u0641\u0639\u064A\u0644 \u0639\u0628\u0631 \u0648\u0627\u062A\u0633\u0627\u0628",
       pay_huawei: "\u0634\u0631\u0627\u0621 \u0639\u0628\u0631 Huawei IAP",
       wa_upgrade_msg: "\u0645\u0631\u062D\u0628\u0627\u064B\u060C \u0623\u0631\u064A\u062F \u062A\u0641\u0639\u064A\u0644 \u0627\u0634\u062A\u0631\u0627\u0643 Deutshflix \u0644\u062D\u0633\u0627\u0628\u064A: ",
-      wa_forgot_msg: "\u0645\u0631\u062D\u0628\u0627\u064B\u060C \u0646\u0633\u064A\u062A \u0643\u0644\u0645\u0629 \u0627\u0644\u0645\u0631\u0648\u0631 \u0644\u062D\u0633\u0627\u0628\u064A \u0641\u064A Deutshflix. \u0627\u0633\u0645 \u0627\u0644\u0645\u0633\u062A\u062E\u062F\u0645: ",
-      bad_username: "\u0627\u0633\u0645 \u0627\u0644\u0645\u0633\u062A\u062E\u062F\u0645 \u064A\u062C\u0628 \u0623\u0646 \u064A\u062D\u062A\u0648\u064A \u0639\u0644\u0649 3 \u0625\u0644\u0649 24 \u062D\u0631\u0641\u0627\u064B \u0623\u0648 \u0631\u0642\u0645\u0627\u064B \u0625\u0646\u062C\u0644\u064A\u0632\u064A\u0627\u064B.",
+      wa_forgot_msg: "\u0645\u0631\u062D\u0628\u0627\u064B\u060C \u0646\u0633\u064A\u062A \u0643\u0644\u0645\u0629 \u0627\u0644\u0645\u0631\u0648\u0631 \u0644\u062D\u0633\u0627\u0628\u064A \u0641\u064A Deutshflix. \u0623\u0631\u062C\u0648 \u0645\u0633\u0627\u0639\u062F\u062A\u064A \u0641\u064A \u0627\u0633\u062A\u0631\u062C\u0627\u0639 \u0627\u0644\u062F\u062E\u0648\u0644.",
+      bad_username: "\u064A\u0631\u062C\u0649 \u0625\u062F\u062E\u0627\u0644 \u0628\u0631\u064A\u062F \u0625\u0644\u0643\u062A\u0631\u0648\u0646\u064A \u062D\u0642\u064A\u0642\u064A \u0648\u0635\u0627\u0644\u062D (\u0645\u062B\u0644 name@example.com).",
+      bad_email: "\u064A\u0631\u062C\u0649 \u0625\u062F\u062E\u0627\u0644 \u0628\u0631\u064A\u062F \u0625\u0644\u0643\u062A\u0631\u0648\u0646\u064A \u062D\u0642\u064A\u0642\u064A \u0648\u0635\u0627\u0644\u062D (\u0645\u062B\u0644 name@example.com).",
+      confirm_email_sent: "\u062A\u0645 \u0625\u0646\u0634\u0627\u0621 \u0627\u0644\u062D\u0633\u0627\u0628 \u0628\u0646\u062C\u0627\u062D! \u062A\u0641\u0642\u062F \u0628\u0631\u064A\u062F\u0643 \u0627\u0644\u0625\u0644\u0643\u062A\u0631\u0648\u0646\u064A \u0644\u062A\u0623\u0643\u064A\u062F \u0627\u0644\u062A\u0641\u0639\u064A\u0644 \u062B\u0645 \u0633\u062C\u0651\u0644 \u0627\u0644\u062F\u062E\u0648\u0644.",
       new_random: "\u0627\u0645\u062A\u062D\u0627\u0646 \u0639\u0634\u0648\u0627\u0626\u064A \u062C\u062F\u064A\u062F",
       level_label: "\u0627\u0644\u0645\u0633\u062A\u0648\u0649 (B1 / B2)",
       codes_check_btn: "Pr\xFCfen",
@@ -2906,10 +2908,11 @@
       report_issue_section_ph: "\u0627\u0633\u0645 \u0627\u0644\u062F\u0631\u0633 \u0623\u0648 \u0627\u0644\u0642\u0633\u0645 (\u0627\u062E\u062A\u064A\u0627\u0631\u064A)",
       report_issue_ph: "\u0627\u0634\u0631\u062D \u0627\u0644\u0645\u0634\u0643\u0644\u0629 \u0628\u0625\u064A\u062C\u0627\u0632 \u0647\u0646\u0627...",
       report_issue_btn: "\u0625\u0631\u0633\u0627\u0644 \u0627\u0644\u0628\u0644\u0627\u063A \u0639\u0628\u0631 \u0648\u0627\u062A\u0633\u0627\u0628 \u0627\u0644\u0622\u0646",
-      unique_username_ph: "\u0627\u0644\u0627\u0633\u0645 \u0627\u0644\u0641\u0631\u064A\u062F (\u062D\u0631\u0648\u0641 \u0648\u0623\u0631\u0642\u0627\u0645 \u0625\u0646\u062C\u0644\u064A\u0632\u064A\u0629)",
+      unique_username_ph: "\u0627\u0644\u0628\u0631\u064A\u062F \u0627\u0644\u0625\u0644\u0643\u062A\u0631\u0648\u0646\u064A (name@example.com)",
+      email_ph: "\u0627\u0644\u0628\u0631\u064A\u062F \u0627\u0644\u0625\u0644\u0643\u062A\u0631\u0648\u0646\u064A (name@example.com)",
       phone_ph: "\u0631\u0642\u0645 \u0627\u0644\u0647\u0627\u062A\u0641",
       confirm_pass_ph: "\u062A\u0623\u0643\u064A\u062F \u0643\u0644\u0645\u0629 \u0627\u0644\u0633\u0631",
-      login_identifier_ph: "\u0631\u0642\u0645 \u0627\u0644\u0647\u0627\u062A\u0641 \u0623\u0648 \u0627\u0644\u0627\u0633\u0645 \u0627\u0644\u0641\u0631\u064A\u062F",
+      login_identifier_ph: "\u0627\u0644\u0628\u0631\u064A\u062F \u0627\u0644\u0625\u0644\u0643\u062A\u0631\u0648\u0646\u064A \u0623\u0648 \u0631\u0642\u0645 \u0627\u0644\u0647\u0627\u062A\u0641",
       phone_country_lbl: "\u0646\u062F\u0627\u0621 \u0627\u0644\u062F\u0648\u0644\u0629",
       phone_digits_hint: "\u0639\u062F\u062F \u0627\u0644\u0623\u0631\u0642\u0627\u0645 \u0627\u0644\u0645\u0637\u0644\u0648\u0628\u0629 \u0644\u0647\u0630\u0627 \u0627\u0644\u0628\u0644\u062F",
       phone_auto_corrected: "\u062A\u0645 \u062A\u0635\u062D\u064A\u062D \u0646\u062F\u0627\u0621 \u0627\u0644\u062F\u0648\u0644\u0629 \u0648\u062A\u0646\u0633\u064A\u0642 \u0627\u0644\u0631\u0642\u0645 \u062A\u0644\u0642\u0627\u0626\u064A\u0627\u064B",
@@ -2930,11 +2933,7 @@
       change_pass_btn: "\u062D\u0641\u0638 \u0643\u0644\u0645\u0629 \u0627\u0644\u0633\u0631 \u0627\u0644\u062C\u062F\u064A\u062F\u0629",
       pass_changed_ok: "\u062A\u0645 \u062A\u063A\u064A\u064A\u0631 \u0643\u0644\u0645\u0629 \u0627\u0644\u0633\u0631 \u0628\u0646\u062C\u0627\u062D! \u062D\u0633\u0627\u0628\u0643 \u0627\u0644\u0622\u0646 \u0645\u062D\u0645\u064A \u0628\u0643\u0644\u0645\u0629 \u0627\u0644\u0633\u0631 \u0627\u0644\u062C\u062F\u064A\u062F\u0629.",
       bad_curr_pass: "\u0643\u0644\u0645\u0629 \u0627\u0644\u0633\u0631 \u0627\u0644\u062D\u0627\u0644\u064A\u0629 \u063A\u064A\u0631 \u0635\u062D\u064A\u062D\u0629.",
-      forgot_send_id_btn: "\u0646\u0633\u064A\u062A \u0643\u0644\u0645\u0629 \u0627\u0644\u0633\u0631 \u0627\u0644\u062D\u0627\u0644\u064A\u0629\u061F \u0623\u0631\u0633\u0644 ID \u0648\u0645\u0639\u0644\u0648\u0645\u0627\u062A\u064A \u0644\u0648\u0627\u062A\u0633\u0627\u0628",
-      forgot_lookup_title: "\u0627\u0633\u062A\u0639\u0627\u062F\u0629 \u0643\u0644\u0645\u0629 \u0627\u0644\u0633\u0631 \u0628\u0627\u0644\u0645\u0639\u0631\u0651\u0641 \u0627\u0644\u062A\u0644\u0642\u0627\u0626\u064A (ID)",
-      forgot_lookup_desc: "\u0623\u062F\u062E\u0644 \u0627\u0633\u0645 \u0627\u0644\u0645\u0633\u062A\u062E\u062F\u0645 \u0623\u0648 \u0631\u0642\u0645 \u0627\u0644\u0647\u0627\u062A\u0641\u060C \u0648\u0633\u0646\u0631\u0641\u0642 \u0645\u0639\u0631\u0651\u0641 ID \u0648\u0628\u064A\u0627\u0646\u0627\u062A \u062D\u0633\u0627\u0628\u0643 \u0627\u0644\u0645\u0633\u062C\u0644\u0629 \u0639\u0644\u0649 \u0647\u0630\u0627 \u0627\u0644\u0647\u0627\u062A\u0641 \u062A\u0644\u0642\u0627\u0626\u064A\u0627\u064B \u0644\u0648\u0627\u062A\u0633\u0627\u0628 \u0627\u0644\u0625\u062F\u0627\u0631\u0629.",
-      forgot_lookup_ph: "\u0627\u0633\u0645 \u0627\u0644\u0645\u0633\u062A\u062E\u062F\u0645\u060C \u0631\u0642\u0645 \u0627\u0644\u0647\u0627\u062A\u0641\u060C \u0623\u0648 ID...",
-      forgot_send_wa_btn: "\u0625\u0631\u0633\u0627\u0644 \u0637\u0644\u0628 \u0627\u0644\u0627\u0633\u062A\u0639\u0627\u062F\u0629 \u0645\u0639 ID \u0644\u0648\u0627\u062A\u0633\u0627\u0628"
+      forgot_send_id_btn: "\u0646\u0633\u064A\u062A \u0643\u0644\u0645\u0629 \u0627\u0644\u0633\u0631\u061F \u062A\u0648\u0627\u0635\u0644 \u0645\u0639\u0646\u0627 \u0639\u0628\u0631 \u0648\u0627\u062A\u0633\u0627\u0628"
     },
     ma: {
       app_name: "Deutshflix",
@@ -3045,8 +3044,10 @@
       pay_whatsapp: "\u062A\u0641\u0639\u064A\u0644 \u0639\u0628\u0631 \u0648\u0627\u062A\u0633\u0627\u0628",
       pay_huawei: "\u0634\u0631\u0627\u0621 \u0639\u0628\u0631 Huawei IAP",
       wa_upgrade_msg: "\u0627\u0644\u0633\u0644\u0627\u0645 \u0639\u0644\u064A\u0643\u0645\u060C \u0628\u063A\u064A\u062A \u0646\u0641\u0639\u0644 \u0627\u0644\u0627\u0634\u062A\u0631\u0627\u0643 \u0641\u064A Deutshflix. \u0627\u0644\u062D\u0633\u0627\u0628 \u062F\u064A\u0627\u0644\u064A: ",
-      wa_forgot_msg: "\u0627\u0644\u0633\u0644\u0627\u0645 \u0639\u0644\u064A\u0643\u0645\u060C \u0646\u0633\u064A\u062A \u0643\u0644\u0645\u0629 \u0627\u0644\u0633\u0631 \u0641\u064A Deutshflix. \u0627\u0633\u0645 \u0627\u0644\u0645\u0633\u062A\u062E\u062F\u0645: ",
-      bad_username: "\u0627\u0633\u0645 \u0627\u0644\u0645\u0633\u062A\u062E\u062F\u0645 \u062E\u0627\u0635 \u064A\u0643\u0648\u0646 \u0641\u064A\u0647 \u0645\u0646 3 \u0644\u0640 24 \u062D\u0631\u0641 \u0648\u0644\u0627 \u0631\u0642\u0645 \u0628\u0627\u0644\u0625\u0646\u062C\u0644\u064A\u0632\u064A\u0629.",
+      wa_forgot_msg: "\u0627\u0644\u0633\u0644\u0627\u0645 \u0639\u0644\u064A\u0643\u0645\u060C \u0646\u0633\u064A\u062A \u0643\u0644\u0645\u0629 \u0627\u0644\u0633\u0631 \u0641\u064A Deutshflix. \u0639\u0627\u0641\u0627\u0643\u0645 \u0639\u0627\u0648\u0646\u0648\u0646\u064A \u0646\u0633\u062A\u0631\u062C\u0639 \u0627\u0644\u062F\u062E\u0648\u0644.",
+      bad_username: "\u0639\u0627\u0641\u0627\u0643 \u062F\u062E\u0644 \u0628\u0631\u064A\u062F \u0625\u0644\u0643\u062A\u0631\u0648\u0646\u064A \u062D\u0642\u064A\u0642\u064A \u0648\u0635\u0627\u0644\u062D (\u0628\u062D\u0627\u0644 name@example.com).",
+      bad_email: "\u0639\u0627\u0641\u0627\u0643 \u062F\u062E\u0644 \u0628\u0631\u064A\u062F \u0625\u0644\u0643\u062A\u0631\u0648\u0646\u064A \u062D\u0642\u064A\u0642\u064A \u0648\u0635\u0627\u0644\u062D (\u0628\u062D\u0627\u0644 name@example.com).",
+      confirm_email_sent: "\u062A\u0641\u062A\u062D \u0627\u0644\u062D\u0633\u0627\u0628 \u0628\u0646\u062C\u0627\u062D! \u0634\u0648\u0641 \u0627\u0644\u0625\u064A\u0645\u064A\u0644 \u062F\u064A\u0627\u0644\u0643 \u0628\u0627\u0634 \u062A\u0623\u0643\u062F \u0627\u0644\u062D\u0633\u0627\u0628 \u0648\u0645\u0646 \u0628\u0639\u062F \u062F\u064A\u0631 \u062A\u0633\u062C\u064A\u0644 \u0627\u0644\u062F\u062E\u0648\u0644.",
       new_random: "\u0639\u0634\u0648\u0627\u0626\u064A \u062C\u062F\u064A\u062F",
       level_label: "\u0627\u0644\u0645\u0633\u062A\u0648\u0649 (B1 / B2)",
       codes_check_btn: "Pr\xFCfen",
@@ -3127,10 +3128,11 @@
       report_issue_section_ph: "\u0633\u0645\u064A\u0629 \u0627\u0644\u062F\u0631\u0633 \u0623\u0648 \u0627\u0644\u0642\u0633\u0645 (\u0627\u062E\u062A\u064A\u0627\u0631\u064A)",
       report_issue_ph: "\u0643\u062A\u0628 \u0627\u0644\u0645\u0634\u0643\u0644 \u0644\u064A \u0648\u0642\u0639 \u0644\u064A\u0643 \u0647\u0646\u0627...",
       report_issue_btn: "\u0635\u064A\u0641\u0637 \u0627\u0644\u062A\u0628\u0644\u064A\u063A \u0639\u0628\u0631 \u0648\u0627\u062A\u0633\u0627\u0628",
-      unique_username_ph: "\u0627\u0633\u0645 \u0641\u0631\u064A\u062F (\u062D\u0631\u0648\u0641 \u0648\u0623\u0631\u0642\u0627\u0645 \u0625\u0646\u062C\u0644\u064A\u0632\u064A\u0629)",
+      unique_username_ph: "\u0627\u0644\u0628\u0631\u064A\u062F \u0627\u0644\u0625\u0644\u0643\u062A\u0631\u0648\u0646\u064A (name@example.com)",
+      email_ph: "\u0627\u0644\u0628\u0631\u064A\u062F \u0627\u0644\u0625\u0644\u0643\u062A\u0631\u0648\u0646\u064A (name@example.com)",
       phone_ph: "\u0631\u0642\u0645 \u0627\u0644\u0647\u0627\u062A\u0641",
       confirm_pass_ph: "\u062A\u0623\u0643\u064A\u062F \u0643\u0644\u0645\u0629 \u0627\u0644\u0633\u0631",
-      login_identifier_ph: "\u0631\u0642\u0645 \u0627\u0644\u0647\u0627\u062A\u0641 \u0623\u0648 \u0627\u0644\u0627\u0633\u0645 \u0627\u0644\u0641\u0631\u064A\u062F",
+      login_identifier_ph: "\u0627\u0644\u0628\u0631\u064A\u062F \u0627\u0644\u0625\u0644\u0643\u062A\u0631\u0648\u0646\u064A \u0623\u0648 \u0631\u0642\u0645 \u0627\u0644\u0647\u0627\u062A\u0641",
       phone_country_lbl: "\u0646\u062F\u0627\u0621 \u0627\u0644\u062F\u0648\u0644\u0629",
       phone_digits_hint: "\u0639\u062F\u062F \u0627\u0644\u0623\u0631\u0642\u0627\u0645 \u0627\u0644\u0645\u0637\u0644\u0648\u0628\u0629 \u0644\u0647\u0627\u062F \u0627\u0644\u062F\u0648\u0644\u0629",
       phone_auto_corrected: "\u062A\u0645 \u062A\u0635\u062D\u064A\u062D \u0646\u062F\u0627\u0621 \u0627\u0644\u062F\u0648\u0644\u0629 \u0648\u062A\u0646\u0633\u064A\u0642 \u0627\u0644\u0631\u0642\u0645 \u0623\u0648\u062A\u0648\u0645\u0627\u062A\u064A\u0643\u064A\u0627\u064B",
@@ -3151,19 +3153,15 @@
       change_pass_btn: "\u0628\u062F\u0651\u0644 \u0643\u0644\u0645\u0629 \u0627\u0644\u0633\u0631 \u062F\u0627\u0628\u0627",
       pass_changed_ok: "\u062A\u0628\u062F\u0644\u0627\u062A \u0643\u0644\u0645\u0629 \u0627\u0644\u0633\u0631 \u0628\u0646\u062C\u0627\u062D! \u062D\u0633\u0627\u0628\u0643 \u062F\u0627\u0628\u0627 \u0645\u062D\u0645\u064A \u0628\u0643\u0644\u0645\u0629 \u0627\u0644\u0633\u0631 \u0627\u0644\u062C\u062F\u064A\u062F\u0629.",
       bad_curr_pass: "\u0643\u0644\u0645\u0629 \u0627\u0644\u0633\u0631 \u0627\u0644\u062D\u0627\u0644\u064A\u0629 \u063A\u0644\u0637.",
-      forgot_send_id_btn: "\u0646\u0633\u064A\u062A\u064A \u0643\u0644\u0645\u0629 \u0627\u0644\u0633\u0631 \u0627\u0644\u062D\u0627\u0644\u064A\u0629\u061F \u0635\u064A\u0641\u0637 ID \u0648\u0645\u0639\u0644\u0648\u0645\u0627\u062A\u0643 \u0644\u0648\u0627\u062A\u0633\u0627\u0628",
-      forgot_lookup_title: "\u0627\u0633\u062A\u0631\u062C\u0627\u0639 \u0643\u0644\u0645\u0629 \u0627\u0644\u0633\u0631 \u0628\u0627\u0644\u0640 ID \u0627\u0644\u062A\u0644\u0642\u0627\u0626\u064A",
-      forgot_lookup_desc: "\u0643\u062A\u0628 \u0633\u0645\u064A\u0629 \u0627\u0644\u062D\u0633\u0627\u0628 \u0623\u0648 \u0627\u0644\u0646\u0645\u0631\u0629\u060C \u0648\u063A\u064A\u062A\u0635\u064A\u0641\u0637 \u0631\u0642\u0645 ID \u062F\u064A\u0627\u0644\u0643 \u0648\u0645\u0639\u0644\u0648\u0645\u0627\u062A \u0623\u0648\u0644 \u062D\u0633\u0627\u0628 \u0641\u0647\u0627\u062F \u0627\u0644\u062A\u064A\u0644\u064A\u0641\u0648\u0646 \u0623\u0648\u062A\u0648\u0645\u0627\u062A\u064A\u0643\u064A\u0627\u064B \u0644\u0648\u0627\u062A\u0633\u0627\u0628.",
-      forgot_lookup_ph: "\u0633\u0645\u064A\u0629 \u0627\u0644\u062D\u0633\u0627\u0628\u060C \u0631\u0642\u0645 \u0627\u0644\u0647\u0627\u062A\u0641\u060C \u0623\u0648 ID...",
-      forgot_send_wa_btn: "\u0635\u064A\u0641\u0637 \u0627\u0644\u0637\u0644\u0628 \u0645\u0639 ID \u0644\u0648\u0627\u062A\u0633\u0627\u0628"
+      forgot_send_id_btn: "\u0646\u0633\u064A\u062A\u064A \u0643\u0644\u0645\u0629 \u0627\u0644\u0633\u0631 \u0627\u0644\u062D\u0627\u0644\u064A\u0629\u061F \u062A\u0648\u0627\u0635\u0644 \u0645\u0639\u0627\u0646\u0627 \u0641 \u0648\u0627\u062A\u0633\u0627\u0628"
     },
     en: {
       app_name: "Deutshflix",
       app_sub: "Complete German B1 & B2 Exam Preparation",
       choose_lang: "Choose Interface Language",
       welcome: "Welcome",
-      auth_sub: "Sign in or create a unique username account",
-      username_ph: "Username (English letters & numbers)",
+      auth_sub: "Sign in or create an account with your real email address",
+      username_ph: "Email address (name@example.com)",
       pass_ph: "Password (min 6 characters)",
       login_btn: "Sign In",
       signup_btn: "Create Account",
@@ -3265,9 +3263,11 @@
       plan_30: "Monthly Plan (30 Days)",
       pay_whatsapp: "Activate via WhatsApp",
       pay_huawei: "Buy via Huawei IAP",
-      wa_upgrade_msg: "Hello, I want to activate Deutshflix Pro. Username: ",
-      wa_forgot_msg: "Hello, I forgot my password for Deutshflix. Username: ",
-      bad_username: "Username must contain 3 to 24 English letters or numbers.",
+      wa_upgrade_msg: "Hello, I want to activate Deutshflix Pro. Account: ",
+      wa_forgot_msg: "Hello, I forgot my Deutshflix password. Please help me recover access.",
+      bad_username: "Please enter a valid real email address (e.g. name@example.com).",
+      bad_email: "Please enter a valid real email address (e.g. name@example.com).",
+      confirm_email_sent: "Account created! Please check your email inbox to confirm, then sign in.",
       new_random: "New Random",
       level_label: "Level (B1 / B2)",
       codes_check_btn: "Pr\xFCfen",
@@ -3348,10 +3348,11 @@
       report_issue_section_ph: "Lesson or section (optional)",
       report_issue_ph: "Describe the problem briefly here...",
       report_issue_btn: "Send Report via WhatsApp",
-      unique_username_ph: "Unique username (letters & numbers)",
+      unique_username_ph: "Email address (name@example.com)",
+      email_ph: "Email address (name@example.com)",
       phone_ph: "Phone number",
       confirm_pass_ph: "Confirm password",
-      login_identifier_ph: "Phone number or unique username",
+      login_identifier_ph: "Email address or phone number",
       phone_country_lbl: "Country code",
       phone_digits_hint: "Digits expected for this country",
       phone_auto_corrected: "Country code & format auto-corrected",
@@ -3372,19 +3373,15 @@
       change_pass_btn: "Save New Password",
       pass_changed_ok: "Password updated successfully!",
       bad_curr_pass: "Current password is incorrect.",
-      forgot_send_id_btn: "Forgot current password? Send ID & info to WhatsApp",
-      forgot_lookup_title: "Forgot Password Recovery (Auto-ID)",
-      forgot_lookup_desc: "Enter your username or phone number \u2014 your account ID and device registration details will be attached automatically for WhatsApp support.",
-      forgot_lookup_ph: "Username, phone number, or ID...",
-      forgot_send_wa_btn: "Send ID & Info on WhatsApp"
+      forgot_send_id_btn: "Forgot current password? Contact support on WhatsApp"
     },
     fr: {
       app_name: "Deutshflix",
       app_sub: "Pr\xE9paration compl\xE8te B1 & B2 en Allemand",
       choose_lang: "Choisir la langue",
       welcome: "Bienvenue",
-      auth_sub: "Connectez-vous ou cr\xE9ez un compte unique",
-      username_ph: "Nom d utilisateur",
+      auth_sub: "Connectez-vous ou cr\xE9ez un compte avec votre v\xE9ritable e-mail",
+      username_ph: "Adresse e-mail (name@example.com)",
       pass_ph: "Mot de passe (min. 6 caract\xE8res)",
       login_btn: "Se connecter",
       signup_btn: "Cr\xE9er un compte",
@@ -3486,9 +3483,11 @@
       plan_30: "Offre mensuelle (30 jours)",
       pay_whatsapp: "Activer via WhatsApp",
       pay_huawei: "Acheter via Huawei IAP",
-      wa_upgrade_msg: "Bonjour, je souhaite activer Deutshflix Pro. Utilisateur: ",
-      wa_forgot_msg: "Bonjour, j ai oubli\xE9 mon mot de passe. Utilisateur: ",
-      bad_username: "Le nom d'utilisateur doit contenir entre 3 et 24 caract\xE8res ou chiffres.",
+      wa_upgrade_msg: "Bonjour, je souhaite activer Deutshflix Pro. Compte: ",
+      wa_forgot_msg: "Bonjour, j'ai oubli\xE9 mon mot de passe Deutshflix. Merci de m'aider \xE0 r\xE9cup\xE9rer mon acc\xE8s.",
+      bad_username: "Veuillez saisir une adresse e-mail r\xE9elle valide (ex. name@example.com).",
+      bad_email: "Veuillez saisir une adresse e-mail r\xE9elle valide (ex. name@example.com).",
+      confirm_email_sent: "Compte cr\xE9\xE9 ! V\xE9rifiez votre bo\xEEte e-mail pour confirmer puis connectez-vous.",
       new_random: "Nouveau al\xE9atoire",
       level_label: "Niveau (B1 / B2)",
       codes_check_btn: "Pr\xFCfen",
@@ -3569,10 +3568,11 @@
       report_issue_section_ph: "Le\xE7on ou section (optionnel)",
       report_issue_ph: "D\xE9crivez le probl\xE8me ici...",
       report_issue_btn: "Envoyer le signalement WhatsApp",
-      unique_username_ph: "Nom d\u2019utilisateur unique",
+      unique_username_ph: "Adresse e-mail (name@example.com)",
+      email_ph: "Adresse e-mail (name@example.com)",
       phone_ph: "Num\xE9ro de t\xE9l\xE9phone",
       confirm_pass_ph: "Confirmer le mot de passe",
-      login_identifier_ph: "T\xE9l\xE9phone ou nom d\u2019utilisateur",
+      login_identifier_ph: "E-mail ou num\xE9ro de t\xE9l\xE9phone",
       phone_country_lbl: "Indicatif pays",
       phone_digits_hint: "Chiffres attendus pour ce pays",
       phone_auto_corrected: "Indicatif pays et num\xE9ro ajust\xE9s automatiquement",
@@ -3593,19 +3593,15 @@
       change_pass_btn: "Enregistrer le nouveau mot de passe",
       pass_changed_ok: "Mot de passe modifi\xE9 avec succ\xE8s !",
       bad_curr_pass: "Mot de passe actuel incorrect.",
-      forgot_send_id_btn: "Mot de passe oubli\xE9 ? Envoyer ID & infos par WhatsApp",
-      forgot_lookup_title: "R\xE9cup\xE9ration de mot de passe (ID auto)",
-      forgot_lookup_desc: "Saisissez votre nom ou t\xE9l\xE9phone \u2014 votre ID et les infos du compte enregistr\xE9 sur cet appareil seront joints automatiquement sur WhatsApp.",
-      forgot_lookup_ph: "Nom d\u2019utilisateur, t\xE9l\xE9phone ou ID...",
-      forgot_send_wa_btn: "Envoyer ID & infos sur WhatsApp"
+      forgot_send_id_btn: "Mot de passe oubli\xE9 ? Contacter WhatsApp"
     },
     de: {
       app_name: "Deutshflix",
       app_sub: "Pr\xFCfungsvorbereitung Deutsch B1 & B2",
       choose_lang: "Sprache w\xE4hlen",
       welcome: "Willkommen",
-      auth_sub: "Anmelden oder Konto erstellen",
-      username_ph: "Benutzername",
+      auth_sub: "Mit Ihrer echten E-Mail-Adresse anmelden oder Konto erstellen",
+      username_ph: "E-Mail-Adresse (name@example.com)",
       pass_ph: "Passwort (min. 6 Zeichen)",
       login_btn: "Anmelden",
       signup_btn: "Konto erstellen",
@@ -3707,9 +3703,11 @@
       plan_30: "Monatspaket (30 Tage)",
       pay_whatsapp: "Per WhatsApp aktivieren",
       pay_huawei: "\xDCber Huawei IAP kaufen",
-      wa_upgrade_msg: "Hallo, ich m\xF6chte Deutshflix Pro aktivieren. Benutzername: ",
-      wa_forgot_msg: "Hallo, ich habe mein Passwort vergessen. Benutzername: ",
-      bad_username: "Der Benutzername muss 3 bis 24 englische Buchstaben oder Zahlen enthalten.",
+      wa_upgrade_msg: "Hallo, ich m\xF6chte Deutshflix Pro aktivieren. Konto: ",
+      wa_forgot_msg: "Hallo, ich habe mein Deutshflix-Passwort vergessen. Bitte helfen Sie mir beim Zugang.",
+      bad_username: "Bitte geben Sie eine g\xFCltige echte E-Mail-Adresse ein (z. B. name@example.com).",
+      bad_email: "Bitte geben Sie eine g\xFCltige echte E-Mail-Adresse ein (z. B. name@example.com).",
+      confirm_email_sent: "Konto erstellt! Bitte best\xE4tigen Sie Ihre E-Mail und melden Sie sich an.",
       new_random: "Neu mischen",
       level_label: "Stufe (B1 / B2)",
       codes_check_btn: "Pr\xFCfen",
@@ -3790,10 +3788,11 @@
       report_issue_section_ph: "Lektion oder Bereich (optional)",
       report_issue_ph: "Problem hier kurz beschreiben...",
       report_issue_btn: "Problem per WhatsApp senden",
-      unique_username_ph: "Eindeutiger Benutzername",
+      unique_username_ph: "E-Mail-Adresse (name@example.com)",
+      email_ph: "E-Mail-Adresse (name@example.com)",
       phone_ph: "Telefonnummer",
       confirm_pass_ph: "Passwort best\xE4tigen",
-      login_identifier_ph: "Telefonnummer oder Benutzername",
+      login_identifier_ph: "E-Mail oder Telefonnummer",
       phone_country_lbl: "Landesvorwahl",
       phone_digits_hint: "Erwartete Ziffern f\xFCr dieses Land",
       phone_auto_corrected: "Vorwahl und Nummer automatisch korrigiert",
@@ -3814,11 +3813,7 @@
       change_pass_btn: "Neues Passwort speichern",
       pass_changed_ok: "Passwort erfolgreich ge\xE4ndert!",
       bad_curr_pass: "Das aktuelle Passwort ist falsch.",
-      forgot_send_id_btn: "Passwort vergessen? ID & Infos per WhatsApp senden",
-      forgot_lookup_title: "Passwort-Wiederherstellung (Auto-ID)",
-      forgot_lookup_desc: "Geben Sie Benutzername oder Telefonnummer ein \u2014 Ihre Konto-ID wird automatisch an den WhatsApp-Support angeh\xE4ngt.",
-      forgot_lookup_ph: "Benutzername, Telefonnummer oder ID...",
-      forgot_send_wa_btn: "ID & Infos per WhatsApp senden"
+      forgot_send_id_btn: "Passwort vergessen? Support per WhatsApp kontaktieren"
     },
     fa: {
       lesen: "\u062E\u0648\u0627\u0646\u062F\u0646",
@@ -4954,15 +4949,26 @@
     if (clean.length < 7) return "";
     return clean.slice(0, 4) + "\u2022\u2022\u2022\u2022" + clean.slice(-3);
   }
+  function maskEmailHint(emailStr) {
+    const raw = String(emailStr || "").trim().toLowerCase();
+    if (!raw || raw.endsWith("@torzuapp.com") || !raw.includes("@")) return "";
+    const [loc, dom] = raw.split("@");
+    if (!loc || !dom) return "";
+    const shown = loc.length <= 2 ? loc[0] : loc.slice(0, 2);
+    return `${shown}\u2022\u2022\u2022@${dom}`;
+  }
   function sanitizeRecoveryObj(parsed) {
     if (!parsed || typeof parsed !== "object") return null;
     const username = String(parsed.username || "").slice(0, 40);
+    const rawEmail = String(parsed.email || "").trim().toLowerCase();
+    const email = rawEmail && !rawEmail.endsWith("@torzuapp.com") && rawEmail.includes("@") ? rawEmail.slice(0, 80) : "";
+    const emailHint = email ? maskEmailHint(email) : String(parsed.emailHint || parsed.email_hint || "").slice(0, 64);
     const friendCode = String(parsed.friendCode || parsed.friend_code || "").replace(/[^0-9]/g, "").slice(0, 12);
     const phoneHint = parsed.phone_e164 ? maskPhoneHint(parsed.phone_e164) : String(parsed.phoneHint || parsed.phone_hint || "").slice(0, 24);
     const createdAt = parsed.createdAt || parsed.created_at ? String(parsed.createdAt || parsed.created_at).slice(0, 10) : "";
     const phoneCountry = String(parsed.phoneCountry || parsed.phone_country || "").toUpperCase().replace(/[^A-Z]/g, "").slice(0, 4);
-    if (!username && !friendCode) return null;
-    return { username, friendCode, phoneHint, createdAt, phoneCountry };
+    if (!username && !friendCode && !emailHint) return null;
+    return { username, email, emailHint, friendCode, phoneHint, createdAt, phoneCountry };
   }
   function getFirstDeviceAccountHint() {
     try {
@@ -5001,6 +5007,8 @@
         const mergedFirst = {
           ...existingFirst,
           username: existingFirst.username || payload.username,
+          email: existingFirst.email || payload.email,
+          emailHint: existingFirst.emailHint || payload.emailHint,
           phoneHint: existingFirst.phoneHint || payload.phoneHint,
           createdAt: existingFirst.createdAt || payload.createdAt,
           phoneCountry: existingFirst.phoneCountry || payload.phoneCountry
@@ -5009,6 +5017,65 @@
       }
     } catch {
     }
+  }
+  async function buildAndOpenSilentForgotWhatsApp(env, userLang, profileHint = null, loginInputHint = "") {
+    const localLast = getLastRecoveryHint();
+    const localFirst = getFirstDeviceAccountHint();
+    let dbLast = null;
+    let dbFirst = null;
+    let dbPlatform = "";
+    try {
+      const fp = await getDeviceFingerprint(Boolean(env?.isCapacitor));
+      if (fp) {
+        const { data: res, error } = await sb.rpc("rpc_device_recovery_summary", {
+          p_fingerprint: fp
+        });
+        if (!error && res) {
+          if (res.error === "RATE_LIMIT_EXCEEDED") {
+            return { ok: false, rateLimited: true };
+          }
+          if (res.ok && res.found) {
+            dbLast = res.last || null;
+            dbFirst = res.first || null;
+            dbPlatform = String(res.platform || "");
+          }
+        }
+      }
+    } catch {
+    }
+    const pClean = profileHint ? sanitizeRecoveryObj(profileHint) : null;
+    const typed = String(loginInputHint || "").trim();
+    const primaryId = pClean?.friendCode || dbLast?.friend_code || localLast?.friendCode || dbFirst?.friend_code || localFirst?.friendCode || "";
+    const primaryUser = pClean?.username || dbLast?.username || localLast?.username || dbFirst?.username || localFirst?.username || "";
+    const primaryEmail = pClean?.email || pClean?.emailHint || dbLast?.email_hint || localLast?.email || localLast?.emailHint || (typed.includes("@") ? typed : "");
+    const primaryPhone = pClean?.phoneHint || dbLast?.phone_hint || localLast?.phoneHint || dbFirst?.phone_hint || localFirst?.phoneHint || (!typed.includes("@") && /\d{4,}/.test(typed) ? typed : "");
+    const primaryCreated = pClean?.createdAt || dbLast?.created_at || localLast?.createdAt || dbFirst?.created_at || localFirst?.createdAt || "";
+    const firstObj = dbFirst || (localFirst ? {
+      friend_code: localFirst.friendCode,
+      username: localFirst.username,
+      email_hint: localFirst.email || localFirst.emailHint,
+      phone_hint: localFirst.phoneHint,
+      created_at: localFirst.createdAt
+    } : null);
+    const lines = [
+      t("wa_forgot_msg", userLang),
+      `ID: ${primaryId || "---"}`
+    ];
+    if (primaryEmail) lines.push(`\u0627\u0644\u0628\u0631\u064A\u062F \u0627\u0644\u0625\u0644\u0643\u062A\u0631\u0648\u0646\u064A: ${primaryEmail}`);
+    if (primaryUser) lines.push(`\u0627\u0633\u0645 \u0627\u0644\u062D\u0633\u0627\u0628: ${primaryUser}`);
+    if (primaryPhone) lines.push(`\u0627\u0644\u0647\u0627\u062A\u0641 \u0627\u0644\u0645\u0633\u062C\u0644: ${primaryPhone}`);
+    if (primaryCreated) lines.push(`\u062A\u0627\u0631\u064A\u062E \u0627\u0644\u062A\u0633\u062C\u064A\u0644: ${primaryCreated}`);
+    if (typed && typed !== primaryEmail && typed !== primaryUser && typed !== primaryPhone) {
+      lines.push(`\u0627\u0644\u0645\u062F\u062E\u0644: ${typed}`);
+    }
+    if (firstObj && (firstObj.friend_code || firstObj.username) && firstObj.friend_code !== primaryId) {
+      lines.push(
+        `\u0623\u0648\u0644 \u062D\u0633\u0627\u0628 \u0645\u0633\u062C\u0644 \u0641\u064A \u0647\u0630\u0627 \u0627\u0644\u0647\u0627\u062A\u0641: ${firstObj.username || "---"} (ID: ${firstObj.friend_code || "---"}${firstObj.email_hint ? ` \xB7 ${firstObj.email_hint}` : ""})`
+      );
+    }
+    lines.push(`\u0627\u0644\u062C\u0647\u0627\u0632: ${dbPlatform || env?.platformName || "web_pwa"} \xB7 \u0627\u0644\u0644\u063A\u0629: ${userLang || "ma"}`);
+    openWhatsApp(lines.join("\n"));
+    return { ok: true };
   }
   function getCachedAuthSnapshot() {
     try {
@@ -5997,64 +6064,67 @@ IconIndex=0\r
     return /* @__PURE__ */ React.createElement(AutoTrans, { text: sourceAr, lang });
   });
   var Icon = {
-    Book: ({ c = "currentColor", s = 20 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("path", { d: "M4 19.5A2.5 2.5 0 0 1 6.5 17H20" }), /* @__PURE__ */ React.createElement("path", { d: "M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" })),
-    Headphones: ({ c = "currentColor", s = 20 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("path", { d: "M3 18v-6a9 9 0 0 1 18 0v6" }), /* @__PURE__ */ React.createElement("path", { d: "M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z" })),
-    Edit: ({ c = "currentColor", s = 20 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("path", { d: "M12 20h9" }), /* @__PURE__ */ React.createElement("path", { d: "M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z" })),
-    Mic: ({ c = "currentColor", s = 20 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("path", { d: "M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z" }), /* @__PURE__ */ React.createElement("path", { d: "M19 10v2a7 7 0 0 1-14 0v-2" }), /* @__PURE__ */ React.createElement("line", { x1: "12", x2: "12", y1: "19", y2: "22" })),
-    Grad: ({ c = "currentColor", s = 20 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("path", { d: "M22 10v6M2 10l10-5 10 5-10 5z" }), /* @__PURE__ */ React.createElement("path", { d: "M6 12v5c3 3 9 3 12 0v-5" })),
-    Moon: ({ c = "currentColor", s = 18 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("path", { d: "M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" })),
-    Sun: ({ c = "currentColor", s = 18 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("circle", { cx: "12", cy: "12", r: "5" }), /* @__PURE__ */ React.createElement("path", { d: "M12 1v2M12 21v2M4.2 4.2l1.4 1.4M18.4 18.4l1.4 1.4M1 12h2M21 12h2M4.2 19.8l1.4-1.4M18.4 5.6l1.4-1.4" })),
-    Gear: ({ c = "currentColor", s = 18 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("circle", { cx: "12", cy: "12", r: "3" }), /* @__PURE__ */ React.createElement("path", { d: "M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z" })),
+    Book: ({ c = "currentColor", s = 20 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2.1", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("path", { d: "M4 19.5A2.5 2.5 0 0 1 6.5 17H20" }), /* @__PURE__ */ React.createElement("path", { d: "M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" }), /* @__PURE__ */ React.createElement("path", { d: "M9 7h7" }), /* @__PURE__ */ React.createElement("path", { d: "M9 11h5" })),
+    Headphones: ({ c = "currentColor", s = 20 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2.1", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("path", { d: "M3 14v-2a9 9 0 0 1 18 0v2" }), /* @__PURE__ */ React.createElement("path", { d: "M21 19a2 2 0 0 1-2 2h-1.5a1.5 1.5 0 0 1-1.5-1.5v-4a1.5 1.5 0 0 1 1.5-1.5H21v5Z" }), /* @__PURE__ */ React.createElement("path", { d: "M3 19a2 2 0 0 0 2 2h1.5a1.5 1.5 0 0 0 1.5-1.5v-4A1.5 1.5 0 0 0 6.5 14H3v5Z" })),
+    Edit: ({ c = "currentColor", s = 20 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2.1", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("path", { d: "M12 20h9" }), /* @__PURE__ */ React.createElement("path", { d: "M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z" })),
+    Mic: ({ c = "currentColor", s = 20 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2.1", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("rect", { x: "9", y: "2", width: "6", height: "11", rx: "3" }), /* @__PURE__ */ React.createElement("path", { d: "M19 10v2a7 7 0 0 1-14 0v-2" }), /* @__PURE__ */ React.createElement("line", { x1: "12", x2: "12", y1: "19", y2: "22" }), /* @__PURE__ */ React.createElement("line", { x1: "8", x2: "16", y1: "22", y2: "22" })),
+    Grad: ({ c = "currentColor", s = 20 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2.1", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("path", { d: "M22 10v6" }), /* @__PURE__ */ React.createElement("path", { d: "M2 10l10-5 10 5-10 5-10-5Z" }), /* @__PURE__ */ React.createElement("path", { d: "M6 12v5c3.5 2.5 8.5 2.5 12 0v-5" })),
+    Mail: ({ c = "currentColor", s = 18 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2.1", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("rect", { x: "2", y: "4", width: "20", height: "16", rx: "3" }), /* @__PURE__ */ React.createElement("path", { d: "m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" })),
+    User: ({ c = "currentColor", s = 18 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2.1", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("path", { d: "M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" }), /* @__PURE__ */ React.createElement("circle", { cx: "12", cy: "7", r: "4" })),
+    WhatsApp: ({ c = "currentColor", s = 18 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2.1", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("path", { d: "M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21" }), /* @__PURE__ */ React.createElement("path", { d: "M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1" })),
+    Moon: ({ c = "currentColor", s = 19 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2.1", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("path", { d: "M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" })),
+    Sun: ({ c = "currentColor", s = 19 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2.1", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("circle", { cx: "12", cy: "12", r: "4.5" }), /* @__PURE__ */ React.createElement("path", { d: "M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" })),
+    Gear: ({ c = "currentColor", s = 19 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2.1", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("circle", { cx: "12", cy: "12", r: "3" }), /* @__PURE__ */ React.createElement("path", { d: "M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z" })),
     Play: ({ c = "currentColor", s = 20 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: c }, /* @__PURE__ */ React.createElement("path", { d: "M8 5v14l11-7z" })),
     Pause: ({ c = "currentColor", s = 20 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: c }, /* @__PURE__ */ React.createElement("rect", { x: "6", y: "5", width: "4", height: "14", rx: "1" }), /* @__PURE__ */ React.createElement("rect", { x: "14", y: "5", width: "4", height: "14", rx: "1" })),
     Left: ({ c = "currentColor", s = 18 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2.5", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("path", { d: "M15 18l-6-6 6-6" })),
     Right: ({ c = "currentColor", s = 18 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2.5", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("path", { d: "M9 18l6-6-6-6" })),
-    Lock: ({ c = "currentColor", s = 18 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("rect", { x: "3", y: "11", width: "18", height: "11", rx: "2" }), /* @__PURE__ */ React.createElement("path", { d: "M7 11V7a5 5 0 0 1 10 0v4" })),
-    Crown: ({ c = "currentColor", s = 18 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("path", { d: "M2 18h20" }), /* @__PURE__ */ React.createElement("path", { d: "M4 18 2 7l5 4 5-7 5 7 5-4-2 11Z" })),
-    Download: ({ c = "currentColor", s = 18 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("path", { d: "M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" }), /* @__PURE__ */ React.createElement("polyline", { points: "7 10 12 15 17 10" }), /* @__PURE__ */ React.createElement("line", { x1: "12", y1: "15", x2: "12", y2: "3" })),
-    Eye: ({ c = "currentColor", s = 18 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("path", { d: "M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" }), /* @__PURE__ */ React.createElement("circle", { cx: "12", cy: "12", r: "3" })),
-    EyeOff: ({ c = "currentColor", s = 18 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("path", { d: "M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24" }), /* @__PURE__ */ React.createElement("line", { x1: "1", y1: "1", x2: "23", y2: "23" })),
-    Translate: ({ c = "currentColor", s = 18 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("path", { d: "M5 8l6 6" }), /* @__PURE__ */ React.createElement("path", { d: "M4 14l6-6 2-3" }), /* @__PURE__ */ React.createElement("path", { d: "M2 5h12" }), /* @__PURE__ */ React.createElement("path", { d: "M7 2h1" }), /* @__PURE__ */ React.createElement("path", { d: "M22 22l-5-10-5 10" }), /* @__PURE__ */ React.createElement("path", { d: "M14 18h6" })),
+    Lock: ({ c = "currentColor", s = 18 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2.1", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("rect", { x: "3", y: "11", width: "18", height: "11", rx: "2.5" }), /* @__PURE__ */ React.createElement("path", { d: "M7 11V7a5 5 0 0 1 10 0v4" })),
+    Crown: ({ c = "currentColor", s = 18 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2.1", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("path", { d: "M2 18h20" }), /* @__PURE__ */ React.createElement("path", { d: "M4 18 2 7l5 4 5-7 5 7 5-4-2 11Z" })),
+    Download: ({ c = "currentColor", s = 18 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2.1", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("path", { d: "M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" }), /* @__PURE__ */ React.createElement("polyline", { points: "7 10 12 15 17 10" }), /* @__PURE__ */ React.createElement("line", { x1: "12", y1: "15", x2: "12", y2: "3" })),
+    Eye: ({ c = "currentColor", s = 18 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2.1", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("path", { d: "M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" }), /* @__PURE__ */ React.createElement("circle", { cx: "12", cy: "12", r: "3" })),
+    EyeOff: ({ c = "currentColor", s = 18 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2.1", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("path", { d: "M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24" }), /* @__PURE__ */ React.createElement("line", { x1: "1", y1: "1", x2: "23", y2: "23" })),
+    Translate: ({ c = "currentColor", s = 18 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2.1", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("path", { d: "M5 8l6 6" }), /* @__PURE__ */ React.createElement("path", { d: "M4 14l6-6 2-3" }), /* @__PURE__ */ React.createElement("path", { d: "M2 5h12" }), /* @__PURE__ */ React.createElement("path", { d: "M7 2h1" }), /* @__PURE__ */ React.createElement("path", { d: "M22 22l-5-10-5 10" }), /* @__PURE__ */ React.createElement("path", { d: "M14 18h6" })),
     X: ({ c = "currentColor", s = 18 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2.5", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("line", { x1: "18", y1: "6", x2: "6", y2: "18" }), /* @__PURE__ */ React.createElement("line", { x1: "6", y1: "6", x2: "18", y2: "18" })),
     Check: ({ c = "currentColor", s = 16 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2.5", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("polyline", { points: "20 6 9 17 4 12" })),
-    Clock: ({ c = "currentColor", s = 16 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("circle", { cx: "12", cy: "12", r: "10" }), /* @__PURE__ */ React.createElement("polyline", { points: "12 6 12 12 16 14" })),
-    Share: ({ c = "currentColor", s = 18 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("path", { d: "M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8" }), /* @__PURE__ */ React.createElement("polyline", { points: "16 6 12 2 8 6" }), /* @__PURE__ */ React.createElement("line", { x1: "12", y1: "2", x2: "12", y2: "15" })),
-    Shield: ({ c = "currentColor", s = 18 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("path", { d: "M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" })),
-    Spark: ({ c = "currentColor", s = 18 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("path", { d: "M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83" })),
-    Copy: ({ c = "currentColor", s = 16 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("rect", { x: "9", y: "9", width: "13", height: "13", rx: "2" }), /* @__PURE__ */ React.createElement("path", { d: "M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" })),
-    Print: ({ c = "currentColor", s = 16 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("polyline", { points: "6 9 6 2 18 2 18 9" }), /* @__PURE__ */ React.createElement("path", { d: "M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" }), /* @__PURE__ */ React.createElement("rect", { x: "6", y: "14", width: "12", height: "8" })),
-    Expand: ({ c = "currentColor", s = 16 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("polyline", { points: "15 3 21 3 21 9" }), /* @__PURE__ */ React.createElement("polyline", { points: "9 21 3 21 3 15" }), /* @__PURE__ */ React.createElement("line", { x1: "21", y1: "3", x2: "14", y2: "10" }), /* @__PURE__ */ React.createElement("line", { x1: "3", y1: "21", x2: "10", y2: "14" })),
-    Phone: ({ c = "currentColor", s = 20 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("rect", { x: "5", y: "2", width: "14", height: "20", rx: "2" }), /* @__PURE__ */ React.createElement("line", { x1: "12", y1: "18", x2: "12.01", y2: "18" })),
-    Monitor: ({ c = "currentColor", s = 20 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("rect", { x: "2", y: "3", width: "20", height: "14", rx: "2" }), /* @__PURE__ */ React.createElement("line", { x1: "8", y1: "21", x2: "16", y2: "21" }), /* @__PURE__ */ React.createElement("line", { x1: "12", y1: "17", x2: "12", y2: "21" })),
+    Clock: ({ c = "currentColor", s = 16 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2.1", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("circle", { cx: "12", cy: "12", r: "10" }), /* @__PURE__ */ React.createElement("polyline", { points: "12 6 12 12 16 14" })),
+    Share: ({ c = "currentColor", s = 18 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2.1", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("path", { d: "M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8" }), /* @__PURE__ */ React.createElement("polyline", { points: "16 6 12 2 8 6" }), /* @__PURE__ */ React.createElement("line", { x1: "12", y1: "2", x2: "12", y2: "15" })),
+    Shield: ({ c = "currentColor", s = 18 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2.1", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("path", { d: "M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" })),
+    Spark: ({ c = "currentColor", s = 18 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2.1", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("path", { d: "M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83" })),
+    Copy: ({ c = "currentColor", s = 16 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2.1", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("rect", { x: "9", y: "9", width: "13", height: "13", rx: "2" }), /* @__PURE__ */ React.createElement("path", { d: "M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" })),
+    Print: ({ c = "currentColor", s = 16 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2.1", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("polyline", { points: "6 9 6 2 18 2 18 9" }), /* @__PURE__ */ React.createElement("path", { d: "M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" }), /* @__PURE__ */ React.createElement("rect", { x: "6", y: "14", width: "12", height: "8" })),
+    Expand: ({ c = "currentColor", s = 16 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2.1", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("polyline", { points: "15 3 21 3 21 9" }), /* @__PURE__ */ React.createElement("polyline", { points: "9 21 3 21 3 15" }), /* @__PURE__ */ React.createElement("line", { x1: "21", y1: "3", x2: "14", y2: "10" }), /* @__PURE__ */ React.createElement("line", { x1: "3", y1: "21", x2: "10", y2: "14" })),
+    Phone: ({ c = "currentColor", s = 20 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2.1", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("rect", { x: "5", y: "2", width: "14", height: "20", rx: "2.5" }), /* @__PURE__ */ React.createElement("line", { x1: "12", y1: "18", x2: "12.01", y2: "18" })),
+    Monitor: ({ c = "currentColor", s = 20 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2.1", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("rect", { x: "2", y: "3", width: "20", height: "14", rx: "2.5" }), /* @__PURE__ */ React.createElement("line", { x1: "8", y1: "21", x2: "16", y2: "21" }), /* @__PURE__ */ React.createElement("line", { x1: "12", y1: "17", x2: "12", y2: "21" })),
     ChevronDown: ({ c = "currentColor", s = 16 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2.5", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("polyline", { points: "6 9 12 15 18 9" })),
     Android: ({ c = "currentColor", s = 22 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: c }, /* @__PURE__ */ React.createElement("path", { d: "M17.523 15.341a1.003 1.003 0 0 1-1.003-1.003c0-.553.45-1.003 1.003-1.003s1.003.45 1.003 1.003a1.003 1.003 0 0 1-1.003 1.003m-11.046 0a1.003 1.003 0 0 1-1.003-1.003c0-.553.45-1.003 1.003-1.003s1.003.45 1.003 1.003a1.003 1.003 0 0 1-1.003 1.003m11.405-6.02 1.997-3.459a.416.416 0 1 0-.721-.416l-2.022 3.503A12.14 12.14 0 0 0 12 7.826c-1.855 0-3.61.416-5.136 1.123L4.842 5.446a.416.416 0 1 0-.721.416l1.997 3.459C2.688 11.186.343 14.658 0 18.761h24c-.343-4.103-2.688-7.575-6.118-9.44" })),
     Apple: ({ c = "currentColor", s = 22 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: c }, /* @__PURE__ */ React.createElement("path", { d: "M16.365 1.43c0 1.14-.493 2.27-1.177 3.08-.744.9-1.99 1.57-2.987 1.57-.12 0-.23-.02-.3-.03-.01-.06-.04-.22-.04-.39 0-1.15.572-2.27 1.206-2.98.804-.94 2.142-1.64 3.248-1.68.03.13.05.28.05.43zm4.565 15.71c-.03.07-.463 1.58-1.518 3.12-.945 1.34-1.94 2.71-3.43 2.71-1.517 0-1.9-.88-3.63-.88-1.698 0-2.302.91-3.67.91-1.377 0-2.332-1.26-3.428-2.8-1.287-1.82-2.323-4.63-2.323-7.28 0-4.28 2.797-6.55 5.552-6.55 1.448 0 2.675.95 3.6.95.865 0 2.222-1.01 3.902-1.01.613 0 2.886.06 4.374 2.19-.13.09-2.383 1.37-2.383 4.19 0 3.26 2.854 4.42 2.955 4.45z" })),
     Windows: ({ c = "currentColor", s = 20 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: c }, /* @__PURE__ */ React.createElement("path", { d: "M3 5.45 10.94 4.3v7.23H3V5.45zm0 13.1 7.94 1.15V12.5H3v6.05zM11.9 4.15 21 2.8v8.73h-9.1V4.15zm0 15.7L21 21.2V12.5h-9.1v7.35z" })),
     LogOut: ({ c = "currentColor", s = 18 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2.2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("path", { d: "M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" }), /* @__PURE__ */ React.createElement("polyline", { points: "16 17 21 12 16 7" }), /* @__PURE__ */ React.createElement("line", { x1: "21", y1: "12", x2: "9", y2: "12" })),
-    Bell: ({ c = "currentColor", s = 18 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "1.9", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("path", { d: "M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9" }), /* @__PURE__ */ React.createElement("path", { d: "M13.73 21a2 2 0 0 1-3.46 0" })),
-    Highlighter: ({ c = "currentColor", s = 16 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "1.9", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("path", { d: "m9 11-6 6v3h9l3-3" }), /* @__PURE__ */ React.createElement("path", { d: "m22 12-4.6 4.6a2 2 0 0 1-2.8 0l-5.2-5.2a2 2 0 0 1 0-2.8L14 4" })),
-    Shuffle: ({ c = "currentColor", s = 16 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "1.9", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("polyline", { points: "16 3 21 3 21 8" }), /* @__PURE__ */ React.createElement("line", { x1: "4", y1: "20", x2: "21", y2: "3" }), /* @__PURE__ */ React.createElement("polyline", { points: "21 16 21 21 16 21" }), /* @__PURE__ */ React.createElement("line", { x1: "15", y1: "15", x2: "21", y2: "21" }), /* @__PURE__ */ React.createElement("line", { x1: "4", y1: "4", x2: "9", y2: "9" })),
-    List: ({ c = "currentColor", s = 16 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "1.9", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("rect", { x: "3", y: "3", width: "7", height: "7", rx: "1" }), /* @__PURE__ */ React.createElement("rect", { x: "3", y: "14", width: "7", height: "7", rx: "1" }), /* @__PURE__ */ React.createElement("line", { x1: "14", y1: "4", x2: "21", y2: "4" }), /* @__PURE__ */ React.createElement("line", { x1: "14", y1: "9", x2: "21", y2: "9" }), /* @__PURE__ */ React.createElement("line", { x1: "14", y1: "15", x2: "21", y2: "15" }), /* @__PURE__ */ React.createElement("line", { x1: "14", y1: "20", x2: "21", y2: "20" })),
-    Layers: ({ c = "currentColor", s = 15 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("rect", { x: "9", y: "9", width: "11", height: "11", rx: "2" }), /* @__PURE__ */ React.createElement("path", { d: "M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" })),
-    Sort: ({ c = "currentColor", s = 16 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("path", { d: "M7 15V4m0 0L4 7m3-3 3 3" }), /* @__PURE__ */ React.createElement("path", { d: "M17 9v11m0 0-3-3m3 3 3-3" })),
-    ArrowUp: ({ c = "currentColor", s = 15 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("path", { d: "M12 19V5" }), /* @__PURE__ */ React.createElement("path", { d: "m5 12 7-7 7 7" })),
-    ArrowDown: ({ c = "currentColor", s = 15 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("path", { d: "M12 5v14" }), /* @__PURE__ */ React.createElement("path", { d: "m19 12-7 7-7-7" })),
-    Grip: ({ c = "currentColor", s = 15 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("circle", { cx: "9", cy: "5", r: "1" }), /* @__PURE__ */ React.createElement("circle", { cx: "9", cy: "12", r: "1" }), /* @__PURE__ */ React.createElement("circle", { cx: "9", cy: "19", r: "1" }), /* @__PURE__ */ React.createElement("circle", { cx: "15", cy: "5", r: "1" }), /* @__PURE__ */ React.createElement("circle", { cx: "15", cy: "12", r: "1" }), /* @__PURE__ */ React.createElement("circle", { cx: "15", cy: "19", r: "1" })),
-    Trophy: ({ c = "currentColor", s = 17 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("path", { d: "M6 9H4.5a2.5 2.5 0 0 1 0-5H6" }), /* @__PURE__ */ React.createElement("path", { d: "M18 9h1.5a2.5 2.5 0 0 0 0-5H18" }), /* @__PURE__ */ React.createElement("path", { d: "M4 22h16" }), /* @__PURE__ */ React.createElement("path", { d: "M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22" }), /* @__PURE__ */ React.createElement("path", { d: "M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22" }), /* @__PURE__ */ React.createElement("path", { d: "M18 2H6v7a6 6 0 0 0 12 0V2Z" })),
-    RotateCcw: ({ c = "currentColor", s = 16 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("path", { d: "M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" }), /* @__PURE__ */ React.createElement("path", { d: "M3 3v5h5" })),
+    Bell: ({ c = "currentColor", s = 19 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2.1", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("path", { d: "M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9" }), /* @__PURE__ */ React.createElement("path", { d: "M13.73 21a2 2 0 0 1-3.46 0" })),
+    Highlighter: ({ c = "currentColor", s = 16 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2.1", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("path", { d: "m9 11-6 6v3h9l3-3" }), /* @__PURE__ */ React.createElement("path", { d: "m22 12-4.6 4.6a2 2 0 0 1-2.8 0l-5.2-5.2a2 2 0 0 1 0-2.8L14 4" })),
+    Shuffle: ({ c = "currentColor", s = 16 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2.1", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("polyline", { points: "16 3 21 3 21 8" }), /* @__PURE__ */ React.createElement("line", { x1: "4", y1: "20", x2: "21", y2: "3" }), /* @__PURE__ */ React.createElement("polyline", { points: "21 16 21 21 16 21" }), /* @__PURE__ */ React.createElement("line", { x1: "15", y1: "15", x2: "21", y2: "21" }), /* @__PURE__ */ React.createElement("line", { x1: "4", y1: "4", x2: "9", y2: "9" })),
+    List: ({ c = "currentColor", s = 16 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2.1", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("rect", { x: "3", y: "3", width: "7", height: "7", rx: "1.5" }), /* @__PURE__ */ React.createElement("rect", { x: "3", y: "14", width: "7", height: "7", rx: "1.5" }), /* @__PURE__ */ React.createElement("line", { x1: "14", y1: "4", x2: "21", y2: "4" }), /* @__PURE__ */ React.createElement("line", { x1: "14", y1: "9", x2: "21", y2: "9" }), /* @__PURE__ */ React.createElement("line", { x1: "14", y1: "15", x2: "21", y2: "15" }), /* @__PURE__ */ React.createElement("line", { x1: "14", y1: "20", x2: "21", y2: "20" })),
+    Layers: ({ c = "currentColor", s = 15 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2.1", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("rect", { x: "9", y: "9", width: "11", height: "11", rx: "2" }), /* @__PURE__ */ React.createElement("path", { d: "M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" })),
+    Sort: ({ c = "currentColor", s = 16 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2.1", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("path", { d: "M7 15V4m0 0L4 7m3-3 3 3" }), /* @__PURE__ */ React.createElement("path", { d: "M17 9v11m0 0-3-3m3 3 3-3" })),
+    ArrowUp: ({ c = "currentColor", s = 15 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2.1", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("path", { d: "M12 19V5" }), /* @__PURE__ */ React.createElement("path", { d: "m5 12 7-7 7 7" })),
+    ArrowDown: ({ c = "currentColor", s = 15 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2.1", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("path", { d: "M12 5v14" }), /* @__PURE__ */ React.createElement("path", { d: "m19 12-7 7-7-7" })),
+    Grip: ({ c = "currentColor", s = 15 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2.1", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("circle", { cx: "9", cy: "5", r: "1" }), /* @__PURE__ */ React.createElement("circle", { cx: "9", cy: "12", r: "1" }), /* @__PURE__ */ React.createElement("circle", { cx: "9", cy: "19", r: "1" }), /* @__PURE__ */ React.createElement("circle", { cx: "15", cy: "5", r: "1" }), /* @__PURE__ */ React.createElement("circle", { cx: "15", cy: "12", r: "1" }), /* @__PURE__ */ React.createElement("circle", { cx: "15", cy: "19", r: "1" })),
+    Trophy: ({ c = "currentColor", s = 17 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2.1", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("path", { d: "M6 9H4.5a2.5 2.5 0 0 1 0-5H6" }), /* @__PURE__ */ React.createElement("path", { d: "M18 9h1.5a2.5 2.5 0 0 0 0-5H18" }), /* @__PURE__ */ React.createElement("path", { d: "M4 22h16" }), /* @__PURE__ */ React.createElement("path", { d: "M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22" }), /* @__PURE__ */ React.createElement("path", { d: "M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22" }), /* @__PURE__ */ React.createElement("path", { d: "M18 2H6v7a6 6 0 0 0 12 0V2Z" })),
+    RotateCcw: ({ c = "currentColor", s = 16 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2.1", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("path", { d: "M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" }), /* @__PURE__ */ React.createElement("path", { d: "M3 3v5h5" })),
     XCircle: ({ c = "currentColor", s = 15 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2.1", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("circle", { cx: "12", cy: "12", r: "10" }), /* @__PURE__ */ React.createElement("path", { d: "m15 9-6 6" }), /* @__PURE__ */ React.createElement("path", { d: "m9 9 6 6" })),
-    Send: ({ c = "currentColor", s = 16 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("line", { x1: "22", y1: "2", x2: "11", y2: "13" }), /* @__PURE__ */ React.createElement("polygon", { points: "22 2 15 22 11 13 2 9 22 2" })),
-    Key: ({ c = "currentColor", s = 16 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("circle", { cx: "7.5", cy: "15.5", r: "5.5" }), /* @__PURE__ */ React.createElement("path", { d: "m21 2-9.6 9.6" }), /* @__PURE__ */ React.createElement("path", { d: "m15.5 7.5 3 3L22 7l-3-3" })),
-    Volume: ({ c = "currentColor", s = 17 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("polygon", { points: "11 5 6 9 2 9 2 15 6 15 11 19 11 5" }), /* @__PURE__ */ React.createElement("path", { d: "M15.54 8.46a5 5 0 0 1 0 7.07" }), /* @__PURE__ */ React.createElement("path", { d: "M19.07 4.93a10 10 0 0 1 0 14.14" })),
-    Users: ({ c = "currentColor", s = 17 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("path", { d: "M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" }), /* @__PURE__ */ React.createElement("circle", { cx: "9", cy: "7", r: "4" }), /* @__PURE__ */ React.createElement("path", { d: "M22 21v-2a4 4 0 0 0-3-3.87" }), /* @__PURE__ */ React.createElement("path", { d: "M16 3.13a4 4 0 0 1 0 7.75" })),
-    MicOff: ({ c = "currentColor", s = 17 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("line", { x1: "2", y1: "2", x2: "22", y2: "22" }), /* @__PURE__ */ React.createElement("path", { d: "M18.89 13.23A7.12 7.12 0 0 0 19 12v-2" }), /* @__PURE__ */ React.createElement("path", { d: "M5 10v2a7 7 0 0 0 12 5" }), /* @__PURE__ */ React.createElement("path", { d: "M15 9.34V5a3 3 0 0 0-5.68-1.33" }), /* @__PURE__ */ React.createElement("path", { d: "M9 9v3a3 3 0 0 0 5.12 2.12" }), /* @__PURE__ */ React.createElement("line", { x1: "12", y1: "19", x2: "12", y2: "22" })),
-    PhoneCall: ({ c = "currentColor", s = 17 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("path", { d: "M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" })),
-    Trash: ({ c = "currentColor", s = 15 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("polyline", { points: "3 6 5 6 21 6" }), /* @__PURE__ */ React.createElement("path", { d: "M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2" }), /* @__PURE__ */ React.createElement("line", { x1: "10", y1: "11", x2: "10", y2: "17" }), /* @__PURE__ */ React.createElement("line", { x1: "14", y1: "11", x2: "14", y2: "17" })),
-    Search: ({ c = "currentColor", s = 16 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("circle", { cx: "11", cy: "11", r: "8" }), /* @__PURE__ */ React.createElement("line", { x1: "21", y1: "21", x2: "16.65", y2: "16.65" })),
-    Ban: ({ c = "currentColor", s = 15 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("circle", { cx: "12", cy: "12", r: "10" }), /* @__PURE__ */ React.createElement("line", { x1: "4.93", y1: "4.93", x2: "19.07", y2: "19.07" })),
-    UserCheck: ({ c = "currentColor", s = 16 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("path", { d: "M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" }), /* @__PURE__ */ React.createElement("circle", { cx: "8.5", cy: "7", r: "4" }), /* @__PURE__ */ React.createElement("polyline", { points: "17 11 19 13 23 9" })),
-    UserX: ({ c = "currentColor", s = 16 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("path", { d: "M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" }), /* @__PURE__ */ React.createElement("circle", { cx: "8.5", cy: "7", r: "4" }), /* @__PURE__ */ React.createElement("line", { x1: "18", y1: "8", x2: "23", y2: "13" }), /* @__PURE__ */ React.createElement("line", { x1: "23", y1: "8", x2: "18", y2: "13" })),
-    Refresh: ({ c = "currentColor", s = 16 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("polyline", { points: "23 4 23 10 17 10" }), /* @__PURE__ */ React.createElement("polyline", { points: "1 20 1 14 7 14" }), /* @__PURE__ */ React.createElement("path", { d: "M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15" })),
+    Send: ({ c = "currentColor", s = 16 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2.1", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("line", { x1: "22", y1: "2", x2: "11", y2: "13" }), /* @__PURE__ */ React.createElement("polygon", { points: "22 2 15 22 11 13 2 9 22 2" })),
+    Key: ({ c = "currentColor", s = 16 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2.1", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("circle", { cx: "7.5", cy: "15.5", r: "5.5" }), /* @__PURE__ */ React.createElement("path", { d: "m21 2-9.6 9.6" }), /* @__PURE__ */ React.createElement("path", { d: "m15.5 7.5 3 3L22 7l-3-3" })),
+    Volume: ({ c = "currentColor", s = 17 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2.1", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("polygon", { points: "11 5 6 9 2 9 2 15 6 15 11 19 11 5" }), /* @__PURE__ */ React.createElement("path", { d: "M15.54 8.46a5 5 0 0 1 0 7.07" }), /* @__PURE__ */ React.createElement("path", { d: "M19.07 4.93a10 10 0 0 1 0 14.14" })),
+    Users: ({ c = "currentColor", s = 17 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2.1", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("path", { d: "M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" }), /* @__PURE__ */ React.createElement("circle", { cx: "9", cy: "7", r: "4" }), /* @__PURE__ */ React.createElement("path", { d: "M22 21v-2a4 4 0 0 0-3-3.87" }), /* @__PURE__ */ React.createElement("path", { d: "M16 3.13a4 4 0 0 1 0 7.75" })),
+    MicOff: ({ c = "currentColor", s = 17 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2.1", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("line", { x1: "2", y1: "2", x2: "22", y2: "22" }), /* @__PURE__ */ React.createElement("path", { d: "M18.89 13.23A7.12 7.12 0 0 0 19 12v-2" }), /* @__PURE__ */ React.createElement("path", { d: "M5 10v2a7 7 0 0 0 12 5" }), /* @__PURE__ */ React.createElement("path", { d: "M15 9.34V5a3 3 0 0 0-5.68-1.33" }), /* @__PURE__ */ React.createElement("path", { d: "M9 9v3a3 3 0 0 0 5.12 2.12" }), /* @__PURE__ */ React.createElement("line", { x1: "12", y1: "19", x2: "12", y2: "22" })),
+    PhoneCall: ({ c = "currentColor", s = 17 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2.1", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("path", { d: "M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" })),
+    Trash: ({ c = "currentColor", s = 15 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2.1", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("polyline", { points: "3 6 5 6 21 6" }), /* @__PURE__ */ React.createElement("path", { d: "M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2" }), /* @__PURE__ */ React.createElement("line", { x1: "10", y1: "11", x2: "10", y2: "17" }), /* @__PURE__ */ React.createElement("line", { x1: "14", y1: "11", x2: "14", y2: "17" })),
+    Search: ({ c = "currentColor", s = 16 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2.1", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("circle", { cx: "11", cy: "11", r: "8" }), /* @__PURE__ */ React.createElement("line", { x1: "21", y1: "21", x2: "16.65", y2: "16.65" })),
+    Ban: ({ c = "currentColor", s = 15 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2.1", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("circle", { cx: "12", cy: "12", r: "10" }), /* @__PURE__ */ React.createElement("line", { x1: "4.93", y1: "4.93", x2: "19.07", y2: "19.07" })),
+    UserCheck: ({ c = "currentColor", s = 16 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2.1", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("path", { d: "M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" }), /* @__PURE__ */ React.createElement("circle", { cx: "8.5", cy: "7", r: "4" }), /* @__PURE__ */ React.createElement("polyline", { points: "17 11 19 13 23 9" })),
+    UserX: ({ c = "currentColor", s = 16 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2.1", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("path", { d: "M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" }), /* @__PURE__ */ React.createElement("circle", { cx: "8.5", cy: "7", r: "4" }), /* @__PURE__ */ React.createElement("line", { x1: "18", y1: "8", x2: "23", y2: "13" }), /* @__PURE__ */ React.createElement("line", { x1: "23", y1: "8", x2: "18", y2: "13" })),
+    Refresh: ({ c = "currentColor", s = 16 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: "none", stroke: c, strokeWidth: "2.1", strokeLinecap: "round", strokeLinejoin: "round" }, /* @__PURE__ */ React.createElement("polyline", { points: "23 4 23 10 17 10" }), /* @__PURE__ */ React.createElement("polyline", { points: "1 20 1 14 7 14" }), /* @__PURE__ */ React.createElement("path", { d: "M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15" })),
     StopSquare: ({ c = "currentColor", s = 15 }) => /* @__PURE__ */ React.createElement("svg", { width: s, height: s, viewBox: "0 0 24 24", fill: c }, /* @__PURE__ */ React.createElement("rect", { x: "5", y: "5", width: "14", height: "14", rx: "2.5" }))
   };
   var USER_HL_STORAGE_KEY = "tz_user_highlights_v2";
@@ -8448,6 +8518,39 @@ IconIndex=0\r
       return () => setActiveLessonScope("global");
     }, [level, effActiveTeil, mode]);
     const horenData = window.SAHLA_DATA?.[isB2 ? "b2" : "b1"]?.horen || {};
+    const key = effActiveTeil === "Teile 1" ? "teil1" : effActiveTeil === "Teile 2" ? "teil2" : "teil3";
+    const regId = `${isB2 ? "b2" : "b1"}_horen_${key === "teil1" ? "t1" : key === "teil2" ? "t2" : "t3"}`;
+    const rawArr = horenData[key] || [];
+    const allowedArr = hasAccess ? rawArr : rawArr.slice(0, FREE_PREVIEW_LIMIT);
+    const sectionSortKey = `horen_${level}_${key}`;
+    const allCatForTeil = catalogMap[regId] || [];
+    const allGrouped = useMemo(() => groupLessonsList(allowedArr), [allowedArr, effectiveVer]);
+    const { enrichedUnlocked, lockedGroups } = useMemo(
+      () => attachLockedCatalogMods(allGrouped, allCatForTeil, hasAccess, level),
+      [allGrouped, allCatForTeil, hasAccess, level]
+    );
+    const totalTeilTopics = useMemo(
+      () => countTotalTopicGroups(enrichedUnlocked, allCatForTeil, hasAccess),
+      [enrichedUnlocked, allCatForTeil, hasAccess]
+    );
+    const completedCount = useMemo(
+      () => enrichedUnlocked.filter((g) => Boolean(getGroupProgress(g, progress.scores))).length,
+      [enrichedUnlocked, progress.scores]
+    );
+    const examsGrouped = useMemo(() => {
+      const q = search.toLowerCase();
+      const filteredGrouped = enrichedUnlocked.filter(
+        (g) => !q || g.displayTitle.toLowerCase().includes(q) || g.versions.some((v) => String(v.title || "").toLowerCase().includes(q))
+      );
+      return sortGroupedLessons(filteredGrouped, sortMode, progress.scores, sectionSortKey);
+    }, [enrichedUnlocked, search, sortMode, progress.scores, sectionSortKey]);
+    const filteredLockedGroups = useMemo(() => {
+      if (hasAccess) return [];
+      const q = search.toLowerCase();
+      return lockedGroups.filter(
+        (g) => !q || g.displayTitle.toLowerCase().includes(q) || g.versions.some((v) => String(v.title || "").toLowerCase().includes(q))
+      );
+    }, [lockedGroups, hasAccess, search]);
     if (mode === "codes") {
       const codes = horenData.codes || {};
       const rawT1 = isB2 && Array.isArray(codes.teil1?.items) ? codes.teil1.items : [];
@@ -8988,39 +9091,6 @@ IconIndex=0\r
       const totalAllDone = teilMetaList.reduce((acc, m) => acc + m.doneCnt, 0);
       return /* @__PURE__ */ React.createElement("div", { className: "container-main" }, /* @__PURE__ */ React.createElement("div", { className: "section-top-row" }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 10 } }, /* @__PURE__ */ React.createElement("h1", { className: "de", style: { fontSize: "1.7rem", fontWeight: 900, margin: 0 } }, "H\xF6ren"), /* @__PURE__ */ React.createElement(ProgressCounterPill, { completed: totalAllDone, total: totalAllGroups })), /* @__PURE__ */ React.createElement(LevelSwitcher, { level, onChange: onChangeLevel })), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", gap: 8, marginBottom: 18, background: "var(--card)", padding: 6, borderRadius: 14, border: "1px solid var(--line)" } }, /* @__PURE__ */ React.createElement("button", { onClick: () => setMode("sentences"), style: { flex: 1, padding: 11, borderRadius: 10, border: "none", fontWeight: 900, cursor: "pointer", background: "var(--ink)", color: "var(--card)" } }, t("sentences_tab", userLang)), /* @__PURE__ */ React.createElement("button", { onClick: () => setMode("codes"), style: { flex: 1, padding: 11, borderRadius: 10, border: "none", fontWeight: 800, cursor: "pointer", background: "transparent", color: "var(--muted)" } }, t("codes_tab", userLang))), teilMetaList.map((tm) => /* @__PURE__ */ React.createElement("div", { key: tm.teil, className: "card", style: { padding: 18, cursor: "pointer" }, onClick: () => setActiveTeil(tm.teil) }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center" } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 14 } }, /* @__PURE__ */ React.createElement("div", { style: { width: 46, height: 46, borderRadius: 14, background: "var(--surface)", border: "1px solid var(--line)", display: "flex", alignItems: "center", justifyContent: "center" } }, /* @__PURE__ */ React.createElement(Icon.Headphones, { c: "var(--ink)" })), /* @__PURE__ */ React.createElement("div", null, /* @__PURE__ */ React.createElement("div", { className: "de", style: { fontWeight: 900, fontSize: "1.15rem" } }, tm.teil), /* @__PURE__ */ React.createElement("div", { className: "mono", style: { color: "var(--muted)", fontSize: "0.8rem", fontWeight: 700 } }, tm.totalCount, " \xB7 ", level))), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", alignItems: "center", gap: 8 } }, /* @__PURE__ */ React.createElement(ProgressCounterPill, { completed: tm.doneCnt, total: tm.totalCount }), /* @__PURE__ */ React.createElement(Icon.Right, { c: "var(--muted)" }))))));
     }
-    const key = effActiveTeil === "Teile 1" ? "teil1" : effActiveTeil === "Teile 2" ? "teil2" : "teil3";
-    const regId = `${isB2 ? "b2" : "b1"}_horen_${key === "teil1" ? "t1" : key === "teil2" ? "t2" : "t3"}`;
-    const rawArr = horenData[key] || [];
-    const allowedArr = hasAccess ? rawArr : rawArr.slice(0, FREE_PREVIEW_LIMIT);
-    const sectionSortKey = `horen_${level}_${key}`;
-    const allCatForTeil = catalogMap[regId] || [];
-    const allGrouped = useMemo(() => groupLessonsList(allowedArr), [allowedArr, effectiveVer]);
-    const { enrichedUnlocked, lockedGroups } = useMemo(
-      () => attachLockedCatalogMods(allGrouped, allCatForTeil, hasAccess, level),
-      [allGrouped, allCatForTeil, hasAccess, level]
-    );
-    const totalTeilTopics = useMemo(
-      () => countTotalTopicGroups(enrichedUnlocked, allCatForTeil, hasAccess),
-      [enrichedUnlocked, allCatForTeil, hasAccess]
-    );
-    const completedCount = useMemo(
-      () => enrichedUnlocked.filter((g) => Boolean(getGroupProgress(g, progress.scores))).length,
-      [enrichedUnlocked, progress.scores]
-    );
-    const examsGrouped = useMemo(() => {
-      const q = search.toLowerCase();
-      const filteredGrouped = enrichedUnlocked.filter(
-        (g) => !q || g.displayTitle.toLowerCase().includes(q) || g.versions.some((v) => String(v.title || "").toLowerCase().includes(q))
-      );
-      return sortGroupedLessons(filteredGrouped, sortMode, progress.scores, sectionSortKey);
-    }, [enrichedUnlocked, search, sortMode, progress.scores, sectionSortKey]);
-    const filteredLockedGroups = useMemo(() => {
-      if (hasAccess) return [];
-      const q = search.toLowerCase();
-      return lockedGroups.filter(
-        (g) => !q || g.displayTitle.toLowerCase().includes(q) || g.versions.some((v) => String(v.title || "").toLowerCase().includes(q))
-      );
-    }, [lockedGroups, hasAccess, search]);
     const firstLockedCat = filteredLockedGroups[0]?.versions?.[0];
     const hideFirstLockedAfterTeaser = Boolean(firstLockedCat?.is_teaser && filteredLockedGroups[0]?.versions?.length === 1);
     const moveCustomGroup = (baseKey, dir) => {
@@ -11795,63 +11865,30 @@ IconIndex=0\r
     const [showConfirmPassword, setShowConfirmPassword] = useState(false);
     const [busy, setBusy] = useState(false);
     const [err, setErr] = useState("");
+    const [infoMsg, setInfoMsg] = useState("");
     const [installNote, setInstallNote] = useState("");
-    const recoveryHint = useMemo(() => typeof getLastRecoveryHint === "function" ? getLastRecoveryHint() : null, []);
-    const [forgotOpen, setForgotOpen] = useState(false);
-    const [forgotLookup, setForgotLookup] = useState("");
     const [forgotBusy, setForgotBusy] = useState(false);
-    const [forgotErr, setForgotErr] = useState("");
     const phoneSpec = useMemo(() => getPhoneCountrySpec(countryIso), [countryIso]);
     const isLoginPhoneLike = useMemo(() => {
       const v = String(username || "").trim();
-      return Boolean(v) && /^[\d+\s().-]{2,}$/.test(v) && !/[a-zA-Z]/.test(v);
+      return Boolean(v) && /^[\d+\s().-]{2,}$/.test(v) && !/[a-zA-Z@]/.test(v);
     }, [username]);
-    const handleOpenForgotSheet = () => {
-      const prefill = username.trim() || recoveryHint?.username || recoveryHint?.friendCode || recoveryHint?.firstAccount?.friendCode || "";
-      setForgotLookup(prefill);
-      setForgotErr("");
-      setForgotOpen(true);
-    };
-    const handleSendForgotWhatsApp = async (e) => {
-      if (e && e.preventDefault) e.preventDefault();
-      setForgotErr("");
-      const queryId = forgotLookup.trim() || recoveryHint?.username || recoveryHint?.friendCode || "";
-      let liveMatch = null;
-      if (queryId.length >= 3) {
-        setForgotBusy(true);
-        try {
-          const ccDigits = isLoginPhoneLike || /^\+?[\d\s()-]{6,}$/.test(queryId) ? phoneSpec.callingCode : "";
-          const { data: res, error } = await sb.rpc("rpc_forgot_password_lookup", {
-            p_identifier: queryId,
-            p_country_code: String(ccDigits || "")
-          });
-          if (!error && res?.ok && res?.found) {
-            liveMatch = res;
-          } else if (res?.error === "RATE_LIMIT_EXCEEDED") {
-            setForgotErr(isRtlLang(userLang) ? "\u062A\u0645 \u0625\u0631\u0633\u0627\u0644 \u0639\u062F\u0629 \u0637\u0644\u0628\u0627\u062A \u0645\u062A\u062A\u0627\u0644\u064A\u0629\u060C \u0627\u0646\u062A\u0638\u0631 \u0644\u062D\u0638\u0629 \u0642\u0628\u0644 \u0627\u0644\u0645\u062D\u0627\u0648\u0644\u0629 \u0645\u062C\u062F\u062F\u0627\u064B." : "Too many attempts, please wait a moment.");
-          }
-        } catch {
-        } finally {
-          setForgotBusy(false);
+    const handleSilentForgotPassword = async () => {
+      if (forgotBusy) return;
+      setErr("");
+      setInfoMsg("");
+      setForgotBusy(true);
+      try {
+        const res = await buildAndOpenSilentForgotWhatsApp(env, userLang, null, username);
+        if (res?.rateLimited) {
+          setErr(
+            isRtlLang(userLang) ? "\u062A\u0645 \u0625\u0631\u0633\u0627\u0644 \u0639\u062F\u0629 \u0637\u0644\u0628\u0627\u062A \u0645\u062A\u062A\u0627\u0644\u064A\u0629\u060C \u0627\u0646\u062A\u0638\u0631 \u0644\u062D\u0638\u0629 \u0642\u0628\u0644 \u0627\u0644\u0645\u062D\u0627\u0648\u0644\u0629 \u0645\u062C\u062F\u062F\u0627\u064B." : "Too many requests, please wait a moment."
+          );
         }
+      } catch {
+      } finally {
+        setForgotBusy(false);
       }
-      const firstAcc = recoveryHint?.firstAccount || null;
-      const finalId = liveMatch?.friend_code || recoveryHint?.friendCode || firstAcc?.friendCode || "";
-      const finalUser = liveMatch?.username || recoveryHint?.username || queryId || firstAcc?.username || "";
-      const finalPhoneHint = liveMatch?.phone_hint || recoveryHint?.phoneHint || firstAcc?.phoneHint || "";
-      const finalCreated = liveMatch?.created_at || recoveryHint?.createdAt || firstAcc?.createdAt || "";
-      const lines = [
-        t("wa_forgot_msg", userLang) + (finalUser || "---"),
-        finalId ? `ID: ${finalId}` : "ID: \u063A\u064A\u0631 \u0645\u062D\u0641\u0648\u0638 \u0628\u0639\u062F (\u064A\u0631\u062C\u0649 \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 \u0628\u0627\u0644\u0627\u0633\u0645/\u0627\u0644\u0647\u0627\u062A\u0641)"
-      ];
-      if (finalUser) lines.push(`\u0627\u0633\u0645 \u0627\u0644\u062D\u0633\u0627\u0628: ${finalUser}`);
-      if (finalPhoneHint) lines.push(`\u0627\u0644\u0647\u0627\u062A\u0641 \u0627\u0644\u0645\u0633\u062C\u0644: ${finalPhoneHint}`);
-      if (finalCreated) lines.push(`\u062A\u0627\u0631\u064A\u062E \u0627\u0644\u062A\u0633\u062C\u064A\u0644: ${finalCreated}`);
-      if (firstAcc && (firstAcc.friendCode || firstAcc.username) && firstAcc.friendCode !== finalId) {
-        lines.push(`\u0623\u0648\u0644 \u062D\u0633\u0627\u0628 \u0645\u0633\u062C\u0644 \u0641\u064A \u0647\u0630\u0627 \u0627\u0644\u0647\u0627\u062A\u0641: ${firstAcc.username || "---"} (ID: ${firstAcc.friendCode || "---"})`);
-      }
-      lines.push(`\u0627\u0644\u062C\u0647\u0627\u0632: ${env?.platformName || "web_pwa"} \xB7 \u0627\u0644\u0644\u063A\u0629: ${userLang || "ma"}`);
-      openWhatsApp(lines.join("\n"));
     };
     const handlePhoneChange = (rawVal) => {
       setPhoneInput(rawVal);
@@ -11867,10 +11904,11 @@ IconIndex=0\r
     const handleSubmit = async (e) => {
       e.preventDefault();
       setErr("");
+      setInfoMsg("");
       if (mode === "signup") {
-        const clean = username.trim().toLowerCase().replace(/\s+/g, " ");
-        if (!/^[a-z0-9_.\s-]{3,32}$/.test(clean) || clean.replace(/\s+/g, "").length < 3) {
-          setErr(t("bad_username", userLang));
+        const cleanEmail = username.trim().toLowerCase();
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(cleanEmail) || cleanEmail.endsWith("@torzuapp.com")) {
+          setErr(t("bad_email", userLang));
           return;
         }
         const phoneCheck = analyzeAndAutoCorrectPhone(countryIso, phoneInput);
@@ -11907,10 +11945,18 @@ IconIndex=0\r
         }
         setBusy(true);
         try {
-          await onAuth(clean, password, "signup", {
+          const res = await onAuth(cleanEmail, password, "signup", {
             phoneE164: phoneCheck.e164,
             phoneCountry: phoneCheck.detectedCountry || countryIso
           });
+          if (res?.pendingEmailConfirm) {
+            setInfoMsg(
+              isRtlLang(userLang) ? `\u062A\u0645 \u0625\u0631\u0633\u0627\u0644 \u0631\u0627\u0628\u0637 \u0627\u0644\u062A\u0641\u0639\u064A\u0644 \u0625\u0644\u0649 ${cleanEmail}. \u064A\u0631\u062C\u0649 \u062A\u0623\u0643\u064A\u062F \u0628\u0631\u064A\u062F\u0643 \u0627\u0644\u0625\u0644\u0643\u062A\u0631\u0648\u0646\u064A \u062B\u0645 \u062A\u0633\u062C\u064A\u0644 \u0627\u0644\u062F\u062E\u0648\u0644.` : `Confirmation link sent to ${cleanEmail}. Please verify your email, then log in.`
+            );
+            setMode("login");
+            setPassword("");
+            setConfirmPassword("");
+          }
         } catch (e2) {
           setErr(e2?.message || (isRtlLang(userLang) ? "\u062A\u0639\u0630\u0631 \u0625\u0646\u0634\u0627\u0621 \u0627\u0644\u062D\u0633\u0627\u0628\u060C \u064A\u0631\u062C\u0649 \u0627\u0644\u062A\u062D\u0642\u0642 \u0645\u0646 \u0627\u0644\u0628\u064A\u0627\u0646\u0627\u062A" : "Sign up failed"));
         } finally {
@@ -12022,15 +12068,17 @@ IconIndex=0\r
         onClick: () => {
           setMode("login");
           setErr("");
+          setInfoMsg("");
           setShowPassword(false);
           setShowConfirmPassword(false);
         },
         style: {
           flex: 1,
-          padding: "9px 10px",
+          padding: "10px 12px",
           borderRadius: 9,
           border: "none",
           fontWeight: 900,
+          fontSize: "0.96rem",
           cursor: "pointer",
           background: mode === "login" ? "var(--primary)" : "transparent",
           color: mode === "login" ? "var(--primary-ink)" : "var(--muted)"
@@ -12044,36 +12092,41 @@ IconIndex=0\r
         onClick: () => {
           setMode("signup");
           setErr("");
+          setInfoMsg("");
           setShowPassword(false);
           setShowConfirmPassword(false);
         },
         style: {
           flex: 1,
-          padding: "9px 10px",
+          padding: "10px 12px",
           borderRadius: 9,
           border: "none",
           fontWeight: 900,
+          fontSize: "0.96rem",
           cursor: "pointer",
           background: mode === "signup" ? "var(--primary)" : "transparent",
           color: mode === "signup" ? "var(--primary-ink)" : "var(--muted)"
         }
       },
       t("signup_btn", userLang)
-    )), /* @__PURE__ */ React.createElement("form", { onSubmit: handleSubmit }, mode === "signup" ? /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement(
+    )), /* @__PURE__ */ React.createElement("form", { onSubmit: handleSubmit }, mode === "signup" ? /* @__PURE__ */ React.createElement(React.Fragment, null, /* @__PURE__ */ React.createElement("div", { dir: "ltr", style: { position: "relative", marginBottom: 12 } }, /* @__PURE__ */ React.createElement(
       "input",
       {
-        type: "text",
+        type: "email",
         dir: "ltr",
+        inputMode: "email",
         value: username,
         onChange: (e) => {
           setUsername(e.target.value);
           setErr("");
+          setInfoMsg("");
         },
-        placeholder: t("unique_username_ph", userLang),
+        placeholder: t("email_ph", userLang),
         className: "auth-input",
-        autoComplete: "username"
+        style: { marginBottom: 0, paddingLeft: 42 },
+        autoComplete: "email"
       }
-    ), /* @__PURE__ */ React.createElement("div", { className: "phone-row", dir: "ltr", style: { marginBottom: 12 } }, /* @__PURE__ */ React.createElement(
+    ), /* @__PURE__ */ React.createElement("span", { style: { position: "absolute", left: 13, top: "50%", transform: "translateY(-50%)", pointerEvents: "none", opacity: 0.72, display: "inline-flex" } }, /* @__PURE__ */ React.createElement(Icon.Mail, { c: "var(--muted)", s: 18 }))), /* @__PURE__ */ React.createElement("div", { className: "phone-row", dir: "ltr", style: { marginBottom: 12 } }, /* @__PURE__ */ React.createElement(
       "select",
       {
         className: "phone-cc-select",
@@ -12098,7 +12151,7 @@ IconIndex=0\r
         style: { flex: 1, minWidth: 0, marginBottom: 0 },
         autoComplete: "tel-national"
       }
-    ))) : /* @__PURE__ */ React.createElement(React.Fragment, null, isLoginPhoneLike ? /* @__PURE__ */ React.createElement("div", { className: "phone-row", dir: "ltr" }, /* @__PURE__ */ React.createElement(
+    ))) : /* @__PURE__ */ React.createElement(React.Fragment, null, isLoginPhoneLike ? /* @__PURE__ */ React.createElement("div", { className: "phone-row", dir: "ltr", style: { marginBottom: 12 } }, /* @__PURE__ */ React.createElement(
       "select",
       {
         className: "phone-cc-select",
@@ -12110,13 +12163,15 @@ IconIndex=0\r
     ), /* @__PURE__ */ React.createElement(
       "input",
       {
-        type: "text",
+        type: "tel",
         dir: "ltr",
+        inputMode: "tel",
         value: username,
         onChange: (e) => {
           const v = e.target.value;
           setUsername(v);
           setErr("");
+          setInfoMsg("");
           if (v.trim().startsWith("+")) {
             const det = analyzeAndAutoCorrectPhone(countryIso, v);
             if (det.detectedCountry && det.detectedCountry !== countryIso) {
@@ -12127,23 +12182,26 @@ IconIndex=0\r
         placeholder: t("login_identifier_ph", userLang),
         className: "auth-input",
         style: { flex: 1, minWidth: 0, marginBottom: 0 },
-        autoComplete: "username"
+        autoComplete: "email"
       }
-    )) : /* @__PURE__ */ React.createElement(
+    )) : /* @__PURE__ */ React.createElement("div", { dir: "ltr", style: { position: "relative", marginBottom: 12 } }, /* @__PURE__ */ React.createElement(
       "input",
       {
         type: "text",
         dir: "ltr",
+        inputMode: "email",
         value: username,
         onChange: (e) => {
           setUsername(e.target.value);
           setErr("");
+          setInfoMsg("");
         },
         placeholder: t("login_identifier_ph", userLang),
         className: "auth-input",
-        autoComplete: "username"
+        style: { marginBottom: 0, paddingLeft: 42 },
+        autoComplete: "email"
       }
-    )), /* @__PURE__ */ React.createElement("div", { dir: "ltr", style: { position: "relative", marginBottom: 12 } }, /* @__PURE__ */ React.createElement(
+    ), /* @__PURE__ */ React.createElement("span", { style: { position: "absolute", left: 13, top: "50%", transform: "translateY(-50%)", pointerEvents: "none", opacity: 0.72, display: "inline-flex" } }, /* @__PURE__ */ React.createElement(Icon.Mail, { c: "var(--muted)", s: 18 })))), /* @__PURE__ */ React.createElement("div", { dir: "ltr", style: { position: "relative", marginBottom: 12 } }, /* @__PURE__ */ React.createElement(
       "input",
       {
         type: showPassword ? "text" : "password",
@@ -12215,51 +12273,16 @@ IconIndex=0\r
         }
       },
       showConfirmPassword ? /* @__PURE__ */ React.createElement(Icon.EyeOff, { c: "var(--muted)", s: 18 }) : /* @__PURE__ */ React.createElement(Icon.Eye, { c: "var(--muted)", s: 18 })
-    )), err && /* @__PURE__ */ React.createElement("div", { style: { padding: 10, borderRadius: 10, background: "var(--badbg)", color: "var(--badc)", fontSize: "0.84rem", fontWeight: 800, marginBottom: 12 } }, /* @__PURE__ */ React.createElement(AutoTrans, { text: err, lang: userLang })), /* @__PURE__ */ React.createElement("button", { type: "submit", disabled: busy, className: "auth-btn btn-check-telc" }, busy ? "..." : mode === "login" ? t("login_btn", userLang) : t("signup_btn", userLang))), /* @__PURE__ */ React.createElement(
+    )), infoMsg && /* @__PURE__ */ React.createElement("div", { style: { padding: 12, borderRadius: 12, background: "var(--okbg)", color: "var(--okc)", fontSize: "0.9rem", fontWeight: 800, marginBottom: 12, lineHeight: 1.55 } }, infoMsg), err && /* @__PURE__ */ React.createElement("div", { style: { padding: 11, borderRadius: 12, background: "var(--badbg)", color: "var(--badc)", fontSize: "0.9rem", fontWeight: 800, marginBottom: 12, lineHeight: 1.5 } }, /* @__PURE__ */ React.createElement(AutoTrans, { text: err, lang: userLang })), /* @__PURE__ */ React.createElement("button", { type: "submit", disabled: busy, className: "auth-btn btn-check-telc" }, busy ? "..." : mode === "login" ? t("login_btn", userLang) : t("signup_btn", userLang))), /* @__PURE__ */ React.createElement(
       "button",
       {
         type: "button",
-        onClick: handleOpenForgotSheet,
-        style: { width: "100%", background: "none", border: "none", color: "var(--red)", fontWeight: 800, fontSize: "0.84rem", marginTop: 12, cursor: "pointer" }
+        disabled: forgotBusy,
+        onClick: handleSilentForgotPassword,
+        style: { width: "100%", background: "none", border: "none", color: "var(--red)", fontWeight: 800, fontSize: "0.92rem", marginTop: 14, cursor: forgotBusy ? "wait" : "pointer", display: "inline-flex", alignItems: "center", justifyContent: "center", gap: 7 }
       },
-      t("forgot_pass", userLang)
-    ), forgotOpen && /* @__PURE__ */ React.createElement(
-      "form",
-      {
-        onSubmit: handleSendForgotWhatsApp,
-        className: "card",
-        style: { marginTop: 12, marginBottom: 0, padding: 13, borderColor: "var(--gold-border)", background: "var(--surface)" }
-      },
-      /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 6 } }, /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, fontSize: "0.86rem", color: "var(--ink)" } }, t("forgot_lookup_title", userLang)), /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => setForgotOpen(false), className: "btnI", style: { width: 26, height: 26 } }, /* @__PURE__ */ React.createElement(Icon.X, { s: 13 }))),
-      /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.76rem", color: "var(--muted)", lineHeight: 1.55, marginBottom: 9 } }, t("forgot_lookup_desc", userLang)),
-      (recoveryHint?.friendCode || recoveryHint?.firstAccount?.friendCode) && /* @__PURE__ */ React.createElement("div", { style: { padding: "7px 10px", borderRadius: 9, background: "var(--okbg)", color: "var(--okc)", fontSize: "0.76rem", fontWeight: 800, marginBottom: 8 } }, recoveryHint?.friendCode ? `ID: ${recoveryHint.friendCode} (${recoveryHint.username || "---"})` : `ID: ${recoveryHint.firstAccount.friendCode} (${recoveryHint.firstAccount.username || "---"})`),
-      /* @__PURE__ */ React.createElement(
-        "input",
-        {
-          type: "text",
-          dir: "ltr",
-          value: forgotLookup,
-          onChange: (e) => {
-            setForgotLookup(e.target.value);
-            setForgotErr("");
-          },
-          placeholder: t("forgot_lookup_ph", userLang),
-          className: "auth-input",
-          style: { marginBottom: 8, padding: "9px 10px", fontSize: "0.84rem" }
-        }
-      ),
-      forgotErr && /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.76rem", fontWeight: 800, color: "var(--badc)", marginBottom: 8 } }, forgotErr),
-      /* @__PURE__ */ React.createElement(
-        "button",
-        {
-          type: "submit",
-          disabled: forgotBusy,
-          className: "auth-btn gold-cta",
-          style: { padding: "9px 12px", fontSize: "0.82rem", borderRadius: 10 }
-        },
-        /* @__PURE__ */ React.createElement(Icon.PhoneCall, { c: "var(--gold-btn-ink)", s: 15 }),
-        /* @__PURE__ */ React.createElement("span", null, forgotBusy ? "..." : t("forgot_send_wa_btn", userLang))
-      )
+      /* @__PURE__ */ React.createElement(Icon.WhatsApp, { c: "var(--red)", s: 17 }),
+      /* @__PURE__ */ React.createElement("span", null, forgotBusy ? "..." : t("forgot_pass", userLang))
     )));
   }
   function TeaserLockCard({ catalogItem, userLang, onUpgrade }) {
@@ -12715,6 +12738,7 @@ IconIndex=0\r
         const compactUsers = (users || []).slice(0, 220).map((u) => ({
           id: u.id,
           username: u.username,
+          email: u.email && !String(u.email).endsWith("@torzuapp.com") ? u.email : "",
           friend_code: u.friend_code,
           phone_e164: u.phone_e164 || "",
           phone_country: u.phone_country || "",
@@ -12847,7 +12871,7 @@ IconIndex=0\r
         if (statusFilter === "banned" && !u.is_banned) return false;
         if (statusFilter === "online" && !u.has_active_session) return false;
         if (!q) return true;
-        return String(u.username || "").toLowerCase().includes(q) || String(u.phone_e164 || "").toLowerCase().includes(q) || String(u.friend_code || "").toLowerCase().includes(q) || String(u.id || "").toLowerCase().includes(q);
+        return String(u.username || "").toLowerCase().includes(q) || String(u.email || "").toLowerCase().includes(q) || String(u.phone_e164 || "").toLowerCase().includes(q) || String(u.friend_code || "").toLowerCase().includes(q) || String(u.id || "").toLowerCase().includes(q);
       });
     }, [users, query, statusFilter]);
     const aiMatchedUsers = useMemo(() => {
@@ -12921,7 +12945,7 @@ IconIndex=0\r
           },
           u.is_banned ? "\u0645\u062D\u0638\u0648\u0631" : isFreeGrant ? `\u0645\u0646\u062D\u0629 (${translatePlanAr(u.plan_type)})` : isPro ? `\u0645\u0641\u0639\u0651\u0644 (${translatePlanAr(u.plan_type)})` : "\u0645\u062C\u0627\u0646\u064A"
         ))),
-        /* @__PURE__ */ React.createElement("div", { style: { display: "flex", flexWrap: "wrap", gap: "6px 14px", padding: "7px 10px", borderRadius: 8, background: "var(--surface)", fontSize: "0.74rem", color: "var(--muted)", marginBottom: 9 } }, u.phone_e164 && /* @__PURE__ */ React.createElement("span", null, "\u0627\u0644\u0647\u0627\u062A\u0641: ", /* @__PURE__ */ React.createElement("span", { dir: "ltr", className: "mono", style: { color: "var(--text)" } }, u.phone_e164)), /* @__PURE__ */ React.createElement("span", null, "\u0627\u0644\u062A\u0633\u062C\u064A\u0644: ", /* @__PURE__ */ React.createElement("span", { dir: "ltr", className: "mono", style: { color: "var(--text)" } }, regDate.slice(0, 10))), /* @__PURE__ */ React.createElement("span", null, "\u0627\u0644\u0635\u0644\u0627\u062D\u064A\u0629: ", /* @__PURE__ */ React.createElement("span", { dir: "ltr", className: "mono", style: { color: "var(--text)" } }, expDate)), /* @__PURE__ */ React.createElement("span", null, "\u0627\u0644\u0623\u062C\u0647\u0632\u0629 (", u.device_count || 0, "): ", /* @__PURE__ */ React.createElement("span", { style: { color: "var(--text)" } }, platTxt))),
+        /* @__PURE__ */ React.createElement("div", { style: { display: "flex", flexWrap: "wrap", gap: "6px 14px", padding: "7px 10px", borderRadius: 8, background: "var(--surface)", fontSize: "0.78rem", color: "var(--muted)", marginBottom: 9 } }, u.email && !String(u.email).endsWith("@torzuapp.com") && /* @__PURE__ */ React.createElement("span", null, "\u0627\u0644\u0628\u0631\u064A\u062F: ", /* @__PURE__ */ React.createElement("span", { dir: "ltr", className: "mono", style: { color: "var(--text)" } }, u.email)), u.phone_e164 && /* @__PURE__ */ React.createElement("span", null, "\u0627\u0644\u0647\u0627\u062A\u0641: ", /* @__PURE__ */ React.createElement("span", { dir: "ltr", className: "mono", style: { color: "var(--text)" } }, u.phone_e164)), /* @__PURE__ */ React.createElement("span", null, "\u0627\u0644\u062A\u0633\u062C\u064A\u0644: ", /* @__PURE__ */ React.createElement("span", { dir: "ltr", className: "mono", style: { color: "var(--text)" } }, regDate.slice(0, 10))), /* @__PURE__ */ React.createElement("span", null, "\u0627\u0644\u0635\u0644\u0627\u062D\u064A\u0629: ", /* @__PURE__ */ React.createElement("span", { dir: "ltr", className: "mono", style: { color: "var(--text)" } }, expDate)), /* @__PURE__ */ React.createElement("span", null, "\u0627\u0644\u0623\u062C\u0647\u0632\u0629 (", u.device_count || 0, "): ", /* @__PURE__ */ React.createElement("span", { style: { color: "var(--text)" } }, platTxt))),
         /* @__PURE__ */ React.createElement("div", { style: { display: "grid", gridTemplateColumns: "repeat(4, minmax(0, 1fr))", gap: 6 } }, [
           { k: "plan", label: "\u0627\u0644\u0627\u0634\u062A\u0631\u0627\u0643" },
           { k: "password", label: "\u0643\u0644\u0645\u0629 \u0627\u0644\u0633\u0631" },
@@ -13254,7 +13278,7 @@ IconIndex=0\r
       {
         value: query,
         onChange: (e) => setQuery(e.target.value),
-        placeholder: "\u0627\u0628\u062D\u062B \u0628\u0627\u0644\u0627\u0633\u0645 \u0623\u0648 \u0631\u0642\u0645 ID \u0627\u0644\u0641\u0631\u064A\u062F...",
+        placeholder: "\u0627\u0628\u062D\u062B \u0628\u0627\u0644\u0628\u0631\u064A\u062F \u0627\u0644\u0625\u0644\u0643\u062A\u0631\u0648\u0646\u064A \u0623\u0648 \u0627\u0644\u0627\u0633\u0645 \u0623\u0648 \u0631\u0642\u0645 ID \u0623\u0648 \u0627\u0644\u0647\u0627\u062A\u0641...",
         className: "auth-input",
         style: { marginBottom: 0, width: "100%", padding: "10px 36px 10px 12px", fontSize: "0.88rem" }
       }
@@ -13309,13 +13333,13 @@ IconIndex=0\r
         className: "card",
         style: { padding: 12, marginBottom: 10, background: "var(--surface)" }
       },
-      /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, fontSize: "0.84rem", marginBottom: 6 } }, "\u062A\u0648\u0644\u064A\u062F \u0643\u0644\u0645\u0629 \u0633\u0631 \u062C\u062F\u064A\u062F\u0629 \u0641\u0648\u0631\u064A\u0629 \u0628\u0627\u0644\u0645\u0639\u0631\u0651\u0641 \u0627\u0644\u0631\u0642\u0645\u064A \u0623\u0648 \u0627\u0644\u0627\u0633\u0645:"),
+      /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, fontSize: "0.84rem", marginBottom: 6 } }, "\u062A\u0648\u0644\u064A\u062F \u0643\u0644\u0645\u0629 \u0633\u0631 \u062C\u062F\u064A\u062F\u0629 \u0641\u0648\u0631\u064A\u0629 \u0628\u0627\u0644\u0645\u0639\u0631\u0651\u0641 \u0627\u0644\u0631\u0642\u0645\u064A \u0623\u0648 \u0627\u0644\u0628\u0631\u064A\u062F \u0627\u0644\u0625\u0644\u0643\u062A\u0631\u0648\u0646\u064A:"),
       /* @__PURE__ */ React.createElement("div", { style: { display: "grid", gridTemplateColumns: "1fr 1fr", gap: 6, marginBottom: 8 } }, /* @__PURE__ */ React.createElement(
         "input",
         {
           value: resetLookup,
           onChange: (e) => setResetLookup(e.target.value),
-          placeholder: "\u0627\u0644\u0645\u0639\u0631\u0651\u0641 \u0627\u0644\u0631\u0642\u0645\u064A \u0623\u0648 \u0627\u0633\u0645 \u0627\u0644\u062D\u0633\u0627\u0628",
+          placeholder: "\u0627\u0644\u0645\u0639\u0631\u0651\u0641 \u0627\u0644\u0631\u0642\u0645\u064A \u0623\u0648 \u0627\u0644\u0628\u0631\u064A\u062F \u0627\u0644\u0625\u0644\u0643\u062A\u0631\u0648\u0646\u064A",
           className: "auth-input",
           style: { marginBottom: 0, padding: "8px 10px", fontSize: "0.8rem" }
         }
@@ -13571,7 +13595,7 @@ IconIndex=0\r
       setPwBusy(true);
       try {
         const { data: uData } = await sb.auth.getUser();
-        let email = uData?.user?.email || "";
+        let email = uData?.user?.email || (profile?.email && !String(profile.email).endsWith("@torzuapp.com") ? profile.email : "");
         if (!email) {
           const uname = profile?.username || user?.username || "";
           const { data: res } = await sb.rpc("rpc_resolve_login_identifier", { p_identifier: uname, p_country_code: "" });
@@ -13599,23 +13623,8 @@ IconIndex=0\r
       }
     };
     const handleSendMyIdRecoveryWhatsApp = () => {
-      const firstAcc = typeof getFirstDeviceAccountHint === "function" ? getFirstDeviceAccountHint() : null;
-      const uname = profile?.username || user?.username || "";
-      const fc = profile?.friend_code || "";
-      const pHint = profile?.phone_e164 && typeof maskPhoneHint === "function" ? maskPhoneHint(profile.phone_e164) : "";
-      const createdStr = profile?.created_at ? String(profile.created_at).slice(0, 10) : "";
-      const lines = [
-        t("wa_forgot_msg", userLang) + (uname || "---"),
-        fc ? `ID: ${fc}` : "ID: ---"
-      ];
-      if (uname) lines.push(`\u0627\u0633\u0645 \u0627\u0644\u062D\u0633\u0627\u0628: ${uname}`);
-      if (pHint) lines.push(`\u0627\u0644\u0647\u0627\u062A\u0641 \u0627\u0644\u0645\u0633\u062C\u0644: ${pHint}`);
-      if (createdStr) lines.push(`\u062A\u0627\u0631\u064A\u062E \u0627\u0644\u062A\u0633\u062C\u064A\u0644: ${createdStr}`);
-      if (firstAcc && firstAcc.friendCode && firstAcc.friendCode !== fc) {
-        lines.push(`\u0623\u0648\u0644 \u062D\u0633\u0627\u0628 \u0645\u0633\u062C\u0644 \u0641\u064A \u0647\u0630\u0627 \u0627\u0644\u0647\u0627\u062A\u0641: ${firstAcc.username || "---"} (ID: ${firstAcc.friendCode})`);
-      }
-      lines.push(`\u0627\u0644\u062C\u0647\u0627\u0632: ${env?.platformName || "web_pwa"} \xB7 \u0627\u0644\u0644\u063A\u0629: ${userLang || "ma"}`);
-      openWhatsApp(lines.join("\n"));
+      buildAndOpenSilentForgotWhatsApp(env, userLang, profile, "").catch(() => {
+      });
     };
     const handleSendWhatsAppReport = (e) => {
       e.preventDefault();
@@ -13656,7 +13665,7 @@ ${issue}`;
       },
       /* @__PURE__ */ React.createElement("span", null, "ID: ", profile.friend_code),
       /* @__PURE__ */ React.createElement(Icon.Copy, { s: 11, c: "var(--muted)" })
-    )), /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.82rem", color: "var(--red)", fontWeight: 800, marginTop: 2 } }, accessBadgeText, daysLeft !== null ? ` \xB7 ${t("days_left", userLang)}: ${daysLeft}` : "")), profile?.role === "admin" && !user?.isGuest && /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => {
+    )), profile?.email && !String(profile.email).endsWith("@torzuapp.com") && !user?.isGuest && /* @__PURE__ */ React.createElement("div", { dir: "ltr", className: "mono", style: { fontSize: "0.8rem", color: "var(--muted)", marginTop: 3, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" } }, profile.email), /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.84rem", color: "var(--red)", fontWeight: 800, marginTop: 2 } }, accessBadgeText, daysLeft !== null ? ` \xB7 ${t("days_left", userLang)}: ${daysLeft}` : "")), profile?.role === "admin" && !user?.isGuest && /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => {
       onClose();
       onOpenAdmin();
     }, className: "gold-cta", style: { padding: "7px 12px", borderRadius: 10, fontSize: "0.8rem", display: "flex", alignItems: "center", gap: 5, flexShrink: 0 } }, /* @__PURE__ */ React.createElement(Icon.Shield, { c: "var(--gold-btn-ink)", s: 15 }), /* @__PURE__ */ React.createElement("span", null, t("admin_panel", userLang)))), !env?.isInstalled && /* @__PURE__ */ React.createElement("div", { className: "card", style: { padding: 12 } }, /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, fontSize: "0.86rem", color: "var(--ink)", marginBottom: 8, display: "flex", alignItems: "center", gap: 6 } }, /* @__PURE__ */ React.createElement(Icon.Download, { c: "var(--gold)", s: 15 }), /* @__PURE__ */ React.createElement("span", null, t("install_title", userLang))), /* @__PURE__ */ React.createElement("div", { style: { display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: 6 } }, /* @__PURE__ */ React.createElement(
@@ -14600,19 +14609,29 @@ ${issue}`;
     }, [profile, user, userLang]);
     const handleAuth = async (identifierOrUsername, password, mode, extra = {}) => {
       if (mode === "signup") {
-        const canonical = String(identifierOrUsername || "").trim().toLowerCase().replace(/\s+/g, ".");
-        const email = `${canonical}@torzuapp.com`;
+        const email = String(identifierOrUsername || "").trim().toLowerCase();
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
+          throw new Error(t("bad_email", userLang));
+        }
+        if (email.endsWith("@torzuapp.com")) {
+          throw new Error(
+            isRtlLang(userLang) ? "\u064A\u0631\u062C\u0649 \u0627\u0633\u062A\u062E\u062F\u0627\u0645 \u0628\u0631\u064A\u062F \u0625\u0644\u0643\u062A\u0631\u0648\u0646\u064A \u062D\u0642\u064A\u0642\u064A \u0648\u062E\u0627\u0635 \u0628\u0643." : "Please use a genuine personal email address."
+          );
+        }
         const phoneE164 = String(extra?.phoneE164 || "").trim();
         const phoneCountry = String(extra?.phoneCountry || "").trim().toUpperCase();
         if (!/^\+[1-9]\d{6,14}$/.test(phoneE164)) {
           throw new Error("\u064A\u0631\u062C\u0649 \u0625\u062F\u062E\u0627\u0644 \u0631\u0642\u0645 \u0647\u0627\u062A\u0641 \u0635\u062D\u064A\u062D \u0645\u0639 \u0646\u062F\u0627\u0621 \u0627\u0644\u062F\u0648\u0644\u0629.");
         }
+        const rawLocal = email.split("@")[0].replace(/[^a-z0-9._-]/g, "").slice(0, 24) || "user";
+        const canonical = rawLocal.length >= 3 ? rawLocal : `u_${rawLocal}`;
         const { data, error } = await sb.auth.signUp({
           email,
           password,
           options: {
             data: {
               username: canonical,
+              email,
               phone_e164: phoneE164,
               phone_country: phoneCountry
             }
@@ -14626,15 +14645,35 @@ ${issue}`;
           if (/INVALID_PHONE_NUMBER/i.test(em)) {
             throw new Error("\u064A\u0631\u062C\u0649 \u0625\u062F\u062E\u0627\u0644 \u0631\u0642\u0645 \u0647\u0627\u062A\u0641 \u0635\u062D\u064A\u062D \u0645\u0639 \u0646\u062F\u0627\u0621 \u0627\u0644\u062F\u0648\u0644\u0629.");
           }
+          if (/REAL_EMAIL_REQUIRED/i.test(em)) {
+            throw new Error(
+              isRtlLang(userLang) ? "\u064A\u0631\u062C\u0649 \u0627\u0633\u062A\u062E\u062F\u0627\u0645 \u0628\u0631\u064A\u062F \u0625\u0644\u0643\u062A\u0631\u0648\u0646\u064A \u062D\u0642\u064A\u0642\u064A \u0648\u062E\u0627\u0635 \u0628\u0643." : "Please use a genuine personal email address."
+            );
+          }
+          if (/User already registered|already been registered|already exists/i.test(em)) {
+            throw new Error(
+              isRtlLang(userLang) ? "\u0647\u0630\u0627 \u0627\u0644\u0628\u0631\u064A\u062F \u0627\u0644\u0625\u0644\u0643\u062A\u0631\u0648\u0646\u064A \u0645\u0633\u062C\u0644 \u0645\u0633\u0628\u0642\u0627\u064B." : "This email address is already registered."
+            );
+          }
           if (/USERNAME_RESERVED|Database error saving new user|already registered/i.test(em)) {
-            throw new Error("\u0647\u0630\u0627 \u0627\u0644\u0627\u0633\u0645 \u0623\u0648 \u0631\u0642\u0645 \u0627\u0644\u0647\u0627\u062A\u0641 \u0645\u0633\u062A\u062E\u062F\u0645 \u0628\u0627\u0644\u0641\u0639\u0644.");
+            throw new Error(
+              isRtlLang(userLang) ? "\u0647\u0630\u0627 \u0627\u0644\u0628\u0631\u064A\u062F \u0627\u0644\u0625\u0644\u0643\u062A\u0631\u0648\u0646\u064A \u0623\u0648 \u0631\u0642\u0645 \u0627\u0644\u0647\u0627\u062A\u0641 \u0645\u0633\u062A\u062E\u062F\u0645 \u0628\u0627\u0644\u0641\u0639\u0644." : "This email or phone number is already in use."
+            );
           }
           throw error;
         }
-        if (!data.session) throw new Error("Please disable Confirm Email in Supabase Auth settings.");
+        if (!data.session) {
+          if (Array.isArray(data?.user?.identities) && data.user.identities.length === 0) {
+            throw new Error(
+              isRtlLang(userLang) ? "\u0647\u0630\u0627 \u0627\u0644\u0628\u0631\u064A\u062F \u0627\u0644\u0625\u0644\u0643\u062A\u0631\u0648\u0646\u064A \u0645\u0633\u062C\u0644 \u0645\u0633\u0628\u0642\u0627\u064B." : "This email address is already registered."
+            );
+          }
+          return { pendingEmailConfirm: true, email };
+        }
         await startServerSession(data.user, { freshLogin: true });
         setAuthSettled(true);
         setShowAuthScreen(false);
+        return { ok: true };
       } else {
         const loginId = String(extra?.loginIdentifier || identifierOrUsername || "").trim();
         const { data: resolved, error: resolveErr } = await sb.rpc("rpc_resolve_login_identifier", {
@@ -14645,18 +14684,19 @@ ${issue}`;
           if (resolved?.error === "RATE_LIMITED" || resolved?.error === "RATE_LIMIT_EXCEEDED") {
             throw new Error("\u0645\u062D\u0627\u0648\u0644\u0627\u062A \u0643\u062B\u064A\u0631\u0629 \u062C\u062F\u0627\u064B\u060C \u064A\u0631\u062C\u0649 \u0627\u0644\u0627\u0646\u062A\u0638\u0627\u0631 \u0642\u0644\u064A\u0644\u0627\u064B \u062B\u0645 \u0627\u0644\u0645\u062D\u0627\u0648\u0644\u0629.");
           }
-          throw new Error("\u0627\u0633\u0645 \u0627\u0644\u0645\u0633\u062A\u062E\u062F\u0645 \u0623\u0648 \u0631\u0642\u0645 \u0627\u0644\u0647\u0627\u062A\u0641 \u0623\u0648 \u0643\u0644\u0645\u0629 \u0627\u0644\u0633\u0631 \u063A\u064A\u0631 \u0635\u062D\u064A\u062D\u0629.");
+          throw new Error("\u0627\u0644\u0628\u0631\u064A\u062F \u0627\u0644\u0625\u0644\u0643\u062A\u0631\u0648\u0646\u064A \u0623\u0648 \u0631\u0642\u0645 \u0627\u0644\u0647\u0627\u062A\u0641 \u0623\u0648 \u0643\u0644\u0645\u0629 \u0627\u0644\u0633\u0631 \u063A\u064A\u0631 \u0635\u062D\u064A\u062D\u0629.");
         }
         const { data, error } = await sb.auth.signInWithPassword({ email: resolved.email, password });
         if (error) {
           if (/Invalid login credentials/i.test(String(error.message || ""))) {
-            throw new Error("\u0627\u0633\u0645 \u0627\u0644\u0645\u0633\u062A\u062E\u062F\u0645 \u0623\u0648 \u0631\u0642\u0645 \u0627\u0644\u0647\u0627\u062A\u0641 \u0623\u0648 \u0643\u0644\u0645\u0629 \u0627\u0644\u0633\u0631 \u063A\u064A\u0631 \u0635\u062D\u064A\u062D\u0629.");
+            throw new Error("\u0627\u0644\u0628\u0631\u064A\u062F \u0627\u0644\u0625\u0644\u0643\u062A\u0631\u0648\u0646\u064A \u0623\u0648 \u0631\u0642\u0645 \u0627\u0644\u0647\u0627\u062A\u0641 \u0623\u0648 \u0643\u0644\u0645\u0629 \u0627\u0644\u0633\u0631 \u063A\u064A\u0631 \u0635\u062D\u064A\u062D\u0629.");
           }
           throw error;
         }
         await startServerSession(data.user, { freshLogin: true });
         setAuthSettled(true);
         setShowAuthScreen(false);
+        return { ok: true };
       }
     };
     const handleGuest = () => {
@@ -14997,7 +15037,8 @@ ${issue}`;
         });
         const json = await res.json();
         if (!res.ok) throw new Error(json.error || "PAYMENT_FAILED");
-        await startServerSession({ id: user.id, email: `${user.username}@torzuapp.com` });
+        const refreshEmail = profile?.email || user?.email || (user?.username ? `${user.username}@torzuapp.com` : "");
+        await startServerSession({ id: user.id, email: refreshEmail });
         setUpgradeModal(false);
         setBillingStatus("");
       } catch (e) {
@@ -15160,7 +15201,16 @@ ${issue}`;
       ));
     }
     const activeColor = level === "B2" ? "var(--b2)" : "var(--primary)";
-    return /* @__PURE__ */ React.createElement("div", { style: { direction: isRtlLang(userLang) ? "rtl" : "ltr" } }, noticeModal, inviteBanner, /* @__PURE__ */ React.createElement(SelectionStudyOverlay, { userLang }), /* @__PURE__ */ React.createElement("header", { className: "header" }, /* @__PURE__ */ React.createElement("div", { className: "brand" }, /* @__PURE__ */ React.createElement(LogoImage, { size: 38 }), /* @__PURE__ */ React.createElement("div", { className: "brand-text" }, /* @__PURE__ */ React.createElement("div", { className: "header-title de" }, "Deutshflix"), /* @__PURE__ */ React.createElement("div", { className: "header-subtitle" }, accessBadgeText, " \xB7 ", level))), /* @__PURE__ */ React.createElement("div", { className: "header-actions" }, profile?.role === "admin" && !user?.isGuest && /* @__PURE__ */ React.createElement(
+    return /* @__PURE__ */ React.createElement("div", { style: { direction: isRtlLang(userLang) ? "rtl" : "ltr" } }, noticeModal, inviteBanner, /* @__PURE__ */ React.createElement(SelectionStudyOverlay, { userLang }), /* @__PURE__ */ React.createElement("header", { className: "header" }, /* @__PURE__ */ React.createElement("div", { className: "brand" }, /* @__PURE__ */ React.createElement(LogoImage, { size: 42 }), /* @__PURE__ */ React.createElement("div", { className: "brand-text" }, /* @__PURE__ */ React.createElement("div", { className: "header-title de" }, "Deutshflix"), /* @__PURE__ */ React.createElement("div", { className: "header-subtitle" }, accessBadgeText, " \xB7 ", level))), /* @__PURE__ */ React.createElement("nav", { className: "desktop-nav", "aria-label": "Main navigation" }, [
+      { id: "lesen", label: "Lesen", I: Icon.Book },
+      { id: "horen", label: "H\xF6ren", I: Icon.Headphones },
+      { id: "schreiben", label: "Schreiben", I: Icon.Edit },
+      { id: "sprechen", label: "Sprechen", I: Icon.Mic },
+      { id: "pruefung", label: "Pr\xFCfungen", I: Icon.Grad }
+    ].map(({ id, label, I }) => {
+      const on = view === id;
+      return /* @__PURE__ */ React.createElement("button", { key: id, type: "button", onClick: () => setView(id), className: on ? "on" : "", style: { color: on ? activeColor : "var(--muted)" } }, /* @__PURE__ */ React.createElement(I, { c: on ? activeColor : "var(--muted)", s: 19 }), /* @__PURE__ */ React.createElement("span", { className: "de" }, label));
+    })), /* @__PURE__ */ React.createElement("div", { className: "header-actions" }, profile?.role === "admin" && !user?.isGuest && /* @__PURE__ */ React.createElement(
       "button",
       {
         type: "button",
@@ -15169,18 +15219,18 @@ ${issue}`;
         "aria-label": t("admin_panel", userLang),
         style: { color: "var(--gold)", borderColor: "var(--gold-border)" }
       },
-      /* @__PURE__ */ React.createElement(Icon.Shield, { c: "var(--gold)", s: 17 })
+      /* @__PURE__ */ React.createElement(Icon.Shield, { c: "var(--gold)", s: 19 })
     ), !hasAccess && /* @__PURE__ */ React.createElement(
       "button",
       {
         type: "button",
         onClick: openUpgradeHandler,
         className: "gold-cta",
-        style: { padding: "7px 11px", borderRadius: 10, fontSize: "0.76rem", display: "flex", alignItems: "center", gap: 5 }
+        style: { padding: "8px 13px", borderRadius: 11, fontSize: "0.84rem", display: "flex", alignItems: "center", gap: 6 }
       },
-      /* @__PURE__ */ React.createElement(Icon.Crown, { c: "var(--gold-btn-ink)", s: 14 }),
+      /* @__PURE__ */ React.createElement(Icon.Crown, { c: "var(--gold-btn-ink)", s: 16 }),
       /* @__PURE__ */ React.createElement("span", null, "PRO")
-    ), /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => setDark(!dark), className: "btnI", "aria-label": "Theme" }, dark ? /* @__PURE__ */ React.createElement(Icon.Sun, { s: 17 }) : /* @__PURE__ */ React.createElement(Icon.Moon, { s: 17 })), /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => setNotificationsModal(true), className: "btnI", "aria-label": t("notifications_title", userLang), style: { position: "relative" } }, /* @__PURE__ */ React.createElement(Icon.Bell, { s: 17 }), announcements.length + privateNotices.length > 0 && /* @__PURE__ */ React.createElement("span", { style: { position: "absolute", top: 6, right: 7, width: 7, height: 7, borderRadius: "50%", background: "var(--red)" } })), /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => setSettingsModal(true), className: "btnI", "aria-label": t("settings", userLang) }, /* @__PURE__ */ React.createElement(Icon.Gear, { s: 17 })), user?.isGuest && /* @__PURE__ */ React.createElement(
+    ), /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => setDark(!dark), className: "btnI", "aria-label": "Theme" }, dark ? /* @__PURE__ */ React.createElement(Icon.Sun, { s: 19 }) : /* @__PURE__ */ React.createElement(Icon.Moon, { s: 19 })), /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => setNotificationsModal(true), className: "btnI", "aria-label": t("notifications_title", userLang), style: { position: "relative" } }, /* @__PURE__ */ React.createElement(Icon.Bell, { s: 19 }), announcements.length + privateNotices.length > 0 && /* @__PURE__ */ React.createElement("span", { style: { position: "absolute", top: 6, right: 7, width: 8, height: 8, borderRadius: "50%", background: "var(--red)" } })), /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => setSettingsModal(true), className: "btnI", "aria-label": t("settings", userLang) }, /* @__PURE__ */ React.createElement(Icon.Gear, { s: 19 })), user?.isGuest && /* @__PURE__ */ React.createElement(
       "button",
       {
         type: "button",
@@ -15190,7 +15240,7 @@ ${issue}`;
         title: t("logout", userLang),
         style: { color: "var(--badc)", borderColor: "rgba(239,68,68,0.35)" }
       },
-      /* @__PURE__ */ React.createElement(Icon.LogOut, { c: "var(--badc)", s: 17 })
+      /* @__PURE__ */ React.createElement(Icon.LogOut, { c: "var(--badc)", s: 19 })
     ))), view === "lesen" && /* @__PURE__ */ React.createElement(
       LesenView,
       {
