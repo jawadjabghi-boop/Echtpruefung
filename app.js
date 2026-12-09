@@ -2424,11 +2424,18 @@
   // node_modules/libphonenumber-js/examples.mobile.json.js
   var examples_mobile_json_default = { "AC": "40123", "AD": "312345", "AE": "501234567", "AF": "701234567", "AG": "2684641234", "AI": "2642351234", "AL": "672123456", "AM": "77123456", "AO": "923123456", "AR": "91123456789", "AS": "6847331234", "AT": "664123456", "AU": "412345678", "AW": "5601234", "AX": "412345678", "AZ": "401234567", "BA": "61123456", "BB": "2462501234", "BD": "1812345678", "BE": "450001234", "BF": "70123456", "BG": "43012345", "BH": "36001234", "BI": "79561234", "BJ": "0195123456", "BL": "690001234", "BM": "4413701234", "BN": "7123456", "BO": "71234567", "BQ": "3181234", "BR": "11961234567", "BS": "2423591234", "BT": "17123456", "BW": "71123456", "BY": "294911911", "BZ": "6221234", "CA": "5062345678", "CC": "412345678", "CD": "991234567", "CF": "70012345", "CG": "061234567", "CH": "781234567", "CI": "0123456789", "CK": "71234", "CL": "221234567", "CM": "671234567", "CN": "13123456789", "CO": "3211234567", "CR": "83123456", "CU": "51234567", "CV": "9911234", "CW": "95181234", "CX": "412345678", "CY": "96123456", "CZ": "601123456", "DE": "15123456789", "DJ": "77831001", "DK": "34412345", "DM": "7672251234", "DO": "8092345678", "DZ": "551234567", "EC": "991234567", "EE": "51234567", "EG": "1001234567", "EH": "650123456", "ER": "7123456", "ES": "612345678", "ET": "911234567", "FI": "412345678", "FJ": "7012345", "FK": "51234", "FM": "3501234", "FO": "211234", "FR": "612345678", "GA": "06031234", "GB": "7400123456", "GD": "4734031234", "GE": "555123456", "GF": "694201234", "GG": "7781123456", "GH": "231234567", "GI": "57123456", "GL": "221234", "GM": "3012345", "GN": "601123456", "GP": "690001234", "GQ": "222123456", "GR": "6912345678", "GT": "51234567", "GU": "6713001234", "GW": "955012345", "GY": "6091234", "HK": "51234567", "HN": "91234567", "HR": "921234567", "HT": "34101234", "HU": "201234567", "ID": "812345678", "IE": "850123456", "IL": "502345678", "IM": "7924123456", "IN": "8123456789", "IO": "3801234", "IQ": "7912345678", "IR": "9123456789", "IS": "6111234", "IT": "3123456789", "JE": "7797712345", "JM": "8762101234", "JO": "790123456", "JP": "9012345678", "KE": "712123456", "KG": "700123456", "KH": "91234567", "KI": "72001234", "KM": "3212345", "KN": "8697652917", "KP": "1921234567", "KR": "1020000000", "KW": "50012345", "KY": "3453231234", "KZ": "7710009998", "LA": "2023123456", "LB": "71123456", "LC": "7582845678", "LI": "660234567", "LK": "712345678", "LR": "770123456", "LS": "50123456", "LT": "61234567", "LU": "628123456", "LV": "21234567", "LY": "912345678", "MA": "650123456", "MC": "612345678", "MD": "62112345", "ME": "60123456", "MF": "690001234", "MG": "321234567", "MH": "2351234", "MK": "72345678", "ML": "65012345", "MM": "92123456", "MN": "88123456", "MO": "66123456", "MP": "6702345678", "MQ": "696201234", "MR": "22123456", "MS": "6644923456", "MT": "96961234", "MU": "52512345", "MV": "7712345", "MW": "991234567", "MX": "2221234567", "MY": "123456789", "MZ": "821234567", "NA": "811234567", "NC": "751234", "NE": "93123456", "NF": "381234", "NG": "8021234567", "NI": "81234567", "NL": "612345678", "NO": "40612345", "NP": "9841234567", "NR": "5551234", "NU": "8884012", "NZ": "211234567", "OM": "92123456", "PA": "61234567", "PE": "912345678", "PF": "87123456", "PG": "70123456", "PH": "9051234567", "PK": "3012345678", "PL": "512345678", "PM": "551234", "PR": "7872345678", "PS": "599123456", "PT": "912345678", "PW": "6201234", "PY": "961456789", "QA": "33123456", "RE": "692123456", "RO": "712034567", "RS": "601234567", "RU": "9123456789", "RW": "720123456", "SA": "512345678", "SB": "7421234", "SC": "2510123", "SD": "911231234", "SE": "701234567", "SG": "81234567", "SH": "51234", "SI": "31234567", "SJ": "41234567", "SK": "912123456", "SL": "25123456", "SM": "66661212", "SN": "701234567", "SO": "71123456", "SR": "7412345", "SS": "977123456", "ST": "9812345", "SV": "70123456", "SX": "7215205678", "SY": "944567890", "SZ": "76123456", "TA": "8999", "TC": "6492311234", "TD": "63012345", "TG": "90112345", "TH": "812345678", "TJ": "917123456", "TK": "7290", "TL": "77212345", "TM": "66123456", "TN": "20123456", "TO": "7715123", "TR": "5012345678", "TT": "8682911234", "TV": "901234", "TW": "912345678", "TZ": "621234567", "UA": "501234567", "UG": "712345678", "US": "2015550123", "UY": "94231234", "UZ": "912345678", "VA": "3123456789", "VC": "7844301234", "VE": "4121234567", "VG": "2843001234", "VI": "3406421234", "VN": "912345678", "VU": "5912345", "WF": "821234", "WS": "7212345", "XK": "43201234", "YE": "712345678", "YT": "639012345", "ZA": "711234567", "ZM": "955123456", "ZW": "712345678" };
 
-  // .tmp_app_entry.jsx
+  // .deutshflix_entry.jsx
   var { useState, useEffect, useRef, useMemo, useCallback } = React;
   var SUPABASE_URL = "https://ldatleskngsvoxwbiqtd.supabase.co";
   var SUPABASE_KEY = "sb_publishable_6UXiEWOS8YkGZTiT2jQRlA_K7HgONtL";
-  var sb = supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
+  var sb = supabase.createClient(SUPABASE_URL, SUPABASE_KEY, {
+    auth: {
+      persistSession: true,
+      autoRefreshToken: true,
+      detectSessionInUrl: false,
+      storage: window.localStorage
+    }
+  });
   var WHATSAPP_NUMBER = "212680193427";
   var PAYPAL_ME_URL = "https://paypal.me/torzudeutschland";
   var ANDROID_APK_URL = "";
@@ -2915,7 +2922,19 @@
       dict_plural: "Plural",
       dict_synonyms: "SYNONYME",
       dict_example: "BEISPIEL",
-      dict_copied: "\u062A\u0645 \u0627\u0644\u0646\u0633\u062E"
+      dict_copied: "\u062A\u0645 \u0627\u0644\u0646\u0633\u062E",
+      change_pass_title: "\u062A\u063A\u064A\u064A\u0631 \u0643\u0644\u0645\u0629 \u0627\u0644\u0633\u0631",
+      curr_pass_ph: "\u0643\u0644\u0645\u0629 \u0627\u0644\u0633\u0631 \u0627\u0644\u062D\u0627\u0644\u064A\u0629",
+      new_pass_ph: "\u0643\u0644\u0645\u0629 \u0627\u0644\u0633\u0631 \u0627\u0644\u062C\u062F\u064A\u062F\u0629 (8 \u0623\u062D\u0631\u0641 \u0639\u0644\u0649 \u0627\u0644\u0623\u0642\u0644)",
+      confirm_new_pass_ph: "\u062A\u0623\u0643\u064A\u062F \u0643\u0644\u0645\u0629 \u0627\u0644\u0633\u0631 \u0627\u0644\u062C\u062F\u064A\u062F\u0629",
+      change_pass_btn: "\u062D\u0641\u0638 \u0643\u0644\u0645\u0629 \u0627\u0644\u0633\u0631 \u0627\u0644\u062C\u062F\u064A\u062F\u0629",
+      pass_changed_ok: "\u062A\u0645 \u062A\u063A\u064A\u064A\u0631 \u0643\u0644\u0645\u0629 \u0627\u0644\u0633\u0631 \u0628\u0646\u062C\u0627\u062D! \u062D\u0633\u0627\u0628\u0643 \u0627\u0644\u0622\u0646 \u0645\u062D\u0645\u064A \u0628\u0643\u0644\u0645\u0629 \u0627\u0644\u0633\u0631 \u0627\u0644\u062C\u062F\u064A\u062F\u0629.",
+      bad_curr_pass: "\u0643\u0644\u0645\u0629 \u0627\u0644\u0633\u0631 \u0627\u0644\u062D\u0627\u0644\u064A\u0629 \u063A\u064A\u0631 \u0635\u062D\u064A\u062D\u0629.",
+      forgot_send_id_btn: "\u0646\u0633\u064A\u062A \u0643\u0644\u0645\u0629 \u0627\u0644\u0633\u0631 \u0627\u0644\u062D\u0627\u0644\u064A\u0629\u061F \u0623\u0631\u0633\u0644 ID \u0648\u0645\u0639\u0644\u0648\u0645\u0627\u062A\u064A \u0644\u0648\u0627\u062A\u0633\u0627\u0628",
+      forgot_lookup_title: "\u0627\u0633\u062A\u0639\u0627\u062F\u0629 \u0643\u0644\u0645\u0629 \u0627\u0644\u0633\u0631 \u0628\u0627\u0644\u0645\u0639\u0631\u0651\u0641 \u0627\u0644\u062A\u0644\u0642\u0627\u0626\u064A (ID)",
+      forgot_lookup_desc: "\u0623\u062F\u062E\u0644 \u0627\u0633\u0645 \u0627\u0644\u0645\u0633\u062A\u062E\u062F\u0645 \u0623\u0648 \u0631\u0642\u0645 \u0627\u0644\u0647\u0627\u062A\u0641\u060C \u0648\u0633\u0646\u0631\u0641\u0642 \u0645\u0639\u0631\u0651\u0641 ID \u0648\u0628\u064A\u0627\u0646\u0627\u062A \u062D\u0633\u0627\u0628\u0643 \u0627\u0644\u0645\u0633\u062C\u0644\u0629 \u0639\u0644\u0649 \u0647\u0630\u0627 \u0627\u0644\u0647\u0627\u062A\u0641 \u062A\u0644\u0642\u0627\u0626\u064A\u0627\u064B \u0644\u0648\u0627\u062A\u0633\u0627\u0628 \u0627\u0644\u0625\u062F\u0627\u0631\u0629.",
+      forgot_lookup_ph: "\u0627\u0633\u0645 \u0627\u0644\u0645\u0633\u062A\u062E\u062F\u0645\u060C \u0631\u0642\u0645 \u0627\u0644\u0647\u0627\u062A\u0641\u060C \u0623\u0648 ID...",
+      forgot_send_wa_btn: "\u0625\u0631\u0633\u0627\u0644 \u0637\u0644\u0628 \u0627\u0644\u0627\u0633\u062A\u0639\u0627\u062F\u0629 \u0645\u0639 ID \u0644\u0648\u0627\u062A\u0633\u0627\u0628"
     },
     ma: {
       app_name: "Deutshflix",
@@ -3124,7 +3143,19 @@
       dict_plural: "Plural",
       dict_synonyms: "SYNONYME",
       dict_example: "BEISPIEL",
-      dict_copied: "\u062A\u0645 \u0627\u0644\u0646\u0633\u062E"
+      dict_copied: "\u062A\u0645 \u0627\u0644\u0646\u0633\u062E",
+      change_pass_title: "\u062A\u063A\u064A\u064A\u0631 \u0643\u0644\u0645\u0629 \u0627\u0644\u0633\u0631",
+      curr_pass_ph: "\u0643\u0644\u0645\u0629 \u0627\u0644\u0633\u0631 \u0627\u0644\u062D\u0627\u0644\u064A\u0629",
+      new_pass_ph: "\u0643\u0644\u0645\u0629 \u0627\u0644\u0633\u0631 \u0627\u0644\u062C\u062F\u064A\u062F\u0629 (8 \u062D\u0631\u0648\u0641 \u0639\u0644\u0649 \u0627\u0644\u0623\u0642\u0644)",
+      confirm_new_pass_ph: "\u0639\u0627\u0648\u062F \u0643\u062A\u0628 \u0643\u0644\u0645\u0629 \u0627\u0644\u0633\u0631 \u0627\u0644\u062C\u062F\u064A\u062F\u0629",
+      change_pass_btn: "\u0628\u062F\u0651\u0644 \u0643\u0644\u0645\u0629 \u0627\u0644\u0633\u0631 \u062F\u0627\u0628\u0627",
+      pass_changed_ok: "\u062A\u0628\u062F\u0644\u0627\u062A \u0643\u0644\u0645\u0629 \u0627\u0644\u0633\u0631 \u0628\u0646\u062C\u0627\u062D! \u062D\u0633\u0627\u0628\u0643 \u062F\u0627\u0628\u0627 \u0645\u062D\u0645\u064A \u0628\u0643\u0644\u0645\u0629 \u0627\u0644\u0633\u0631 \u0627\u0644\u062C\u062F\u064A\u062F\u0629.",
+      bad_curr_pass: "\u0643\u0644\u0645\u0629 \u0627\u0644\u0633\u0631 \u0627\u0644\u062D\u0627\u0644\u064A\u0629 \u063A\u0644\u0637.",
+      forgot_send_id_btn: "\u0646\u0633\u064A\u062A\u064A \u0643\u0644\u0645\u0629 \u0627\u0644\u0633\u0631 \u0627\u0644\u062D\u0627\u0644\u064A\u0629\u061F \u0635\u064A\u0641\u0637 ID \u0648\u0645\u0639\u0644\u0648\u0645\u0627\u062A\u0643 \u0644\u0648\u0627\u062A\u0633\u0627\u0628",
+      forgot_lookup_title: "\u0627\u0633\u062A\u0631\u062C\u0627\u0639 \u0643\u0644\u0645\u0629 \u0627\u0644\u0633\u0631 \u0628\u0627\u0644\u0640 ID \u0627\u0644\u062A\u0644\u0642\u0627\u0626\u064A",
+      forgot_lookup_desc: "\u0643\u062A\u0628 \u0633\u0645\u064A\u0629 \u0627\u0644\u062D\u0633\u0627\u0628 \u0623\u0648 \u0627\u0644\u0646\u0645\u0631\u0629\u060C \u0648\u063A\u064A\u062A\u0635\u064A\u0641\u0637 \u0631\u0642\u0645 ID \u062F\u064A\u0627\u0644\u0643 \u0648\u0645\u0639\u0644\u0648\u0645\u0627\u062A \u0623\u0648\u0644 \u062D\u0633\u0627\u0628 \u0641\u0647\u0627\u062F \u0627\u0644\u062A\u064A\u0644\u064A\u0641\u0648\u0646 \u0623\u0648\u062A\u0648\u0645\u0627\u062A\u064A\u0643\u064A\u0627\u064B \u0644\u0648\u0627\u062A\u0633\u0627\u0628.",
+      forgot_lookup_ph: "\u0633\u0645\u064A\u0629 \u0627\u0644\u062D\u0633\u0627\u0628\u060C \u0631\u0642\u0645 \u0627\u0644\u0647\u0627\u062A\u0641\u060C \u0623\u0648 ID...",
+      forgot_send_wa_btn: "\u0635\u064A\u0641\u0637 \u0627\u0644\u0637\u0644\u0628 \u0645\u0639 ID \u0644\u0648\u0627\u062A\u0633\u0627\u0628"
     },
     en: {
       app_name: "Deutshflix",
@@ -3333,7 +3364,19 @@
       dict_plural: "Plural",
       dict_synonyms: "SYNONYME",
       dict_example: "BEISPIEL",
-      dict_copied: "Copied"
+      dict_copied: "Copied",
+      change_pass_title: "Change Password",
+      curr_pass_ph: "Current password",
+      new_pass_ph: "New password (min 8 characters)",
+      confirm_new_pass_ph: "Confirm new password",
+      change_pass_btn: "Save New Password",
+      pass_changed_ok: "Password updated successfully!",
+      bad_curr_pass: "Current password is incorrect.",
+      forgot_send_id_btn: "Forgot current password? Send ID & info to WhatsApp",
+      forgot_lookup_title: "Forgot Password Recovery (Auto-ID)",
+      forgot_lookup_desc: "Enter your username or phone number \u2014 your account ID and device registration details will be attached automatically for WhatsApp support.",
+      forgot_lookup_ph: "Username, phone number, or ID...",
+      forgot_send_wa_btn: "Send ID & Info on WhatsApp"
     },
     fr: {
       app_name: "Deutshflix",
@@ -3542,7 +3585,19 @@
       dict_plural: "Plural",
       dict_synonyms: "SYNONYME",
       dict_example: "BEISPIEL",
-      dict_copied: "Copi\xE9"
+      dict_copied: "Copi\xE9",
+      change_pass_title: "Changer le mot de passe",
+      curr_pass_ph: "Mot de passe actuel",
+      new_pass_ph: "Nouveau mot de passe (min 8 caract\xE8res)",
+      confirm_new_pass_ph: "Confirmer le nouveau mot de passe",
+      change_pass_btn: "Enregistrer le nouveau mot de passe",
+      pass_changed_ok: "Mot de passe modifi\xE9 avec succ\xE8s !",
+      bad_curr_pass: "Mot de passe actuel incorrect.",
+      forgot_send_id_btn: "Mot de passe oubli\xE9 ? Envoyer ID & infos par WhatsApp",
+      forgot_lookup_title: "R\xE9cup\xE9ration de mot de passe (ID auto)",
+      forgot_lookup_desc: "Saisissez votre nom ou t\xE9l\xE9phone \u2014 votre ID et les infos du compte enregistr\xE9 sur cet appareil seront joints automatiquement sur WhatsApp.",
+      forgot_lookup_ph: "Nom d\u2019utilisateur, t\xE9l\xE9phone ou ID...",
+      forgot_send_wa_btn: "Envoyer ID & infos sur WhatsApp"
     },
     de: {
       app_name: "Deutshflix",
@@ -3751,7 +3806,19 @@
       dict_plural: "Plural",
       dict_synonyms: "SYNONYME",
       dict_example: "BEISPIEL",
-      dict_copied: "Kopiert"
+      dict_copied: "Kopiert",
+      change_pass_title: "Passwort \xE4ndern",
+      curr_pass_ph: "Aktuelles Passwort",
+      new_pass_ph: "Neues Passwort (min. 8 Zeichen)",
+      confirm_new_pass_ph: "Neues Passwort best\xE4tigen",
+      change_pass_btn: "Neues Passwort speichern",
+      pass_changed_ok: "Passwort erfolgreich ge\xE4ndert!",
+      bad_curr_pass: "Das aktuelle Passwort ist falsch.",
+      forgot_send_id_btn: "Passwort vergessen? ID & Infos per WhatsApp senden",
+      forgot_lookup_title: "Passwort-Wiederherstellung (Auto-ID)",
+      forgot_lookup_desc: "Geben Sie Benutzername oder Telefonnummer ein \u2014 Ihre Konto-ID wird automatisch an den WhatsApp-Support angeh\xE4ngt.",
+      forgot_lookup_ph: "Benutzername, Telefonnummer oder ID...",
+      forgot_send_wa_btn: "ID & Infos per WhatsApp senden"
     },
     fa: {
       lesen: "\u062E\u0648\u0627\u0646\u062F\u0646",
@@ -4150,9 +4217,17 @@
     }
     return s || String(rawTitle || "").trim();
   };
+  var _NORM_TITLE_CACHE = /* @__PURE__ */ new Map();
   var normalizeTitle = (s) => {
-    const clean = stripVariantTitle(s);
-    return clean.toLowerCase().replace(/[\s\-–—_/.:,!?;'"„“”‚‘’«»()]+/g, "").trim();
+    const key = String(s || "");
+    if (!key) return "";
+    const hit = _NORM_TITLE_CACHE.get(key);
+    if (hit !== void 0) return hit;
+    const clean = stripVariantTitle(key);
+    const res = clean.toLowerCase().replace(/[\s\-–—_/.:,!?;'"„“”‚‘’«»()]+/g, "").trim();
+    if (_NORM_TITLE_CACHE.size > 4e3) _NORM_TITLE_CACHE.clear();
+    _NORM_TITLE_CACHE.set(key, res);
+    return res;
   };
   function isModifiedVersion(ex, siblingList) {
     if (!ex) return false;
@@ -4197,62 +4272,122 @@
       t(labelKey, userLang)
     );
   }
-  function getGlobalSiblingPool(exam) {
-    const pool = [];
+  window.__SAHLA_DATA_VER = window.__SAHLA_DATA_VER || 1;
+  var _SIBLING_INDEX_CACHE = { ver: -1, byLevelNorm: /* @__PURE__ */ new Map() };
+  var _MOD_DIFF_CACHE = { ver: -1, map: /* @__PURE__ */ new Map() };
+  function bumpSahlaDataVer() {
+    window.__SAHLA_DATA_VER = (window.__SAHLA_DATA_VER || 1) + 1;
+    _SIBLING_INDEX_CACHE = { ver: -1, byLevelNorm: /* @__PURE__ */ new Map() };
+    _MOD_DIFF_CACHE = { ver: -1, map: /* @__PURE__ */ new Map() };
+  }
+  function getGlobalSiblingIndex() {
+    const curVer = window.__SAHLA_DATA_VER || 1;
+    if (_SIBLING_INDEX_CACHE.ver === curVer) {
+      return _SIBLING_INDEX_CACHE.byLevelNorm;
+    }
+    const byLevelNorm = /* @__PURE__ */ new Map();
     const data = window.SAHLA_DATA || {};
-    const lvKey = String(exam?.level || "").toLowerCase() === "b2" ? "b2" : String(exam?.level || "").toLowerCase() === "b1" ? "b1" : null;
-    const levels = lvKey ? [lvKey] : ["b1", "b2"];
-    for (const lv of levels) {
+    const addItems = (lv, arr) => {
+      if (!Array.isArray(arr)) return;
+      for (let i = 0; i < arr.length; i++) {
+        const item = arr[i];
+        if (!item) continue;
+        const n = normalizeTitle(item.title);
+        if (!n) continue;
+        const kLv = `${lv}::${n}`;
+        let listLv = byLevelNorm.get(kLv);
+        if (!listLv) {
+          listLv = [];
+          byLevelNorm.set(kLv, listLv);
+        }
+        listLv.push(item);
+        const kAll = `all::${n}`;
+        let listAll = byLevelNorm.get(kAll);
+        if (!listAll) {
+          listAll = [];
+          byLevelNorm.set(kAll, listAll);
+        }
+        listAll.push(item);
+      }
+    };
+    for (const lv of ["b1", "b2"]) {
       const lvObj = data[lv];
       if (!lvObj) continue;
       if (lvObj.lesen) {
-        for (const k of ["teil1", "teil2", "teil3", "sprach1", "sprach2"]) {
-          if (Array.isArray(lvObj.lesen[k])) pool.push(...lvObj.lesen[k]);
-        }
+        for (const k of ["teil1", "teil2", "teil3", "sprach1", "sprach2"]) addItems(lv, lvObj.lesen[k]);
       }
       if (lvObj.horen) {
-        for (const k of ["teil1", "teil2", "teil3"]) {
-          if (Array.isArray(lvObj.horen[k])) pool.push(...lvObj.horen[k]);
-        }
+        for (const k of ["teil1", "teil2", "teil3"]) addItems(lv, lvObj.horen[k]);
       }
-      if (Array.isArray(lvObj.schreiben)) pool.push(...lvObj.schreiben);
+      if (Array.isArray(lvObj.schreiben)) addItems(lv, lvObj.schreiben);
       if (lvObj.sprechen) {
-        for (const k of ["teil1", "teil2", "teil3"]) {
-          if (Array.isArray(lvObj.sprechen[k])) pool.push(...lvObj.sprechen[k]);
-        }
+        for (const k of ["teil1", "teil2", "teil3"]) addItems(lv, lvObj.sprechen[k]);
       }
     }
-    return pool;
+    _SIBLING_INDEX_CACHE = { ver: curVer, byLevelNorm };
+    return byLevelNorm;
+  }
+  function getGlobalSiblingPool(exam) {
+    const idx = getGlobalSiblingIndex();
+    const n = normalizeTitle(exam?.title);
+    if (!n) return [];
+    const lvRaw = String(exam?.level || "").toLowerCase();
+    const lvKey = lvRaw === "b2" ? "b2" : lvRaw === "b1" ? "b1" : "all";
+    return idx.get(`${lvKey}::${n}`) || [];
   }
   function getModifiedItemDiffSet(exam, examList) {
+    const emptyResult = { itemKeys: /* @__PURE__ */ new Set(), optionKeys: /* @__PURE__ */ new Set(), adKeys: /* @__PURE__ */ new Set(), textChanged: false, audioChanged: false, hasPairedBase: false };
+    if (!exam) return emptyResult;
+    const targetNorm = normalizeTitle(exam.title);
+    if (!targetNorm) return emptyResult;
+    const curVer = window.__SAHLA_DATA_VER || 1;
+    if (_MOD_DIFF_CACHE.ver !== curVer) {
+      _MOD_DIFF_CACHE = { ver: curVer, map: /* @__PURE__ */ new Map() };
+    }
+    const cacheKey = `${String(exam.id || targetNorm)}::${Array.isArray(examList) ? examList.length : 0}`;
+    const cachedDiff = _MOD_DIFF_CACHE.map.get(cacheKey);
+    if (cachedDiff) return cachedDiff;
     const itemKeys = /* @__PURE__ */ new Set();
     const optionKeys = /* @__PURE__ */ new Set();
     const adKeys = /* @__PURE__ */ new Set();
-    const baseEmpty = { itemKeys, optionKeys, adKeys, textChanged: false, audioChanged: false, hasPairedBase: false };
-    if (!exam) return baseEmpty;
-    const targetNorm = normalizeTitle(exam.title);
-    if (!targetNorm) return baseEmpty;
     const seenIds = /* @__PURE__ */ new Set();
-    const mergedPool = [];
-    for (const x of [...Array.isArray(examList) ? examList : [], ...getGlobalSiblingPool(exam)]) {
-      if (!x) continue;
+    const sameTopicAll = [];
+    const pushIfMatch = (x) => {
+      if (!x) return;
+      if (normalizeTitle(x.title) !== targetNorm) return;
       const xid = String(x.id || "");
-      if (xid && seenIds.has(xid)) continue;
+      if (xid && seenIds.has(xid)) return;
       if (xid) seenIds.add(xid);
-      mergedPool.push(x);
+      sameTopicAll.push(x);
+    };
+    if (Array.isArray(examList)) {
+      for (let i = 0; i < examList.length; i++) pushIfMatch(examList[i]);
     }
-    const sameTopicAll = mergedPool.filter((x) => normalizeTitle(x.title) === targetNorm);
-    if (sameTopicAll.length < 2) return baseEmpty;
+    const idxPool = getGlobalSiblingPool(exam);
+    for (let i = 0; i < idxPool.length; i++) pushIfMatch(idxPool[i]);
+    if (sameTopicAll.length < 2) {
+      _MOD_DIFF_CACHE.map.set(cacheKey, emptyResult);
+      return emptyResult;
+    }
     const siblings = sameTopicAll.filter((x) => x.id !== exam.id && x !== exam);
-    if (siblings.length === 0) return baseEmpty;
+    if (siblings.length === 0) {
+      _MOD_DIFF_CACHE.map.set(cacheKey, emptyResult);
+      return emptyResult;
+    }
     const isThisMod = isModifiedVersion(exam, sameTopicAll);
-    if (!isThisMod) return baseEmpty;
+    if (!isThisMod) {
+      _MOD_DIFF_CACHE.map.set(cacheKey, emptyResult);
+      return emptyResult;
+    }
     const sameSectionSibs = siblings.filter(
       (s) => (!exam.sub || !s.sub || String(s.sub).toLowerCase() === String(exam.sub).toLowerCase()) && Boolean(Array.isArray(s.ads)) === Boolean(Array.isArray(exam.ads)) && Boolean(Array.isArray(s.options)) === Boolean(Array.isArray(exam.options))
     );
     const poolSibs = sameSectionSibs.length > 0 ? sameSectionSibs : siblings;
     const base = poolSibs.find((s) => !isModifiedVersion(s)) || poolSibs[0];
-    if (!base) return baseEmpty;
+    if (!base) {
+      _MOD_DIFF_CACHE.map.set(cacheKey, emptyResult);
+      return emptyResult;
+    }
     const normStr = (v) => String(v || "").toLowerCase().replace(/\s+/g, " ").trim();
     const getBodyText = (obj) => {
       const parts = [];
@@ -4325,7 +4460,10 @@
         }
       });
     }
-    return { itemKeys, optionKeys, adKeys, textChanged, audioChanged, hasPairedBase: true };
+    const res = { itemKeys, optionKeys, adKeys, textChanged, audioChanged, hasPairedBase: true };
+    if (_MOD_DIFF_CACHE.map.size > 400) _MOD_DIFF_CACHE.map.clear();
+    _MOD_DIFF_CACHE.map.set(cacheKey, res);
+    return res;
   }
   function groupLessonsList(rawList) {
     const arr = Array.isArray(rawList) ? rawList : [];
@@ -4415,24 +4553,31 @@
     return keys.size;
   }
   var PROGRESS_STORE_KEY = "tz_lesson_progress_v1";
+  var __PROGRESS_STORE_CACHE = null;
   function readProgressStore() {
+    if (__PROGRESS_STORE_CACHE) return __PROGRESS_STORE_CACHE;
     try {
       const raw = localStorage.getItem(PROGRESS_STORE_KEY);
       if (!raw) {
-        return { scores: {}, customOrder: {}, announcements: [], remindersEnabled: true };
+        __PROGRESS_STORE_CACHE = { scores: {}, customOrder: {}, announcements: [], remindersEnabled: true };
+        return __PROGRESS_STORE_CACHE;
       }
       const parsed = JSON.parse(raw);
       if (typeof parsed.remindersEnabled !== "boolean") {
         parsed.remindersEnabled = true;
       }
+      __PROGRESS_STORE_CACHE = parsed;
       return parsed;
     } catch {
-      return { scores: {}, customOrder: {}, announcements: [], remindersEnabled: true };
+      __PROGRESS_STORE_CACHE = { scores: {}, customOrder: {}, announcements: [], remindersEnabled: true };
+      return __PROGRESS_STORE_CACHE;
     }
   }
   function writeProgressStore(next) {
+    const cloned = next && typeof next === "object" ? { ...next } : { scores: {}, customOrder: {}, announcements: [], remindersEnabled: true };
+    __PROGRESS_STORE_CACHE = cloned;
     try {
-      localStorage.setItem(PROGRESS_STORE_KEY, JSON.stringify(next));
+      localStorage.setItem(PROGRESS_STORE_KEY, JSON.stringify(cloned));
       window.dispatchEvent(new CustomEvent("tz-progress-updated"));
     } catch {
     }
@@ -4696,12 +4841,17 @@
     return /* @__PURE__ */ React.createElement("span", { dir: "ltr", className: cls }, rec.passed ? /* @__PURE__ */ React.createElement(Icon.Check, { c: "var(--okc)", s: 13 }) : /* @__PURE__ */ React.createElement(Icon.XCircle, { c: "var(--badc)", s: 13 }), /* @__PURE__ */ React.createElement("span", null, formatScoreVal(rec.score), "/", formatScoreVal(rec.max)));
   }
   var HOREN_POS_KEY = "tz_horen_audio_pos_v1";
+  var __HOREN_POS_CACHE = null;
   function readAllHorenBookmarks() {
+    if (__HOREN_POS_CACHE) return __HOREN_POS_CACHE;
     try {
       const raw = localStorage.getItem(HOREN_POS_KEY);
-      return raw ? JSON.parse(raw) : {};
+      const parsed = raw ? JSON.parse(raw) : {};
+      __HOREN_POS_CACHE = parsed && typeof parsed === "object" ? parsed : {};
+      return __HOREN_POS_CACHE;
     } catch {
-      return {};
+      __HOREN_POS_CACHE = {};
+      return __HOREN_POS_CACHE;
     }
   }
   function readHorenBookmark(examId) {
@@ -4729,6 +4879,7 @@
     if (!examId) return;
     try {
       const map = readAllHorenBookmarks();
+      if (!map[String(examId)]) return;
       delete map[String(examId)];
       localStorage.setItem(HOREN_POS_KEY, JSON.stringify(map));
     } catch {
@@ -4736,13 +4887,22 @@
   }
   var WORKSPACE_STATE_KEY = "tz_last_workspace_v1";
   var VALID_WORKSPACE_VIEWS = /* @__PURE__ */ new Set(["lesen", "horen", "schreiben", "sprechen", "pruefung"]);
+  var __WS_STATE_CACHE = void 0;
+  var __WS_LAST_SIGNATURE = "";
   function readWorkspaceState() {
+    if (__WS_STATE_CACHE !== void 0) return __WS_STATE_CACHE;
     try {
       const raw = localStorage.getItem(WORKSPACE_STATE_KEY);
-      if (!raw) return null;
+      if (!raw) {
+        __WS_STATE_CACHE = null;
+        return null;
+      }
       const parsed = JSON.parse(raw);
-      if (!parsed || typeof parsed !== "object") return null;
-      return {
+      if (!parsed || typeof parsed !== "object") {
+        __WS_STATE_CACHE = null;
+        return null;
+      }
+      const clean = {
         view: VALID_WORKSPACE_VIEWS.has(parsed.view) ? parsed.view : "lesen",
         level: parsed.level === "B2" ? "B2" : "B1",
         lesenTab: typeof parsed.lesenTab === "string" && parsed.lesenTab ? parsed.lesenTab : "Pr\xFCfungen",
@@ -4754,14 +4914,18 @@
         openItem: parsed.openItem && typeof parsed.openItem === "object" ? parsed.openItem : null,
         updatedAt: Number(parsed.updatedAt || 0)
       };
+      __WS_STATE_CACHE = clean;
+      __WS_LAST_SIGNATURE = JSON.stringify({ ...clean, updatedAt: 0 });
+      return clean;
     } catch {
+      __WS_STATE_CACHE = null;
       return null;
     }
   }
   function writeWorkspaceState(patch) {
     try {
       const prev = readWorkspaceState() || {};
-      const next = {
+      const base = {
         view: VALID_WORKSPACE_VIEWS.has(patch.view) ? patch.view : prev.view || "lesen",
         level: patch.level === "B2" ? "B2" : patch.level === "B1" ? "B1" : prev.level || "B1",
         lesenTab: patch.lesenTab !== void 0 ? patch.lesenTab : prev.lesenTab || "Pr\xFCfungen",
@@ -4771,11 +4935,127 @@
         sprechenTab: patch.sprechenTab !== void 0 ? patch.sprechenTab : prev.sprechenTab || "Teil 1",
         listScrollY: patch.listScrollY !== void 0 ? Math.max(0, Number(patch.listScrollY || 0)) : prev.listScrollY || 0,
         openItem: patch.openItem !== void 0 ? patch.openItem : prev.openItem || null,
-        updatedAt: Date.now()
+        updatedAt: 0
       };
+      const sig = JSON.stringify(base);
+      if (sig === __WS_LAST_SIGNATURE) return;
+      __WS_LAST_SIGNATURE = sig;
+      const next = { ...base, updatedAt: Date.now() };
+      __WS_STATE_CACHE = next;
       localStorage.setItem(WORKSPACE_STATE_KEY, JSON.stringify(next));
     } catch {
     }
+  }
+  var LAST_RECOVERY_HINT_KEY = "tz_last_recovery_hint";
+  var FIRST_DEVICE_ACCOUNT_KEY = "tz_first_device_account_v1";
+  var CACHED_SESSION_KEY = "tz_cached_user_session_v1";
+  function maskPhoneHint(phoneStr) {
+    const clean = String(phoneStr || "").replace(/\s+/g, "");
+    if (clean.length < 7) return "";
+    return clean.slice(0, 4) + "\u2022\u2022\u2022\u2022" + clean.slice(-3);
+  }
+  function sanitizeRecoveryObj(parsed) {
+    if (!parsed || typeof parsed !== "object") return null;
+    const username = String(parsed.username || "").slice(0, 40);
+    const friendCode = String(parsed.friendCode || parsed.friend_code || "").replace(/[^0-9]/g, "").slice(0, 12);
+    const phoneHint = parsed.phone_e164 ? maskPhoneHint(parsed.phone_e164) : String(parsed.phoneHint || parsed.phone_hint || "").slice(0, 24);
+    const createdAt = parsed.createdAt || parsed.created_at ? String(parsed.createdAt || parsed.created_at).slice(0, 10) : "";
+    const phoneCountry = String(parsed.phoneCountry || parsed.phone_country || "").toUpperCase().replace(/[^A-Z]/g, "").slice(0, 4);
+    if (!username && !friendCode) return null;
+    return { username, friendCode, phoneHint, createdAt, phoneCountry };
+  }
+  function getFirstDeviceAccountHint() {
+    try {
+      const raw = localStorage.getItem(FIRST_DEVICE_ACCOUNT_KEY);
+      if (!raw) return null;
+      return sanitizeRecoveryObj(JSON.parse(raw));
+    } catch {
+      return null;
+    }
+  }
+  function getLastRecoveryHint() {
+    try {
+      const firstAccount = getFirstDeviceAccountHint();
+      const raw = localStorage.getItem(LAST_RECOVERY_HINT_KEY);
+      const last = raw ? sanitizeRecoveryObj(JSON.parse(raw)) : null;
+      if (!last && !firstAccount) return null;
+      const primary = last || firstAccount;
+      return {
+        ...primary,
+        firstAccount: firstAccount || null
+      };
+    } catch {
+      return null;
+    }
+  }
+  function setLastRecoveryHint(prof) {
+    if (!prof || typeof prof !== "object") return;
+    try {
+      const payload = sanitizeRecoveryObj(prof);
+      if (!payload) return;
+      localStorage.setItem(LAST_RECOVERY_HINT_KEY, JSON.stringify(payload));
+      const existingFirst = getFirstDeviceAccountHint();
+      if (!existingFirst || !existingFirst.friendCode && payload.friendCode) {
+        localStorage.setItem(FIRST_DEVICE_ACCOUNT_KEY, JSON.stringify(payload));
+      } else if (existingFirst.friendCode && payload.friendCode && existingFirst.friendCode === payload.friendCode) {
+        const mergedFirst = {
+          ...existingFirst,
+          username: existingFirst.username || payload.username,
+          phoneHint: existingFirst.phoneHint || payload.phoneHint,
+          createdAt: existingFirst.createdAt || payload.createdAt,
+          phoneCountry: existingFirst.phoneCountry || payload.phoneCountry
+        };
+        localStorage.setItem(FIRST_DEVICE_ACCOUNT_KEY, JSON.stringify(mergedFirst));
+      }
+    } catch {
+    }
+  }
+  function getCachedAuthSnapshot() {
+    try {
+      const raw = localStorage.getItem(CACHED_SESSION_KEY);
+      if (!raw) return null;
+      const parsed = JSON.parse(raw);
+      if (!parsed || typeof parsed !== "object" || !parsed.userId || !parsed.profile) return null;
+      return {
+        userId: String(parsed.userId),
+        username: String(parsed.username || parsed.profile?.username || ""),
+        sessionId: String(parsed.sessionId || ""),
+        profile: parsed.profile,
+        savedAt: Number(parsed.savedAt || 0)
+      };
+    } catch {
+      return null;
+    }
+  }
+  function setCachedAuthSnapshot(snapshot) {
+    if (!snapshot || !snapshot.userId || !snapshot.profile) return;
+    try {
+      localStorage.setItem(CACHED_SESSION_KEY, JSON.stringify({
+        userId: String(snapshot.userId),
+        username: String(snapshot.username || snapshot.profile?.username || ""),
+        sessionId: String(snapshot.sessionId || ""),
+        profile: snapshot.profile,
+        savedAt: Date.now()
+      }));
+    } catch {
+    }
+  }
+  function clearCachedAuthSnapshot() {
+    try {
+      localStorage.removeItem(CACHED_SESSION_KEY);
+    } catch {
+    }
+  }
+  function hasStoredSupabaseAuth() {
+    try {
+      if (localStorage.getItem("tz_session_id") || localStorage.getItem(CACHED_SESSION_KEY)) return true;
+      for (let i = 0; i < localStorage.length; i++) {
+        const k = localStorage.key(i);
+        if (k && /^sb-[a-z0-9]+-auth-token$/i.test(k) && localStorage.getItem(k)) return true;
+      }
+    } catch {
+    }
+    return false;
   }
   function buildFlexibleVoiceExplanation({ lessonTitle, score, max, items, report, userLang }) {
     const rtl = isRtlLang(userLang);
@@ -5387,51 +5667,54 @@ IconIndex=0\r
     }
   }
   function capFreeSahlaData(raw) {
-    const src = cloneDataSafe(raw || {});
+    const srcObj = raw && typeof raw === "object" ? raw : {};
     const cap = (arr) => Array.isArray(arr) ? arr.slice(0, FREE_PREVIEW_LIMIT) : [];
+    const capped = {};
     for (const lv of ["b1", "b2"]) {
-      if (!src[lv]) continue;
-      if (src[lv].lesen) {
+      const srcLv = srcObj[lv];
+      if (!srcLv || typeof srcLv !== "object") continue;
+      const outLv = {};
+      if (srcLv.lesen && typeof srcLv.lesen === "object") {
+        outLv.lesen = {};
         for (const k of ["teil1", "teil2", "teil3", "sprach1", "sprach2"]) {
-          if (Array.isArray(src[lv].lesen[k])) src[lv].lesen[k] = cap(src[lv].lesen[k]);
+          if (Array.isArray(srcLv.lesen[k])) outLv.lesen[k] = cap(srcLv.lesen[k]);
         }
       }
-      if (src[lv].horen) {
+      if (srcLv.horen && typeof srcLv.horen === "object") {
+        outLv.horen = {};
         for (const k of ["teil1", "teil2", "teil3"]) {
-          if (Array.isArray(src[lv].horen[k])) {
-            src[lv].horen[k] = cap(src[lv].horen[k]);
-          }
+          if (Array.isArray(srcLv.horen[k])) outLv.horen[k] = cap(srcLv.horen[k]);
         }
-        if (src[lv].horen.codes) {
-          if (lv === "b1") {
-            if (!Array.isArray(src[lv].horen.codes.teil1?.items) || src[lv].horen.codes.teil1.items.length === 0) {
-              delete src[lv].horen.codes.teil1;
-            }
-            if (!Array.isArray(src[lv].horen.codes.teil3?.items) || src[lv].horen.codes.teil3.items.length === 0) {
-              delete src[lv].horen.codes.teil3;
-            }
+        if (srcLv.horen.codes && typeof srcLv.horen.codes === "object") {
+          const outCodes = {};
+          if (lv !== "b1" && Array.isArray(srcLv.horen.codes.teil1?.items) && srcLv.horen.codes.teil1.items.length > 0) {
+            outCodes.teil1 = srcLv.horen.codes.teil1;
           }
-          if (Array.isArray(src[lv].horen.codes.teil2)) {
-            src[lv].horen.codes.teil2 = cap(src[lv].horen.codes.teil2);
+          if (Array.isArray(srcLv.horen.codes.teil2)) {
+            outCodes.teil2 = cap(srcLv.horen.codes.teil2);
           }
-          if (Array.isArray(src[lv].horen.codes.teil3?.items)) {
-            src[lv].horen.codes.teil3.items = cap(src[lv].horen.codes.teil3.items);
+          if (srcLv.horen.codes.teil3 && (lv !== "b1" || Array.isArray(srcLv.horen.codes.teil3.items) && srcLv.horen.codes.teil3.items.length > 0)) {
+            outCodes.teil3 = {
+              ...srcLv.horen.codes.teil3,
+              items: Array.isArray(srcLv.horen.codes.teil3.items) ? cap(srcLv.horen.codes.teil3.items) : []
+            };
           }
+          outLv.horen.codes = outCodes;
         }
       }
-      if (Array.isArray(src[lv].schreiben)) {
-        src[lv].schreiben = cap(src[lv].schreiben);
+      if (Array.isArray(srcLv.schreiben)) {
+        outLv.schreiben = cap(srcLv.schreiben);
       }
-      if (src[lv].sprechen) {
-        if (lv === "b1") {
-          src[lv].sprechen.teil1 = [];
-        }
+      if (srcLv.sprechen && typeof srcLv.sprechen === "object") {
+        outLv.sprechen = {};
+        if (lv === "b1") outLv.sprechen.teil1 = [];
         for (const k of lv === "b1" ? ["teil2", "teil3"] : ["teil1", "teil2", "teil3"]) {
-          if (Array.isArray(src[lv].sprechen[k])) src[lv].sprechen[k] = cap(src[lv].sprechen[k]);
+          if (Array.isArray(srcLv.sprechen[k])) outLv.sprechen[k] = cap(srcLv.sprechen[k]);
         }
       }
+      capped[lv] = outLv;
     }
-    return src;
+    return cloneDataSafe(capped);
   }
   function snapshotFreeDataOnce() {
     if (!__FREE_SAHLA_SNAPSHOT && window.SAHLA_DATA) {
@@ -5445,43 +5728,61 @@ IconIndex=0\r
     } else if (window.SAHLA_DATA) {
       window.SAHLA_DATA = capFreeSahlaData(window.SAHLA_DATA);
     }
+    bumpSahlaDataVer();
   }
+  var __CACHE_DB_PROMISE = null;
   function openCacheDB() {
-    return new Promise((resolve, reject) => {
-      if (!window.indexedDB) return reject(new Error("NO_IDB"));
+    if (__CACHE_DB_PROMISE) return __CACHE_DB_PROMISE;
+    __CACHE_DB_PROMISE = new Promise((resolve, reject) => {
+      if (!window.indexedDB) {
+        __CACHE_DB_PROMISE = null;
+        return reject(new Error("NO_IDB"));
+      }
       const req = indexedDB.open(IDB_NAME, 1);
       req.onupgradeneeded = () => {
         const db = req.result;
         if (!db.objectStoreNames.contains(IDB_STORE)) db.createObjectStore(IDB_STORE);
       };
-      req.onsuccess = () => resolve(req.result);
-      req.onerror = () => reject(req.error);
+      req.onsuccess = () => {
+        const db = req.result;
+        db.onversionchange = () => {
+          try {
+            db.close();
+          } catch {
+          }
+          __CACHE_DB_PROMISE = null;
+        };
+        db.onclose = () => {
+          __CACHE_DB_PROMISE = null;
+        };
+        resolve(db);
+      };
+      req.onerror = () => {
+        __CACHE_DB_PROMISE = null;
+        reject(req.error);
+      };
     });
+    return __CACHE_DB_PROMISE;
   }
   async function clearLockedIdbCache() {
     try {
       if (!window.indexedDB) return;
-      try {
-        const db = await openCacheDB();
-        await new Promise((resolve) => {
-          const tx = db.transaction(IDB_STORE, "readwrite");
-          tx.objectStore(IDB_STORE).clear();
-          tx.oncomplete = () => {
-            try {
-              db.close();
-            } catch {
-            }
-            resolve(true);
-          };
-          tx.onerror = () => {
-            try {
-              db.close();
-            } catch {
-            }
-            resolve(false);
-          };
-        });
-      } catch {
+      if (__CACHE_DB_PROMISE) {
+        try {
+          const db = await __CACHE_DB_PROMISE;
+          await new Promise((resolve) => {
+            const tx = db.transaction(IDB_STORE, "readwrite");
+            tx.objectStore(IDB_STORE).clear();
+            tx.oncomplete = () => resolve(true);
+            tx.onerror = () => resolve(false);
+          });
+          try {
+            db.close();
+          } catch {
+          }
+        } catch {
+        }
+        __CACHE_DB_PROMISE = null;
       }
       await new Promise((resolve) => {
         const delReq = indexedDB.deleteDatabase(IDB_NAME);
@@ -5499,20 +5800,8 @@ IconIndex=0\r
       return await new Promise((resolve) => {
         const tx = db.transaction(IDB_STORE, "readonly");
         const req = tx.objectStore(IDB_STORE).get(key);
-        req.onsuccess = () => {
-          try {
-            db.close();
-          } catch {
-          }
-          resolve(req.result || null);
-        };
-        req.onerror = () => {
-          try {
-            db.close();
-          } catch {
-          }
-          resolve(null);
-        };
+        req.onsuccess = () => resolve(req.result || null);
+        req.onerror = () => resolve(null);
       });
     } catch {
       return null;
@@ -5525,20 +5814,8 @@ IconIndex=0\r
       await new Promise((resolve) => {
         const tx = db.transaction(IDB_STORE, "readwrite");
         tx.objectStore(IDB_STORE).put(value, key);
-        tx.oncomplete = () => {
-          try {
-            db.close();
-          } catch {
-          }
-          resolve(true);
-        };
-        tx.onerror = () => {
-          try {
-            db.close();
-          } catch {
-          }
-          resolve(false);
-        };
+        tx.oncomplete = () => resolve(true);
+        tx.onerror = () => resolve(false);
       });
     } catch {
     }
@@ -5596,6 +5873,7 @@ IconIndex=0\r
         window.SAHLA_DATA[lvl].sprechen[k] = mergeArr(window.SAHLA_DATA[lvl].sprechen[k], data[k]);
       }
     }
+    bumpSahlaDataVer();
   }
   var TRANS_CACHE = {};
   var TRANS_INFLIGHT = /* @__PURE__ */ new Map();
@@ -5798,15 +6076,35 @@ IconIndex=0\r
       }
     }
   }
+  var __USER_HL_CACHE = null;
   function readAllUserHighlights() {
+    if (__USER_HL_CACHE) return __USER_HL_CACHE;
     try {
       const raw = localStorage.getItem(USER_HL_STORAGE_KEY);
-      if (!raw) return {};
+      if (!raw) {
+        __USER_HL_CACHE = {};
+        return __USER_HL_CACHE;
+      }
       const parsed = JSON.parse(raw);
-      return parsed && typeof parsed === "object" ? parsed : {};
+      __USER_HL_CACHE = parsed && typeof parsed === "object" ? parsed : {};
+      return __USER_HL_CACHE;
     } catch {
-      return {};
+      __USER_HL_CACHE = {};
+      return __USER_HL_CACHE;
     }
+  }
+  try {
+    window.addEventListener("storage", (e) => {
+      if (!e) return;
+      if (e.key === USER_HL_STORAGE_KEY || e.key === null) __USER_HL_CACHE = null;
+      if (e.key === PROGRESS_STORE_KEY || e.key === null) __PROGRESS_STORE_CACHE = null;
+      if (e.key === HOREN_POS_KEY || e.key === null) __HOREN_POS_CACHE = null;
+      if (e.key === WORKSPACE_STATE_KEY || e.key === null) {
+        __WS_STATE_CACHE = void 0;
+        __WS_LAST_SIGNATURE = "";
+      }
+    });
+  } catch {
   }
   function getUserHighlights(scope) {
     const map = readAllUserHighlights();
@@ -5826,7 +6124,7 @@ IconIndex=0\r
     const clean = String(phrase || "").replace(/\s+/g, " ").trim();
     if (clean.length < 2 || clean.length > 360) return false;
     const key = String(scope || getActiveLessonScope());
-    const map = readAllUserHighlights();
+    const map = { ...readAllUserHighlights() };
     const prev = Array.isArray(map[key]) ? map[key] : [];
     const lowClean = clean.toLowerCase();
     const hasMatch = prev.some((x) => {
@@ -5849,6 +6147,7 @@ IconIndex=0\r
     if (allKeys.length > 80) {
       delete map[allKeys[0]];
     }
+    __USER_HL_CACHE = map;
     try {
       localStorage.setItem(USER_HL_STORAGE_KEY, JSON.stringify(map));
       window.dispatchEvent(new CustomEvent("tz-hl-changed"));
@@ -5861,10 +6160,13 @@ IconIndex=0\r
     useEffect(() => {
       const bump = () => setVer((v) => v + 1);
       window.addEventListener("tz-hl-changed", bump);
-      window.addEventListener("storage", bump);
+      const onStorage = (e) => {
+        if (!e || e.key === USER_HL_STORAGE_KEY || e.key === null) bump();
+      };
+      window.addEventListener("storage", onStorage);
       return () => {
         window.removeEventListener("tz-hl-changed", bump);
-        window.removeEventListener("storage", bump);
+        window.removeEventListener("storage", onStorage);
       };
     }, []);
     return ver;
@@ -6565,10 +6867,16 @@ IconIndex=0\r
   }
   function renderHighlightedText(text, keywords, enabled) {
     const str = String(text || "");
+    if (!str) return str;
     const scope = typeof getActiveLessonScope === "function" ? getActiveLessonScope() : "global";
     const userPhrases = typeof getUserHighlights === "function" ? getUserHighlights(scope) : [];
-    const validKw = enabled && Array.isArray(keywords) ? Array.from(new Set(keywords.map((k) => String(k || "").trim()).filter((k) => k.length >= 3))).sort((a, b) => b.length - a.length).slice(0, 16) : [];
-    const validUser = Array.isArray(userPhrases) ? Array.from(new Set(userPhrases.map((k) => String(k || "").trim()).filter((k) => k.length >= 2))).sort((a, b) => b.length - a.length).slice(0, 40) : [];
+    const hasValidUser = Array.isArray(userPhrases) && userPhrases.length > 0;
+    const hasEnabledKw = Boolean(enabled && Array.isArray(keywords) && keywords.length > 0);
+    if (!hasValidUser && !hasEnabledKw) {
+      return str;
+    }
+    const validKw = hasEnabledKw ? Array.from(new Set(keywords.map((k) => String(k || "").trim()).filter((k) => k.length >= 3))).sort((a, b) => b.length - a.length).slice(0, 16) : [];
+    const validUser = hasValidUser ? Array.from(new Set(userPhrases.map((k) => String(k || "").trim()).filter((k) => k.length >= 2))).sort((a, b) => b.length - a.length).slice(0, 40) : [];
     if (validKw.length === 0 && validUser.length === 0) {
       return str;
     }
@@ -8042,7 +8350,7 @@ IconIndex=0\r
         if (isR) rCls += " sel";
         if (isF) fCls += " sel";
       }
-      return /* @__PURE__ */ React.createElement("div", { key: it.n, style: { display: "flex", alignItems: "center", borderBottom: "1px solid var(--line)", padding: "10px 0", background: done ? isCorrect ? "var(--okbg)" : "var(--badbg)" : isR || isF ? "var(--sel-bg)" : "var(--card)" } }, /* @__PURE__ */ React.createElement("div", { style: { width: 58, flexShrink: 0, display: "flex", justifyContent: "center" } }, /* @__PURE__ */ React.createElement("div", { className: rCls, onClick: () => pickHoren(it.n, "R") })), /* @__PURE__ */ React.createElement("div", { style: { width: 58, flexShrink: 0, display: "flex", justifyContent: "center" } }, /* @__PURE__ */ React.createElement("div", { className: fCls, onClick: () => pickHoren(it.n, "F") })), /* @__PURE__ */ React.createElement("div", { style: { flex: 1, minWidth: 0, fontSize: "0.92rem", lineHeight: 1.6, paddingInline: 12, color: !done && (isR || isF) ? "var(--sel-ink)" : "var(--text)" } }, itemChanged && /* @__PURE__ */ React.createElement("div", { style: { marginBottom: 4 } }, /* @__PURE__ */ React.createElement(ModifiedBadge, { userLang, labelKey: "item_modified_lbl", compact: true })), /* @__PURE__ */ React.createElement("span", { className: "mono", style: { opacity: 0.65, fontWeight: 800, marginInlineEnd: 6 } }, it.n, "."), /* @__PURE__ */ React.createElement("span", { className: "de" }, renderHighlightedText(it.de, Array.isArray(it.keywords) && it.keywords.length > 0 ? it.keywords : getSahlaOptionKeywords(it.de || ""), done)), showCardTrans && /* @__PURE__ */ React.createElement("div", { className: "t2-ar", style: { marginTop: 6 } }, /* @__PURE__ */ React.createElement(SmartTrans, { obj: it, lang: userLang }))));
+      return /* @__PURE__ */ React.createElement("div", { key: it.n, style: { display: "flex", alignItems: "center", borderBottom: "1px solid var(--line)", padding: "10px 0", background: done ? isCorrect ? "var(--okbg)" : "var(--badbg)" : isR || isF ? "var(--sel-bg)" : "var(--card)" } }, /* @__PURE__ */ React.createElement("div", { style: { width: 58, flexShrink: 0, display: "flex", justifyContent: "center" } }, /* @__PURE__ */ React.createElement("div", { className: rCls, onClick: () => pickHoren(it.n, "R") })), /* @__PURE__ */ React.createElement("div", { style: { width: 58, flexShrink: 0, display: "flex", justifyContent: "center" } }, /* @__PURE__ */ React.createElement("div", { className: fCls, onClick: () => pickHoren(it.n, "F") })), /* @__PURE__ */ React.createElement("div", { style: { flex: 1, minWidth: 0, fontSize: "0.92rem", lineHeight: 1.6, paddingInline: 12, color: !done && (isR || isF) ? "var(--sel-ink)" : "var(--text)" } }, itemChanged && /* @__PURE__ */ React.createElement("div", { style: { marginBottom: 4 } }, /* @__PURE__ */ React.createElement(ModifiedBadge, { userLang, labelKey: "item_modified_lbl", compact: true })), /* @__PURE__ */ React.createElement("span", { className: "mono", style: { opacity: 0.65, fontWeight: 800, marginInlineEnd: 6 } }, it.n, "."), /* @__PURE__ */ React.createElement("span", { className: "de" }, renderHighlightedText(it.de, done ? Array.isArray(it.keywords) && it.keywords.length > 0 ? it.keywords : getSahlaOptionKeywords(it.de || "") : [], done)), showCardTrans && /* @__PURE__ */ React.createElement("div", { className: "t2-ar", style: { marginTop: 6 } }, /* @__PURE__ */ React.createElement(SmartTrans, { obj: it, lang: userLang }))));
     })), /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", gap: 10 } }, /* @__PURE__ */ React.createElement(
       "button",
       {
@@ -8098,8 +8406,9 @@ IconIndex=0\r
     if (b.length === 0 || a.length !== b.length) return false;
     return a.every((v, idx) => v === b[idx]);
   }
-  function HorenView({ level, onChangeLevel, userLang, hasAccess, catalogMap, onUpgrade, bundleLoading, activeTeilProp, onChangeTeil, modeProp, onChangeMode, codeTeilProp, onChangeCodeTeil }) {
+  function HorenView({ level, onChangeLevel, userLang, hasAccess, catalogMap, onUpgrade, bundleLoading, dataVer, activeTeilProp, onChangeTeil, modeProp, onChangeMode, codeTeilProp, onChangeCodeTeil }) {
     const isB2 = level === "B2";
+    const effectiveVer = dataVer || window.__SAHLA_DATA_VER || 1;
     const themeColor = isB2 ? "var(--b2)" : "var(--primary)";
     const btnInk = themeInk(isB2);
     const softBg = themeSoft(isB2);
@@ -8314,7 +8623,7 @@ IconIndex=0\r
               justifyContent: "center",
               gap: 2,
               boxShadow: active ? "var(--shadow-sm)" : "none",
-              transition: "all 0.2s"
+              transition: "background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease"
             }
           },
           /* @__PURE__ */ React.createElement("span", { className: "de", style: { fontSize: "0.58rem", letterSpacing: 1.2, textTransform: "uppercase", opacity: 0.55, fontWeight: 800 } }, "H\xF6ren"),
@@ -8496,7 +8805,7 @@ IconIndex=0\r
                   alignItems: "center",
                   justifyContent: "center",
                   cursor: isCardChecked ? "default" : "pointer",
-                  transition: "all 0.16s ease"
+                  transition: "background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease, opacity 0.16s ease"
                 }
               },
               num
@@ -8684,19 +8993,34 @@ IconIndex=0\r
     const rawArr = horenData[key] || [];
     const allowedArr = hasAccess ? rawArr : rawArr.slice(0, FREE_PREVIEW_LIMIT);
     const sectionSortKey = `horen_${level}_${key}`;
-    const allGrouped = groupLessonsList(allowedArr);
     const allCatForTeil = catalogMap[regId] || [];
-    const { enrichedUnlocked, lockedGroups } = attachLockedCatalogMods(allGrouped, allCatForTeil, hasAccess, level);
-    const totalTeilTopics = countTotalTopicGroups(enrichedUnlocked, allCatForTeil, hasAccess);
-    const completedCount = enrichedUnlocked.filter((g) => Boolean(getGroupProgress(g, progress.scores))).length;
-    const q = search.toLowerCase();
-    const filteredGrouped = enrichedUnlocked.filter(
-      (g) => !q || g.displayTitle.toLowerCase().includes(q) || g.versions.some((v) => String(v.title || "").toLowerCase().includes(q))
+    const allGrouped = useMemo(() => groupLessonsList(allowedArr), [allowedArr, effectiveVer]);
+    const { enrichedUnlocked, lockedGroups } = useMemo(
+      () => attachLockedCatalogMods(allGrouped, allCatForTeil, hasAccess, level),
+      [allGrouped, allCatForTeil, hasAccess, level]
     );
-    const examsGrouped = sortGroupedLessons(filteredGrouped, sortMode, progress.scores, sectionSortKey);
-    const filteredLockedGroups = !hasAccess ? lockedGroups.filter(
-      (g) => !q || g.displayTitle.toLowerCase().includes(q) || g.versions.some((v) => String(v.title || "").toLowerCase().includes(q))
-    ) : [];
+    const totalTeilTopics = useMemo(
+      () => countTotalTopicGroups(enrichedUnlocked, allCatForTeil, hasAccess),
+      [enrichedUnlocked, allCatForTeil, hasAccess]
+    );
+    const completedCount = useMemo(
+      () => enrichedUnlocked.filter((g) => Boolean(getGroupProgress(g, progress.scores))).length,
+      [enrichedUnlocked, progress.scores]
+    );
+    const examsGrouped = useMemo(() => {
+      const q = search.toLowerCase();
+      const filteredGrouped = enrichedUnlocked.filter(
+        (g) => !q || g.displayTitle.toLowerCase().includes(q) || g.versions.some((v) => String(v.title || "").toLowerCase().includes(q))
+      );
+      return sortGroupedLessons(filteredGrouped, sortMode, progress.scores, sectionSortKey);
+    }, [enrichedUnlocked, search, sortMode, progress.scores, sectionSortKey]);
+    const filteredLockedGroups = useMemo(() => {
+      if (hasAccess) return [];
+      const q = search.toLowerCase();
+      return lockedGroups.filter(
+        (g) => !q || g.displayTitle.toLowerCase().includes(q) || g.versions.some((v) => String(v.title || "").toLowerCase().includes(q))
+      );
+    }, [lockedGroups, hasAccess, search]);
     const firstLockedCat = filteredLockedGroups[0]?.versions?.[0];
     const hideFirstLockedAfterTeaser = Boolean(firstLockedCat?.is_teaser && filteredLockedGroups[0]?.versions?.length === 1);
     const moveCustomGroup = (baseKey, dir) => {
@@ -9085,14 +9409,14 @@ IconIndex=0\r
       const secMod = isModifiedVersion(sec) || !exam._isFull && modActive || secHasChanges;
       const sectionBanner = exam._isFull ? /* @__PURE__ */ React.createElement("div", { style: { padding: "10px 14px", borderRadius: 12, background: "var(--card)", color: "var(--ink)", border: "1px solid var(--line)", borderInlineStart: "4px solid var(--ink)", fontWeight: 900, marginBottom: 12, display: "flex", alignItems: "center", gap: 8, flexWrap: "wrap" }, className: "de" }, /* @__PURE__ */ React.createElement("span", null, sec.sub, " \xB7 ", /* @__PURE__ */ React.createElement(LessonTitle, { title: sec.title, lang: userLang })), secMod && /* @__PURE__ */ React.createElement(ModifiedBadge, { userLang, compact: true })) : null;
       if (sec.type === "mcq") {
-        const mcqRefs = (sec.items || []).map((it) => {
+        const mcqRefs = showKeywords ? (sec.items || []).map((it) => {
           const correctOpts = (it.opts || it.options || []).filter((o) => String(o.k).toLowerCase() === String(it.c).toLowerCase()).map((o) => o.de);
           return [it.q || "", ...correctOpts, it.explain || it.exp || ""].join(" ");
-        });
+        }) : [];
         return /* @__PURE__ */ React.createElement("div", { key: sIdx, style: { marginBottom: 24 } }, sectionBanner, /* @__PURE__ */ React.createElement("div", { className: "card", style: { padding: 20 } }, secMod && (secDiff.textChanged || !secDiff.hasPairedBase) && /* @__PURE__ */ React.createElement("div", { style: { marginBottom: 10 } }, /* @__PURE__ */ React.createElement(ModifiedBadge, { userLang, labelKey: "modified_ver", compact: true })), (sec.paragraphs || []).map((p, idx) => {
           const pDe = typeof p === "string" ? p : p.de;
           const pAr = typeof p === "object" ? p.ar || p.ma : null;
-          const pKws = typeof p === "object" && Array.isArray(p.keywords) && p.keywords.length > 0 ? p.keywords : getSahlaEvidenceKeywordsForText(pDe, mcqRefs);
+          const pKws = !showKeywords ? [] : typeof p === "object" && Array.isArray(p.keywords) && p.keywords.length > 0 ? p.keywords : getSahlaEvidenceKeywordsForText(pDe, mcqRefs);
           const sumKey = `${prefix}p_${idx}`;
           const isOpen = showTranslation || Boolean(openSummaries[sumKey]);
           return /* @__PURE__ */ React.createElement("div", { key: idx, style: { marginBottom: 16, paddingBottom: idx < sec.paragraphs.length - 1 ? 14 : 0, borderBottom: idx < sec.paragraphs.length - 1 ? "1px solid var(--line)" : "none" } }, /* @__PURE__ */ React.createElement("p", { className: "de", style: { lineHeight: 1.85, fontSize: "1.03rem", margin: 0 } }, renderHighlightedText(pDe, pKws, showKeywords)), /* @__PURE__ */ React.createElement(
@@ -9106,14 +9430,14 @@ IconIndex=0\r
             /* @__PURE__ */ React.createElement("span", null, t("translate_btn", userLang))
           ), isOpen && /* @__PURE__ */ React.createElement("div", { className: "t2-ar" }, pAr && (userLang === "ar" || userLang === "ma") ? pAr : /* @__PURE__ */ React.createElement(AutoTrans, { text: pDe, lang: userLang })));
         })), (sec.items || []).map((it, idx) => {
-          const qKws = Array.isArray(it.keywords) && it.keywords.length ? it.keywords : getSahlaOptionKeywords(it.q);
+          const qKws = !showKeywords ? [] : Array.isArray(it.keywords) && it.keywords.length ? it.keywords : getSahlaOptionKeywords(it.q);
           const rawOpts = it.opts || it.options || [];
           const optsList = shuffleSeed > 0 ? shuffleWithSeed(rawOpts, shuffleSeed + idx + 1) : rawOpts;
           const itemChanged = secMod && (secDiff.itemKeys.has(String(it.n)) || !secDiff.hasPairedBase && secDiff.itemKeys.size === 0);
           return /* @__PURE__ */ React.createElement("div", { key: it.n, className: "card", style: { padding: 16 } }, /* @__PURE__ */ React.createElement("div", { style: { display: "flex", gap: 12, marginBottom: 12 } }, /* @__PURE__ */ React.createElement("div", { className: "letter", style: { width: 34, height: 34, fontSize: "1rem", background: "var(--ink)", color: "var(--card)", borderColor: "var(--ink)" } }, idx + 1), /* @__PURE__ */ React.createElement("div", { style: { flex: 1 } }, itemChanged && /* @__PURE__ */ React.createElement("div", { style: { marginBottom: 5 } }, /* @__PURE__ */ React.createElement(ModifiedBadge, { userLang, labelKey: "item_modified_lbl", compact: true })), /* @__PURE__ */ React.createElement("div", { className: "de", style: { lineHeight: 1.65, fontSize: "1.02rem", fontWeight: 700 } }, renderHighlightedText(it.q, qKws, showKeywords)), showTranslation && /* @__PURE__ */ React.createElement("div", { className: "t2-ar" }, /* @__PURE__ */ React.createElement(SmartTrans, { obj: { de: it.q, ar: it.ar || it.qar, ma: it.qma }, lang: userLang })))), optsList.map((o) => {
-            const oKws = Array.isArray(o.keywords) && o.keywords.length ? o.keywords : getSahlaOptionKeywords(o.de);
             const isCorrectOpt = String(o.k).toLowerCase() === String(it.c).toLowerCase();
             const showCorrectKw = Boolean(showKeywords && isCorrectOpt);
+            const oKws = !showCorrectKw ? [] : Array.isArray(o.keywords) && o.keywords.length ? o.keywords : getSahlaOptionKeywords(o.de);
             const optChanged = secMod && secDiff.optionKeys.has(`${it.n}_${String(o.k).toLowerCase()}`);
             const btnStyle = showCorrectKw && done === null ? { padding: 13, background: "var(--okbg)", border: "1.5px dashed var(--okc)", color: "var(--okc)" } : { padding: 13 };
             const lStyle = showCorrectKw && done === null ? { background: "var(--okc)", color: "#FFFFFF", borderColor: "var(--okc)" } : letterBadgeStyle(it, o.k);
@@ -9125,11 +9449,18 @@ IconIndex=0\r
         const rawHeadings = sec.options || [];
         const headingsList = shuffleSeed > 0 ? shuffleWithSeed(rawHeadings, shuffleSeed) : rawHeadings;
         return /* @__PURE__ */ React.createElement("div", { key: sIdx, style: { marginBottom: 24 } }, sectionBanner, (sec.items || []).map((it, idx) => {
-          const pickedK = ans[keyOf(it.n)];
-          const correctOpt = rawHeadings.find((o) => String(o.k).toLowerCase() === String(it.c).toLowerCase());
-          const pickedOpt = rawHeadings.find((o) => o.k === pickedK);
-          const refList = correctOpt ? [correctOpt.de] : pickedOpt ? [pickedOpt.de] : rawHeadings.map((o) => o.de);
-          const kwList = Array.isArray(it.keywords) && it.keywords.length > 0 ? it.keywords : getSahlaEvidenceKeywordsForText(it.de, refList);
+          let kwList = [];
+          if (showKeywords) {
+            if (Array.isArray(it.keywords) && it.keywords.length > 0) {
+              kwList = it.keywords;
+            } else {
+              const pickedK = ans[keyOf(it.n)];
+              const correctOpt = rawHeadings.find((o) => String(o.k).toLowerCase() === String(it.c).toLowerCase());
+              const pickedOpt = rawHeadings.find((o) => o.k === pickedK);
+              const refList = correctOpt ? [correctOpt.de] : pickedOpt ? [pickedOpt.de] : rawHeadings.map((o) => o.de);
+              kwList = getSahlaEvidenceKeywordsForText(it.de, refList);
+            }
+          }
           const sumKey = `${prefix}t1_${it.n}`;
           const isTransOpen = showTranslation || Boolean(openSummaries[sumKey]);
           const itemChanged = secMod && (secDiff.itemKeys.has(String(it.n)) || !secDiff.hasPairedBase && secDiff.itemKeys.size === 0);
@@ -9143,9 +9474,9 @@ IconIndex=0\r
             /* @__PURE__ */ React.createElement(Icon.Translate, { c: "var(--ink)", s: 13 }),
             /* @__PURE__ */ React.createElement("span", null, t("translate_btn", userLang))
           ), isTransOpen && /* @__PURE__ */ React.createElement("div", { className: "t2-ar" }, /* @__PURE__ */ React.createElement(SmartTrans, { obj: it, lang: userLang })))), headingsList.map((o) => {
-            const oKwList = Array.isArray(o.keywords) && o.keywords.length > 0 ? o.keywords : getSahlaOptionKeywords(o.de);
             const isCorrectOpt = String(o.k).toLowerCase() === String(it.c).toLowerCase();
             const showCorrectKw = Boolean(showKeywords && isCorrectOpt);
+            const oKwList = !showCorrectKw ? [] : Array.isArray(o.keywords) && o.keywords.length > 0 ? o.keywords : getSahlaOptionKeywords(o.de);
             const optChanged = secMod && secDiff.optionKeys.has(`opt_${String(o.k).toLowerCase()}`);
             const btnStyle = showCorrectKw && done === null ? { padding: 13, background: "var(--okbg)", border: "1.5px dashed var(--okc)", color: "var(--okc)" } : { padding: 13 };
             const lStyle = showCorrectKw && done === null ? { background: "var(--okc)", color: "#FFFFFF", borderColor: "var(--okc)" } : letterBadgeStyle(it, o.k);
@@ -9160,12 +9491,14 @@ IconIndex=0\r
         ];
         const adsWithX = shuffleSeed > 0 ? shuffleWithSeed(baseAds, shuffleSeed) : baseAds;
         const adEvidenceKws = (ad) => {
+          if (!showKeywords) return [];
           if (Array.isArray(ad.keywords) && ad.keywords.length > 0) return ad.keywords;
           const matchedSits = (sec.items || []).filter((it) => String(it.c).toUpperCase() === String(ad.k).toUpperCase()).map((it) => it.de);
           const refs = matchedSits.length > 0 ? matchedSits : (sec.items || []).map((it) => it.de);
           return getSahlaEvidenceKeywordsForText(`${ad.t || ""} ${ad.de || ""}`, refs);
         };
         const sitEvidenceKws = (it) => {
+          if (!showKeywords) return [];
           if (Array.isArray(it.keywords) && it.keywords.length > 0) return it.keywords;
           const corrAd = baseAds.find((a) => String(a.k).toUpperCase() === String(it.c).toUpperCase());
           if (corrAd) {
@@ -9203,7 +9536,7 @@ IconIndex=0\r
               marginBottom: 8,
               direction: "ltr",
               textAlign: "left",
-              transition: "all 0.15s",
+              transition: "background-color 0.15s ease, border-color 0.15s ease, opacity 0.15s ease",
               cursor: done !== null || isExc ? "default" : "pointer"
             };
             if (isSel) {
@@ -9267,7 +9600,7 @@ IconIndex=0\r
           }));
         }));
       }
-      const sprachKeywords = getSahlaSprachKeywords(sec);
+      const sprachKeywords = showKeywords ? getSahlaSprachKeywords(sec) : [];
       const bankWords = shuffleSeed > 0 ? shuffleWithSeed(sec.wordBank || [], shuffleSeed) : sec.wordBank || [];
       return /* @__PURE__ */ React.createElement("div", { key: sIdx, style: { marginBottom: 24 } }, sectionBanner, sec.note && (!sec.items || sec.items.length === 0) && /* @__PURE__ */ React.createElement("div", { className: "card", style: { padding: 24, textAlign: "center", color: "var(--muted)", fontWeight: 900 } }, /* @__PURE__ */ React.createElement(AutoTrans, { text: sec.note, lang: userLang })), sec.text && /* @__PURE__ */ React.createElement("div", { className: "card", style: { fontSize: "1.06rem", lineHeight: 2.15, padding: 20 } }, secMod && (secDiff.textChanged || !secDiff.hasPairedBase || secDiff.itemKeys.size > 0) && /* @__PURE__ */ React.createElement("div", { style: { marginBottom: 8 } }, /* @__PURE__ */ React.createElement(ModifiedBadge, { userLang, labelKey: "item_modified_lbl", compact: true })), sec.note && sec.items && sec.items.length > 0 && /* @__PURE__ */ React.createElement("div", { style: { background: "var(--badbg)", color: "var(--badc)", padding: 10, borderRadius: 8, marginBottom: 16, fontSize: "0.9rem", fontWeight: 800 } }, /* @__PURE__ */ React.createElement(AutoTrans, { text: sec.note, lang: userLang })), (sec.text || "").split(/(?:\.{3,}\s*|__)\s*\((\d+)\)\s*(?:\.{3,}|__)/g).map((part, i) => {
         if (i % 2 === 1) {
@@ -9702,7 +10035,7 @@ IconIndex=0\r
     }
     return { unlocked, locked };
   }
-  function LesenView({ level, onChangeLevel, userLang, hasAccess, catalogMap, onOpenExam, onGoPruefung, onUpgrade, bundleLoading, activeTabProp, onChangeTab }) {
+  function LesenView({ level, onChangeLevel, userLang, hasAccess, catalogMap, onOpenExam, onGoPruefung, onUpgrade, bundleLoading, dataVer, activeTabProp, onChangeTab }) {
     const isB2 = level === "B2";
     const [localActiveTab, setLocalActiveTab] = useState("Pr\xFCfungen");
     const activeTab = activeTabProp || localActiveTab;
@@ -9712,6 +10045,7 @@ IconIndex=0\r
     const [visibleCount, setVisibleCount] = useState(28);
     const [versionModal, setVersionModal] = useState(null);
     const progress = useProgressState();
+    const effectiveVer = dataVer || window.__SAHLA_DATA_VER || 1;
     useEffect(() => {
       setVisibleCount(28);
     }, [activeTab, level, search]);
@@ -9732,7 +10066,7 @@ IconIndex=0\r
     const sectionSortKey = isPruefungenTab ? `lesen_${level}_full_exams` : `lesen_${level}_${currentTabMeta.key}`;
     const fullExamsData = useMemo(
       () => buildNamedFullExams(level, rawLesenPool, catalogMap, hasAccess),
-      [level, rawLesenPool, catalogMap, hasAccess, bundleLoading]
+      [level, rawLesenPool, catalogMap, hasAccess, effectiveVer]
     );
     const filteredFullUnlocked = useMemo(() => {
       const q = search.toLowerCase();
@@ -9762,7 +10096,7 @@ IconIndex=0\r
       const q = search.toLowerCase();
       return fullExamsData.locked.filter((ex) => !q || String(ex.title || "").toLowerCase().includes(q));
     }, [fullExamsData.locked, hasAccess, search]);
-    const allGrouped = useMemo(() => groupLessonsList(rawExams), [rawExams]);
+    const allGrouped = useMemo(() => groupLessonsList(rawExams), [rawExams, effectiveVer]);
     const { enrichedUnlocked, lockedGroups } = useMemo(
       () => attachLockedCatalogMods(allGrouped, allCatalogForTab, hasAccess, level),
       [allGrouped, allCatalogForTab, hasAccess, level]
@@ -11462,11 +11796,63 @@ IconIndex=0\r
     const [busy, setBusy] = useState(false);
     const [err, setErr] = useState("");
     const [installNote, setInstallNote] = useState("");
+    const recoveryHint = useMemo(() => typeof getLastRecoveryHint === "function" ? getLastRecoveryHint() : null, []);
+    const [forgotOpen, setForgotOpen] = useState(false);
+    const [forgotLookup, setForgotLookup] = useState("");
+    const [forgotBusy, setForgotBusy] = useState(false);
+    const [forgotErr, setForgotErr] = useState("");
     const phoneSpec = useMemo(() => getPhoneCountrySpec(countryIso), [countryIso]);
     const isLoginPhoneLike = useMemo(() => {
       const v = String(username || "").trim();
       return Boolean(v) && /^[\d+\s().-]{2,}$/.test(v) && !/[a-zA-Z]/.test(v);
     }, [username]);
+    const handleOpenForgotSheet = () => {
+      const prefill = username.trim() || recoveryHint?.username || recoveryHint?.friendCode || recoveryHint?.firstAccount?.friendCode || "";
+      setForgotLookup(prefill);
+      setForgotErr("");
+      setForgotOpen(true);
+    };
+    const handleSendForgotWhatsApp = async (e) => {
+      if (e && e.preventDefault) e.preventDefault();
+      setForgotErr("");
+      const queryId = forgotLookup.trim() || recoveryHint?.username || recoveryHint?.friendCode || "";
+      let liveMatch = null;
+      if (queryId.length >= 3) {
+        setForgotBusy(true);
+        try {
+          const ccDigits = isLoginPhoneLike || /^\+?[\d\s()-]{6,}$/.test(queryId) ? phoneSpec.callingCode : "";
+          const { data: res, error } = await sb.rpc("rpc_forgot_password_lookup", {
+            p_identifier: queryId,
+            p_country_code: String(ccDigits || "")
+          });
+          if (!error && res?.ok && res?.found) {
+            liveMatch = res;
+          } else if (res?.error === "RATE_LIMIT_EXCEEDED") {
+            setForgotErr(isRtlLang(userLang) ? "\u062A\u0645 \u0625\u0631\u0633\u0627\u0644 \u0639\u062F\u0629 \u0637\u0644\u0628\u0627\u062A \u0645\u062A\u062A\u0627\u0644\u064A\u0629\u060C \u0627\u0646\u062A\u0638\u0631 \u0644\u062D\u0638\u0629 \u0642\u0628\u0644 \u0627\u0644\u0645\u062D\u0627\u0648\u0644\u0629 \u0645\u062C\u062F\u062F\u0627\u064B." : "Too many attempts, please wait a moment.");
+          }
+        } catch {
+        } finally {
+          setForgotBusy(false);
+        }
+      }
+      const firstAcc = recoveryHint?.firstAccount || null;
+      const finalId = liveMatch?.friend_code || recoveryHint?.friendCode || firstAcc?.friendCode || "";
+      const finalUser = liveMatch?.username || recoveryHint?.username || queryId || firstAcc?.username || "";
+      const finalPhoneHint = liveMatch?.phone_hint || recoveryHint?.phoneHint || firstAcc?.phoneHint || "";
+      const finalCreated = liveMatch?.created_at || recoveryHint?.createdAt || firstAcc?.createdAt || "";
+      const lines = [
+        t("wa_forgot_msg", userLang) + (finalUser || "---"),
+        finalId ? `ID: ${finalId}` : "ID: \u063A\u064A\u0631 \u0645\u062D\u0641\u0648\u0638 \u0628\u0639\u062F (\u064A\u0631\u062C\u0649 \u0627\u0644\u0645\u0631\u0627\u062C\u0639\u0629 \u0628\u0627\u0644\u0627\u0633\u0645/\u0627\u0644\u0647\u0627\u062A\u0641)"
+      ];
+      if (finalUser) lines.push(`\u0627\u0633\u0645 \u0627\u0644\u062D\u0633\u0627\u0628: ${finalUser}`);
+      if (finalPhoneHint) lines.push(`\u0627\u0644\u0647\u0627\u062A\u0641 \u0627\u0644\u0645\u0633\u062C\u0644: ${finalPhoneHint}`);
+      if (finalCreated) lines.push(`\u062A\u0627\u0631\u064A\u062E \u0627\u0644\u062A\u0633\u062C\u064A\u0644: ${finalCreated}`);
+      if (firstAcc && (firstAcc.friendCode || firstAcc.username) && firstAcc.friendCode !== finalId) {
+        lines.push(`\u0623\u0648\u0644 \u062D\u0633\u0627\u0628 \u0645\u0633\u062C\u0644 \u0641\u064A \u0647\u0630\u0627 \u0627\u0644\u0647\u0627\u062A\u0641: ${firstAcc.username || "---"} (ID: ${firstAcc.friendCode || "---"})`);
+      }
+      lines.push(`\u0627\u0644\u062C\u0647\u0627\u0632: ${env?.platformName || "web_pwa"} \xB7 \u0627\u0644\u0644\u063A\u0629: ${userLang || "ma"}`);
+      openWhatsApp(lines.join("\n"));
+    };
     const handlePhoneChange = (rawVal) => {
       setPhoneInput(rawVal);
       setErr("");
@@ -11833,10 +12219,47 @@ IconIndex=0\r
       "button",
       {
         type: "button",
-        onClick: () => openWhatsApp(`${t("wa_forgot_msg", userLang)} ${username || ""}`),
+        onClick: handleOpenForgotSheet,
         style: { width: "100%", background: "none", border: "none", color: "var(--red)", fontWeight: 800, fontSize: "0.84rem", marginTop: 12, cursor: "pointer" }
       },
       t("forgot_pass", userLang)
+    ), forgotOpen && /* @__PURE__ */ React.createElement(
+      "form",
+      {
+        onSubmit: handleSendForgotWhatsApp,
+        className: "card",
+        style: { marginTop: 12, marginBottom: 0, padding: 13, borderColor: "var(--gold-border)", background: "var(--surface)" }
+      },
+      /* @__PURE__ */ React.createElement("div", { style: { display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 6 } }, /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, fontSize: "0.86rem", color: "var(--ink)" } }, t("forgot_lookup_title", userLang)), /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => setForgotOpen(false), className: "btnI", style: { width: 26, height: 26 } }, /* @__PURE__ */ React.createElement(Icon.X, { s: 13 }))),
+      /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.76rem", color: "var(--muted)", lineHeight: 1.55, marginBottom: 9 } }, t("forgot_lookup_desc", userLang)),
+      (recoveryHint?.friendCode || recoveryHint?.firstAccount?.friendCode) && /* @__PURE__ */ React.createElement("div", { style: { padding: "7px 10px", borderRadius: 9, background: "var(--okbg)", color: "var(--okc)", fontSize: "0.76rem", fontWeight: 800, marginBottom: 8 } }, recoveryHint?.friendCode ? `ID: ${recoveryHint.friendCode} (${recoveryHint.username || "---"})` : `ID: ${recoveryHint.firstAccount.friendCode} (${recoveryHint.firstAccount.username || "---"})`),
+      /* @__PURE__ */ React.createElement(
+        "input",
+        {
+          type: "text",
+          dir: "ltr",
+          value: forgotLookup,
+          onChange: (e) => {
+            setForgotLookup(e.target.value);
+            setForgotErr("");
+          },
+          placeholder: t("forgot_lookup_ph", userLang),
+          className: "auth-input",
+          style: { marginBottom: 8, padding: "9px 10px", fontSize: "0.84rem" }
+        }
+      ),
+      forgotErr && /* @__PURE__ */ React.createElement("div", { style: { fontSize: "0.76rem", fontWeight: 800, color: "var(--badc)", marginBottom: 8 } }, forgotErr),
+      /* @__PURE__ */ React.createElement(
+        "button",
+        {
+          type: "submit",
+          disabled: forgotBusy,
+          className: "auth-btn gold-cta",
+          style: { padding: "9px 12px", fontSize: "0.82rem", borderRadius: 10 }
+        },
+        /* @__PURE__ */ React.createElement(Icon.PhoneCall, { c: "var(--gold-btn-ink)", s: 15 }),
+        /* @__PURE__ */ React.createElement("span", null, forgotBusy ? "..." : t("forgot_send_wa_btn", userLang))
+      )
     )));
   }
   function TeaserLockCard({ catalogItem, userLang, onUpgrade }) {
@@ -12877,8 +13300,11 @@ IconIndex=0\r
       {
         onSubmit: (e) => {
           e.preventDefault();
-          if (!resetLookup.trim()) return;
-          handleResetPassword({ friendCode: resetLookup.trim(), passwordOverride: customPw.trim() });
+          const rawReset = resetLookup.trim();
+          if (!rawReset) return;
+          const idMatch = rawReset.match(/(?:ID\s*[:#-]?\s*)(\d{6,12})/i) || rawReset.match(/^\D*(\d{8})\D*$/);
+          const cleanTarget = idMatch ? idMatch[1] : rawReset;
+          handleResetPassword({ friendCode: cleanTarget, passwordOverride: customPw.trim() });
         },
         className: "card",
         style: { padding: 12, marginBottom: 10, background: "var(--surface)" }
@@ -13114,6 +13540,83 @@ IconIndex=0\r
     const [reportSection, setReportSection] = useState("");
     const [reportText, setReportText] = useState("");
     const [reportNotice, setReportNotice] = useState("");
+    const [pwOpen, setPwOpen] = useState(false);
+    const [currPw, setCurrPw] = useState("");
+    const [newPw, setNewPw] = useState("");
+    const [confirmNewPw, setConfirmNewPw] = useState("");
+    const [showCurrPw, setShowCurrPw] = useState(false);
+    const [showNewPw, setShowNewPw] = useState(false);
+    const [pwBusy, setPwBusy] = useState(false);
+    const [pwErr, setPwErr] = useState("");
+    const [pwOk, setPwOk] = useState("");
+    const handleChangePassword = async (e) => {
+      e.preventDefault();
+      setPwErr("");
+      setPwOk("");
+      if (currPw.length < 6) {
+        setPwErr(t("bad_curr_pass", userLang));
+        return;
+      }
+      const weakSet = /* @__PURE__ */ new Set(["123456", "1234567", "12345678", "123456789", "1234567890", "password", "qwerty", "111111", "000000", "abcdef", "azerty"]);
+      if (newPw.length < 8 || weakSet.has(newPw.toLowerCase())) {
+        setPwErr(
+          isRtlLang(userLang) ? "\u064A\u062C\u0628 \u0623\u0646 \u062A\u062A\u0643\u0648\u0646 \u0643\u0644\u0645\u0629 \u0627\u0644\u0633\u0631 \u0627\u0644\u062C\u062F\u064A\u062F\u0629 \u0645\u0646 8 \u0623\u062D\u0631\u0641 \u0639\u0644\u0649 \u0627\u0644\u0623\u0642\u0644 \u0648\u0623\u0644\u0627 \u062A\u0643\u0648\u0646 \u0633\u0647\u0644\u0629 \u0627\u0644\u062A\u062E\u0645\u064A\u0646." : "New password must be at least 8 characters and not trivial."
+        );
+        return;
+      }
+      if (newPw !== confirmNewPw) {
+        setPwErr(t("pass_mismatch", userLang));
+        return;
+      }
+      setPwBusy(true);
+      try {
+        const { data: uData } = await sb.auth.getUser();
+        let email = uData?.user?.email || "";
+        if (!email) {
+          const uname = profile?.username || user?.username || "";
+          const { data: res } = await sb.rpc("rpc_resolve_login_identifier", { p_identifier: uname, p_country_code: "" });
+          email = res?.email || (uname ? `${uname.toLowerCase()}@torzuapp.com` : "");
+        }
+        if (!email) throw new Error("AUTH_ERR");
+        const { error: verifyErr } = await sb.auth.signInWithPassword({ email, password: currPw });
+        if (verifyErr) {
+          setPwErr(t("bad_curr_pass", userLang));
+          return;
+        }
+        const { error: updErr } = await sb.auth.updateUser({ password: newPw });
+        if (updErr) {
+          setPwErr(updErr.message || "UPDATE_ERROR");
+          return;
+        }
+        setCurrPw("");
+        setNewPw("");
+        setConfirmNewPw("");
+        setPwOk(t("pass_changed_ok", userLang));
+      } catch (e2) {
+        setPwErr(e2?.message || (isRtlLang(userLang) ? "\u062A\u0639\u0630\u0631 \u062A\u062D\u062F\u064A\u062B \u0643\u0644\u0645\u0629 \u0627\u0644\u0633\u0631\u060C \u062D\u0627\u0648\u0644 \u0644\u0627\u062D\u0642\u0627\u064B." : "Failed to update password."));
+      } finally {
+        setPwBusy(false);
+      }
+    };
+    const handleSendMyIdRecoveryWhatsApp = () => {
+      const firstAcc = typeof getFirstDeviceAccountHint === "function" ? getFirstDeviceAccountHint() : null;
+      const uname = profile?.username || user?.username || "";
+      const fc = profile?.friend_code || "";
+      const pHint = profile?.phone_e164 && typeof maskPhoneHint === "function" ? maskPhoneHint(profile.phone_e164) : "";
+      const createdStr = profile?.created_at ? String(profile.created_at).slice(0, 10) : "";
+      const lines = [
+        t("wa_forgot_msg", userLang) + (uname || "---"),
+        fc ? `ID: ${fc}` : "ID: ---"
+      ];
+      if (uname) lines.push(`\u0627\u0633\u0645 \u0627\u0644\u062D\u0633\u0627\u0628: ${uname}`);
+      if (pHint) lines.push(`\u0627\u0644\u0647\u0627\u062A\u0641 \u0627\u0644\u0645\u0633\u062C\u0644: ${pHint}`);
+      if (createdStr) lines.push(`\u062A\u0627\u0631\u064A\u062E \u0627\u0644\u062A\u0633\u062C\u064A\u0644: ${createdStr}`);
+      if (firstAcc && firstAcc.friendCode && firstAcc.friendCode !== fc) {
+        lines.push(`\u0623\u0648\u0644 \u062D\u0633\u0627\u0628 \u0645\u0633\u062C\u0644 \u0641\u064A \u0647\u0630\u0627 \u0627\u0644\u0647\u0627\u062A\u0641: ${firstAcc.username || "---"} (ID: ${firstAcc.friendCode})`);
+      }
+      lines.push(`\u0627\u0644\u062C\u0647\u0627\u0632: ${env?.platformName || "web_pwa"} \xB7 \u0627\u0644\u0644\u063A\u0629: ${userLang || "ma"}`);
+      openWhatsApp(lines.join("\n"));
+    };
     const handleSendWhatsAppReport = (e) => {
       e.preventDefault();
       const issue = reportText.trim();
@@ -13231,7 +13734,101 @@ ${issue}`;
     }, className: "auth-btn", style: { marginBottom: 12 } }, /* @__PURE__ */ React.createElement(Icon.Shield, { c: "var(--primary-ink)", s: 17 }), /* @__PURE__ */ React.createElement("span", null, t("account_login_btn", userLang))), user && !user.isGuest && /* @__PURE__ */ React.createElement("button", { type: "button", onClick: () => {
       onClose();
       onUpgrade();
-    }, className: "gold-cta", style: { width: "100%", padding: 11, borderRadius: 12, marginBottom: 14, display: "flex", alignItems: "center", justifyContent: "center", gap: 7 } }, /* @__PURE__ */ React.createElement(Icon.Crown, { c: "var(--gold-btn-ink)", s: 17 }), /* @__PURE__ */ React.createElement("span", null, t("upgrade_gold", userLang))), /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, fontSize: "0.88rem", marginBottom: 8 } }, t("change_lang", userLang)), /* @__PURE__ */ React.createElement("div", { className: "lang-grid", style: { marginBottom: 16 } }, LANGS.map((l) => /* @__PURE__ */ React.createElement(
+    }, className: "gold-cta", style: { width: "100%", padding: 11, borderRadius: 12, marginBottom: 12, display: "flex", alignItems: "center", justifyContent: "center", gap: 7 } }, /* @__PURE__ */ React.createElement(Icon.Crown, { c: "var(--gold-btn-ink)", s: 17 }), /* @__PURE__ */ React.createElement("span", null, t("upgrade_gold", userLang))), user && !user.isGuest && /* @__PURE__ */ React.createElement("div", { className: "card", style: { padding: 12, marginBottom: 14 } }, /* @__PURE__ */ React.createElement(
+      "button",
+      {
+        type: "button",
+        onClick: () => {
+          setPwOpen((v) => !v);
+          setPwErr("");
+          setPwOk("");
+        },
+        style: { width: "100%", background: "none", border: "none", display: "flex", alignItems: "center", justifyContent: "space-between", cursor: "pointer", color: "var(--ink)", fontWeight: 900, fontSize: "0.88rem", padding: 0 }
+      },
+      /* @__PURE__ */ React.createElement("span", { style: { display: "flex", alignItems: "center", gap: 7 } }, /* @__PURE__ */ React.createElement(Icon.Key, { c: "var(--gold)", s: 16 }), /* @__PURE__ */ React.createElement("span", null, t("change_pass_title", userLang))),
+      /* @__PURE__ */ React.createElement("span", { style: { fontSize: "0.78rem", color: "var(--muted)" } }, pwOpen ? "\u25B2" : "\u25BC")
+    ), pwOpen && /* @__PURE__ */ React.createElement("form", { onSubmit: handleChangePassword, style: { marginTop: 12 } }, /* @__PURE__ */ React.createElement("div", { dir: "ltr", style: { position: "relative", marginBottom: 8 } }, /* @__PURE__ */ React.createElement(
+      "input",
+      {
+        type: showCurrPw ? "text" : "password",
+        dir: "ltr",
+        value: currPw,
+        onChange: (e) => {
+          setCurrPw(e.target.value);
+          setPwErr("");
+        },
+        placeholder: t("curr_pass_ph", userLang),
+        className: "auth-input",
+        style: { marginBottom: 0, padding: "9px 42px 9px 10px", fontSize: "0.84rem" },
+        autoComplete: "current-password"
+      }
+    ), /* @__PURE__ */ React.createElement(
+      "button",
+      {
+        type: "button",
+        onClick: () => setShowCurrPw((v) => !v),
+        "aria-label": "Toggle current password",
+        style: { position: "absolute", right: 6, top: "50%", transform: "translateY(-50%)", border: "none", background: "transparent", cursor: "pointer", color: "var(--muted)", padding: 4 }
+      },
+      showCurrPw ? /* @__PURE__ */ React.createElement(Icon.EyeOff, { c: "var(--muted)", s: 16 }) : /* @__PURE__ */ React.createElement(Icon.Eye, { c: "var(--muted)", s: 16 })
+    )), /* @__PURE__ */ React.createElement("div", { dir: "ltr", style: { position: "relative", marginBottom: 8 } }, /* @__PURE__ */ React.createElement(
+      "input",
+      {
+        type: showNewPw ? "text" : "password",
+        dir: "ltr",
+        value: newPw,
+        onChange: (e) => {
+          setNewPw(e.target.value);
+          setPwErr("");
+        },
+        placeholder: t("new_pass_ph", userLang),
+        className: "auth-input",
+        style: { marginBottom: 0, padding: "9px 42px 9px 10px", fontSize: "0.84rem" },
+        autoComplete: "new-password"
+      }
+    ), /* @__PURE__ */ React.createElement(
+      "button",
+      {
+        type: "button",
+        onClick: () => setShowNewPw((v) => !v),
+        "aria-label": "Toggle new password",
+        style: { position: "absolute", right: 6, top: "50%", transform: "translateY(-50%)", border: "none", background: "transparent", cursor: "pointer", color: "var(--muted)", padding: 4 }
+      },
+      showNewPw ? /* @__PURE__ */ React.createElement(Icon.EyeOff, { c: "var(--muted)", s: 16 }) : /* @__PURE__ */ React.createElement(Icon.Eye, { c: "var(--muted)", s: 16 })
+    )), /* @__PURE__ */ React.createElement(
+      "input",
+      {
+        type: showNewPw ? "text" : "password",
+        dir: "ltr",
+        value: confirmNewPw,
+        onChange: (e) => {
+          setConfirmNewPw(e.target.value);
+          setPwErr("");
+        },
+        placeholder: t("confirm_new_pass_ph", userLang),
+        className: "auth-input",
+        style: { marginBottom: 9, padding: "9px 10px", fontSize: "0.84rem" },
+        autoComplete: "new-password"
+      }
+    ), pwErr && /* @__PURE__ */ React.createElement("div", { style: { padding: "7px 10px", borderRadius: 9, background: "var(--badbg)", color: "var(--badc)", fontSize: "0.78rem", fontWeight: 800, marginBottom: 8 } }, pwErr), pwOk && /* @__PURE__ */ React.createElement("div", { style: { padding: "7px 10px", borderRadius: 9, background: "var(--okbg)", color: "var(--okc)", fontSize: "0.78rem", fontWeight: 800, marginBottom: 8 } }, pwOk), /* @__PURE__ */ React.createElement(
+      "button",
+      {
+        type: "submit",
+        disabled: pwBusy,
+        className: "auth-btn btn-check-telc",
+        style: { padding: "9px 12px", fontSize: "0.82rem", borderRadius: 10, marginBottom: 8 }
+      },
+      pwBusy ? "..." : t("change_pass_btn", userLang)
+    ), /* @__PURE__ */ React.createElement(
+      "button",
+      {
+        type: "button",
+        onClick: handleSendMyIdRecoveryWhatsApp,
+        className: "btn-prev-bar",
+        style: { width: "100%", padding: "8px 10px", fontSize: "0.76rem", color: "var(--red)", fontWeight: 800, borderRadius: 10 }
+      },
+      t("forgot_send_id_btn", userLang)
+    ))), /* @__PURE__ */ React.createElement("div", { style: { fontWeight: 900, fontSize: "0.88rem", marginBottom: 8 } }, t("change_lang", userLang)), /* @__PURE__ */ React.createElement("div", { className: "lang-grid", style: { marginBottom: 16 } }, LANGS.map((l) => /* @__PURE__ */ React.createElement(
       "button",
       {
         key: l.c,
@@ -13276,27 +13873,43 @@ ${issue}`;
   }
   function App() {
     const env = useMemo(() => detectPlatformEnv(), []);
+    const initialCachedAuth = useMemo(() => {
+      try {
+        return hasStoredSupabaseAuth() ? getCachedAuthSnapshot() : null;
+      } catch {
+        return null;
+      }
+    }, []);
     const hadStoredAuth = useMemo(() => {
       try {
-        return Boolean(localStorage.getItem("tz_session_id") || localStorage.getItem("sb-ldatleskngsvoxwbiqtd-auth-token"));
+        return Boolean(initialCachedAuth || hasStoredSupabaseAuth());
       } catch {
         return false;
       }
-    }, []);
+    }, [initialCachedAuth]);
     const [isReady, setIsReady] = useState(() => Boolean(window.SAHLA_DATA));
     const [showAuthScreen, setShowAuthScreen] = useState(false);
     const [userLang, setUserLang] = useState(() => detectInitialLang());
     const [langPicked, setLangPicked] = useState(() => Boolean(localStorage.getItem("tz_lang")));
-    const [user, setUser] = useState(null);
-    const [profile, setProfile] = useState(null);
+    const [user, setUser] = useState(() => initialCachedAuth ? { id: initialCachedAuth.userId, username: initialCachedAuth.username, isGuest: false } : null);
+    const [profile, setProfile] = useState(() => initialCachedAuth ? initialCachedAuth.profile : null);
     const [pricing, setPricing] = useState({ "15_days_mad": 30, monthly_mad: 50 });
     const [globalVersion, setGlobalVersion] = useState(1);
-    const [sessionId, setSessionId] = useState(() => localStorage.getItem("tz_session_id") || "");
+    const [sessionId, setSessionId] = useState(() => {
+      try {
+        return localStorage.getItem("tz_session_id") || initialCachedAuth?.sessionId || "";
+      } catch {
+        return "";
+      }
+    });
     const [catalogMap, setCatalogMap] = useState({});
     const [loadedBundles, setLoadedBundles] = useState({});
+    const [dataVer, setDataVer] = useState(1);
     const [bundleLoading, setBundleLoading] = useState(false);
     const bundleInflightRef = useRef(/* @__PURE__ */ new Map());
     const loadedBundlesRef = useRef({});
+    const pendingSessionSyncRef = useRef(null);
+    const explicitLogoutRef = useRef(false);
     useEffect(() => {
       loadedBundlesRef.current = loadedBundles;
     }, [loadedBundles]);
@@ -13443,8 +14056,9 @@ ${issue}`;
       window.__ALLOW_PRO_MERGE = false;
       bundleInflightRef.current.clear();
       resetToFreeDataOnly();
+      setDataVer((v) => v + 1);
       clearLockedIdbCache();
-      setLoadedBundles({});
+      setLoadedBundles((prev) => Object.keys(prev).length > 0 ? {} : prev);
       setActiveExam(null);
       setActiveSchreiben(null);
       setActiveSprechen(null);
@@ -13452,7 +14066,9 @@ ${issue}`;
       setUpgradeModal(false);
     }, []);
     const forceLogout = useCallback((msg, hardWipe = false) => {
-      const prevSid = sessionId || (() => {
+      explicitLogoutRef.current = true;
+      pendingSessionSyncRef.current = null;
+      const prevSid = sessionIdRef.current || (() => {
         try {
           return localStorage.getItem("tz_session_id") || "";
         } catch {
@@ -13469,6 +14085,7 @@ ${issue}`;
       try {
         localStorage.removeItem("tz_session_id");
         localStorage.removeItem("tz_catalog_cache_v2");
+        clearCachedAuthSnapshot();
         if (hardWipe) {
           localStorage.removeItem(PROGRESS_STORE_KEY);
           localStorage.removeItem(HOREN_POS_KEY);
@@ -13494,9 +14111,12 @@ ${issue}`;
       sb.auth.signOut().catch(() => {
       });
       if (msg) setKickedMessage(msg);
-    }, [purgeProStateToFreeOnly, sessionId]);
-    const startServerSession = useCallback(async (authUser) => {
-      purgeProStateToFreeOnly();
+    }, [purgeProStateToFreeOnly]);
+    const startServerSession = useCallback(async (authUser, opts = {}) => {
+      explicitLogoutRef.current = false;
+      if (opts?.freshLogin) {
+        purgeProStateToFreeOnly();
+      }
       const fp = await getDeviceFingerprint(env.isCapacitor);
       const { data: json, error } = await sb.rpc("rpc_start_session", {
         p_fingerprint: fp,
@@ -13518,12 +14138,24 @@ ${issue}`;
         prof && (prof.is_paid && (!prof.paid_until || new Date(prof.paid_until).getTime() > now) || prof.trial_ends_at && new Date(prof.trial_ends_at).getTime() > now)
       );
       window.__ALLOW_PRO_MERGE = allowed;
-      if (!allowed) resetToFreeDataOnly();
+      if (!allowed) purgeProStateToFreeOnly();
+      const resolvedUsername = prof?.username || authUser.email?.split("@")[0] || "user";
+      setDataVer((v) => v + 1);
       setSessionId(json.sessionId);
       setProfile(prof);
+      if (prof && typeof setLastRecoveryHint === "function") {
+        setLastRecoveryHint(prof);
+      }
+      setCachedAuthSnapshot({
+        userId: authUser.id,
+        username: resolvedUsername,
+        sessionId: json.sessionId,
+        profile: prof
+      });
       if (json.pricing) setPricing(json.pricing);
       if (json.contentGlobalVersion) setGlobalVersion(json.contentGlobalVersion);
-      setUser({ id: authUser.id, username: prof?.username || authUser.email.split("@")[0], isGuest: false });
+      pendingSessionSyncRef.current = null;
+      setUser({ id: authUser.id, username: resolvedUsername, isGuest: false });
       setShowAuthScreen(false);
     }, [env, purgeProStateToFreeOnly]);
     const refreshAnnouncements = useCallback(async () => {
@@ -13587,13 +14219,45 @@ ${issue}`;
       refreshAnnouncements();
       const authBootTimer = setTimeout(() => {
         if (mounted) setAuthSettled(true);
-      }, 2600);
+      }, 4500);
+      const handleBootUser = async (authUser) => {
+        try {
+          await startServerSession(authUser);
+        } catch (err) {
+          const em = String(err?.message || "");
+          if (/ACCOUNT_BANNED|USERNAME_RESERVED_SECURITY_VIOLATION/i.test(em)) {
+            forceLogoutRef.current(t("session_kicked", userLangRef.current), true);
+          } else {
+            pendingSessionSyncRef.current = authUser;
+          }
+        }
+      };
       sb.auth.getSession().then(async ({ data }) => {
-        if (mounted && data?.session?.user) {
+        if (!mounted) return;
+        if (data?.session?.user) {
+          await handleBootUser(data.session.user);
+          return;
+        }
+        if (hasStoredSupabaseAuth()) {
           try {
-            await startServerSession(data.session.user);
+            const { data: refreshed, error: refErr } = await sb.auth.refreshSession();
+            if (!mounted) return;
+            if (refreshed?.session?.user) {
+              await handleBootUser(refreshed.session.user);
+              return;
+            }
+            const refMsg = String(refErr?.message || "");
+            if (!refErr || /Invalid Refresh Token|Refresh Token Not Found|session_not_found/i.test(refMsg)) {
+              clearCachedAuthSnapshot();
+              try {
+                localStorage.removeItem("tz_session_id");
+              } catch {
+              }
+              setUser(null);
+              setProfile(null);
+              setSessionId("");
+            }
           } catch {
-            resetToFreeDataOnly();
           }
         }
       }).catch(() => {
@@ -13601,11 +14265,43 @@ ${issue}`;
         clearTimeout(authBootTimer);
         if (mounted) setAuthSettled(true);
       });
+      const { data: authSub } = sb.auth.onAuthStateChange((event, session) => {
+        if (!mounted) return;
+        if (event === "SIGNED_OUT") {
+          if (!explicitLogoutRef.current) {
+            clearCachedAuthSnapshot();
+            try {
+              localStorage.removeItem("tz_session_id");
+            } catch {
+            }
+            setUser(null);
+            setProfile(null);
+            setSessionId("");
+            purgeProStateToFreeOnly();
+          }
+          explicitLogoutRef.current = false;
+        } else if ((event === "SIGNED_IN" || event === "TOKEN_REFRESHED") && session?.user) {
+          if (pendingSessionSyncRef.current) {
+            handleBootUser(session.user);
+          }
+        }
+      });
+      const onOnlineRetry = () => {
+        if (pendingSessionSyncRef.current && mounted) {
+          handleBootUser(pendingSessionSyncRef.current);
+        }
+      };
+      window.addEventListener("online", onOnlineRetry);
       return () => {
         mounted = false;
         clearTimeout(authBootTimer);
+        window.removeEventListener("online", onOnlineRetry);
+        try {
+          authSub?.subscription?.unsubscribe();
+        } catch {
+        }
       };
-    }, [startServerSession, refreshAnnouncements]);
+    }, [startServerSession, refreshAnnouncements, purgeProStateToFreeOnly]);
     useEffect(() => {
       const channel = sb.channel("public_announcements_watch").on(
         "postgres_changes",
@@ -13680,22 +14376,60 @@ ${issue}`;
         document.removeEventListener("visibilitychange", onVis);
       };
     }, [userLang, env.isInstalled, env.isCapacitor]);
+    const profileRoleRef = useRef(profile?.role);
+    profileRoleRef.current = profile?.role;
+    const userLangRef = useRef(userLang);
+    userLangRef.current = userLang;
+    const forceLogoutRef = useRef(forceLogout);
+    forceLogoutRef.current = forceLogout;
+    const sessionIdRef = useRef(sessionId);
+    sessionIdRef.current = sessionId;
+    const incomingInviteIdRef = useRef(incomingInvite?.id);
+    incomingInviteIdRef.current = incomingInvite?.id;
+    const mergeProfileIfChanged = useCallback((nextData) => {
+      if (!nextData) return;
+      setProfile((prev) => {
+        if (!prev) return prev;
+        const keys = ["active_session_id", "is_banned", "is_paid", "plan_type", "paid_until", "trial_ends_at", "role", "friend_code", "created_at", "phone_e164"];
+        let changed = false;
+        for (let i = 0; i < keys.length; i++) {
+          const k = keys[i];
+          if (nextData[k] !== void 0 && nextData[k] !== prev[k]) {
+            changed = true;
+            break;
+          }
+        }
+        if (!changed) return prev;
+        const merged = { ...prev, ...nextData };
+        if (typeof setLastRecoveryHint === "function") setLastRecoveryHint(merged);
+        setCachedAuthSnapshot({
+          userId: merged.id,
+          username: merged.username,
+          sessionId: sessionIdRef.current || merged.active_session_id || "",
+          profile: merged
+        });
+        return merged;
+      });
+    }, []);
     useEffect(() => {
       if (!profile?.id || !sessionId || user?.isGuest) return;
       const verifySession = async () => {
         try {
+          const curSid = sessionIdRef.current;
+          if (!curSid) return;
           const { data } = await sb.from("profiles").select("active_session_id, is_banned, is_paid, plan_type, paid_until, trial_ends_at, role, friend_code, created_at").eq("id", profile.id).single();
           if (!data) return;
-          if (data.is_banned || data.active_session_id && data.active_session_id !== sessionId) {
-            forceLogout(t("session_kicked", userLang), Boolean(data.is_banned));
+          const latestSid = sessionIdRef.current;
+          if (data.is_banned || data.active_session_id && latestSid && data.active_session_id !== latestSid) {
+            forceLogoutRef.current(t("session_kicked", userLangRef.current), Boolean(data.is_banned));
             return;
           }
-          if (profile?.role === "admin" && data.role !== "admin") {
+          if (profileRoleRef.current === "admin" && data.role !== "admin") {
             setAdminModal(false);
             sb.auth.refreshSession().catch(() => {
             });
           }
-          setProfile((prev) => prev ? { ...prev, ...data } : prev);
+          mergeProfileIfChanged(data);
         } catch {
         }
       };
@@ -13705,15 +14439,16 @@ ${issue}`;
         (payload) => {
           const next = payload?.new;
           if (!next) return;
-          if (next.is_banned || next.active_session_id && next.active_session_id !== sessionId) {
-            forceLogout(t("session_kicked", userLang), Boolean(next.is_banned));
+          const latestSid = sessionIdRef.current;
+          if (next.is_banned || next.active_session_id && latestSid && next.active_session_id !== latestSid) {
+            forceLogoutRef.current(t("session_kicked", userLangRef.current), Boolean(next.is_banned));
           } else {
-            if (profile?.role === "admin" && next.role !== "admin") {
+            if (profileRoleRef.current === "admin" && next.role !== "admin") {
               setAdminModal(false);
               sb.auth.refreshSession().catch(() => {
               });
             }
-            setProfile((prev) => prev ? { ...prev, ...next } : prev);
+            mergeProfileIfChanged(next);
           }
         }
       ).subscribe();
@@ -13778,7 +14513,7 @@ ${issue}`;
         document.removeEventListener("visibilitychange", onVisibility);
         sb.removeChannel(channel);
       };
-    }, [profile?.id, sessionId, user?.isGuest, forceLogout, userLang]);
+    }, [profile?.id, sessionId, user?.isGuest, mergeProfileIfChanged]);
     useEffect(() => {
       if (!profile?.id || user?.isGuest) {
         setIncomingInvite(null);
@@ -13789,7 +14524,11 @@ ${issue}`;
           const { data } = await sb.rpc("rpc_peer_exam", { p_action: "poll_invites", p_payload: {} });
           if (!Array.isArray(data?.sessions)) return;
           const pendingForMe = data.sessions.find((s) => s.guest_user_id === profile.id && s.status === "pending");
-          setIncomingInvite(pendingForMe || null);
+          setIncomingInvite((prev) => {
+            if (!pendingForMe && !prev) return prev;
+            if (pendingForMe && prev && prev.id === pendingForMe.id && prev.status === pendingForMe.status) return prev;
+            return pendingForMe || null;
+          });
         } catch {
         }
       };
@@ -13801,7 +14540,7 @@ ${issue}`;
           const row = payload?.new;
           if (!row) return;
           if (row.status === "pending") setIncomingInvite(row);
-          else if (incomingInvite?.id === row.id) setIncomingInvite(null);
+          else if (incomingInviteIdRef.current === row.id) setIncomingInvite(null);
         }
       ).subscribe();
       const pId = setInterval(pollInvites, 7e3);
@@ -13809,7 +14548,7 @@ ${issue}`;
         clearInterval(pId);
         sb.removeChannel(invChan);
       };
-    }, [profile?.id, user?.isGuest, incomingInvite?.id]);
+    }, [profile?.id, user?.isGuest]);
     useEffect(() => {
       if (!profile?.id || user?.isGuest) {
         setPrivateNotices([]);
@@ -13893,7 +14632,7 @@ ${issue}`;
           throw error;
         }
         if (!data.session) throw new Error("Please disable Confirm Email in Supabase Auth settings.");
-        await startServerSession(data.user);
+        await startServerSession(data.user, { freshLogin: true });
         setAuthSettled(true);
         setShowAuthScreen(false);
       } else {
@@ -13903,7 +14642,7 @@ ${issue}`;
           p_country_code: String(extra?.countryCallingCode || "")
         });
         if (resolveErr || !resolved?.ok || !resolved?.email) {
-          if (resolved?.error === "RATE_LIMITED") {
+          if (resolved?.error === "RATE_LIMITED" || resolved?.error === "RATE_LIMIT_EXCEEDED") {
             throw new Error("\u0645\u062D\u0627\u0648\u0644\u0627\u062A \u0643\u062B\u064A\u0631\u0629 \u062C\u062F\u0627\u064B\u060C \u064A\u0631\u062C\u0649 \u0627\u0644\u0627\u0646\u062A\u0638\u0627\u0631 \u0642\u0644\u064A\u0644\u0627\u064B \u062B\u0645 \u0627\u0644\u0645\u062D\u0627\u0648\u0644\u0629.");
           }
           throw new Error("\u0627\u0633\u0645 \u0627\u0644\u0645\u0633\u062A\u062E\u062F\u0645 \u0623\u0648 \u0631\u0642\u0645 \u0627\u0644\u0647\u0627\u062A\u0641 \u0623\u0648 \u0643\u0644\u0645\u0629 \u0627\u0644\u0633\u0631 \u063A\u064A\u0631 \u0635\u062D\u064A\u062D\u0629.");
@@ -13915,14 +14654,16 @@ ${issue}`;
           }
           throw error;
         }
-        await startServerSession(data.user);
+        await startServerSession(data.user, { freshLogin: true });
         setAuthSettled(true);
         setShowAuthScreen(false);
       }
     };
     const handleGuest = () => {
+      explicitLogoutRef.current = true;
       try {
         localStorage.removeItem("tz_session_id");
+        clearCachedAuthSnapshot();
       } catch {
       }
       setSessionId("");
@@ -13936,9 +14677,10 @@ ${issue}`;
     };
     const ensureBundleLoaded = useCallback((bundlePath, opts = {}) => {
       const silent = Boolean(opts?.silent);
-      if (!hasAccess || !user || user.isGuest || !profile) {
+      if (!hasAccess || !user?.id || user?.isGuest || !profile?.id) {
         window.__ALLOW_PRO_MERGE = false;
         resetToFreeDataOnly();
+        setDataVer((v) => v + 1);
         return Promise.resolve(false);
       }
       if (loadedBundlesRef.current[bundlePath]) return Promise.resolve(true);
@@ -13953,17 +14695,18 @@ ${issue}`;
           if (cached) {
             if (!window.__ALLOW_PRO_MERGE) return false;
             mergeLockedBundleIntoMemory(bundlePath, cached);
+            setDataVer((v) => v + 1);
             setLoadedBundles((prev) => prev[bundlePath] ? prev : { ...prev, [bundlePath]: true });
             return true;
           }
-          const sid = localStorage.getItem("tz_session_id") || sessionId;
+          const sid = localStorage.getItem("tz_session_id") || sessionIdRef.current;
           if (!sid) return false;
           const { data: json, error } = await sb.rpc("rpc_get_lessons", {
             p_session_id: sid,
             p_bundle_path: bundlePath
           });
           if (json?.error === "SESSION_REPLACED" || json?.error === "ACCOUNT_BANNED") {
-            forceLogout(t("session_kicked", userLang));
+            forceLogoutRef.current(t("session_kicked", userLangRef.current));
             return false;
           }
           if (error || !json?.ok) return false;
@@ -13971,15 +14714,18 @@ ${issue}`;
           const activeSidNow = localStorage.getItem("tz_session_id");
           if (!bundleJson || !window.__ALLOW_PRO_MERGE || !activeSidNow || activeSidNow !== sid) {
             resetToFreeDataOnly();
+            setDataVer((v) => v + 1);
             return false;
           }
           await idbSetBundle(cacheKey, bundleJson);
           if (!window.__ALLOW_PRO_MERGE) {
             clearLockedIdbCache();
             resetToFreeDataOnly();
+            setDataVer((v) => v + 1);
             return false;
           }
           mergeLockedBundleIntoMemory(bundlePath, bundleJson);
+          setDataVer((v) => v + 1);
           setLoadedBundles((prev) => prev[bundlePath] ? prev : { ...prev, [bundlePath]: true });
           return true;
         } catch {
@@ -13991,9 +14737,9 @@ ${issue}`;
       })();
       bundleInflightRef.current.set(bundlePath, promise);
       return promise;
-    }, [hasAccess, user, profile, globalVersion, sessionId, forceLogout, userLang]);
+    }, [hasAccess, user?.id, user?.isGuest, profile?.id, globalVersion]);
     useEffect(() => {
-      if (!hasAccess || !user || user.isGuest || !profile) return;
+      if (!hasAccess || !user?.id || user?.isGuest || !profile?.id) return;
       let cancelled = false;
       const lvlPrefix = level === "B2" ? "b2" : "b1";
       const otherPrefix = level === "B2" ? "b1" : "b2";
@@ -14010,6 +14756,13 @@ ${issue}`;
         `${otherPrefix}_schreiben.json`,
         `${otherPrefix}_sprechen.json`
       ].filter((b, idx, arr) => arr.indexOf(b) === idx);
+      const waitIdle = () => new Promise((resolve) => {
+        if (typeof window.requestIdleCallback === "function") {
+          window.requestIdleCallback(() => resolve(), { timeout: 600 });
+        } else {
+          setTimeout(resolve, 260);
+        }
+      });
       (async () => {
         if (view !== "pruefung") {
           await ensureBundleLoaded(activeBundle, { silent: false });
@@ -14019,7 +14772,7 @@ ${issue}`;
         for (const bPath of allOrdered) {
           if (cancelled || !window.__ALLOW_PRO_MERGE) break;
           if (loadedBundlesRef.current[bPath]) continue;
-          await new Promise((r) => setTimeout(r, 180));
+          await waitIdle();
           if (cancelled || !window.__ALLOW_PRO_MERGE) break;
           await ensureBundleLoaded(bPath, { silent: true });
         }
@@ -14027,7 +14780,7 @@ ${issue}`;
       return () => {
         cancelled = true;
       };
-    }, [hasAccess, user, profile, view, level, ensureBundleLoaded]);
+    }, [hasAccess, user?.id, user?.isGuest, profile?.id, view, level, ensureBundleLoaded]);
     useEffect(() => {
       writeWorkspaceState({ view, level, lesenTab, horenTeil, horenMode, horenCodeTeil, sprechenTab });
     }, [view, level, lesenTab, horenTeil, horenMode, horenCodeTeil, sprechenTab]);
@@ -14447,6 +15200,7 @@ ${issue}`;
         hasAccess,
         catalogMap,
         bundleLoading,
+        dataVer,
         activeTabProp: lesenTab,
         onChangeTab: setLesenTab,
         onGoPruefung: () => setView("pruefung"),
@@ -14468,6 +15222,7 @@ ${issue}`;
         hasAccess,
         catalogMap,
         bundleLoading,
+        dataVer,
         activeTeilProp: horenTeil,
         onChangeTeil: setHorenTeil,
         modeProp: horenMode,
