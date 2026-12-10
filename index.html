@@ -170,10 +170,14 @@
       user-select: text;
     }
 
-    button, .nav, .desktop-nav, .btnI, .level-switch, .opt {
-      -webkit-user-select: none;
-      user-select: none;
+    button, .nav, .desktop-nav, .btnI, .level-switch, .opt, .word-btn {
+      -webkit-user-select: text;
+      user-select: text;
       touch-action: manipulation;
+    }
+    [role="button"].opt:focus-visible, [role="button"].word-btn:focus-visible {
+      outline: 2px solid var(--primary);
+      outline-offset: 2px;
     }
 
     input, textarea, select {
@@ -221,20 +225,54 @@
       align-items: start;
     }
 
+    .desktop-only {
+      display: none !important;
+    }
+    .desktop-only-flex {
+      display: none !important;
+    }
+    .lessons-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    .lessons-grid > .card {
+      margin-bottom: 0;
+    }
+
     @media (min-width: 960px) {
+      .desktop-only {
+        display: inline-flex !important;
+      }
+      .desktop-only-flex {
+        display: flex !important;
+      }
+      .mobile-only {
+        display: none !important;
+      }
       .container-main {
-        max-width: 1280px;
-        padding: 24px 28px 64px;
+        max-width: 1320px;
+        padding: 26px 32px 72px;
+      }
+      .lessons-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+        align-items: start;
       }
       .split-grid {
-        grid-template-columns: 7fr 5fr;
+        grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
         gap: 24px;
       }
       .split-sticky {
         position: sticky;
-        top: 88px;
-        max-height: calc(100vh - 110px);
+        top: 128px;
+        max-height: calc(100vh - 148px);
         overflow-y: auto;
+      }
+      .card p.de {
+        font-size: 1.07rem;
+        line-height: 1.9;
       }
       .desktop-nav {
         display: flex;
@@ -258,6 +296,7 @@
       }
       .desktop-nav button:hover {
         background: var(--surface);
+        border-color: var(--line);
       }
       .desktop-nav button.on {
         background: var(--surface);
