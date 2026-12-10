@@ -1,4 +1,4 @@
-const CACHE_NAME = 'deutshflix-shell-v24';
+const CACHE_NAME = 'deutshflix-shell-v26';
 const REMINDER_STATE_CACHE = 'deutshflix-reminder-state-v1';
 const REMINDER_STATE_PATH = './deutshflix-reminder-state.json';
 const SHELL_ASSETS = [
