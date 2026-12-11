@@ -7,29 +7,35 @@
   <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-  <meta name="apple-mobile-web-app-title" content="Deutshflix" />
-  <meta name="application-name" content="Deutshflix" />
-  <title>Deutshflix</title>
-  <meta name="description" content="Deutshflix - Deutsch B1 & B2 App." />
+  <meta name="apple-mobile-web-app-title" content="Torzo B1 B2" />
+  <meta name="application-name" content="Torzo B1 B2" />
+  <title>Torzo B1 B2 — Deutsch B1 &amp; B2 Telc Vorbereitung</title>
+  <meta name="description" content="Torzo B1 B2 — التحضير الشامل لامتحانات اللغة الألمانية Telc Deutsch B1 و B2 مع دروس القراءة والاستماع والكتابة والمحادثة والامتحانات التجريبية." />
   <meta http-equiv="X-Content-Type-Options" content="nosniff" />
   <meta name="referrer" content="strict-origin-when-cross-origin" />
   <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://torzob1b2.vercel.app/" />
   <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="Deutshflix" />
-  <meta property="og:title" content="Deutshflix" />
-  <meta property="og:description" content="Deutshflix - Deutsch B1 & B2 App." />
+  <meta property="og:site_name" content="Torzo B1 B2" />
+  <meta property="og:title" content="Torzo B1 B2 — Deutsch B1 &amp; B2 Telc Vorbereitung" />
+  <meta property="og:description" content="Torzo B1 B2 — التحضير الشامل لامتحانات اللغة الألمانية Telc Deutsch B1 و B2." />
+  <meta property="og:url" content="https://torzob1b2.vercel.app/" />
+  <meta property="og:image" content="https://torzob1b2.vercel.app/icon-512.png" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Deutshflix" />
-  <meta name="twitter:description" content="Deutshflix - Deutsch B1 & B2 App." />
+  <meta name="twitter:title" content="Torzo B1 B2 — Deutsch B1 &amp; B2 Telc Vorbereitung" />
+  <meta name="twitter:description" content="Torzo B1 B2 — التحضير الشامل لامتحانات اللغة الألمانية Telc Deutsch B1 و B2." />
+  <meta name="twitter:image" content="https://torzob1b2.vercel.app/icon-512.png" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "WebApplication",
-    "name": "Deutshflix",
-    "alternateName": "Deutshflix App",
+    "name": "Torzo B1 B2",
+    "alternateName": "Torzo",
+    "url": "https://torzob1b2.vercel.app/",
+    "image": "https://torzob1b2.vercel.app/icon-512.png",
     "applicationCategory": "EducationalApplication",
-    "operatingSystem": "Android, iOS, Windows",
-    "description": "Deutshflix - Deutsch B1 & B2",
+    "operatingSystem": "Android, iOS, Windows, Web",
+    "description": "Torzo B1 B2 - Vorbereitung Telc Deutsch B1 & B2",
     "offers": {
       "@type": "Offer",
       "price": "0",
@@ -1260,6 +1266,91 @@
       border-color: var(--primary);
     }
 
+    /* === Responsive Hören Layout (Mobile Parity + Zero Horizontal Scatter) === */
+    .horen-card-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+      margin-bottom: 12px;
+      flex-wrap: wrap;
+    }
+    .horen-card-title-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-width: 0;
+      flex: 1 1 200px;
+      flex-wrap: wrap;
+    }
+    .horen-card-title {
+      font-size: 1.05rem;
+      font-weight: 900;
+      margin: 0;
+      min-width: 0;
+      line-height: 1.35;
+      overflow-wrap: anywhere;
+    }
+    .horen-card-meta {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+      flex-wrap: wrap;
+    }
+    .horen-rf-col {
+      width: 44px;
+      min-height: 44px;
+      flex-shrink: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      line-height: 1.15;
+    }
+    .horen-stmt-cell {
+      flex: 1;
+      min-width: 0;
+      padding-inline: 10px;
+      font-size: 0.91rem;
+      line-height: 1.6;
+      overflow-wrap: break-word;
+    }
+    .horen-code-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 285px), 1fr));
+      gap: 14px;
+      margin-bottom: 16px;
+    }
+    .horen-num-btn {
+      width: 38px;
+      height: 38px;
+    }
+    @media (max-width: 599px) {
+      .rf-circle {
+        width: 25px;
+        height: 25px;
+      }
+      .bottom-bar-inner.horen-bottom-inner {
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+    }
+    @media (min-width: 600px) {
+      .horen-rf-col {
+        width: 56px;
+      }
+      .horen-stmt-cell {
+        padding-inline: 14px;
+        font-size: 0.94rem;
+      }
+      .horen-num-btn {
+        width: 42px;
+        height: 42px;
+      }
+    }
+
     @media print {
       .no-print { display: none !important; }
       body { background: #FFFFFF; color: #000000; }
@@ -1268,15 +1359,26 @@
 <script src="/_aistudio-iframe.js?v=b4dec409"></script></head>
 <body>
   <div id="root">
-    <div class="splash-screen">
-      <img src="./icon-192.png" alt="Deutshflix" width="84" height="84" style="border-radius:20px;box-shadow:0 8px 24px rgba(0,0,0,0.35);border:1.5px solid rgba(254,240,138,0.45)" />
-      <h1 class="de" style="font-size:1.85rem;font-weight:900;margin:18px 0 6px">Deutshflix</h1>
-      <p class="de" style="color:#64646F;font-size:0.92rem;margin:0">Deutsch B1 &amp; B2</p>
+    <div class="splash-screen" id="initial-splash">
+      <img src="./icon-192.png" alt="Torzo B1 B2" width="84" height="84" style="border-radius:20px;box-shadow:0 8px 24px rgba(0,0,0,0.35);border:1.5px solid rgba(254,240,138,0.45)" />
+      <h1 class="de" style="font-size:1.85rem;font-weight:900;margin:18px 0 6px">Torzo B1 B2</h1>
+      <p class="de" style="color:#64646F;font-size:0.92rem;margin:0">Deutsch B1 &amp; B2 · Telc Vorbereitung</p>
+      <div id="splash-watchdog-box" style="display:none;margin-top:22px;max-width:300px">
+        <p style="color:#64646F;font-size:0.86rem;margin:0 0 12px">يستغرق التحميل وقتاً أطول من المعتاد بسبب الشبكة.</p>
+        <button type="button" onclick="try{if(navigator.serviceWorker){navigator.serviceWorker.getRegistrations().then(function(rs){rs.forEach(function(r){r.unregister();});});}if(window.caches){caches.keys().then(function(ks){ks.forEach(function(k){caches.delete(k);});});}}catch(e){}setTimeout(function(){location.reload();},120);" style="padding:10px 18px;border-radius:12px;border:none;background:#09090B;color:#FFFFFF;font-weight:800;font-size:0.9rem;cursor:pointer">تحديث وتشغيل التطبيق</button>
+      </div>
     </div>
   </div>
 
   <script>
-    // PWA prompt and service worker already initialized in <head>
+    setTimeout(function () {
+      try {
+        if (!window.__TORZO_MOUNTED) {
+          var box = document.getElementById('splash-watchdog-box');
+          if (box) box.style.display = 'block';
+        }
+      } catch (e) {}
+    }, 8000);
   </script>
 </body>
 </html>
