@@ -1,13 +1,14 @@
 {
-  "name": "Tor zu Deutschland",
-  "short_name": "Tor zu DE",
-  "description": "Deutsch B1 & B2 Prüfungsvorbereitung - Lesen, Hören, Schreiben, Sprechen & Prüfungen.",
+  "id": "./index.html",
+  "name": "Torzo B1 B2",
+  "short_name": "Torzo",
+  "description": "Torzo B1 & B2 - Vorbereitung Telc Deutsch B1 & B2",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
-  "orientation": "portrait",
-  "background_color": "#090D16",
-  "theme_color": "#111827",
+  "orientation": "portrait-primary",
+  "background_color": "#09090B",
+  "theme_color": "#09090B",
   "lang": "ar",
   "dir": "rtl",
   "icons": [
@@ -15,13 +16,19 @@
       "src": "./icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
     },
     {
       "src": "./icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     }
   ]
 }
