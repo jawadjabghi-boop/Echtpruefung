@@ -1,6 +1,6 @@
-const CACHE_NAME = 'deutshflix-shell-v26';
-const REMINDER_STATE_CACHE = 'deutshflix-reminder-state-v1';
-const REMINDER_STATE_PATH = './deutshflix-reminder-state.json';
+const CACHE_NAME = 'torzo-shell-v27';
+const REMINDER_STATE_CACHE = 'torzo-reminder-state-v1';
+const REMINDER_STATE_PATH = './torzo-reminder-state.json';
 const SHELL_ASSETS = [
   './index.html',
   './data_free.js',
@@ -46,11 +46,11 @@ self.addEventListener('message', (event) => {
   }
   if (data && data.type === 'SHOW_STUDY_REMINDER' && self.registration?.showNotification) {
     event.waitUntil(
-      self.registration.showNotification(data.title || 'Deutshflix', {
+      self.registration.showNotification(data.title || 'Torzo B1 B2', {
         body: data.body || '',
         icon: './icon-192.png',
         badge: './icon-192.png',
-        tag: data.tag || 'deutshflix-daily-study',
+        tag: data.tag || 'torzo-daily-study',
         renotify: true,
         data: { url: './index.html' },
       }).catch(() => {})
@@ -59,7 +59,7 @@ self.addEventListener('message', (event) => {
 });
 
 self.addEventListener('periodicsync', (event) => {
-  if (event.tag !== 'deutshflix-daily-study' || !self.registration?.showNotification) return;
+  if (event.tag !== 'torzo-daily-study' || !self.registration?.showNotification) return;
   event.waitUntil((async () => {
     try {
       const cache = await caches.open(REMINDER_STATE_CACHE);
@@ -77,16 +77,16 @@ self.addEventListener('periodicsync', (event) => {
         else if (lang === 'de') body = `Heute weitermachen: ${lastTitle}`;
         else body = `Continue today: ${lastTitle}`;
       } else {
-        if (lang === 'ar' || lang === 'ma') body = 'واصل اليوم التمرين في Deutshflix · درس واحد في اليوم يقربك للنجاح!';
-        else if (lang === 'fr') body = "Continuez aujourd'hui sur Deutshflix !";
-        else if (lang === 'de') body = 'Heute weiterüben mit Deutshflix!';
-        else body = 'Continue your German practice today on Deutshflix!';
+        if (lang === 'ar' || lang === 'ma') body = 'واصل اليوم التمرين في Torzo B1 B2 · درس واحد في اليوم يقربك للنجاح!';
+        else if (lang === 'fr') body = "Continuez aujourd'hui sur Torzo B1 B2 !";
+        else if (lang === 'de') body = 'Heute weiterüben mit Torzo B1 B2!';
+        else body = 'Continue your German practice today on Torzo B1 B2!';
       }
-      await self.registration.showNotification('Deutshflix · B1 / B2', {
+      await self.registration.showNotification('Torzo B1 B2', {
         body,
         icon: './icon-192.png',
         badge: './icon-192.png',
-        tag: 'deutshflix-daily-study',
+        tag: 'torzo-daily-study',
         renotify: true,
         data: { url: './index.html' },
       });
