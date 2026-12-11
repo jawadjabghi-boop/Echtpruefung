@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /*.sql$
+Disallow: /edge_functions/
+Disallow: /scripts/
+
+Sitemap: https://torzob1b2.vercel.app/sitemap.xml
