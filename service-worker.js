@@ -1,12 +1,10 @@
-const CACHE_NAME = 'torzo-shell-v29';
+const CACHE_NAME = 'torzo-shell-v30';
 const REMINDER_STATE_CACHE = 'torzo-reminder-state-v1';
 const REMINDER_STATE_PATH = './torzo-reminder-state.json';
 const SHELL_ASSETS = [
   './index.html',
-  './data_free.js',
   './manifest.json',
-  './icon-192.png',
-  './icon-512.png'
+  './icon-192.png'
 ];
 
 self.addEventListener('install', (event) => {
@@ -104,6 +102,7 @@ self.addEventListener('fetch', (event) => {
   const url = event.request.url || '';
   if (
     event.request.method !== 'GET' ||
+    !url.startsWith(self.location.origin) ||
     url.includes('supabase.co') ||
     url.includes('/api/') ||
     url.includes('googleapis.com')
@@ -114,8 +113,13 @@ self.addEventListener('fetch', (event) => {
     fetch(event.request)
       .then((response) => {
         if (response && response.status === 200 && response.type === 'basic') {
-          const copy = response.clone();
-          caches.open(CACHE_NAME).then((cache) => cache.put(event.request, copy));
+          const ct = (response.headers.get('content-type') || '').toLowerCase();
+          const reqPath = new URL(url).pathname.toLowerCase();
+          const isCodeOrData = reqPath.endsWith('.js') || reqPath.endsWith('.json');
+          if (!(isCodeOrData && ct.includes('text/html'))) {
+            const copy = response.clone();
+            caches.open(CACHE_NAME).then((cache) => cache.put(event.request, copy));
+          }
         }
         return response;
       })
