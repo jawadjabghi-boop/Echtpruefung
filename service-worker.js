@@ -1,4 +1,4 @@
-const CACHE_NAME = 'torzo-shell-v30';
+const CACHE_NAME = 'torzo-shell-v35';
 const REMINDER_STATE_CACHE = 'torzo-reminder-state-v1';
 const REMINDER_STATE_PATH = './torzo-reminder-state.json';
 const SHELL_ASSETS = [
