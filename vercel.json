@@ -1,6 +1,9 @@
 {
   "redirects": [
     { "source": "/(.*\\.(?:sql|env|map))", "destination": "/index.html", "permanent": false },
+    { "source": "/data/(.*)", "destination": "/index.html", "permanent": false },
+    { "source": "/locked/(.*)", "destination": "/index.html", "permanent": false },
+    { "source": "/locked_sql/(.*)", "destination": "/index.html", "permanent": false },
     { "source": "/edge_functions/(.*)", "destination": "/index.html", "permanent": false },
     { "source": "/scripts/(.*)", "destination": "/index.html", "permanent": false }
   ],
