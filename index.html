@@ -2292,17 +2292,23 @@
       }
       window.addEventListener('error', function (ev) {
         if (window.__TORZO_MOUNTED) return;
+        var msg = (ev && ev.message) ? String(ev.message) : '';
+        if (/ResizeObserver/i.test(msg)) return;
         var src = (ev && ev.filename) ? String(ev.filename) : '';
-        var isCoreScript = !src || src.indexOf(location.origin) === 0 || src.indexOf('cdn.jsdelivr.net') !== -1;
+        if (!src && !(ev && ev.error)) return;
+        var isCoreScript = /(?:^|\/)(?:app\.js|app\.bundle\.js|data_free\.js|supabase|react)/i.test(src) || src.indexOf('cdn.jsdelivr.net') !== -1;
         if (isCoreScript) {
           showBootRecovery('تعذر تشغيل ملفات التطبيق — اضغط للتحديث وإعادة المحاولة.');
         }
       });
       window.addEventListener('unhandledrejection', function () {
         if (window.__TORZO_MOUNTED) return;
-        if (!window.React || !window.ReactDOM || !window.SAHLA_DATA) {
-          showBootRecovery('تعذر تحميل بيانات التشغيل — اضغط للتحديث وإعادة المحاولة.');
-        }
+        setTimeout(function () {
+          if (window.__TORZO_MOUNTED) return;
+          if (!window.React || !window.ReactDOM || !window.SAHLA_DATA) {
+            showBootRecovery('تعذر تحميل بيانات التشغيل — اضغط للتحديث وإعادة المحاولة.');
+          }
+        }, 150);
       });
       setTimeout(function () {
         if (!window.__TORZO_MOUNTED) {
