@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="de" dir="ltr">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
@@ -44,8 +44,13 @@
   }
   </script>
   <link rel="manifest" href="./manifest.json" />
-  <link rel="icon" type="image/png" href="./icon-192.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png" />
+  <link rel="icon" type="image/png" sizes="512x512" href="./icon-512.png" />
+  <link rel="shortcut icon" type="image/png" href="./icon-192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./icon-180.png" />
   <link rel="apple-touch-icon" href="./icon-192.png" />
+  <meta name="msapplication-TileColor" content="#09090B" />
+  <meta name="msapplication-TileImage" content="./icon-192.png" />
   <script>
     window.__DEFERRED_INSTALL_PROMPT = null;
     window.__SW_READY_PROMISE = null;
@@ -59,7 +64,7 @@
       window.__APP_JUST_INSTALLED = true;
       window.dispatchEvent(new CustomEvent('tz-install-ready'));
     });
-    if ('serviceWorker' in navigator && !window.Capacitor) {
+    if ('serviceWorker' in navigator) {
       window.__SW_READY_PROMISE = navigator.serviceWorker.register('./service-worker.js', { scope: './' })
         .then(function () { return navigator.serviceWorker.ready; })
         .catch(function () { return null; });
@@ -2290,6 +2295,52 @@
           box.style.display = 'block';
         } catch (e) {}
       }
+      function loadScriptSeq(urls, idx, done) {
+        if (idx >= urls.length) { done(); return; }
+        var url = urls[idx];
+        var s = document.createElement('script');
+        s.src = url;
+        if (url.indexOf('https://') === 0 || url.indexOf('http://') === 0) {
+          s.crossOrigin = 'anonymous';
+        }
+        s.onload = function () { loadScriptSeq(urls, idx + 1, done); };
+        s.onerror = function () { loadScriptSeq(urls, idx + 1, done); };
+        document.head.appendChild(s);
+      }
+      function tryCdnFallback(forceAppReload) {
+        if (window.__TORZO_MOUNTED || window.__CDN_FALLBACK_TRIED) return false;
+        var missingVendor = !window.React || !window.ReactDOM || !window.supabase;
+        if (!forceAppReload && !missingVendor) return false;
+        window.__CDN_FALLBACK_TRIED = true;
+        var needQueue = [];
+        if (!window.React) needQueue.push('https://unpkg.com/react@18.3.1/umd/react.production.min.js');
+        if (!window.ReactDOM) needQueue.push('https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js');
+        if (!window.supabase) needQueue.push('https://unpkg.com/@supabase/supabase-js@2/dist/umd/supabase.js');
+        if (forceAppReload && !window.SAHLA_DATA) needQueue.push('./data_free.js?fb=' + Date.now());
+        var existingAppScript = document.querySelector('script[src*="app.bundle.js"], script[src*="app.js"]');
+        var appSrc = (existingAppScript && existingAppScript.getAttribute('src')) || './app.bundle.js';
+        if (forceAppReload || missingVendor) {
+          needQueue.push(appSrc + (appSrc.indexOf('?') === -1 ? '?fb=' : '&fb=') + Date.now());
+        }
+        loadScriptSeq(needQueue, 0, function () {
+          setTimeout(function () {
+            if (!window.__TORZO_MOUNTED && (!window.React || !window.ReactDOM)) {
+              var extra = [];
+              if (!window.React) extra.push('https://cdnjs.cloudflare.com/ajax/libs/react/18.3.1/umd/react.production.min.js');
+              if (!window.ReactDOM) extra.push('https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.3.1/umd/react-dom.production.min.js');
+              extra.push(appSrc + (appSrc.indexOf('?') === -1 ? '?fb2=' : '&fb2=') + Date.now());
+              loadScriptSeq(extra, 0, function () {
+                setTimeout(function () {
+                  if (!window.__TORZO_MOUNTED) showBootRecovery('تعذر تشغيل ملفات التطبيق — اضغط للتحديث وإعادة المحاولة.');
+                }, 6000);
+              });
+            } else if (!window.__TORZO_MOUNTED) {
+              showBootRecovery('تعذر تشغيل ملفات التطبيق — اضغط للتحديث وإعادة المحاولة.');
+            }
+          }, 8000);
+        });
+        return true;
+      }
       window.addEventListener('error', function (ev) {
         if (window.__TORZO_MOUNTED) return;
         var msg = (ev && ev.message) ? String(ev.message) : '';
@@ -2298,23 +2349,32 @@
         if (!src && !(ev && ev.error)) return;
         var isCoreScript = /(?:^|\/)(?:app\.js|app\.bundle\.js|data_free\.js|supabase|react)/i.test(src) || src.indexOf('cdn.jsdelivr.net') !== -1;
         if (isCoreScript) {
-          showBootRecovery('تعذر تشغيل ملفات التطبيق — اضغط للتحديث وإعادة المحاولة.');
+          if (!tryCdnFallback(true)) {
+            showBootRecovery('تعذر تشغيل ملفات التطبيق — اضغط للتحديث وإعادة المحاولة.');
+          }
         }
       });
       window.addEventListener('unhandledrejection', function () {
         if (window.__TORZO_MOUNTED) return;
         setTimeout(function () {
           if (window.__TORZO_MOUNTED) return;
-          if (!window.React || !window.ReactDOM || !window.SAHLA_DATA) {
-            showBootRecovery('تعذر تحميل بيانات التشغيل — اضغط للتحديث وإعادة المحاولة.');
+          if (!window.React || !window.ReactDOM || !window.supabase) {
+            if (!tryCdnFallback(false)) {
+              showBootRecovery('تعذر تحميل بيانات التشغيل — اضغط للتحديث وإعادة المحاولة.');
+            }
           }
-        }, 150);
+        }, 500);
       });
+      setTimeout(function () {
+        if (!window.__TORZO_MOUNTED && (!window.React || !window.ReactDOM || !window.supabase)) {
+          tryCdnFallback(false);
+        }
+      }, 15000);
       setTimeout(function () {
         if (!window.__TORZO_MOUNTED) {
           showBootRecovery('يستغرق التحميل وقتاً أطول من المعتاد — اضغط لتحديث التشغيل.');
         }
-      }, 10000);
+      }, 35000);
     })();
   </script>
 </body>
