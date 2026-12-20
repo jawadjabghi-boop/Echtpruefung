@@ -1,10 +1,13 @@
-const CACHE_NAME = 'torzo-shell-v47';
+const CACHE_NAME = 'torzo-shell-v61';
 const REMINDER_STATE_CACHE = 'torzo-reminder-state-v1';
 const REMINDER_STATE_PATH = './torzo-reminder-state.json';
 const SHELL_ASSETS = [
   './index.html',
   './manifest.json',
-  './icon-192.png'
+  './icon-192.png',
+  './icon-512.png',
+  './icon-maskable-512.png',
+  './icon-180.png'
 ];
 
 self.addEventListener('install', (event) => {
@@ -109,8 +112,8 @@ self.addEventListener('fetch', (event) => {
   ) {
     return;
   }
-  event.respondWith(
-    fetch(event.request)
+  event.respondWith((async () => {
+    const netPromise = fetch(event.request)
       .then((response) => {
         if (response && response.status === 200 && response.type === 'basic') {
           const ct = (response.headers.get('content-type') || '').toLowerCase();
@@ -118,11 +121,25 @@ self.addEventListener('fetch', (event) => {
           const isCodeOrData = reqPath.endsWith('.js') || reqPath.endsWith('.json');
           if (!(isCodeOrData && ct.includes('text/html'))) {
             const copy = response.clone();
-            caches.open(CACHE_NAME).then((cache) => cache.put(event.request, copy));
+            caches.open(CACHE_NAME).then((cache) => cache.put(event.request, copy)).catch(() => {});
           }
         }
         return response;
-      })
-      .catch(() => caches.match(event.request))
-  );
+      });
+    const cachedPromise = caches.match(event.request).catch(() => null);
+    try {
+      const cached = await cachedPromise;
+      if (cached) {
+        return await Promise.race([
+          netPromise.catch(() => cached),
+          new Promise((resolve) => setTimeout(() => resolve(cached), 8000)),
+        ]);
+      }
+      return await netPromise;
+    } catch {
+      const fallback = await cachedPromise;
+      if (fallback) return fallback;
+      throw new Error('Network unavailable');
+    }
+  })());
 });
