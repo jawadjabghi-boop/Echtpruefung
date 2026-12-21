@@ -1,4 +1,7 @@
 {
+  "framework": null,
+  "buildCommand": "mkdir -p public && cp -r *.html *.js *.json *.png *.txt *.xml public/ 2>/dev/null || true",
+  "outputDirectory": "public",
   "redirects": [
     { "source": "/(.*\\.(?:sql|env|map|ts|tsx|md|log|bak|zip|tar|gz))", "destination": "/index.html", "permanent": false },
     { "source": "/\\.git/(.*)", "destination": "/index.html", "permanent": false },
