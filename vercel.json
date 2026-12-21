@@ -1,4 +1,5 @@
 {
+  "outputDirectory": ".",
   "redirects": [
     { "source": "/(.*\\.(?:sql|env|map|ts|tsx|md|log|bak|zip|tar|gz))", "destination": "/index.html", "permanent": false },
     { "source": "/\\.git/(.*)", "destination": "/index.html", "permanent": false },
