@@ -1,16 +1,28 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "outputDirectory": ".",
   "redirects": [
-    { "source": "/(.*\\.(?:sql|env|map|ts|tsx|md|log|bak|zip|tar|gz))", "destination": "/index.html", "permanent": false },
-    { "source": "/\\.git/(.*)", "destination": "/index.html", "permanent": false },
-    { "source": "/package(?:-lock)?\\.json", "destination": "/index.html", "permanent": false },
-    { "source": "/tsconfig\\.json", "destination": "/index.html", "permanent": false },
-    { "source": "/data/(.*)", "destination": "/index.html", "permanent": false },
-    { "source": "/locked/(.*)", "destination": "/index.html", "permanent": false },
-    { "source": "/locked_sql/(.*)", "destination": "/index.html", "permanent": false },
-    { "source": "/edge_functions/(.*)", "destination": "/index.html", "permanent": false },
-    { "source": "/scripts/(.*)", "destination": "/index.html", "permanent": false }
+    { "source": "/.env", "destination": "/index.html", "permanent": false },
+    { "source": "/.env.:path*", "destination": "/index.html", "permanent": false },
+    { "source": "/:path*.sql", "destination": "/index.html", "permanent": false },
+    { "source": "/:path*.env", "destination": "/index.html", "permanent": false },
+    { "source": "/:path*.map", "destination": "/index.html", "permanent": false },
+    { "source": "/:path*.ts", "destination": "/index.html", "permanent": false },
+    { "source": "/:path*.tsx", "destination": "/index.html", "permanent": false },
+    { "source": "/:path*.md", "destination": "/index.html", "permanent": false },
+    { "source": "/:path*.log", "destination": "/index.html", "permanent": false },
+    { "source": "/:path*.bak", "destination": "/index.html", "permanent": false },
+    { "source": "/:path*.zip", "destination": "/index.html", "permanent": false },
+    { "source": "/:path*.tar", "destination": "/index.html", "permanent": false },
+    { "source": "/:path*.gz", "destination": "/index.html", "permanent": false },
+    { "source": "/.git/:path*", "destination": "/index.html", "permanent": false },
+    { "source": "/package.json", "destination": "/index.html", "permanent": false },
+    { "source": "/package-lock.json", "destination": "/index.html", "permanent": false },
+    { "source": "/tsconfig.json", "destination": "/index.html", "permanent": false },
+    { "source": "/data/:path*", "destination": "/index.html", "permanent": false },
+    { "source": "/locked/:path*", "destination": "/index.html", "permanent": false },
+    { "source": "/locked_sql/:path*", "destination": "/index.html", "permanent": false },
+    { "source": "/edge_functions/:path*", "destination": "/index.html", "permanent": false },
+    { "source": "/scripts/:path*", "destination": "/index.html", "permanent": false }
   ],
   "headers": [
     {
@@ -44,13 +56,37 @@
       ]
     },
     {
-      "source": "/(.*\\.png)",
+      "source": "/data_free.js",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }
+      ]
+    },
+    {
+      "source": "/app.js",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }
+      ]
+    },
+    {
+      "source": "/:path*.png",
       "headers": [
         { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
       ]
     },
     {
-      "source": "/(.*\\.(?:sql|map|env))",
+      "source": "/:path*.sql",
+      "headers": [
+        { "key": "X-Robots-Tag", "value": "noindex" }
+      ]
+    },
+    {
+      "source": "/:path*.map",
+      "headers": [
+        { "key": "X-Robots-Tag", "value": "noindex" }
+      ]
+    },
+    {
+      "source": "/:path*.env",
       "headers": [
         { "key": "X-Robots-Tag", "value": "noindex" }
       ]
